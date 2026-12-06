@@ -43,6 +43,19 @@ class ExtractLicenseTests(unittest.TestCase):
                 self.article("https://creativecommons.org/licenses/by-nc-nd/4.0/")
             )
 
+    def test_figure_license_cannot_override_article_license(self):
+        article = self.article('https://creativecommons.org/licenses/by-nc-nd/4.0/')
+        figure = ET.SubElement(ET.SubElement(article, 'body'), 'fig')
+        license_node = ET.SubElement(figure, 'license')
+        license_node.text = 'https://creativecommons.org/licenses/by/4.0/'
+        with self.assertRaises(PermissionError):
+            import_pmc.extract_license(article)
+
+    def test_rejects_hyphenated_noncommercial_text_and_spoofed_cc_domain(self):
+        for value in ('Creative Commons Attribution-Non-Commercial license', 'https://fakecreativecommons.org/licenses/by/4.0/'):
+            with self.subTest(value=value), self.assertRaises(PermissionError):
+                import_pmc.extract_license(self.article(value))
+
 
 class ParseSectionsTests(unittest.TestCase):
     def test_keeps_direct_body_paragraphs_before_titled_sections(self):

@@ -156,7 +156,11 @@ def extract_ids(article: ET.Element) -> dict[str, str]:
 
 
 def extract_license(article: ET.Element) -> dict[str, str]:
-    license_nodes = all_nodes(article, "license")
+    permissions = article.find('./{*}front/{*}article-meta/{*}permissions')
+    if permissions is None:
+        permissions = article.find('./{*}permissions')
+    # A figure's own license must never grant reuse of the surrounding article.
+    license_nodes = permissions.findall('./{*}license') if permissions is not None else []
     text = clean_space(" ".join(plain_text(node) for node in license_nodes))
     urls: list[str] = []
     for node in license_nodes:
@@ -179,17 +183,19 @@ def extract_license(article: ET.Element) -> dict[str, str]:
         (
             url
             for url in normalized_urls
-            if re.search(r"creativecommons\.org/licenses/by/\d+(?:\.\d+)?/$", url)
+            if urllib.parse.urlparse(url).scheme in {'http', 'https'}
+            and urllib.parse.urlparse(url).hostname in {'creativecommons.org', 'www.creativecommons.org'}
+            and re.fullmatch(r'/licenses/by/\d+(?:\.\d+)?/', urllib.parse.urlparse(url).path)
         ),
         "",
     )
     text_lower = text.lower()
+    policy_words = re.sub(r'[^a-z]', '', text_lower)
     text_cc_by = (
         "creative commons attribution" in text_lower
-        and "noncommercial" not in text_lower
-        and "no derivatives" not in text_lower
-        and "noderivatives" not in text_lower
-        and "sharealike" not in text_lower
+        and 'noncommercial' not in policy_words
+        and 'noderivatives' not in policy_words
+        and 'sharealike' not in policy_words
     )
     if not strict_cc_by and not text_cc_by:
         raise LicenseRejected(
