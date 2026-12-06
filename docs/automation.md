@@ -24,45 +24,41 @@ The preview shows its last checked date and disappears after three days without 
 
 ## Automatic summaries and podcasts
 
-The pipeline is implemented but **disabled by default**. It makes no paid calls in this state. It is separate from the AI Voice Generator chat plugin: a GitHub Actions runner cannot invoke that personal chat connection as its unattended narrator.
+The owner-provided briefing pipeline is integrated with the daily PMC workflow. OpenAI writes and independently checks each script; Kokoro creates the voice locally on the GitHub Actions CPU runner. The approved monthly OpenAI allowance is **$5**, with at most 20 attempts per month and two episodes per run.
 
-The workflow runs after a successful PMC synchronization on `main`, or through manual dispatch. Only newly indexed CC BY articles are automatic-briefing candidates. CC BY-NC and CC BY-NC-ND sources are blocked both before reserving a budget and immediately before a paid generation request; their full-text reproduction does not imply permission for automated adaptations. Existing library records are baselined to avoid an unexpected 230-paper backfill. A manual dispatch can request one PMCID within the same limits.
+Only newly indexed CC BY papers without a supplied podcast are automatically selected. Existing papers are baselined; manually uploaded recordings are preserved, including when a backfill is requested. CC BY-NC and CC BY-NC-ND sources remain ineligible for automated adaptation. A selected existing CC BY paper without a supplied recording can be requested through manual dispatch.
 
-Before enabling:
+### Credentials and activation
 
-1. Add an `OPENAI_API_KEY` repository Actions secret. Never put it in a JavaScript file, commit, issue, or chat. The existing `NCBI_EMAIL` secret is also required; `NCBI_API_KEY` is optional.
-2. Set a positive `monthlyBudgetUsd` in `config/podcasts.json`, choose `maxEpisodesPerMonth`, and confirm the narrator voice. The current default is `marin`.
-3. Set `enabled` to `true` in that configuration only when ready for paid generation and automatic publication.
-4. Run one explicitly selected PMCID as a smoke test. Listen to that episode and inspect its transcript, claims, source quotes, and publication-status check before relying on the unattended workflow.
+Store the existing OpenAI key as the repository Actions secret `OPENAI_API_KEY` under Settings → Secrets and variables → Actions. Never commit the value or paste it into an issue or chat. `NCBI_EMAIL` is also required for publication-status checks; `NCBI_API_KEY` remains optional. Kokoro needs no speech-provider API key.
 
-The current implementation uses `gpt-6.1-terra` for writing and an independent factual check, plus `gpt-realtime-2.1-mini` for narration. The older Speech API TTS models are scheduled to shut down on January 6, 2027, so this integration uses the supported Realtime workflow. The models are deliberately constrained in configuration until request limits, pricing reservations, and compatibility have been reviewed for a replacement.
+`config/podcasts.json` controls activation, the $5 monthly allowance, episode limits, and the reviewed voice. The pipeline uses `gpt-6.2-sol`, medium reasoning, and the standard Responses API tier. The narrator uses Kokoro v1.0, `af_heart`, speed 0.95, at 24 kHz, with an immutable model revision and verified model checksum. Model and dependency versions are pinned in the setup action and `requirements/podcasts.txt`.
+
+A manual **voice_smoke_test** dispatch installs the actual narrator and saves a short MP3 as a workflow artifact. It makes no OpenAI requests and publishes no website episode. A real selected-paper run checks the writing, budget ledger, narrator, transcript, and publication path together.
 
 ### Publication checks
 
-- Verify the original PMID in PubMed. Corrections, updates, retractions, and expressions of concern block automatic generation and require editorial review.
-- Use the complete local article source within the reviewed input-size bound. Longer sources are skipped for manual review, not silently truncated.
-- Require a short summary, limitations, a 200–420 word narration script, and 3–8 claims with exact evidence quotes from named source sections.
-- Run a separate model request to check the entire summary and script against the source. Any reported issue blocks publication.
-- Require spoken numbers, units, and comparisons in the narration script. Generate narration and require its normalized transcript to match the checked script exactly. Changed words, negations, signs, percentages, or thresholds fail this check.
-- Validate audio conversion, publish the text transcript, disclose the AI voice, and retain a stable source fingerprint. The reader hides automated summaries/audio when the source fingerprint changes.
+- Validate the source license and complete local article text; never substitute an abstract for missing full text or silently truncate oversized papers.
+- Check PubMed for corrections, updates, retractions, and expressions of concern before reservation and again before paid generation.
+- Write a 50–200 word summary, explicit limitations, and a 450–480 word single-narrator script following the supplied AJPC opening, title/author introduction, and closing. Include an AI disclosure and spell out numbers, units, and comparisons for speech.
+- Require 3–8 claims with exact evidence quotes from source sections. A separate model request fact-checks the summary and entire script, including primary versus secondary/exploratory findings and protocol versus observed results.
+- Confirm Kokoro reports complete text coverage, reject missing negations or words, and reject empty, silent, invalid, excessively long, or implausibly short audio. Encode MP3 directly without an intermediate WAV file and verify the MP3 metadata and checksum.
+- Publish the transcript, AI disclosure, source fingerprint, and MP3 only after checks pass. Source changes hide stale generated summaries and audio.
 
-These are automated checks, not a guarantee of scientific accuracy or complete detection of new publisher notices. The original paper remains authoritative. Routine editorial spot checks are still useful, especially after changing models, prompts, or voices. PubMed can lag publisher notices.
+Text-coverage checks confirm the script supplied to Kokoro, not an independent transcription of its audible pronunciation. Routine editorial spot checks of scientific accuracy and pronunciation remain useful. PubMed notices can lag the publisher.
 
-### Limits and failure handling
+### Spending and failure handling
 
-At most two episodes are attempted per run. Each attempt reserves $1 against the configured monthly budget **before** any paid request. The reservation is committed and pushed to `main` first. Reservations are conservative usage allowances, not a representation of the actual invoice; provider rates and account settings still determine real charges. Request/source/duration bounds constrain the reviewed default models, and the configuration requires a pricing review at least every 90 days.
+Before any paid request, reserve $1 per attempted episode and commit/push that reservation. The reviewed source-size bounds, maximum two model requests, standard-tier model, and output-token caps keep each attempt within that conservative allowance at the reviewed rates. There are no automatic SDK request retries.
 
-Failed attempts keep their reservation and are not retried automatically for the same source fingerprint. This avoids duplicate paid requests after an ambiguous network failure. Inspect the workflow before deliberately clearing/retrying a failed reservation. A failure before narration or publication does not create a public episode. Valid independent episodes in a batch may publish even if a different episode fails.
+After completed requests report their token usage, the ledger accounts for that usage at the reviewed standard rates and releases the unused reservation. Cached-input discounts are conservatively ignored. If a request fails without complete usage information, the entire $1 hold remains. This lets inexpensive text-only episodes share the $5 monthly allowance while retaining a hold for ambiguous failures. This ledger is a conservative control, not an OpenAI invoice; account/project pricing and usage controls still apply. Rates must be reviewed at least every 90 days.
 
-The state ledger stores operational attempt IDs, source fingerprints, and conservative reservations in the repository. API credentials remain only in Actions secrets. Project usage controls can provide another layer of protection; do not treat an estimated reservation ledger as an exact billing meter.
+Failed attempts are recorded and are not automatically repeated for the same source fingerprint. A failure does not publish a partial episode or replace a supplied recording. Independently successful episodes can publish even if another attempt fails. The state ledger contains operational IDs, usage counts, and budget accounting; credentials remain only in Actions secrets. The narration subprocess does not receive the OpenAI key.
 
-### Verification status
+### Technical references
 
-Offline budget, duplicate, source-evidence, publication-status, fingerprint, narration-consistency, and website integration checks are included in CI. No paid end-to-end episode was generated during this change because no API key or budget was supplied. A real provider smoke test remains an activation requirement.
-
-Official references:
-
-- [OpenAI model catalog](https://developers.openai.com/api/docs/models)
-- [Realtime conversations](https://developers.openai.com/api/docs/guides/realtime-conversations)
-- [Text-to-speech migration notice](https://developers.openai.com/api/docs/guides/text-to-speech)
+- [OpenAI GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+- [OpenAI pricing](https://developers.openai.com/api/docs/pricing)
+- [Kokoro implementation and voice interface](https://github.com/hexgrad/kokoro)
+- [Kokoro model release](https://huggingface.co/hexgrad/Kokoro-82M)
 - [PubMed correction and retraction links](https://www.nlm.nih.gov/bsd/policy/errata.html)
