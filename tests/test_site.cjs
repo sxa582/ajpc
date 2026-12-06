@@ -4,15 +4,15 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const path = require('node:path');
 
-async function page(hash = '') {
+async function page(hash = '', options = {}) {
   const element = () => ({ value: '', textContent: '', innerHTML: '', open: false, listeners: {},
     addEventListener(event, handler) {
       const previous = this.listeners[event];
       this.listeners[event] = previous ? (...args) => { previous(...args); handler(...args); } : handler;
     },
-    appendChild() {}, scrollIntoView() {} });
+    appendChild() {}, scrollIntoView() {}, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'topicFilter', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus'].map(id => [id, element()]));
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus'].map(id => [id, element()]));
   const disclosure = element();
   const nav = element();
   const topic = element();
@@ -24,14 +24,14 @@ async function page(hash = '') {
     addEventListener() {}, createElement: element,
   };
   const window = { location: { hash }, addEventListener() {} };
-  const articles = [
+  const articles = options.articles || [
     { pmcid: 'PMC1', title: 'Current lipid research', volume: '30', theme: 'Lipids & Atherosclerosis' },
     { pmcid: 'PMC2', title: 'Future diabetes research', volume: '31', theme: 'Obesity & Metabolism' },
   ];
   const data = { articles, currentVolume: '30', currentIssueDate: '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/site.js'), 'utf8'), {
     document, window, Intl, Date, console,
-    fetch: async url => ({ ok: true, json: async () => url.includes('podcasts') ? {} : data }),
+    fetch: async url => ({ ok: true, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
   });
   await new Promise(resolve => setImmediate(resolve));
   return { ids, disclosure, nav, topic };
@@ -79,4 +79,30 @@ test('global search clears topic filters and topic navigation clears old searche
   ids.globalSearch.listeners.submit({ preventDefault() {} });
   assert.equal(ids.topicFilter.value, '');
   assert.match(ids.libraryGrid.innerHTML, /Future diabetes research/);
+});
+
+test('library pagination appends cards and resets when filters change', async () => {
+  const articles = Array.from({ length: 25 }, (_, index) => ({ pmcid: `PMC${index + 1}`, title: `Paper ${index + 1}`, volume: index < 10 ? '30' : '31', published: '2026-12-01' }));
+  const { ids } = await page('', { articles });
+  assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g) || []).length, 18);
+  ids.loadMoreArticles.listeners.click();
+  assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g) || []).length, 25);
+  assert.equal(ids.loadMoreArticles.hidden, true);
+  ids.volumeFilter.value = '30';
+  ids.volumeFilter.listeners.change({});
+  assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g) || []).length, 10);
+});
+
+test('search finds full author names and DOI URLs, and audio filter excludes stale episodes', async () => {
+  const articles = [{ pmcid: 'PMC1', title: 'Paper', authorNames: ['Jane', 'A fifth coauthor'], doi: '10.1/example', contentHash: 'current' }];
+  const { ids } = await page('', { articles, podcasts: { PMC1: { sourceHash: 'old', audio: 'old.mp3' } } });
+  ids.librarySearch.value = 'fifth coauthor';
+  ids.librarySearch.listeners.input({});
+  assert.equal(ids.libraryCount.textContent, '1 article');
+  ids.librarySearch.value = 'https://doi.org/10.1/example';
+  ids.librarySearch.listeners.input({});
+  assert.equal(ids.libraryCount.textContent, '1 article');
+  ids.mediaFilter.value = 'audio';
+  ids.mediaFilter.listeners.change({});
+  assert.equal(ids.libraryCount.textContent, '0 articles');
 });

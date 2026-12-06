@@ -1,0 +1,49 @@
+(function (target) {
+  'use strict';
+  const clean = value => String(value || '').replace(/[\r\n]+/g, ' ').trim();
+  function safeURL(value, base, mailto = false) {
+    try {
+      const url = new URL(value, base);
+      return (['http:', 'https:'].includes(url.protocol) || (mailto && url.protocol === 'mailto:')) ? url.href : null;
+    } catch { return null; }
+  }
+  function citationRIS(article) {
+    const fields = [['TY', 'JOUR'], ['TI', article.title], ['JO', article.journal], ['PY', article.year || article.published?.slice(0, 4)], ['DA', article.published], ['VL', article.volume], ['IS', article.issue], ['SP', article.articleNumber], ['DO', article.doi], ['UR', article.pmcUrl]];
+    (article.authors || []).forEach(author => fields.push(['AU', author.surname ? [author.surname, author.given].filter(Boolean).join(', ') : author.display]));
+    return fields.filter(([, value]) => value).map(([key, value]) => `${key}  - ${clean(value)}`).join('\r\n') + '\r\nER  - \r\n';
+  }
+  function sanitizeHTML(value, { tables = false } = {}, dom = document) {
+    const tags = new Set(['A', 'B', 'STRONG', 'I', 'EM', 'SUB', 'SUP', 'SPAN', 'BR']);
+    if (tables) ['TABLE', 'THEAD', 'TBODY', 'TFOOT', 'TR', 'TD', 'TH', 'CAPTION'].forEach(tag => tags.add(tag));
+    const blocked = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'SVG', 'FORM', 'INPUT', 'BUTTON', 'IMG']);
+    const template = dom.createElement('template');
+    template.innerHTML = String(value || '');
+    function walk(parent) {
+      [...parent.childNodes].forEach(child => {
+        if (child.nodeType !== 1) return;
+        if (blocked.has(child.tagName)) { child.remove(); return; }
+        walk(child);
+        if (!tags.has(child.tagName)) { child.replaceWith(...child.childNodes); return; }
+        [...child.attributes].forEach(attribute => {
+          if (child.tagName === 'A' && attribute.name === 'href') {
+            const href = safeURL(attribute.value, dom.baseURI, true);
+            if (href) child.setAttribute('href', href); else child.removeAttribute('href');
+          } else if (['TD', 'TH'].includes(child.tagName) && ['colspan', 'rowspan'].includes(attribute.name) && /^\d{1,2}$/.test(attribute.value)) {
+            // Keep bounded table layout attributes.
+          } else if (child.tagName === 'SPAN' && attribute.name === 'class' && /^(underline|monospace)$/.test(attribute.value)) {
+            // Only importer-generated presentation classes are supported.
+          } else child.removeAttribute(attribute.name);
+        });
+        if (child.tagName === 'A' && child.hasAttribute('href')) {
+          child.setAttribute('target', '_blank');
+          child.setAttribute('rel', 'noopener noreferrer');
+        }
+      });
+    }
+    walk(template.content);
+    return template.innerHTML;
+  }
+  target.safeURL = safeURL;
+  target.citationRIS = citationRIS;
+  target.sanitizeHTML = sanitizeHTML;
+})(typeof module === 'object' && module.exports ? module.exports : (window.AJPCArticleUtils = {}));

@@ -4,7 +4,6 @@
   const root = document.getElementById('readerRoot');
   const params = new URLSearchParams(window.location.search);
   const pmcid = (params.get('pmcid') || '').toUpperCase();
-  const allowedTags = new Set(['A', 'B', 'STRONG', 'I', 'EM', 'SUB', 'SUP', 'SPAN', 'BR']);
 
   function escapeHTML(value) {
     return String(value ?? '').replace(/[&<>'"]/g, character => ({
@@ -12,37 +11,7 @@
     })[character]);
   }
 
-  function sanitizeHTML(html) {
-    const template = document.createElement('template');
-    template.innerHTML = String(html || '');
-    const walk = node => {
-      [...node.childNodes].forEach(child => {
-        if (child.nodeType === Node.ELEMENT_NODE) {
-          if (!allowedTags.has(child.tagName)) {
-            child.replaceWith(...child.childNodes);
-            return;
-          }
-          [...child.attributes].forEach(attribute => {
-            if (child.tagName === 'A' && attribute.name === 'href') {
-              try {
-                const url = new URL(attribute.value, window.location.origin);
-                if (!['http:', 'https:'].includes(url.protocol)) child.removeAttribute('href');
-              } catch { child.removeAttribute('href'); }
-            } else if (!(child.tagName === 'SPAN' && attribute.name === 'class')) {
-              child.removeAttribute(attribute.name);
-            }
-          });
-          if (child.tagName === 'A') {
-            child.setAttribute('target', '_blank');
-            child.setAttribute('rel', 'noopener noreferrer');
-          }
-          walk(child);
-        }
-      });
-    };
-    walk(template.content);
-    return template.innerHTML;
-  }
+  const { sanitizeHTML, citationRIS } = window.AJPCArticleUtils;
 
   const slugify = (value, index) => {
     const slug = String(value || `section-${index + 1}`).toLowerCase()
@@ -61,17 +30,18 @@
     }
     if (block.type === 'quote') return `<blockquote class="article-quote">${sanitizeHTML(block.html || block.text || '')}</blockquote>`;
     if (block.type === 'figure') {
-      const image = block.src ? `<img src="${escapeHTML(block.src)}" alt="${escapeHTML(block.alt || block.label || 'Article figure')}" loading="lazy" />` : '';
+      const image = block.src ? `<img src="${escapeHTML(block.src)}" alt="${escapeHTML(block.alt || block.label || 'Article figure')}" loading="lazy" decoding="async" />` : '';
       return `<figure class="article-figure">${image}<figcaption>${block.label ? `<strong>${escapeHTML(block.label)}.</strong> ` : ''}${sanitizeHTML(block.caption || '')}</figcaption></figure>`;
     }
-    if (block.type === 'table') return `<div class="article-table-wrap">${block.label ? `<div style="padding:12px;font-weight:800">${escapeHTML(block.label)}</div>` : ''}${block.html || ''}${block.caption ? `<div style="padding:12px;color:var(--muted);font-size:.74rem">${sanitizeHTML(block.caption)}</div>` : ''}</div>`;
+    if (block.type === 'table') return `<div class="article-table-wrap" tabindex="0" role="region" aria-label="${escapeHTML(block.label || 'Article table')}">${block.label ? `<div style="padding:12px;font-weight:800">${escapeHTML(block.label)}</div>` : ''}${sanitizeHTML(block.html || '', { tables: true })}${block.caption ? `<div style="padding:12px;color:var(--muted);font-size:.74rem">${sanitizeHTML(block.caption)}</div>` : ''}</div>`;
     return '';
   }
 
   function sectionHTML(section, index) {
     const id = slugify(section.title, index);
+    const heading = Math.max(2, Math.min(4, Number(section.level || 1) + 1));
     return `<section class="article-section" id="${id}">
-      <h2>${escapeHTML(section.title || `Section ${index + 1}`)}</h2>
+      <h${heading}>${escapeHTML(section.title || `Section ${index + 1}`)}</h${heading}>
       ${(section.blocks || []).map(blockHTML).join('')}
     </section>`;
   }
@@ -82,12 +52,14 @@
     return `${authors}. ${article.title}. ${journalBits}. doi:${article.doi || ''}`.replace(/\s+/g, ' ').trim();
   }
 
-  function render(article, podcast) {
+  function render(article, podcast, briefings) {
+    if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
+    const briefing = article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
     document.title = `${article.title} | AJPC`;
     const sections = Array.isArray(article.sections) ? article.sections : [];
     const toc = [
       ...(article.abstract?.length ? [{ title: 'Abstract', id: 'abstract' }] : []),
-      ...sections.map((section, index) => ({ title: section.title || `Section ${index + 1}`, id: slugify(section.title, index) })),
+      ...sections.map((section, index) => ({ title: section.title || `Section ${index + 1}`, id: slugify(section.title, index), level: section.level || 1 })),
       ...(article.references?.length ? [{ title: 'References', id: 'references' }] : [])
     ];
     const abstract = (article.abstract || []).map(item => `<p>${sanitizeHTML(item.html || item.text || item)}</p>`).join('');
@@ -100,6 +72,8 @@
       <div class="article-podcast-copy"><strong>${escapeHTML(podcast.title || 'AJPC Briefing')}</strong><span>${escapeHTML(podcast.description || 'Listen to a concise audio briefing for this article.')} ${escapeHTML(podcast.duration || '')}</span></div>
       <audio controls preload="metadata" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
+      ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
+      ${podcast.aiGenerated ? '<p class="source-note">AI-generated narration and summary. Read the source article for full context.</p>' : ''}
     </div>` : '';
 
     root.innerHTML = `
@@ -121,9 +95,10 @@
       <div class="container reader-shell">
         <nav class="reader-toc" aria-label="Article contents">
           <h2>In this article</h2>
-          <ol>${toc.map(item => `<li><a href="#${item.id}">${escapeHTML(item.title)}</a></li>`).join('')}</ol>
+          <ol>${toc.map(item => `<li data-level="${item.level || 1}"><a href="#${item.id}">${escapeHTML(item.title)}</a></li>`).join('')}</ol>
         </nav>
         <article class="article-body" id="articleBody">
+          ${briefing ? `<aside class="abstract-box"><div class="kicker">AI-generated article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Automatically generated from this article and checked against its source text. It may contain errors; the full paper below remains authoritative.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
           ${sections.map(sectionHTML).join('')}
           ${references}
@@ -138,6 +113,8 @@
 
     const doiURL = article.doi ? `https://doi.org/${article.doi}` : '#';
     document.getElementById('doiLink').href = doiURL;
+    document.getElementById('doiLink').hidden = !article.doi;
+    ['copyCitation', 'downloadCitation', 'printArticle'].forEach(id => { document.getElementById(id).disabled = false; });
     document.getElementById('doiLinkFooter').href = doiURL;
     document.getElementById('pmcLinkFooter').href = article.pmcUrl || '#';
     document.getElementById('copyCitation').onclick = async () => {
@@ -145,12 +122,44 @@
       try {
         await navigator.clipboard.writeText(text);
         document.getElementById('copyCitation').textContent = 'Copied';
+        document.getElementById('readerStatus').textContent = 'Citation copied to clipboard.';
         setTimeout(() => { document.getElementById('copyCitation').textContent = 'Copy citation'; }, 1400);
       } catch {
         window.prompt('Copy this citation:', text);
       }
     };
     document.getElementById('printArticle').onclick = () => window.print();
+    document.getElementById('downloadCitation').onclick = () => {
+      const blob = new Blob([citationRIS(article)], { type: 'application/x-research-info-systems;charset=utf-8' });
+      const href = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = href;
+      link.download = `${article.pmcid}.ris`;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(href), 1000);
+      document.getElementById('readerStatus').textContent = 'Citation downloaded in RIS format.';
+    };
+    const metadata = { citation_title: article.title, citation_journal_title: article.journal,
+      citation_publication_date: article.published, citation_doi: article.doi, citation_volume: article.volume,
+      citation_issue: article.issue, citation_firstpage: article.articleNumber };
+    Object.entries(metadata).forEach(([name, content]) => {
+      if (!content) return;
+      const meta = document.createElement('meta');
+      meta.name = name; meta.content = content; document.head.appendChild(meta);
+    });
+    (article.authors || []).forEach(author => {
+      const meta = document.createElement('meta');
+      meta.name = 'citation_author'; meta.content = author.display; document.head.appendChild(meta);
+    });
+    const canonicalURL = new URL(window.location.href);
+    canonicalURL.hash = '';
+    canonicalURL.search = `?pmcid=${encodeURIComponent(article.pmcid)}`;
+    const canonical = document.createElement('link');
+    canonical.rel = 'canonical'; canonical.href = canonicalURL.href; document.head.appendChild(canonical);
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = document.title;
+    const ogType = document.querySelector('meta[property="og:type"]');
+    if (ogType) ogType.content = 'article';
 
     const links = [...document.querySelectorAll('.reader-toc a')];
     const observed = [...document.querySelectorAll('.article-section')];
@@ -174,11 +183,12 @@
       if (!response.ok) throw new Error(`Article file returned ${response.status}`);
       return response.json();
     }),
-    fetch('data/podcasts.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))
+    fetch('data/podcasts.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
+    fetch('data/summaries.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))
   ])
-    .then(([article, podcasts]) => render(article, podcasts[pmcid]))
+    .then(([article, podcasts, briefings]) => render(article, podcasts[pmcid], briefings))
     .catch(error => {
       console.error(error);
-      root.innerHTML = `<div class="container loading-reader"><div class="error-reader"><strong>This article has not been imported yet.</strong><br>Run <code>python scripts/sync_ajpc.py</code> to retrieve eligible CC BY full text from PMC, then reload this page.</div></div>`;
+      root.innerHTML = `<div class="container loading-reader"><div class="error-reader"><strong>This article is unavailable in the local reader.</strong><p>Search the <a href="index.html#library"><u>AJPC library</u></a> or <a href="https://pmc.ncbi.nlm.nih.gov/articles/${encodeURIComponent(pmcid)}/" target="_blank" rel="noopener noreferrer"><u>open its PMC record</u></a>.</p></div></div>`;
     });
 })();

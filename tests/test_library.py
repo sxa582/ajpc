@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 pmc = importlib.import_module('import_pmc')
+content = importlib.import_module('briefing_content')
 
 
 class LibraryIntegrityTests(unittest.TestCase):
@@ -23,6 +24,7 @@ class LibraryIntegrityTests(unittest.TestCase):
                 self.assertEqual(article['journal'], 'American Journal of Preventive Cardiology')
                 self.assertIn(article['license'], {'CC BY 3.0', 'CC BY 4.0'})
                 self.assertTrue(article.get('issueDate'))
+                self.assertEqual(article.get('contentHash'), content.fingerprint(article))
                 self.assertTrue(article['sections'])
                 for section in article['sections']:
                     for block in section.get('blocks', []):
@@ -33,6 +35,24 @@ class LibraryIntegrityTests(unittest.TestCase):
                         if source not in checked:
                             self.assertTrue(pmc.valid_image((ROOT / source).read_bytes()), source)
                             checked.add(source)
+
+    def test_automated_episodes_have_matching_sources_and_transcripts(self):
+        podcasts = json.loads((ROOT / 'data/podcasts.json').read_text(encoding='utf-8'))
+        summaries = json.loads((ROOT / 'data/summaries.json').read_text(encoding='utf-8'))
+        for pmcid, podcast in podcasts.items():
+            if not podcast.get('aiGenerated'):
+                continue
+            with self.subTest(pmcid=pmcid):
+                article = json.loads((ROOT / f'data/articles/{pmcid}.json').read_text(encoding='utf-8'))
+                summary = summaries[pmcid]
+                # Old versions may remain archived; the UI hides them until regenerated.
+                if podcast['sourceHash'] != content.fingerprint(article):
+                    continue
+                self.assertEqual(summary['sourceHash'], podcast['sourceHash'])
+                content.validate_draft(summary, content.article_source(article))
+                transcript = (ROOT / podcast['transcript']).read_text(encoding='utf-8')
+                content.validate_narration(summary['script'], transcript)
+                self.assertTrue((ROOT / podcast['audio']).is_file())
 
 
 if __name__ == '__main__':

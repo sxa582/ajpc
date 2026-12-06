@@ -20,6 +20,8 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from import_pmc import fetch_xml, normalize_pmcid, parse_article, write_article, download_assets, enrich_reference_authors, LicenseRejected  # noqa: E402
 from ncbi_http import request_bytes  # noqa: E402
+from briefing_content import fingerprint  # noqa: E402
+from site_metadata import write_sitemap  # noqa: E402
 
 ESEARCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 JOURNAL_QUERY = '"American Journal of Preventive Cardiology"[journal] AND open access[filter]'
@@ -116,10 +118,12 @@ def index_entry(article: dict[str, Any]) -> dict[str, Any]:
         authors_short = authors[0] if authors else ""
     return {
         "pmcid": article.get("pmcid", ""),
+        "contentHash": fingerprint(article),
         "pmid": article.get("pmid", ""),
         "doi": article.get("doi", ""),
         "title": article.get("title", ""),
         "authorsShort": authors_short,
+        "authorNames": authors,
         "published": article.get("published", ""),
         "volume": article.get("volume", ""),
         "issue": article.get("issue", ""),
@@ -248,6 +252,7 @@ def main() -> int:
             for entry in existing:
                 if entry['pmcid'] not in entries:
                     (args.project_root / 'data' / 'articles' / f'{entry["pmcid"]}.json').unlink(missing_ok=True)
+            write_sitemap(list(entries.values()), args.project_root)
             report.update(status='success', indexed=len(entries))
             print(f'Published {len(entries)} CC BY articles', flush=True)
         return 0

@@ -22,6 +22,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from ncbi_http import request_bytes
+from briefing_content import fingerprint
 
 XLINK = "{http://www.w3.org/1999/xlink}href"
 EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
@@ -603,7 +604,7 @@ def parse_article(xml_bytes: bytes, requested_pmcid: str) -> dict[str, Any]:
     elocation = plain_text(article.find(".//{*}article-meta/{*}elocation-id"))
     article_number = elocation or ids.get("publisher_id") or fpage
     doi = ids.get("doi", "")
-    return {
+    record = {
         "pmcid": pmcid,
         "pmid": ids.get("pmid", ""),
         "doi": doi,
@@ -630,6 +631,8 @@ def parse_article(xml_bytes: bytes, requested_pmcid: str) -> dict[str, Any]:
         "references": extract_references(article),
         "source": "PMC EFetch JATS XML",
     }
+    record['contentHash'] = fingerprint(record)
+    return record
 
 
 def extract_pmc_image_urls(page_html: str) -> dict[str, str]:

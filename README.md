@@ -100,10 +100,12 @@ For a production journal site, run `sync_ajpc.py` on a schedule, commit or publi
 1. Keep the license statement, DOI, PMCID, authors, and original citation visible on every article.
 2. Do not import articles that are merely present in PMC but are not reusable under the required license.
 3. Review figure and table credit lines for third-party material excluded from the article-level CC license.
-4. Add correction, retraction, and version checks before production launch.
+4. Use the PubMed status checks for automated briefings and continue to review publisher notices; PubMed can lag corrections and retractions.
 5. Have Elsevier or the journal’s publishing contact approve use of publisher trademarks, logos, and branded PDF files separately from article copyright.
 
 ## Official technical references
+
+See [Website automations](docs/automation.md) for the ASPC job preview, podcast setup, budget limits, automatic publishing checks, and remaining activation requirements. Audio generation is disabled until a key and budget are configured. Set the site's canonical base URL in `config/site.json` before moving to a different domain.
 
 - PMC developer services: https://pmc.ncbi.nlm.nih.gov/tools/developers/
 - NCBI EFetch documentation: https://www.ncbi.nlm.nih.gov/books/NBK25499/

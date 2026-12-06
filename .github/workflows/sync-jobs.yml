@@ -1,0 +1,32 @@
+name: Refresh ASPC job previews
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 8 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_jobs.py -v
+      - run: python scripts/sync_jobs.py
+      - name: Publish preview
+        run: |
+          git config user.name 'AJPC Career Sync'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/jobs.json
+          git diff --cached --quiet || git commit -m 'Refresh ASPC career previews'
+          git push

@@ -5,21 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Read an AJPC open-access article on the journal website." />
   <title>Article | AJPC</title>
-  <link rel="stylesheet" href="assets/styles.css?v=20260809-3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261205-3" />
+  <meta property="og:title" content="Article | AJPC" />
+  <meta property="og:description" content="Read an AJPC open-access article on the journal website." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://sxa582.github.io/ajpc/assets/ajpc-logo-full.png" />
 </head>
 <body>
   <a class="skip-link" href="#articleBody">Skip to article</a>
   <header class="reader-header">
     <div class="container reader-toolbar">
       <a class="home-link" href="index.html">← AJPC home</a>
-      <a class="site-brand" href="index.html" aria-label="AJPC home"><img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" /></a>
+      <a class="site-brand" href="index.html" aria-label="AJPC home"><img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" /></a>
       <div class="reader-tools">
-        <button id="copyCitation" type="button">Copy citation</button>
-        <button id="printArticle" type="button">Print</button>
-        <a id="doiLink" href="#" target="_blank" rel="noopener noreferrer">DOI</a>
+        <button id="copyCitation" type="button" disabled>Copy citation</button>
+        <button id="downloadCitation" type="button" disabled>Download RIS</button>
+        <button id="printArticle" type="button" disabled>Print</button>
+        <a id="doiLink" href="index.html#library" target="_blank" rel="noopener noreferrer" hidden>DOI</a>
       </div>
     </div>
   </header>
+  <div class="container reader-status" id="readerStatus" role="status"></div>
 
   <div class="nav-wrap">
     <nav class="container nav-inner reader-primary-nav" aria-label="Primary navigation">
@@ -37,19 +46,22 @@
   </div>
 
   <main id="readerRoot">
-    <div class="container loading-reader">Loading article…</div>
+    <div class="container loading-reader" role="status">Loading article…</div>
+    <noscript><div class="container"><p>Enable JavaScript to use this reader, or <a href="https://pmc.ncbi.nlm.nih.gov/">find the original article on PubMed Central</a>.</p></div></noscript>
   </main>
 
   <footer>
     <div class="container">
       <div class="footer-grid">
-        <div><a class="footer-brand-logo" href="index.html"><img src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" /></a><p class="footer-copy">Open-access article content displayed under the license shown on the article page.</p></div>
+        <div><a class="footer-brand-logo" href="index.html"><img src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" /></a><p class="footer-copy">Open-access article content displayed under the license shown on the article page.</p></div>
         <div><h4>Journal</h4><ul><li><a href="index.html#current-issue">Current issue</a></li><li><a href="index.html#library">All articles</a></li></ul></div>
-        <div><h4>Article</h4><ul><li><a id="pmcLinkFooter" href="#" target="_blank" rel="noopener noreferrer">PMC record</a></li><li><a id="doiLinkFooter" href="#" target="_blank" rel="noopener noreferrer">DOI record</a></li></ul></div>
+        <div><h4>Article</h4><ul><li><a id="pmcLinkFooter" href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PMC record</a></li><li><a id="doiLinkFooter" href="index.html#library" target="_blank" rel="noopener noreferrer">DOI record</a></li></ul></div>
       </div>
       <div class="footer-bottom"><span>Scientific content has not been substantively altered. Formatting adapted for AJPC web display.</span><span>CC BY attribution shown above</span></div>
     </div>
-  </footer>
-  <script src="assets/article.js?v=20260809-1" defer></script>
+  <div class="container footer-bottom"><a href="about.html">Content sources &amp; accessibility</a></div></footer>
+  <script src="assets/article-utils.js?v=20261205-3" defer></script>
+  <script src="assets/article.js?v=20261205-3" defer></script>
+  <script src="assets/navigation.js?v=20261205-3" defer></script>
 </body>
 </html>
