@@ -19,7 +19,7 @@ def site_is_noncommercial():
     return json.loads(SITE_CONFIG.read_text(encoding='utf-8')).get('noncommercial') is True
 
 
-def requires_original_pdf(article):
+def requires_source_document(article):
     parsed = license_code(article.get('licenseUrl'))
     return bool(parsed and parsed[0] in {'by-nc', 'by-nc-nd'})
 

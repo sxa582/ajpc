@@ -13,6 +13,11 @@ policy = importlib.import_module('content_policy')
 
 
 class LibraryIntegrityTests(unittest.TestCase):
+    def test_published_files_stay_within_pages_capacity(self):
+        excluded = {'.git', '.qa', '__pycache__', '.venv'}
+        size = sum(path.stat().st_size for path in ROOT.rglob('*') if path.is_file() and not excluded.intersection(path.relative_to(ROOT).parts))
+        self.assertLess(size, 900 * 1024 ** 2, 'The site is approaching GitHub Pages capacity')
+
     def test_published_library_has_readable_articles_and_valid_local_figures(self):
         payload = json.loads((ROOT / 'data' / 'articles.json').read_text(encoding='utf-8'))
         self.assertTrue(payload['articles'])
@@ -27,15 +32,21 @@ class LibraryIntegrityTests(unittest.TestCase):
                 self.assertIsNotNone(policy.license_code(article.get('licenseUrl')))
                 self.assertTrue(article.get('issueDate'))
                 self.assertEqual(article.get('contentHash'), content.fingerprint(article))
-                if policy.requires_original_pdf(article):
-                    self.assertEqual(article.get('fullTextFormat'), 'original-pdf')
+                if policy.requires_source_document(article):
+                    self.assertEqual(article.get('fullTextFormat'), 'source-html')
                     self.assertFalse(article['sections'])
                     self.assertFalse(article['references'])
-                    source = article['originalPdf']
-                    self.assertTrue(source.startswith(f'assets/pmc/{pmcid}/'))
-                    pdf = (ROOT / source).read_bytes()
-                    self.assertTrue(pmc.valid_pdf(pdf), source)
-                    self.assertEqual(hashlib.sha256(pdf).hexdigest(), article['originalPdfSha256'])
+                    for kind, prefix, suffix in [('sourceXml', 'data/sources/', '.xml'), ('sourceHtml', 'data/fulltext/', '.html')]:
+                        relative = article[kind]
+                        self.assertEqual(relative, f'{prefix}{pmcid}{suffix}')
+                        raw = (ROOT / relative).read_bytes()
+                        self.assertTrue(raw)
+                        self.assertEqual(hashlib.sha256(raw).hexdigest(), article[kind + 'Sha256'])
+                    for media in article.get('sourceMedia', {}).values():
+                        self.assertTrue(media['src'].startswith(f'assets/pmc/{pmcid}/'))
+                        data = (ROOT / media['src']).read_bytes()
+                        self.assertTrue(pmc.valid_image(data))
+                        self.assertEqual(hashlib.sha256(data).hexdigest(), media['sha256'])
                 else:
                     self.assertTrue(article['sections'])
                 for section in article['sections']:

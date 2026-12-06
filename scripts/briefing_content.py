@@ -29,8 +29,8 @@ def article_source(article):
             sections.append({'id': f'section-{index}', 'title': section.get('title', ''), 'text': value})
     source = {'pmcid': article['pmcid'], 'doi': article.get('doi', ''), 'title': article.get('title', ''),
               'articleType': article.get('articleType', ''), 'published': article.get('published', ''), 'sections': sections}
-    if article.get('originalPdfSha256'):
-        source['originalPdfSha256'] = article['originalPdfSha256']
+    if article.get('sourceXmlSha256'):
+        source['sourceXmlSha256'] = article['sourceXmlSha256']
     return source
 
 

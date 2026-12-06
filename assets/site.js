@@ -327,7 +327,7 @@
         const label = updated && !Number.isNaN(updated.valueOf())
           ? ` Updated ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(updated)}.` : '';
         const forthcoming = data.forthcomingVolumes?.length ? ` Includes forthcoming volume ${data.forthcomingVolumes.join(', ')} papers.` : '';
-        status.textContent = `${articleIndex.length} open-access articles available from PubMed Central.${label}${forthcoming} Includes CC BY, CC BY-NC, and CC BY-NC-ND articles for this noncommercial site. Noncommercial-licensed full text uses original PDFs. See Articles in Press for publisher releases.`;
+        status.textContent = `${articleIndex.length} open-access articles available from PubMed Central.${label}${forthcoming} Includes CC BY, CC BY-NC, and CC BY-NC-ND articles for this noncommercial site. Noncommercial-licensed full text retains its source XML and uses source-based HTML formatting. See Articles in Press for publisher releases.`;
       }
     })
     .catch(error => {

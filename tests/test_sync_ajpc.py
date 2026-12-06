@@ -63,20 +63,21 @@ class PublicationTests(unittest.TestCase):
         self.original = self.path.read_bytes()
         self.report = self.root / 'report.json'
 
-    def run_sync(self, ids, failing=(), selected=False, exception=RuntimeError):
+    def run_sync(self, ids, failing=(), selected=False, exception=RuntimeError, noncommercial=False):
         def fetch(pmcid, *args):
             if pmcid in failing:
                 raise exception('simulated failure')
             return pmcid
         def parse(value, pmcid):
             return {'pmcid': pmcid, 'title': 'Fresh ' + pmcid, 'journal': 'American Journal of Preventive Cardiology',
+                    'licenseUrl': 'https://creativecommons.org/licenses/by-nc-nd/4.0/' if noncommercial else 'https://creativecommons.org/licenses/by/4.0/',
                     'volume': '30', 'issueDate': '2026-12-01', 'sections': [{'blocks': [{'type': 'paragraph', 'text': 'Body text'}]}]}
         argv = ['sync', '--email', 'audit@example.invalid', '--project-root', str(self.root), '--report', str(self.report), '--keep-going']
         if selected:
             argv += ['--pmcid', ids[0]]
         with patch.object(sys, 'argv', argv), patch.object(sync, 'fetch_pmcids', return_value=ids), \
                 patch.object(sync, 'fetch_xml', side_effect=fetch), patch.object(sync, 'parse_article', side_effect=parse), \
-                patch.object(sync, 'enrich_reference_authors'), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                patch.object(sync, 'enrich_reference_authors'), patch.object(sync, 'cloud_assets', return_value={}), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             return sync.main()
 
     def test_partial_failure_preserves_index_and_article_files(self):
@@ -88,6 +89,12 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), self.original)
         self.assertEqual(original_article.read_text(), '{"original": true}')
         self.assertEqual(json.loads(self.report.read_text())['status'], 'failed')
+
+    def test_background_source_failure_preserves_the_published_batch(self):
+        with patch.object(sync, 'prepare_source_article', side_effect=ValueError('Source graphic unavailable')):
+            self.assertEqual(self.run_sync(['PMC1', 'PMC2'], noncommercial=True), 1)
+        self.assertEqual(self.path.read_bytes(), self.original)
+        self.assertEqual(len(json.loads(self.report.read_text())['failures']), 2)
 
     def test_empty_search_preserves_index(self):
         self.assertEqual(self.run_sync([]), 1)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Import one CC BY article from PMC EFetch into the AJPC static reader.
+"""Import one licensed article from PMC EFetch into the AJPC static reader.
 
-Uses only Python's standard library. The generated JSON is consumed by article.html.
+Source HTML rendering also uses lxml and NLM’s JATS stylesheet. The generated JSON is consumed by article.html.
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ from typing import Any, Iterable
 
 from ncbi_http import request_bytes
 from briefing_content import fingerprint
-from content_policy import license_code, site_is_noncommercial, requires_original_pdf
+from content_policy import license_code, site_is_noncommercial, requires_source_document
 
 XLINK = "{http://www.w3.org/1999/xlink}href"
 EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
@@ -736,49 +736,14 @@ def download_assets(article: dict[str, Any], project_root: Path, email: str,
     return downloaded
 
 
-def valid_pdf(data: bytes) -> bool:
-    return len(data) >= 500 and data.startswith(b'%PDF-') and b'%%EOF' in data[-1024:]
-
-
-def download_original_pdf(article: dict[str, Any], project_root: Path, email: str) -> int:
-    """Keep noncommercial articles as unchanged official PDFs, including all notices."""
-    assets = cloud_assets(article, email)
-    candidates = [(name, asset) for name, asset in assets.items()
-                  if re.fullmatch(re.escape(article['pmcid']) + r'\.\d+\.pdf', name)]
-    if len(candidates) != 1:
-        raise ValueError(f'No unambiguous original PMC PDF for {article["pmcid"]}')
-    filename, asset = candidates[0]
-    relative = f'assets/pmc/{article["pmcid"]}/{filename}'
-    destination = project_root / relative
-    data = destination.read_bytes() if destination.is_file() else b''
-    unchanged = (valid_pdf(data) and article.get('originalPdfUrl') == asset['url']
-                 and article.get('originalPdfETag') == asset['etag']
-                 and article.get('originalPdfSha256') == hashlib.sha256(data).hexdigest())
-    if not unchanged:
-        request = urllib.request.Request(asset['url'], headers={'User-Agent': f'AJPCNativeReader/1.0 ({email})'})
-        data = request_bytes(request)
-        if not valid_pdf(data):
-            raise ValueError(f'Invalid original PDF for {article["pmcid"]}; existing file preserved')
-        etag = asset['etag'].strip('"')
-        if re.fullmatch(r'[a-fA-F0-9]{32}', etag) and hashlib.md5(data).hexdigest().lower() != etag.lower():
-            raise ValueError(f'Original PDF checksum mismatch for {article["pmcid"]}')
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        temporary = destination.with_suffix('.pdf.tmp')
-        temporary.write_bytes(data)
-        temporary.replace(destination)
-    article.update(fullTextFormat='original-pdf', originalPdf=relative, originalPdfUrl=asset['url'],
-                   originalPdfETag=asset['etag'], originalPdfSha256=hashlib.sha256(data).hexdigest())
-    # The public JSON contains metadata and the source abstract only; the full work
-    # is supplied as the exact source PDF, rather than an abbreviated JATS rendering.
-    article['sections'] = []
-    article['references'] = []
-    article['contentHash'] = fingerprint(article)
-    return 0 if unchanged else 1
-
-
 def write_article(article: dict[str, Any], project_root: Path) -> Path:
-    if requires_original_pdf(article) and (article.get('fullTextFormat') != 'original-pdf' or not article.get('originalPdfSha256')):
-        raise ValueError('Noncommercial full text requires a verified, unmodified source PDF')
+    if requires_source_document(article):
+        if article.get('fullTextFormat') != 'source-html':
+            raise ValueError('Noncommercial full text requires its preserved source document')
+        for kind in ('sourceXml', 'sourceHtml'):
+            source = project_root / article[kind]
+            if hashlib.sha256(source.read_bytes()).hexdigest() != article.get(kind + 'Sha256'):
+                raise ValueError('The preserved source document failed its checksum')
     destination = project_root / "data" / "articles" / f"{article['pmcid']}.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix('.json.tmp')
@@ -803,11 +768,13 @@ def main() -> int:
     pmcid = normalize_pmcid(args.pmcid)
     xml_bytes = args.xml_file.read_bytes() if args.xml_file else fetch_xml(pmcid, args.email, args.api_key)
     article = parse_article(xml_bytes, pmcid)
-    if requires_original_pdf(article):
-        download_original_pdf(article, args.project_root, args.email)
+    if requires_source_document(article):
+        from source_document import preserve_source_document
+        preserve_source_document(article, xml_bytes, cloud_assets(article, args.email), args.project_root)
+        article['contentHash'] = fingerprint(article)
     else:
         enrich_reference_authors(article, args.email, args.api_key)
-    if args.download_assets and not requires_original_pdf(article):
+    if args.download_assets and not requires_source_document(article):
         count = download_assets(article, args.project_root, args.email)
         print(f"Downloaded {count} figure assets")
     destination = write_article(article, args.project_root)
