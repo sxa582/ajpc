@@ -393,9 +393,16 @@ def parse_sections(article: ET.Element, pmcid: str) -> list[dict[str, Any]]:
 
 
 def extract_abstract(article: ET.Element) -> list[dict[str, str]]:
-    abstract = article.find(".//{*}article-meta/{*}abstract")
-    if abstract is None:
-        abstract = first(article, "abstract")
+    abstracts = article.findall('./{*}front/{*}article-meta/{*}abstract')
+    if not abstracts:
+        abstracts = article.findall('.//{*}article-meta/{*}abstract')
+    if not abstracts:
+        abstracts = all_nodes(article, 'abstract')
+    # Elsevier often puts author highlights before the actual study abstract.
+    alternate = {'author-highlights', 'highlights', 'graphical', 'graphical-abstract', 'toc', 'teaser'}
+    abstract = next((node for node in abstracts if node.get('abstract-type', '').lower() not in alternate
+                     and plain_text(node.find('./{*}title')).lower() not in {'highlights', 'graphical abstract'}),
+                    abstracts[0] if abstracts else None)
     if abstract is None:
         return []
     items: list[dict[str, str]] = []

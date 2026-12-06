@@ -65,6 +65,11 @@ class ExtractLicenseTests(unittest.TestCase):
 
 
 class ParseSectionsTests(unittest.TestCase):
+    def test_primary_abstract_is_preferred_to_preceding_author_highlights(self):
+        article = ET.fromstring('<article><front><article-meta><abstract abstract-type="author-highlights"><title>Highlights</title><p>A highlight.</p></abstract><abstract><title>Abstract</title><sec><title>Methods</title><p>The complete study methods.</p></sec></abstract></article-meta></front></article>')
+        abstract = import_pmc.extract_abstract(article)
+        self.assertEqual(abstract, [{'html': '<strong>Methods:</strong> The complete study methods.'}])
+
     def test_keeps_direct_body_paragraphs_before_titled_sections(self):
         article = ET.fromstring(
             """

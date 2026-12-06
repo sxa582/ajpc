@@ -1062,6 +1062,8 @@ main [id] { scroll-margin-top: 90px; }
 .article-original-pdf { display: block; width: 100%; height: 80vh; min-height: 480px; margin-top: 24px; border: 1px solid var(--line); }
 .article-license details { margin-top: 10px; }
 .article-license summary { cursor: pointer; }
+.article-section .btn { text-decoration: none; }
+.article-section .btn-accent { color: #fff; }
 .about-content { max-width: 850px; margin: 0 auto; }
 .about-content h2 { font: 700 1.8rem/1.2 var(--serif); margin: 32px 0 12px; }
 .about-content p, .about-content li { line-height: 1.75; }
