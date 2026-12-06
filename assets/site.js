@@ -28,24 +28,33 @@
 
   let articleIndex = [];
   let podcastIndex = {};
+  let visibleCount = 18;
+  let renderedCount = 0;
+  const normalized = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const podcastFor = article => {
+    const podcast = podcastIndex[article.pmcid];
+    return podcast && (!podcast.sourceHash || podcast.sourceHash === article.contentHash) ? podcast : null;
+  };
 
   const podcastId = (article, context) => `${context}-podcast-${String(article.pmcid || article.doi || article.title).replace(/[^a-z0-9_-]/gi, '-')}`;
   const podcastButton = (article, context) => {
-    const podcast = podcastIndex[article.pmcid];
+    const podcast = podcastFor(article);
     if (!podcast) return '';
     const playerId = podcastId(article, context);
-    return `<button class="podcast-trigger" type="button" data-podcast-target="${escapeHTML(playerId)}" aria-expanded="false" aria-controls="${escapeHTML(playerId)}" aria-label="Play ${escapeHTML(podcast.title || 'AJPC Briefing')}" title="Listen to ${escapeHTML(podcast.title || 'AJPC Briefing')}">
+    return `<button class="podcast-trigger" type="button" data-podcast-target="${escapeHTML(playerId)}" aria-expanded="false" aria-controls="${escapeHTML(playerId)}" aria-label="Listen to the briefing for ${escapeHTML(article.title)}" title="Listen to ${escapeHTML(podcast.title || 'AJPC Briefing')}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0v5a2 2 0 0 1-2 2h-2v-6h3v-1a6 6 0 0 0-12 0v1h3v6H7a2 2 0 0 1-2-2v-5Z"/></svg>
     </button>`;
   };
   const podcastPlayer = (article, context) => {
-    const podcast = podcastIndex[article.pmcid];
+    const podcast = podcastFor(article);
     if (!podcast) return '';
     const playerId = podcastId(article, context);
     return `<div class="podcast-player" id="${escapeHTML(playerId)}" hidden>
       <div class="podcast-player-label"><strong>${escapeHTML(podcast.title || 'AJPC Briefing')}</strong><span>${escapeHTML(podcast.duration || '')}</span></div>
       <audio controls preload="none" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
+      ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
+      ${podcast.aiGenerated ? '<small>AI-generated narration and summary. Read the source article for full context.</small>' : ''}
     </div>`;
   };
 
@@ -76,10 +85,15 @@
     const volumeLabel = document.getElementById('volumeLabel');
     if (!container || !Array.isArray(data.articles)) return;
     if (data.currentVolume) {
-      if (label) label.textContent = `Volume ${data.currentVolume}`;
+      if (label) {
+        const issueDate = data.currentIssueDate ? new Date(`${data.currentIssueDate}T00:00:00Z`) : null;
+        const issueLabel = issueDate && !Number.isNaN(issueDate.valueOf())
+          ? ` · ${new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(issueDate)}` : '';
+        label.textContent = `Volume ${data.currentVolume}${issueLabel}`;
+      }
       if (volumeLabel) volumeLabel.textContent = `Volume ${data.currentVolume}`;
     }
-    const issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : data.articles;
+    const issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : [];
     const themes = data.themeOrder?.length ? data.themeOrder : [...new Set(issueArticles.map(a => a.theme).filter(Boolean))];
     const visibleThemes = themes.length ? themes : ['Current issue papers'];
     container.innerHTML = visibleThemes.map(theme => {
@@ -106,19 +120,27 @@
     }).join('') || '<p class="feed-status">No current issue articles are indexed yet.</p>';
   }
 
-  function renderLibrary() {
+  function renderLibrary({ append = false } = {}) {
     const grid = document.getElementById('libraryGrid');
     const count = document.getElementById('libraryCount');
-    const search = (document.getElementById('librarySearch')?.value || '').trim().toLowerCase();
+    const search = normalized(document.getElementById('librarySearch')?.value || '').trim().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '');
     const topic = document.getElementById('topicFilter')?.value || '';
+    const volume = document.getElementById('volumeFilter')?.value || '';
+    const year = document.getElementById('yearFilter')?.value || '';
+    const media = document.getElementById('mediaFilter')?.value || '';
+    const sort = document.getElementById('sortOrder')?.value || 'newest';
     if (!grid) return;
+    if (!append) visibleCount = 18;
     const filtered = articleIndex.filter(article => {
-      const haystack = [article.title, article.authorsShort, article.theme, article.doi, article.pmcid, article.summary]
-        .filter(Boolean).join(' ').toLowerCase();
-      return (!search || haystack.includes(search)) && (!topic || article.theme === topic);
+      const haystack = normalized([article.title, article.authorNames?.join(' '), article.authorsShort, article.theme, article.doi, article.pmcid, article.abstractText, article.summary].filter(Boolean).join(' '));
+      return (!search || haystack.includes(search)) && (!topic || article.theme === topic)
+        && (!volume || String(article.volume) === volume) && (!year || article.published?.startsWith(year))
+        && (!media || !!podcastFor(article));
     });
+    filtered.sort((a, b) => sort === 'title' ? a.title.localeCompare(b.title) :
+      sort === 'oldest' ? (a.published || '').localeCompare(b.published || '') : (b.published || '').localeCompare(a.published || ''));
     if (count) count.textContent = `${filtered.length} ${filtered.length === 1 ? 'article' : 'articles'}`;
-    grid.innerHTML = filtered.length ? filtered.map(article => {
+    const cards = filtered.slice(append ? renderedCount : 0, visibleCount).map(article => {
       const panelId = abstractId(article, 'library');
       return `
       <article class="library-card">
@@ -135,7 +157,14 @@
         </div>
         ${podcastPlayer(article, 'library')}
       </article>`;
-    }).join('') : '<div class="empty-state">No articles match this search.</div>';
+    }).join('');
+    if (append) grid.insertAdjacentHTML('beforeend', cards);
+    else grid.innerHTML = filtered.length ? cards : '<div class="empty-state">No articles match these filters. Try a broader search or reset the filters.</div>';
+    renderedCount = Math.min(visibleCount, filtered.length);
+    const range = document.getElementById('libraryRange');
+    if (range) range.textContent = `Showing ${renderedCount} of ${filtered.length} articles`;
+    const more = document.getElementById('loadMoreArticles');
+    if (more) more.hidden = renderedCount >= filtered.length;
   }
 
   document.addEventListener('click', event => {
@@ -164,6 +193,9 @@
       if (control.classList.contains('abstract-toggle-link')) control.textContent = expanded ? 'Hide abstract' : 'Show abstract';
     });
   });
+  document.addEventListener('play', event => {
+    document.querySelectorAll('audio').forEach(player => { if (player !== event.target) player.pause(); });
+  }, true);
 
   function populateTopics() {
     const select = document.getElementById('topicFilter');
@@ -177,24 +209,102 @@
       select.appendChild(option);
     });
     select.value = '';
+    for (const [id, values, prefix] of [
+      ['volumeFilter', [...new Set(articleIndex.map(article => String(article.volume || '')).filter(Boolean))].sort((a, b) => Number(b) - Number(a)), 'Volume '],
+      ['yearFilter', [...new Set(articleIndex.map(article => (article.published || '').slice(0, 4)).filter(Boolean))].sort().reverse(), '']
+    ]) {
+      const filter = document.getElementById(id);
+      values.forEach(value => {
+        if (!filter) return;
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = prefix + value;
+        filter.appendChild(option);
+      });
+    }
   }
 
   document.getElementById('librarySearch')?.addEventListener('input', renderLibrary);
   document.getElementById('topicFilter')?.addEventListener('change', renderLibrary);
+  ['volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder'].forEach(id => document.getElementById(id)?.addEventListener('change', renderLibrary));
+  document.getElementById('loadMoreArticles')?.addEventListener('click', () => {
+    visibleCount += 18;
+    renderLibrary({ append: true });
+  });
+  function resetFilters() {
+    ['librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter'].forEach(id => {
+      const element = document.getElementById(id);
+      if (element) element.value = '';
+    });
+    const sort = document.getElementById('sortOrder');
+    if (sort) sort.value = 'newest';
+  }
+  document.getElementById('resetFilters')?.addEventListener('click', () => { resetFilters(); renderLibrary(); });
+  document.getElementById('browseAudio')?.addEventListener('click', () => {
+    resetFilters();
+    document.getElementById('mediaFilter').value = 'audio';
+    openLibrary();
+    renderLibrary();
+    document.getElementById('library')?.scrollIntoView({ behavior: 'smooth' });
+  });
+  function openLibrary() {
+    const disclosure = document.querySelector('.library-disclosure');
+    if (disclosure) disclosure.open = true;
+  }
+  document.querySelectorAll('a[href="#library"]').forEach(link => link.addEventListener('click', openLibrary));
+  if (window.location.hash === '#library') openLibrary();
+  window.addEventListener('hashchange', () => {
+    if (window.location.hash === '#library') openLibrary();
+  });
   document.querySelectorAll('[data-topic]').forEach(link => link.addEventListener('click', () => {
+    resetFilters();
     const select = document.getElementById('topicFilter');
     if (select) select.value = link.dataset.topic || '';
+    const search = document.getElementById('librarySearch');
+    if (search) search.value = '';
     renderLibrary();
   }));
 
   document.getElementById('globalSearch')?.addEventListener('submit', event => {
     event.preventDefault();
     const value = document.getElementById('globalSearchInput')?.value || '';
+    resetFilters();
     const librarySearch = document.getElementById('librarySearch');
     if (librarySearch) librarySearch.value = value;
+    const topic = document.getElementById('topicFilter');
+    if (topic) topic.value = '';
+    openLibrary();
     renderLibrary();
     document.getElementById('library')?.scrollIntoView({ behavior: 'smooth' });
   });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && searchPanel?.classList.contains('open')) {
+      searchPanel.classList.remove('open');
+      searchToggle?.setAttribute('aria-expanded', 'false');
+      searchToggle?.focus();
+    }
+  });
+
+  const jobsRoot = document.getElementById('jobsList');
+  const jobsStatus = document.getElementById('jobsStatus');
+  if (jobsRoot && jobsStatus) {
+    fetch('data/jobs.json', { cache: 'no-store' }).then(response => {
+      if (!response.ok) throw new Error('Job preview unavailable');
+      return response.json();
+    }).then(data => {
+      const checked = new Date(data.checkedAt);
+      const age = Date.now() - checked.valueOf();
+      if (!Array.isArray(data.jobs) || Number.isNaN(age) || age > 3 * 86400000 || age < -86400000) throw new Error('Job preview needs a refresh');
+      const jobs = data.jobs.filter(job => {
+        try { return new URL(job.url).hostname === 'careers.aspconline.org' && new URL(job.url).protocol === 'https:'; } catch { return false; }
+      });
+      jobsRoot.innerHTML = jobs.map(job => `<article class="job-card"><div><div class="kicker">ASPC Career Center</div><h3><a href="${escapeHTML(job.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(job.title)}</a></h3><div class="job-meta"><span>${escapeHTML(job.employer)}</span><span>${escapeHTML(job.location)}</span></div></div><a class="job-arrow" href="${escapeHTML(job.url)}" target="_blank" rel="noopener noreferrer" aria-label="View ${escapeHTML(job.title)} on ASPC">↗</a></article>`).join('');
+      jobsStatus.textContent = `Preview last checked ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(checked)}. Confirm availability and apply on ASPC.`;
+    }).catch(() => {
+      jobsRoot.innerHTML = '';
+      jobsStatus.textContent = 'The job preview is being refreshed. Browse current listings directly on the ASPC Career Center.';
+    });
+  }
 
   Promise.all([
     fetch('data/articles.json', { cache: 'no-store' }).then(response => {
@@ -210,14 +320,26 @@
       renderCurrentIssue(data);
       populateTopics();
       renderLibrary();
+      const status = document.getElementById('libraryStatus');
+      if (status) {
+        const updated = data.generatedAt ? new Date(data.generatedAt) : null;
+        const label = updated && !Number.isNaN(updated.valueOf())
+          ? ` Updated ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(updated)}.` : '';
+        const forthcoming = data.forthcomingVolumes?.length ? ` Includes forthcoming volume ${data.forthcomingVolumes.join(', ')} papers.` : '';
+        status.textContent = `${articleIndex.length} CC BY articles available from PubMed Central.${label}${forthcoming} The library includes eligible articles available in PMC; see Articles in Press for publisher releases.`;
+      }
     })
     .catch(error => {
       console.error(error);
       const featured = document.getElementById('featuredArticle');
       const issue = document.getElementById('currentIssueThemes');
       const grid = document.getElementById('libraryGrid');
-      if (featured) featured.innerHTML = '<div class="error-reader">The local article index could not be loaded. Serve this folder through a web server rather than opening the HTML file directly.</div>';
+      if (featured) featured.innerHTML = '<div class="error-reader">The article library is temporarily unavailable. Please try again shortly.</div>';
       if (issue) issue.innerHTML = '<p class="feed-status">Article feed unavailable.</p>';
-      if (grid) grid.innerHTML = '<div class="empty-state">Article library unavailable.</div>';
+      if (grid) grid.innerHTML = '<div class="empty-state">Please try again shortly or <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/issues">browse AJPC on the publisher’s website</a>.</div>';
+      const status = document.getElementById('libraryStatus');
+      const count = document.getElementById('libraryCount');
+      if (status) status.textContent = 'The article library is temporarily unavailable.';
+      if (count) count.textContent = 'Unavailable';
     });
 })();

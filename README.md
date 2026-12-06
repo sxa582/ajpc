@@ -14,7 +14,7 @@ This project converts the supplied AJPC landing-page concept into a static journ
 - `scripts/import_pmc.py` — imports one PMC JATS XML record
 - `scripts/sync_ajpc.py` — finds AJPC records in PMC, accepts only strict CC BY articles, and rebuilds the site index
 
-The bundled article record is a reader demonstration. Running the sync command replaces demonstration content with complete JATS-derived full text for eligible articles.
+The library contains JATS-derived full text for eligible articles. It covers strict CC BY articles available in PMC; it is not a complete publisher catalog, and newly published papers can appear on the publisher's site before they reach PMC.
 
 ## Preview locally
 
@@ -47,7 +47,32 @@ $env:NCBI_EMAIL="your-email@journal.org"
 python scripts/sync_ajpc.py --download-assets --keep-going
 ```
 
-The script searches PMC for the journal, downloads full JATS XML through NCBI EFetch, checks each article’s license, and skips anything that is not strict CC BY.
+The script paginates all PMC search results, downloads JATS XML through NCBI EFetch, checks each article’s license, and skips anything that is not strict CC BY. There is no default 1,000-record cap. `--limit N` explicitly limits a refresh; `--pmcid` refreshes selected records. Both retain unrelated existing entries.
+
+E-utilities requests share one rate limiter, including PubMed reference enrichment. Transient errors, HTTP 429 responses, and incomplete downloads are retried with bounded backoff. Figure files come from the official versioned [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/), rather than scraped article pages. Image signatures are checked before files replace existing assets, and unchanged cloud ETags allow valid local figures to be reused.
+
+Each batch is staged. Empty searches, incomplete pagination, failed article imports, or invalid figure downloads fail the job and preserve the published library. `--keep-going` collects additional failures before returning a nonzero status; it does not authorize publishing a partial batch. A confirmed license rejection removes an existing record only when the rest of the batch succeeds. Existing entries outside the search result are retained and listed in the report for review.
+
+`sync-report.json` records the result, counts, failed PMCIDs, nonfatal reference-enrichment warnings, and records retained outside the search. The scheduled workflow saves it as a `pmc-sync-report` artifact for 14 days and summarizes it on the Actions run. Reference enrichment warnings do not block publication because the source JATS references remain available. Enable GitHub Actions failure notifications for this repository to receive failed-job alerts.
+
+The current issue is the latest collection/print date that has arrived, using UTC dates. Forthcoming volumes remain searchable in the library. Online publication dates are stored separately and still determine article ordering.
+
+To repair corrupt local figures and backfill issue dates from PMC Cloud, on a working branch:
+
+```bash
+python scripts/repair_library.py --refresh-issue-dates
+```
+
+This maintenance command updates local files as it goes and returns failure if any repair fails. Review its output and Git diff before publishing. It does not generate podcasts, interviews, or video explainers.
+
+Run the offline checks before publishing:
+
+```bash
+python -m unittest discover -s tests -v
+node --test tests/test_site.cjs
+```
+
+These checks also run on pull requests and pushes to `main`.
 
 To import one article:
 
@@ -75,10 +100,12 @@ For a production journal site, run `sync_ajpc.py` on a schedule, commit or publi
 1. Keep the license statement, DOI, PMCID, authors, and original citation visible on every article.
 2. Do not import articles that are merely present in PMC but are not reusable under the required license.
 3. Review figure and table credit lines for third-party material excluded from the article-level CC license.
-4. Add correction, retraction, and version checks before production launch.
+4. Use the PubMed status checks for automated briefings and continue to review publisher notices; PubMed can lag corrections and retractions.
 5. Have Elsevier or the journal’s publishing contact approve use of publisher trademarks, logos, and branded PDF files separately from article copyright.
 
 ## Official technical references
+
+See [Website automations](docs/automation.md) for the ASPC job preview, podcast setup, budget limits, automatic publishing checks, and remaining activation requirements. Audio generation is disabled until a key and budget are configured. Set the site's canonical base URL in `config/site.json` before moving to a different domain.
 
 - PMC developer services: https://pmc.ncbi.nlm.nih.gov/tools/developers/
 - NCBI EFetch documentation: https://www.ncbi.nlm.nih.gov/books/NBK25499/

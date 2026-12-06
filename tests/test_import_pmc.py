@@ -1,10 +1,12 @@
 import importlib.util
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
 MODULE_PATH = Path(__file__).resolve().parents[1] / "scripts" / "import_pmc.py"
+sys.path.insert(0, str(MODULE_PATH.parent))
 SPEC = importlib.util.spec_from_file_location("import_pmc", MODULE_PATH)
 import_pmc = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None
@@ -40,6 +42,19 @@ class ExtractLicenseTests(unittest.TestCase):
             import_pmc.extract_license(
                 self.article("https://creativecommons.org/licenses/by-nc-nd/4.0/")
             )
+
+    def test_figure_license_cannot_override_article_license(self):
+        article = self.article('https://creativecommons.org/licenses/by-nc-nd/4.0/')
+        figure = ET.SubElement(ET.SubElement(article, 'body'), 'fig')
+        license_node = ET.SubElement(figure, 'license')
+        license_node.text = 'https://creativecommons.org/licenses/by/4.0/'
+        with self.assertRaises(PermissionError):
+            import_pmc.extract_license(article)
+
+    def test_rejects_hyphenated_noncommercial_text_and_spoofed_cc_domain(self):
+        for value in ('Creative Commons Attribution-Non-Commercial license', 'https://fakecreativecommons.org/licenses/by/4.0/'):
+            with self.subTest(value=value), self.assertRaises(PermissionError):
+                import_pmc.extract_license(self.article(value))
 
 
 class ParseSectionsTests(unittest.TestCase):

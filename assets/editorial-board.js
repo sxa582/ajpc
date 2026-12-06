@@ -6,7 +6,7 @@
   let people = [];
 
   const escapeHTML = value => String(value || '').replace(/[&<>"]/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[character]));
-  const looksLikeName = value => /(?:^|,\s*)(?:MD|DO|PhD|MPH|MSc|MS|MHS|BSN|DMSc|DSc|Professor)\b/i.test(value);
+  const looksLikeName = value => /(?:^|,\s*)(?:MD|DO|MBBS|Ph\.?D\.?|MPH|MA|MSc|MS|MHS|BSN|DMSc|DSc|RDN|Professor)\b/i.test(value);
 
   function parseBoard(source) {
     const start = source.indexOf('Editor-in-Chief');
@@ -55,7 +55,14 @@
 
   fetch('assets/editorial-board-source.txt')
     .then(response => { if (!response.ok) throw new Error('Board data could not be loaded.'); return response.text(); })
-    .then(source => { people = parseBoard(source); render(); })
+    .then(source => {
+      people = parseBoard(source);
+      const members = document.getElementById('boardMemberCount');
+      if (members) members.textContent = String(people.length);
+      const countries = document.getElementById('boardCountryCount');
+      if (countries) countries.textContent = String(new Set(people.map(person => person.affiliation.split(',').pop().trim()).filter(Boolean)).size);
+      render();
+    })
     .catch(() => { boardRoot.innerHTML = '<p class="board-empty">Editorial board information is temporarily unavailable.</p>'; });
 
   searchInput?.addEventListener('input', render);

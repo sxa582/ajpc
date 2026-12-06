@@ -1,0 +1,83 @@
+name: Generate checked AJPC briefings
+
+on:
+  workflow_dispatch:
+    inputs:
+      pmcid:
+        description: 'Optional PMCID to backfill (uses the same budget limits)'
+        type: string
+        required: false
+  workflow_run:
+    workflows: ['Sync AJPC articles from PMC']
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  briefings:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Plan a bounded batch (no paid calls)
+        id: prepare
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          PMCID_INPUT: ${{ inputs.pmcid }}
+        run: |
+          python scripts/generate_briefings.py prepare --batch "$RUNNER_TEMP/ajpc-podcast-batch.json" --pmcid "$PMCID_INPUT"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          batch = json.loads((Path(os.environ['RUNNER_TEMP']) / 'ajpc-podcast-batch.json').read_text())
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f'has_items={str(bool(batch["items"])).lower()}\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write(f'## Article briefings\n\n{batch["status"]}\n\nEpisodes reserved: {len(batch["items"])}\n')
+          PY
+      - name: Persist reservations before any paid request
+        if: steps.prepare.outputs.has_items == 'true'
+        id: reserve
+        run: |
+          git config user.name 'AJPC Briefings'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/podcast-state.json
+          git commit -m 'Reserve bounded article briefing generation'
+          git push
+      - name: Install generation dependencies
+        if: steps.prepare.outputs.has_items == 'true'
+        run: |
+          python -m pip install 'openai[realtime]==3.60.0'
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Generate and check summaries, narration, and transcripts
+        if: steps.prepare.outputs.has_items == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+        run: python scripts/generate_briefings.py generate --batch "$RUNNER_TEMP/ajpc-podcast-batch.json"
+      - name: Publish only validated episodes and record failures
+        if: always() && steps.reserve.outcome == 'success'
+        run: |
+          python -m unittest discover -s tests -v
+          git add data/podcast-state.json data/podcasts.json data/summaries.json
+          if [ -d data/transcripts ]; then git add data/transcripts; fi
+          git add assets/podcasts
+          git diff --cached --quiet || git commit -m 'Publish checked AJPC briefings and transcripts'
+          git push

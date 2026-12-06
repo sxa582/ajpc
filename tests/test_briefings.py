@@ -1,0 +1,154 @@
+import copy
+import importlib
+import json
+import os
+import sys
+import tempfile
+import unittest
+from types import SimpleNamespace
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest.mock import patch, Mock, AsyncMock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+content = importlib.import_module('briefing_content')
+generation = importlib.import_module('generate_briefings')
+
+
+class ContentTests(unittest.TestCase):
+    def article(self):
+        return {'pmcid': 'PMC1', 'doi': '10.1/test', 'title': 'A study', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'The observational study included 100 people and did not establish causation.'}]}]}
+
+    def test_fingerprint_ignores_asset_urls_but_changes_with_scientific_content(self):
+        original = self.article()
+        modified = copy.deepcopy(original)
+        modified['issueDate'] = '2027-01-01'
+        modified['sections'][0]['blocks'][0]['assetETag'] = 'new'
+        self.assertEqual(content.fingerprint(original), content.fingerprint(modified))
+        modified['sections'][0]['blocks'][0]['text'] = 'A different finding.'
+        self.assertNotEqual(content.fingerprint(original), content.fingerprint(modified))
+
+    def test_unbacked_claim_is_rejected(self):
+        draft = {'summary': 'Summary ' * 60, 'script': content.DISCLOSURE + ' Study ' * 210, 'limitations': 'Observational study',
+                 'claims': [{'claim': 'A supported claim', 'sourceSection': 'section-1', 'evidenceQuote': 'Invented evidence that is not present in the actual source text.'}] * 3}
+        with self.assertRaises(ValueError):
+            content.validate_draft(draft, content.article_source(self.article()))
+
+    def test_narration_cannot_change_negation_or_numbers(self):
+        content.validate_narration('This did not reduce risk by 10%.', 'This did not reduce risk by 10 percent'.replace(' percent', '%'))
+        for transcript in ('This did reduce risk by 10%.', 'This did not reduce risk by 20%.'):
+            with self.assertRaises(ValueError):
+                content.validate_narration('This did not reduce risk by 10%.', transcript)
+
+    def test_narration_cannot_drop_signs_comparators_or_percentages(self):
+        for script, transcript in [('Change was -10%.', 'Change was 10%.'), ('Risk was <5%.', 'Risk was >5%.'), ('Risk was 10%.', 'Risk was 10.'), ('Change was minus ten percent.', 'Change was ten percent.')]:
+            with self.subTest(script=script), self.assertRaises(ValueError):
+                content.validate_narration(script, transcript)
+
+    def test_narration_draft_requires_spoken_numbers_and_comparisons(self):
+        draft = {'summary': 'Summary ' * 60, 'script': content.DISCLOSURE + ' Study ' * 210, 'limitations': 'Observational study',
+                 'claims': [{'claim': 'An observational study', 'sourceSection': 'section-1', 'evidenceQuote': self.article()['sections'][0]['blocks'][0]['text']}] * 3}
+        source = content.article_source(self.article())
+        content.validate_draft(draft, source)
+        for finding in ('Change was −10%.', 'The threshold was <5.', 'The dose was 5 mg.', 'The dose was ½ tablet.'):
+            with self.subTest(finding=finding), self.assertRaisesRegex(ValueError, 'spoken words'):
+                content.validate_draft({**draft, 'script': draft['script'] + finding}, source)
+
+
+class GenerationBudgetTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        self.root = Path(self.directory.name)
+        self.config = json.loads((ROOT / 'config/podcasts.json').read_text())
+        self.config.update(enabled=True, monthlyBudgetUsd=2, pricesReviewedOn=datetime.now(timezone.utc).date().isoformat())
+        entries = []
+        for number in range(1, 5):
+            article = {'pmcid': f'PMC{number}', 'doi': '10.1/test', 'title': 'Study', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'A source finding.'}]}]}
+            path = self.root / f'data/articles/PMC{number}.json'
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(article))
+            entries.append({'pmcid': article['pmcid'], 'contentHash': content.fingerprint(article)})
+        (self.root / 'data/articles.json').write_text(json.dumps({'articles': entries}))
+        self.batch = self.root / 'batch.json'
+        check = patch.object(generation, 'verify_publication')
+        check.start()
+        self.addCleanup(check.stop)
+
+    def test_disabled_configuration_reserves_nothing(self):
+        self.config['enabled'] = False
+        self.config['pricesReviewedOn'] = '2020-01-01'
+        result = generation.prepare(self.root, self.config, self.batch)
+        self.assertEqual(result['items'], [])
+        self.assertFalse((self.root / generation.STATE_PATH).exists())
+
+    def test_monthly_budget_and_duplicate_prevention(self):
+        with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
+            first = generation.prepare(self.root, self.config, self.batch)
+            second = generation.prepare(self.root, self.config, self.batch)
+        self.assertEqual(len(first['items']), 2)
+        self.assertEqual(len(second['items']), 0)
+        state = json.loads((self.root / generation.STATE_PATH).read_text())
+        self.assertEqual(sum(item['reservedUsd'] for item in state['reservations']), 2)
+
+    def test_missing_key_does_not_reserve_budget(self):
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaises(ValueError):
+                generation.prepare(self.root, self.config, self.batch)
+        self.assertFalse((self.root / generation.STATE_PATH).exists())
+
+    def test_existing_baseline_is_not_automatically_backfilled(self):
+        state = {'seen': {f'PMC{i}': 'existing' for i in range(1, 5)}, 'reservations': []}
+        (self.root / generation.STATE_PATH).write_text(json.dumps(state))
+        with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
+            self.assertEqual(generation.prepare(self.root, self.config, self.batch)['items'], [])
+            self.assertEqual(len(generation.prepare(self.root, self.config, self.batch, 'PMC1')['items']), 1)
+
+    def run_mock_generation(self, fail_metadata=False):
+        self.config['maxEpisodesPerRun'] = 1
+        with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
+            batch = generation.prepare(self.root, self.config, self.batch)
+        durable = (self.root / generation.STATE_PATH).read_bytes()
+        script = content.DISCLOSURE + ' Source-backed narration.' * 110
+        draft = {'summary': 'Source-backed summary. ' * 60, 'script': script, 'limitations': 'Observational data.', 'claims': []}
+        def encode(command, **kwargs):
+            Path(command[-1]).write_bytes(b'ID3' + b'\x00' * 1200)
+        original_write = generation.write_json
+        failed = False
+        def write(path, value):
+            nonlocal failed
+            if fail_metadata and path.name == 'summaries.json' and not failed:
+                failed = True
+                raise OSError('simulated metadata write failure')
+            original_write(path, value)
+        with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}), \
+             patch.dict(sys.modules, {'openai': SimpleNamespace(OpenAI=Mock(return_value=object()))}), \
+             patch.object(generation.subprocess, 'check_output', side_effect=['head', 'head\trefs/heads/main', durable]), \
+             patch.object(generation.subprocess, 'run', side_effect=encode), \
+             patch.object(generation, 'create_draft', return_value=draft), \
+             patch.object(generation, 'narrate', new=AsyncMock(return_value=(b'\x01\x00' * 24000 * 100, script))), \
+             patch.object(generation, 'write_json', side_effect=write):
+            result = generation.generate(self.root, self.config, batch)
+        return result, batch['items'][0]
+
+    def test_successful_generation_publishes_versioned_audio_and_transcript(self):
+        result, item = self.run_mock_generation()
+        self.assertEqual(result, 0)
+        podcasts = json.loads((self.root / 'data/podcasts.json').read_text())
+        episode = podcasts[item['pmcid']]
+        self.assertIn(item['sourceHash'][:16], episode['audio'])
+        self.assertTrue((self.root / episode['audio']).exists())
+        self.assertTrue((self.root / episode['transcript']).exists())
+        self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'published')
+
+    def test_failed_metadata_publication_rolls_back_episode_and_new_files(self):
+        result, item = self.run_mock_generation(fail_metadata=True)
+        self.assertEqual(result, 1)
+        self.assertEqual(json.loads((self.root / 'data/podcasts.json').read_text()), {})
+        self.assertEqual(list((self.root / 'assets/podcasts').glob('*.mp3')), [])
+        self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'failed')
+
+
+if __name__ == '__main__':
+    unittest.main()
