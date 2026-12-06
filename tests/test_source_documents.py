@@ -5,6 +5,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from unittest.mock import patch
 
@@ -46,6 +47,16 @@ class SourceDocumentTests(unittest.TestCase):
         malicious = b'<!DOCTYPE article [<!ENTITY injected SYSTEM "file:///private-secret">]><article><body><p>&injected;</p></body></article>'
         with self.assertRaises(ValueError):
             source.render_source(malicious, {})
+
+    def test_efetch_wrapped_citation_keys_resolve_in_concurrent_transforms(self):
+        article = self.xml.replace(b'The complete source finding.', b'The complete source finding.<xref ref-type="bibr" rid="r1">1</xref>')
+        wrapped = b'<pmc-articleset>' + article + b'</pmc-articleset>'
+        source.transform()
+        with ThreadPoolExecutor(max_workers=4) as workers:
+            results = list(workers.map(lambda _: source.render_source(wrapped, self.assets), range(8)))
+        for rendered in results:
+            self.assertIn(b'href="#r1"', rendered)
+            self.assertIn(b'Original reference authors and title.', rendered)
 
     def test_noncommercial_article_without_preserved_source_cannot_be_written(self):
         with tempfile.TemporaryDirectory() as directory, self.assertRaises(ValueError):

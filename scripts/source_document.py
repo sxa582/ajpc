@@ -31,6 +31,10 @@ def source_article(raw):
     article = source if etree.QName(source).localname == 'article' else source.find('.//{*}article')
     if article is None:
         raise ValueError('No source article found')
+    if article.getparent() is not None:
+        # libxslt keys require the selected article to own its context document,
+        # rather than remain attached beneath EFetch's pmc-articleset wrapper.
+        article = etree.fromstring(etree.tostring(article), parser)
     return article
 
 
