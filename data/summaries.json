@@ -602,5 +602,63 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632080": {
+    "sourceHash": "ddaf820812119f03a324db36c93e9d9d31c1ae95f1795c45ed20947e39819238",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:36:22.083082+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:36:22.083099+00:00",
+    "transcript": "data/transcripts/PMC13632080-ddaf820812119f03-e7ed49d6.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In an observational study of 468,266 UK Biobank participants without documented atherosclerotic cardiovascular disease at enrollment, shared risk factors showed different associations depending on which arteries were affected and whether disease had already been diagnosed. Over about 13 years, 2.8% developed coronary artery disease, 1.9% cerebrovascular disease, and 1.5% peripheral artery disease. LDL cholesterol was more strongly associated with coronary disease, while smoking, inflammation, and higher blood sugar stood out for peripheral artery disease. Socioeconomic deprivation was more prominent for cerebrovascular disease than for coronary disease. Peripheral artery disease was most often followed by documented disease in another vascular territory. Polygenic risk scores were more strongly associated with first diagnoses, whereas clinical and lifestyle factors were more prominent in later documented disease and mortality. A later diagnosis in another territory does not establish when disease began there.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nThe paper is titled “Multidomain risk profiles and documented polyvascular involvement across atherosclerotic vascular beds,” by Kelvin Supriami and colleagues. The authors asked whether the same risk factors are linked to disease in the arteries of the heart, brain, and limbs, and whether those links change after the first diagnosis.\n\nThis was a prospective observational study, not a trial. It included four hundred sixty-eight thousand two hundred sixty-six UK Biobank participants without documented atherosclerotic cardiovascular disease at enrollment. The researchers compared first diagnoses across the three vascular territories, then used health records to track diagnoses in additional territories and deaths. Over about thirteen years of follow-up, two point eight percent developed coronary artery disease, one point nine percent developed cerebrovascular disease, and one point five percent developed peripheral artery disease.\n\nThe risk factors overlapped, but some stood out more in certain territories. For coronary disease, each standard deviation increase in LDL cholesterol was associated with a twenty-four percent higher hazard. For peripheral artery disease, the estimated hazard associated with smoking was just over three times that of the reference group. Markers of inflammation and blood sugar also showed stronger associations with peripheral and cerebrovascular disease than with coronary disease. Socioeconomic deprivation was more prominent for cerebrovascular disease than for coronary disease. Healthy sleep and physical activity were associated with lower hazards across all three territories.\n\nIn the analysis of what happened after diagnosis, peripheral artery disease stood out. It was most often followed by a documented diagnosis in another territory, at eighteen point eight percent, and had the highest mortality rate, at thirty-three point three deaths per thousand person-years. Genetic risk scores were more strongly associated with first diagnoses. Clinical and lifestyle factors were more prominent in later documented disease and mortality. After a diagnosis, genetic associations with death were largely absent, although the coronary genetic risk score was associated with death after peripheral artery disease.\n\nThe distinction between disease and diagnosis matters here. An additional diagnosis could reflect newly developed disease or the discovery of disease that was already present. Hospital records may miss disease managed outside the hospital or not yet causing symptoms. Risk factors were measured only at enrollment, some later transitions involved few events, and the mostly White, relatively healthy volunteer cohort limits how widely the findings apply. The study cannot establish cause and effect.\n\nThe clinical relevance is that peripheral artery disease marked a group with more documented disease in other arteries and higher mortality. That makes it a marker of broader risk in this cohort, not proof that disease spread from one territory to another. For the full analysis, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This observational study cannot establish causality, and residual confounding remains possible. Hospital and mortality records may miss outpatient or subclinical disease. Differences in clinical evaluation may affect whether and when additional vascular involvement is documented, so a recorded transition does not establish biological spread. Risk factors were measured only at baseline, lifestyle measures were self-reported, and changes in treatment or risk-factor control were not fully captured. Some later transitions had few events and imprecise estimates. The predominantly White, relatively healthy volunteer cohort limits generalizability. The polygenic scores also differed in development and performance, limiting direct comparisons across vascular territories.",
+    "claims": [
+      {
+        "claim": "The analysis included 468,266 UK Biobank participants without ASCVD at baseline.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "We analyzed 468,266 UK Biobank participants free of ASCVD at baseline."
+      },
+      {
+        "claim": "Over about 13 years, 2.8% developed CAD, 1.9% CeVD, and 1.5% PAD.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among participants (mean age 57 years, 56% female) followed for 13 years, 2.8% developed CAD, 1.9% CeVD, and 1.5% PAD."
+      },
+      {
+        "claim": "LDL cholesterol was more strongly associated with CAD, whereas inflammation and glycemia showed larger associations with PAD and CeVD. Smoking was strongly associated with PAD, deprivation was more prominent for CeVD than CAD, and favorable sleep and physical activity were associated with lower hazards across beds.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Socioeconomic deprivation showed minimal influence for CAD but had greater explanatory value for CeVD. Within the clinical domain, SBP consistently ranked among the most influential factors (HRs, 1.21–1.29). LDL-C demonstrated stronger associations with CAD (HR, 1.24 [1.21–1.26]), whereas hsCRP and HbA1c showed relatively larger associations with PAD and CeVD with HRs consistently ≥ 1.10. Smoking demonstrated the largest effect size among lifestyle factors and was strongly associated with PAD (HR, 3.10 [2.91–3.31]). Good sleep, diet, and physical activity were protective across beds (HRs, 0.82–0.95)."
+      },
+      {
+        "claim": "PAD was most often followed by documented polyvascular involvement (18.8%) and had the highest mortality rate (33.3 deaths per 1,000 person-years).",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "PAD was most frequently followed by documented polyvascular involvement (18.8%) and death (33.3 deaths/1,000 PY), functioning as a sentinel marker of systemic atherosclerotic risk."
+      },
+      {
+        "claim": "Polygenic scores were more strongly associated with early disease, while clinical and lifestyle factors were more prominent in later documented vascular involvement and mortality.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "In multistate models, PRSs were primarily associated with early transitions from healthy to incident ASCVD or death, whereas later documented transitions and mortality after ASCVD were more strongly linked to clinical and lifestyle factors."
+      },
+      {
+        "claim": "Genetic associations with mortality were largely absent after ASCVD diagnosis, except for an association between the CAD polygenic risk score and death after PAD.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Genetic associations with mortality were largely absent once ASCVD had developed, although CAD PRS was significantly associated with death following PAD."
+      },
+      {
+        "claim": "The transition models tracked documentation of disease, not biological spread, and were sensitive to how disease was detected.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Transitions represent changes in clinically documented disease status captured through EHRs rather than systematic vascular screening and may reflect both underlying disease occurrence and patterns of clinical evaluation and detection."
+      }
+    ],
+    "pmcid": "PMC13632080",
+    "doi": "10.1016/j.ajpc.2026.101710",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
