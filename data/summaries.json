@@ -181,5 +181,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632139": {
+    "sourceHash": "2a6501c5781593313036c15ae286196c04ecad78140dec6ba3d99a8cf1b16b32",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:18:54.999877+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:18:54.999894+00:00",
+    "transcript": "data/transcripts/PMC13632139-2a6501c578159331-ee7490c0.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Eleonora Avenatti and colleagues examined prescribing in a retrospective Houston Methodist registry cohort of 8,096 adults with type 2 diabetes and established atherosclerotic cardiovascular disease from 2016 through 2023. Active prescriptions were recorded for 22% of patients for SGLT2 inhibitors and 25.3% for GLP-1 receptor agonists, compared with 85.6% for statins. In adjusted analyses, women had lower odds than men of receiving an SGLT2 inhibitor overall and across all studied disease subtypes. Women had higher adjusted odds of receiving a GLP-1 receptor agonist overall and in the coronary and peripheral artery disease groups. The difference was not statistically significant in the stroke group. The findings document a gap between guideline recommendations and prescribing at one center, but they do not establish why the differences occurred.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice. Today’s brief report is titled “Real-world prescribing patterns of SGLT two inhibitors and GLP-one receptor agonists in Type two diabetes with various ASCVD subtypes from a large tertiary referral center,” by Eleonora Avenatti and colleagues.\n\nThe authors asked how often two classes of medicines with cardiovascular and kidney benefits were prescribed to adults with type two diabetes and established atherosclerotic cardiovascular disease. They also asked whether prescribing patterns differed across coronary artery disease, peripheral artery disease, and stroke.\n\nThis was a retrospective study, not a trial. The team reviewed electronic health records from the Houston Methodist registry between June twenty sixteen and August twenty twenty-three. The study included eight thousand ninety-six adults who met the criteria for both conditions and had at least two outpatient visits at the institution. The primary outcomes were active prescriptions for either drug class. The records show what was prescribed, not whether patients filled or took the medicines.\n\nTwenty-two percent had an active prescription for a sodium glucose cotransporter two inhibitor. Twenty-five point three percent had one for a glucagon-like peptide one receptor agonist. For context, eighty-five point six percent had a statin prescription.\n\nThe researchers then looked at factors associated with prescribing. After adjustment for demographic, clinical, and socioeconomic factors, women had twenty percent lower odds than men of receiving a sodium glucose cotransporter two inhibitor in the overall group. The odds were also lower across all three disease subtypes. For glucagon-like peptide one receptor agonists, women had eighteen percent higher adjusted odds than men in the overall group. The odds were also higher in the coronary and peripheral artery disease groups, but the difference in the stroke group was not statistically significant.\n\nThe study could not reliably establish whether prescriptions started before or after a recorded cardiovascular event. Other factors that influence which medicine is prescribed may not have been fully captured by the analysis. The study also included years before major guideline updates for heart failure and chronic kidney disease, so the overall rates may not reflect more recent practice. And results from one center may not apply to other health systems.\n\nThe authors highlight a gap between guideline recommendations and prescribing in this high-risk group. The differences by sex also show why looking only at an overall prescribing rate can miss important patterns. The study does not establish what drove those differences or how they affected patient outcomes. For the full analysis, including the estimates by disease subtype and their uncertainty, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective study could not establish whether prescriptions started before or after a recorded ASCVD event, or whether they were intended for secondary prevention. Residual confounding by indication remains possible, and the adjusted associations do not establish why prescribing differed. Active prescriptions do not show whether patients filled or took the medicines. The 2016–2023 window included years before major heart failure and chronic kidney disease guideline updates, so the pooled rates may not reflect more recent prescribing. The single-center design limits generalizability.",
+    "claims": [
+      {
+        "claim": "The retrospective, single-center study included adults with type 2 diabetes and established ASCVD who had at least two outpatient visits between June 2016 and August 2023.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The Study Population included all adult (≥18 years) patients with a diagnosis of T2D and established ASCVD seen at least twice as outpatients within a single Institution between June 2016 and August 2023."
+      },
+      {
+        "claim": "The cohort included 8,096 adults with type 2 diabetes and established ASCVD.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among 791,873 adults seen in the outpatient setting in the defined timeframe, 8096 met inclusion criteria for T2D and established ASCVD"
+      },
+      {
+        "claim": "The primary outcomes were active prescriptions for SGLT2 inhibitors and GLP-1 receptor agonists.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Primary outcomes were active prescriptions of SGLT2i and GLP-1RAs."
+      },
+      {
+        "claim": "Prescribing rates were 22% for SGLT2 inhibitors and 25.3% for GLP-1 receptor agonists, versus 85.6% for statins.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Overall, prescription rates were low (22% for SGLT2i, 25.3% for GLP-1RAs) even more so when compared to other I line treatment (eg 85.6% of patients had a prescription for statins and 78.1% had a prescription for glucose lowering medications)."
+      },
+      {
+        "claim": "Women had lower adjusted odds of an SGLT2 inhibitor prescription than men overall and across all ASCVD subtypes.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After adjustment for relevant demographic, socioeconomic, and clinical risk factors, women had lower odds of being prescribed SGLT2i for ASCVD overall (aOR 0.80; 95% CI, 0.74–0.87) as well as across all ASCVD subtypes compared to men."
+      },
+      {
+        "claim": "Women had higher adjusted odds of a GLP-1 receptor agonist prescription overall and in coronary and peripheral artery disease, but the difference was not statistically significant in stroke.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Conversely, on multivariate analysis, women remained more likely to receive GLP-1RA prescriptions in the setting of secondary prevention for ASCVD overall (aOR 1.18; 95% CI, 1.08–1.29), CAD, and PAD; but not for stroke ( aOR 1.25 ; 95% CI, 0.99–1.59) ( Fig. 1 )."
+      },
+      {
+        "claim": "The authors interpret the low prescribing rates as a gap between guidelines and practice.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In this large, contemporary cohort of adults T2D and established ASCVD, prescription rates of SGLT2i (22%) and GLP-RAs (25%) remained low, despite well-documented cardiovascular and renal benefits. This aligns with prior reports showing a gap between guideline recommendations and real-world practice"
+      },
+      {
+        "claim": "The retrospective design prevented the authors from establishing whether therapy began before or after a recorded ASCVD event.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "First, its retrospective design prevents establishing definitive temporality; thus, some therapies may have been initiated for primary prevention or glycemic control prior to a recorded ASCVD event."
+      }
+    ],
+    "pmcid": "PMC13632139",
+    "doi": "10.1016/j.ajpc.2026.101733",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
