@@ -1,0 +1,101 @@
+{
+  "pmcid": "PMC10147966",
+  "pmid": "37128554",
+  "doi": "10.1016/j.ajpc.2023.100496",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10147966/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Natural language processing to identify reasons for sex disparity in statin prescriptions",
+  "articleType": "Research Article",
+  "published": "2023-04-11",
+  "issueDate": "2023-06-01",
+  "pmcidVersion": "PMC10147966.1",
+  "year": "2023",
+  "volume": "14",
+  "issue": "",
+  "articleNumber": "100496",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2023",
+  "permissionNotices": "© 2023 The Authors. Published by Elsevier B.V.2023https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Celeste",
+      "surname": "Witting",
+      "display": "Celeste Witting"
+    },
+    {
+      "given": "Zahra",
+      "surname": "Azizi",
+      "display": "Zahra Azizi"
+    },
+    {
+      "given": "Sofia Elena",
+      "surname": "Gomez",
+      "display": "Sofia Elena Gomez"
+    },
+    {
+      "given": "Alban",
+      "surname": "Zammit",
+      "display": "Alban Zammit"
+    },
+    {
+      "given": "Ashish",
+      "surname": "Sarraju",
+      "display": "Ashish Sarraju"
+    },
+    {
+      "given": "Summer",
+      "surname": "Ngo",
+      "display": "Summer Ngo"
+    },
+    {
+      "given": "Tina",
+      "surname": "Hernandez-Boussard",
+      "display": "Tina Hernandez-Boussard"
+    },
+    {
+      "given": "Fatima",
+      "surname": "Rodriguez",
+      "display": "Fatima Rodriguez"
+    }
+  ],
+  "affiliations": [
+    "aStanford University Division of Cardiovascular Medicine and Cardiovascular Institute, Department of Medicine, Stanford University, Center for Academic Medicine, Mail Code 5687, 453 Quarry Road, Palo Alto, Stanford, CA, USA",
+    "bCenter for Digital Health, Stanford University, Stanford, CA, USA",
+    "cInstitute for Computational and Mathematical Engineering, Stanford University, Stanford, CA, USA",
+    "dDepartment of Cardiovascular Medicine, Heart, Vascular & Thoracic Institute, Cleveland Clinic, Cleveland, OH, USA",
+    "eDepartment of Medicine, Biomedical Informatics, Stanford University, Stanford, CA, USA",
+    "fDepartment of Biomedical Data Science, Stanford University, Stanford, CA, USA",
+    "gDepartment of Surgery, Stanford University School of Medicine, Stanford, CA, USA"
+  ],
+  "keywords": [
+    "Statins",
+    "Sex",
+    "Atherosclerotic cardiovascular disease"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Statins are the cornerstone of treatment of patients with atherosclerotic cardiovascular disease (ASCVD). Despite this, multiple studies have shown that women with ASCVD are less likely to be prescribed statins than men. The objective of this study was to use Natural Language Processing (NLP) to elucidate factors contributing to this disparity."
+    },
+    {
+      "html": "<strong>Methods:</strong> Our cohort included adult patients with two or more encounters between 2014 and 2021 with an ASCVD diagnosis within a multisite electronic health record (EHR) in Northern California. After reviewing structured EHR prescription data, we used a benchmark deep learning NLP approach, Clinical Bidirectional Encoder Representations from Transformers (BERT), to identify and interpret discussions of statin prescriptions documented in clinical notes. Clinical BERT was evaluated against expert clinician review in 20% test sets."
+    },
+    {
+      "html": "<strong>Results:</strong> There were 88,913 patients with ASCVD (mean age 67.8±13.1 years) and 35,901 (40.4%) were women. Women with ASCVD were less likely to be prescribed statins compared with men (56.6% vs 67.6%, <em>p</em> &lt;0.001), and, when prescribed, less likely to be prescribed guideline-directed high-intensity dosing (41.4% vs 49.8%, <em>p</em> &lt;0.001). These disparities were more pronounced among younger patients, patients with private insurance, and those for whom English is their preferred language. Among those not prescribed statins, women were less likely than men to have statins mentioned in their clinical notes (16.9% vs 19.1%, <em>p</em> &lt;0.001). Women were less likely than men to have statin use reported in clinical notes despite absence of recorded prescription (32.8% vs 42.6%, <em>p</em> &lt;0.001). Women were slightly more likely than men to have statin intolerance documented in structured data or clinical notes (6.0% vs 5.3%, <em>p</em>=0.003)."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Women with ASCVD were less likely to be prescribed guideline-directed statins compared with men. NLP identified additional sex-based statin disparities and reasons for statin non-prescription in clinical notes of patients with ASCVD."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "593c648ae87d4eb934b8f5bdc0230914d1dd9c33a0f26cf5c615b8b673f6bc54",
+  "sourceXml": "data/sources/PMC10147966.xml",
+  "sourceXmlSha256": "998f48040b960ad32dc302fdd84b1a52003aaba77994dd1b2c6a0e8513004302",
+  "sourceHtml": "data/fulltext/PMC10147966.html",
+  "sourceHtmlSha256": "d1c5b04d6868dbdfac05b9140fb77f117d580b43aaa6467d7cf19c8caaea4936",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/PMC10147966.1.pdf",
+  "fullTextFormat": "source-html"
+}

@@ -1,0 +1,168 @@
+{
+  "pmcid": "PMC13325983",
+  "pmid": "42395096",
+  "doi": "10.1016/j.ajpc.2026.101565",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13325983/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Design and rationale of the my heart counts cardiovascular health study: a large-scale, fully digital biobank, and randomized trial of large language model-driven coaching of physical activity",
+  "articleType": "Research Article",
+  "published": "2026-03-18",
+  "issueDate": "2026-08-01",
+  "pmcidVersion": "PMC13325983.1",
+  "year": "2026",
+  "volume": "28",
+  "issue": "",
+  "articleNumber": "101565",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Author(s)2026https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Paul",
+      "surname": "Schmiedmayer",
+      "display": "Paul Schmiedmayer"
+    },
+    {
+      "given": "Anders",
+      "surname": "Johnson",
+      "display": "Anders Johnson"
+    },
+    {
+      "given": "Narayan",
+      "surname": "Schuetz",
+      "display": "Narayan Schuetz"
+    },
+    {
+      "given": "Lukas",
+      "surname": "Kollmer",
+      "display": "Lukas Kollmer"
+    },
+    {
+      "given": "Paul",
+      "surname": "Goldschmidt",
+      "display": "Paul Goldschmidt"
+    },
+    {
+      "given": "Juan",
+      "surname": "Delgado-SanMartin",
+      "display": "Juan Delgado-SanMartin"
+    },
+    {
+      "given": "Kelly W",
+      "surname": "Zhang",
+      "display": "Kelly W Zhang"
+    },
+    {
+      "given": "Sriya D.",
+      "surname": "Mantena",
+      "display": "Sriya D. Mantena"
+    },
+    {
+      "given": "Alexander",
+      "surname": "Tolas",
+      "display": "Alexander Tolas"
+    },
+    {
+      "given": "Samuel",
+      "surname": "Montalvo",
+      "display": "Samuel Montalvo"
+    },
+    {
+      "given": "Mariana",
+      "surname": "Ramirez-Posada",
+      "display": "Mariana Ramirez-Posada"
+    },
+    {
+      "given": "Jack W.",
+      "surname": "O’Sullivan",
+      "display": "Jack W. O’Sullivan"
+    },
+    {
+      "given": "Marily",
+      "surname": "Oppezzo",
+      "display": "Marily Oppezzo"
+    },
+    {
+      "given": "Abby C",
+      "surname": "King",
+      "display": "Abby C King"
+    },
+    {
+      "given": "Fatima",
+      "surname": "Rodriguez",
+      "display": "Fatima Rodriguez"
+    },
+    {
+      "given": "Euan",
+      "surname": "Ashley",
+      "display": "Euan Ashley"
+    },
+    {
+      "given": "Allan",
+      "surname": "Lawrie",
+      "display": "Allan Lawrie"
+    },
+    {
+      "given": "Daniel Seung",
+      "surname": "Kim",
+      "display": "Daniel Seung Kim"
+    }
+  ],
+  "affiliations": [
+    "aStanford Mussallem Center for Biodesign, Stanford University, Stanford, CA, USA",
+    "bDivision of Cardiovascular Medicine, Department of Medicine, Stanford University School of Medicine, Stanford, CA, USA",
+    "cDepartment of Psychiatry and Behavioral Sciences, Stanford University, Stanford, CA, USA",
+    "dClinical Excellence Research Center (CERC), Stanford University, Stanford, CA, USA",
+    "eWu Tsai Human Performance Alliance, Stanford University, Stanford, CA, USA",
+    "fNational Heart and Lung Institute, Imperial College London, London, UK",
+    "gDivision of Statistics, Department of Mathematics, Imperial College London, London, UK",
+    "hDepartment of Computer Science, Stanford University, Stanford, CA, USA",
+    "iCenter for Digital Health, Stanford University, Stanford, CA, USA",
+    "jDepartment of Dermatology, Stanford University School of Medicine, Stanford, CA, USA",
+    "kStanford Prevention Research Center, Department of Medicine, Stanford University School of Medicine, Stanford, CA, USA",
+    "lDepartment of Epidemiology & Population Health, Stanford University School of Medicine, Stanford, CA, USA",
+    "mCardiovascular Institute, Stanford University School of Medicine, Stanford, CA, USA",
+    "nDepartment of Biomedical Data Science, Stanford University School of Medicine, Stanford, CA, USA",
+    "oDepartment of Genetics, Stanford University School of Medicine, Stanford, CA, USA",
+    "pDivision of Cardiology, Department of Medicine, University of Washington School of Medicine, Seattle, WA, USA"
+  ],
+  "keywords": [
+    "Digital health",
+    "mHealth",
+    "Physical activity",
+    "Large language models",
+    "Behavioral intervention",
+    "Open-source software",
+    "Smartphone applications",
+    "Randomized controlled trial"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Cardiovascular disease remains the leading cause of global morbidity and mortality. The original <em>My Heart Counts</em> smartphone application demonstrated the feasibility of large-scale, fully digital recruitment and trial conduct, but was limited by platform exclusivity and the need for human experts to create text-based behavioral interventions."
+    },
+    {
+      "html": "<strong>Methods:</strong> The next-generation <em>My Heart Counts</em> smartphone application is a prospective, observational cohort study with an embedded randomized crossover trial, evaluating personalized text-based coaching prompts, available in both English and Spanish. All study and trial operations will be conducted via the <em>My Heart Counts</em> smartphone application, re-designed using the open-source Stanford Spezi framework to support iOS, with a planned Android release in 2027. The target enrollment is <em>N</em> = 15,000 adults across the United States and United Kingdom. The study establishes a comprehensive digital biobank by synthesizing passive mobile health data (steps, flights climbed, heart rate, sleep, workouts), raw sensor data (e.g., accelerometry), longitudinal clinical surveys, active tasks (6-minute walk test and 12-minute Cooper run test), electrocardiograms (ECG), and electronic health record (EHR) data integrated via HL7 FHIR protocols. The embedded trial evaluates the effect of text-based coaching prompts generated by a large language model (LLM) grounded in the Transtheoretical Model of Change on daily physical activity, as compared to generic prompts."
+    },
+    {
+      "html": "<strong>Planned analysis:</strong> The primary endpoint of the randomized crossover trial is change in daily step count between LLM-driven and generic text-based intervention arms, analyzed using mixed-effects models. Secondary endpoints include change in mean active minutes and calorie burn over each intervention week. Other exploratory analyses include the changes in submaximal (6-minute walk test) and maximal (Cooper 12-minute run test) cardiorespiratory fitness, changes to sensor-derived biomarkers (e.g., sleep quality, resting heart rate, and heart rate variability), and association of sensor-derived biomarkers with EHR-confirmed clinical outcomes."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> By utilizing autonomous, LLM-driven coaching, modular software design, and cross-platform accessibility, our smartphone application-based study will provide a scalable model for inclusive and decentralized preventive care of patients with cardiovascular disease."
+    },
+    {
+      "html": "<strong>Trial Status:</strong> Recruitment commenced in March 2026 and is ongoing."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "f852e2f9b6bcfabe7fb29d71ae50343d4e29ae72aa72965f97dd8f7b07cf4cdb",
+  "sourceXml": "data/sources/PMC13325983.xml",
+  "sourceXmlSha256": "59ba9c5b79e82ebf98b28c0a161578de4638e513b933d96cac09defaa0918f54",
+  "sourceHtml": "data/fulltext/PMC13325983.html",
+  "sourceHtmlSha256": "dd147f2c6b97b9f3edb5a570a9662db6b49eb1f9023a673e9a478c7c2bc1f5b4",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13325983.1/PMC13325983.1.pdf",
+  "fullTextFormat": "source-html"
+}

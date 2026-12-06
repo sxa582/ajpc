@@ -1,0 +1,1104 @@
+<!doctype html>
+<html>
+<head>
+<title>Donohue, Severson, and Martin: The food pharmacy: Theory, implementation, and opportunities</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2021 The Author(s)</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2021</p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>17 October 2020</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>11 December 2020</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>29 December 2020</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>March 2021</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>06 January 2021</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>5</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>386603<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>100145</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC8315372</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC8315372.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>8315372</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>8315372</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>34327488</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2020.100145</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(20)30145-8</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>100145</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">The food pharmacy: Theory, implementation, and opportunities</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Juliana A. Donohue<span class="generated">[</span><a href="#aff1">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Tracy Severson<span class="generated">[</span><a href="#aff2">b</a><span class="generated">]</span><span class="generated">[</span><a href="#cor1">∗</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:seversot@ohsu.edu" target="_blank" rel="noopener noreferrer">seversot@ohsu.edu</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Lauren Park Martin<span class="generated">[</span><a href="#aff2">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff1"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Wild Rose Research, Portland, OR, United States</p>
+<p class="metadata-entry"><a id="aff2"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Oregon Health &amp; Science University, Portland, OR, United States</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id5"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor1"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>∗<span class="generated">] </span>Corresponding author. OHSU Knight Cardiovascular Institute, HRC5N, 3181 SW Sam Jackson Park Rd, Portland, OR, 972329, United States. <a href="mailto:seversot@ohsu.edu" target="_blank" rel="noopener noreferrer">seversot@ohsu.edu</a></p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell"><p class="first" id="id6">The food pharmacy is an emerging program model designed to increase the access to and consumption of healthful foods, particularly fruits and vegetables. Existing research on the efficacy of the food pharmacy model shows that these programs have been effective in improving patient understanding of nutrition and removing barriers to healthy eating, and in turn may have a significant impact on diet-related health outcomes. However, efforts to date aiming to evaluate program effectiveness have been small and lack rigorous research methods. More research is needed to adequately assess the longitudinal effects of food pharmacy programs on healthful food intake and diet-related health outcomes. In this review, we outline the strengths and limitations of previous programs and explore possible options to improve the scalability and sustainability of food pharmacy programs.</p></div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<div class="section">
+<a id="sec1"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<h5 class="label">1</h5>
+<p id="p0010">The prevalence of obesity in the United States (U.S.) population is a staggering 42%, and rates of nutrition-related chronic disease are climbing across the globe [<a href="#bib1">1</a>]. Ischemic heart disease is the leading cause of death, both in the U.S. and globally, and is the leading cause of disability-adjusted life-years (DALYs) lost globally [<a href="#bib1">1</a>,<a href="#bib2">2</a>]. Despite well-established links between nutrition and chronic disease, the global and U.S. healthcare community has failed to implement effective strategies at-scale to improve dietary intake for the prevention, management, and treatment of nutrition-related chronic diseases. In order to avert lives and DALYs lost, it is imperative that nutrition and public health experts focus on prevention by developing effective ways to affect change in eating patterns and to empower patients to maintain these changes.</p>
+<p id="p0015">The emergence of the food pharmacy concept – an umbrella term for programs designed to increase public access to fruits and vegetables – has the potential to elicit changes in eating patterns, if sustainable and effective methods are developed. Food pharmacy, also coined “food farmacy,” is a component of the “food is medicine” initiative, which aims to integrate or coordinate nutrition interventions with the healthcare system [<a href="#bib3">3</a>], though a number of food pharmacy programs have also been undertaken outside of the healthcare system [<a href="#bib4">4</a>,<a href="#bib5">5</a>]. Food pharmacy programs primarily focus on removing barriers to healthy eating, such as financial constraints, through coupons and financial incentives to promote consumption of healthy foods, particularly fruits and vegetables. Food pharmacy programs may also target a variety of barriers, such as a lack of knowledge of healthy eating and cooking skills through inclusion of nutrition or culinary education, a lack of household or community support through peer-support components in the program, or a lack of geographic access to fresh produce through transportation assistance or facilitation of establishment of new locations for vendors of healthy foods. The purpose of this review is to explore the food pharmacy concept, demonstrate its current uses, identify implementation strategies that have been successful, and discuss future opportunities for the application of the food pharmacy concept in promotion of public health. A narrative review of the literature was conducted due to the heterogeneity in interventions, incentives, and outcome evaluations in various food pharmacy programs preventing the use of meta-analysis to combine and analyze the results of these studies.</p>
+</div>
+<div class="section">
+<a id="sec2"><!-- named anchor --></a><h2 class="main-title">Review of the necessity, utilization, and future of food pharmacy</h2>
+<h5 class="label">2</h5>
+<div class="section">
+<a id="sec2.1"><!-- named anchor --></a><h3 class="section-title">Nutrition and cardiovascular disease</h3>
+<h5 class="label">2.1</h5>
+<p id="p0020">Over the past 25 years, the prevalence of chronic diet-related diseases, such as obesity [<a href="#bib6">6</a>,<a href="#bib7">7</a>], type 2 diabetes [<a href="#bib8">8</a>], hypertension [<a href="#bib9">9</a>], and certain cancers [<a href="#bib10">10</a>], have increased significantly, and cardiovascular disease (CVD) remains the leading cause of death worldwide [<a href="#bib1">1</a>]. Approximately 50% of American adults have at least one nutrition-related chronic disease [<a href="#bib11">11</a>]. In those with impaired glucose tolerance, lifestyle interventions, including diet and exercise advice, are at least as effective as pharmacological therapy for preventing or delaying the onset of type 2 diabetes [<a href="#bib12">12</a>]. Further, studies have shown the cost-effectiveness of dietary interventions for the primary prevention of CVD, with one overview of various strategies finding the estimated costs per life year gained to be $20 to $900 for population-based healthy eating compared to $9,800 to $18,000 for statin therapy [<a href="#bib9">9</a>,<a href="#bib13">13</a>]. Prevention-focused diet and lifestyle modifications could have a major beneficial impact on health in the U.S. [<a href="#bib14">14</a>].</p>
+<p id="p0025">A higher consumption of fruits and vegetables is associated with improved health. In 2013, an estimated 5.6 to 7.8 million premature deaths worldwide could be attributed to inadequate fruit and vegetable consumption [<a href="#bib15">15</a>]. Studies have shown a 28% reduction in CVD risk and a 27% reduction in CVD mortality in individuals who eat more fruits and vegetables (at least 3 to 5 servings per day) compared to those who eat less fruits and vegetables (fewer than 1.5 servings per day) [<a href="#bib16">16</a>,<a href="#bib17">17</a>]. Dose-response analyses have demonstrated that each 200 ​g of fruit and vegetable intake per day is associated with an 8–13% CVD risk reduction, and that the reduction in risk increases up to 800 ​g (approximately 10 servings) per day [<a href="#bib15">15</a>].</p>
+<p id="p0030">The field of nutrition has historically focused on nutrients and food components in relation to health outcomes, with saturated fat, sodium, and cholesterol of particular concern for cardioprotective nutrition. More recently, however, there has been a shift toward focusing on whole foods and dietary patterns, which recognizes the abundance of nutrients and non-nutrients supplied by the food matrix and the potential interactions among those compounds [<a href="#bib18">18</a>,<a href="#bib19">19</a>]. A recent review and meta-analysis by Mozaffarian et al. outlined fruits, vegetables, nuts, fish, shellfish, vegetable oils, minimally-processed whole grains, legumes, and fermented dairy as being especially heart healthy [<a href="#bib18">18</a>]. Among vegetables, green leafy vegetables appear especially protective, with one serving a day conferring an 11% reduction in CVD risk [<a href="#bib15">15</a>,<a href="#bib16">16</a>]. The meta-analysis by Mozzafarian et al. found that refined carbohydrates, processed meat, sodium, and industrially-made trans fats and hydrogenated oils are particularly harmful for cardiovascular health [<a href="#bib18">18</a>].</p>
+</div>
+<div class="section">
+<a id="sec2.2"><!-- named anchor --></a><h3 class="section-title">Barriers to meeting the recommendations</h3>
+<h5 class="label">2.2</h5>
+<p id="p0035">The American Heart Association and the 2015–2020 Dietary Guidelines for Americans both recommend 4 servings of fruits and 5 servings of vegetables per day [<a href="#bib11">11</a>,<a href="#bib20">20</a>,<a href="#bib21">21</a>]. Although these recommendations for daily fruit and vegetable intakes can be achieved by spending only $2.10 to $2.60 per day [<a href="#bib22">22</a>], just 12% of American adults meet the recommended daily intake for fruit and 9% meet the recommended daily intake for vegetables [<a href="#bib23">[23]</a>, <a href="#bib24">[24]</a>, <a href="#bib25">[25]</a>, <a href="#bib26">[26]</a>]. For adults above 31 years of age, the average vegetable intake is less than 2 cup-equivalents of vegetables (approximately 4 servings) per day and less than 1.5 cup-equivalents of fruits (approximately 3 servings) per day [<a href="#bib11">11</a>].</p>
+<p id="p0040">A number of barriers to healthy eating have been described in the literature, including financial and geographical access; knowledge deficit; lack of time, skills, or equipment for cooking; and lack of social support [<a href="#bib27">[27]</a>, <a href="#bib28">[28]</a>, <a href="#bib29">[29]</a>, <a href="#bib30">[30]</a>]. The National Health and Nutrition Examination Survey (NHANES) data has shown strong correlations between both income and education levels and diet quality, leaving no doubt that socioeconomic barriers significantly contribute to insufficient fruit and vegetable intake. People with lower socioeconomic status have lower dietary quality and higher rates of obesity compared to those with higher socioeconomic status [<a href="#bib31">31</a>]. In the U.S., the lowest intakes of vegetables were reported in adults living at or below the poverty level, with only 7% meeting the recommended vegetable intake compared to 11.4% of those at the highest income level [<a href="#bib26">26</a>]. Participants involved in produce prescription programs commonly report that financial constraints and lack of neighborhood availability prevent them from consuming more fruits and vegetables [<a href="#bib32">[32]</a>, <a href="#bib33">[33]</a>, <a href="#bib34">[34]</a>, <a href="#bib35">[35]</a>]. In the Prevention Produce Program in Pennsylvania, the most commonly reported barriers to consuming fruits and vegetables were ‘affordability’ and ‘lack of desire’ [<a href="#bib36">36</a>]. This demonstrates that financial constraints, including the price of fruits and vegetables or the amount of money the participant or household has to buy food [<a href="#bib33">33</a>], are commonly experienced as barriers to meeting the recommendations. While socioeconomic factors strongly impact food choices, there are clearly additional barriers preventing adequate consumption of fruits and vegetables, exemplified when considering that 89% of adults at the highest income level still do not meet the recommended vegetable intake [<a href="#bib37">37</a>]. Environmental factors, such as geographic access and lack of transportation, are also barriers to fruit and vegetable consumption. Participants in produce prescription programs commonly report that limited access to fresh fruit and vegetables in their neighborhood and limited transportation options prevent them from consuming more fruits and vegetables [<a href="#bib32">32</a>,<a href="#bib34">34</a>,<a href="#bib35">35</a>].</p>
+<p id="p0045">The factors that most influence healthy behavior change and maintenance of healthy behavior change, such as eating more fruits and vegetables, are overlapping and include emotions, knowledge, social support, available transportation, as well as beliefs about the connection between healthy lifestyle and chronic disease risk [<a href="#bib38">38</a>,<a href="#bib39">39</a>]. Patients’ perceived CVD risk is often lower than their true risk [<a href="#bib40">40</a>], so practitioners and curriculum developers should connect dietary behavior change to clinical outcomes [<a href="#bib38">38</a>]. Programs should integrate support of healthy eating using factors that are known to influence health behavior change and maintenance, with special focus on building social support. Programs should promote maintenance of learned and changed health-promoting behaviors, which tend to decrease over time [<a href="#bib41">41</a>]. This can be through inclusion of an educational or knowledge-building component, which is fundamental to the maintenance of changed behaviors and have been shown to influence personal choices and preferences [<a href="#bib38">38</a>] and change beliefs and opinions about the connection between produce intake and chronic disease risk [<a href="#bib36">36</a>].</p>
+</div>
+<div class="section">
+<a id="sec2.3"><!-- named anchor --></a><h3 class="section-title">Food pharmacy</h3>
+<h5 class="label">2.3</h5>
+<p id="p0050">Based on evidence available in the literature, the food pharmacy concept will be integral in efforts to produce positive and necessary changes in fruit and vegetable intake. Food pharmacies are programs that are designed to increase access to healthful foods, often using financial incentives, such as providing free or discounted produce. Food pharmacy programs may include supplemental components, such as nutrition or culinary education, produce prescriptions, or promotion of fruit and vegetable intake from a healthcare provider. The majority of food pharmacy programs target food insecure populations [<a href="#bib42">42</a>], but have utility for a broad range of audiences. A recent systematic review of 30 studies using pricing interventions to examine changes in food purchases and consumption found that incentivizing purchases of healthy foods, particularly fruits and vegetables, is an effective strategy to elicit positive behavior change. The majority of the included studies targeted low-income populations (n ​= ​18), however, the remaining studies (n ​= ​12) featured diverse socioeconomic backgrounds. While there was a great deal of heterogeneity among the interventions used, all appeared effective in improving food choices, indicating that financial incentives are a valuable tool to improve diet quality across socioeconomic strata [<a href="#bib43">43</a>].</p>
+<p id="p0055">The food pharmacy concept first gained national attention through Wholesome Wave, a non-profit organization that, in 2012, began partnering with healthcare clinics to issue “prescriptions” – good for up to $1 per day per household member, over a course of 4–5 months – that could be redeemed for produce at participating farmers’ markets [<a href="#bib44">44</a>]. Many variations on the food pharmacy model have since been developed in healthcare settings, including, but not limited to, on-site gardens that patients can help tend, free or reduced-cost produce boxes from local farms (e.g., Community Supported Agriculture [<span class="funding-source">CSA</span>] shares), and food pantries set up on-site at hospitals or clinics.</p>
+<div class="section">
+<a id="sec2.3.1"><!-- named anchor --></a><h4 class="subsection-title">Financial incentives to promote healthy food consumption</h4>
+<h5 class="label">2.3.1</h5>
+<p id="p0060">Various approaches exist that utilize financial incentives to promote healthy food consumption, including providing discounted or even free foods. Financial incentive programs are gaining national momentum through federal food assistance programs. The WIC Farmers’ Market Nutrition Program provides participants with between $10 and $30 in vouchers for local farmers’ markets to purchase fruits, vegetables, and herbs [<a href="#bib45">45</a>]. In nearly 30 states, recipients of SNAP are eligible for Double Up Food Bucks, a program that increases participants’ ability to purchase fruits and vegetables by providing matching credits for every dollar spent on fruits and vegetables, for up to $20 a day, at participating farmers’ markets and grocery stores [<a href="#bib46">46</a>]. SNAP also launched a separate program, known as the Healthy Incentives Pilot (HIP) program, for 14 months to determine whether financial incentives at point-of-sale would increase the purchase of fruits and vegetables. Seven thousand five hundred SNAP participants in Hampden County, Massachusetts, were provided $0.33 for every $1 spent on fruits and vegetables at participating retailers [<a href="#bib47">47</a>]. After 1 year of this pilot program, researchers observed a 26% increase in fruit and vegetable intake of HIP participants over non-participants in a 5,000-participant subsample. HIP participants also reported an 8.5% increase in expenditures on fruits and vegetables and purchasing a greater variety of fruits and vegetables compared to non-HIP participants [<a href="#bib48">48</a>]. Though interventions, such as awareness campaigns, provision of detailed instructions, and participant education (e.g., farmers’ market tours, cooking demonstrations, produce sampling, nutrition classes on the benefits of fruit and vegetable intake) have been shown to significantly improve participation and efficacy for increasing fruit and vegetable intake, they are unfortunately underutilized [<a href="#bib5">5</a>].</p>
+</div>
+<div class="section">
+<a id="sec2.3.2"><!-- named anchor --></a><h4 class="subsection-title">Non-clinic-based fruit and vegetable provision programs</h4>
+<h5 class="label">2.3.2</h5>
+<p id="p0065">Food pharmacy programs and related programs are not always based out of clinics. Such programs may instead operate through mobile produce markets, schools, or other venues. These programs are typically designed to increase access and reduce barriers to fruit and vegetable consumption. Though they do not always incentivize purchases, they have been shown to be successful at meaningfully increasing fruit and vegetable intake [<a href="#bib4">4</a>,<a href="#bib49">[49]</a>, <a href="#bib50">[50]</a>, <a href="#bib51">[51]</a>, <a href="#bib52">[52]</a>]. Non-clinic-affiliated food pharmacy programs are shown in <a href="#tbl1">Table 1</a>.</p><div class="table-wrap panel">
+<a id="tbl1"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id7">Non-clinic-based food pharmacy programs.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id8"><!-- named anchor --></a><thead>
+<a id="id9"><!-- named anchor --></a><tr>
+<a id="id10"><!-- named anchor --></a><th colspan="1" rowspan="1">
+<a id="id11"><!-- named anchor --></a>First Author, Year<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id12"><!-- named anchor --></a>Population<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id13"><!-- named anchor --></a>Sample Size<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id14"><!-- named anchor --></a>Design<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id15"><!-- named anchor --></a>Total Voucher Value<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id16"><!-- named anchor --></a>Voucher Value/Person/Day<hr class="hr">
+</th>
+<th colspan="3" rowspan="1">
+<a id="id17"><!-- named anchor --></a>Voucher Redemption Site<hr class="hr">
+</th>
+<th colspan="6" rowspan="1">
+<a id="id18"><!-- named anchor --></a>Intervention Components<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id19"><!-- named anchor --></a>Duration<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id20"><!-- named anchor --></a># EC<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id21"><!-- named anchor --></a>Outcome(s)<hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="id22"><!-- named anchor --></a><th colspan="1" rowspan="1"><a id="id23"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id24"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id25"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id26"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id27"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id28"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1">
+<a id="id29"><!-- named anchor --></a>FM</th>
+<th colspan="1" rowspan="1">
+<a id="id30"><!-- named anchor --></a>GS</th>
+<th colspan="1" rowspan="1">
+<a id="id31"><!-- named anchor --></a>MM</th>
+<th colspan="1" rowspan="1">
+<a id="id32"><!-- named anchor --></a>NC</th>
+<th colspan="1" rowspan="1">
+<a id="id33"><!-- named anchor --></a>NEM</th>
+<th colspan="1" rowspan="1">
+<a id="id34"><!-- named anchor --></a>NES</th>
+<th colspan="1" rowspan="1">
+<a id="id35"><!-- named anchor --></a>CEM</th>
+<th colspan="1" rowspan="1">
+<a id="id36"><!-- named anchor --></a>CES</th>
+<th colspan="1" rowspan="1">
+<a id="id37"><!-- named anchor --></a>GS</th>
+<th colspan="1" rowspan="1"><a id="id38"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id39"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id40"><!-- named anchor --></a></th>
+</tr>
+</thead>
+<tbody>
+<a id="id41"><!-- named anchor --></a><tr>
+<a id="id42"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id43"><!-- named anchor --></a>Kral, 2016</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id44"><!-- named anchor --></a>Adults living in Philadelphia between 40 and 70 years of age and qualified as either a frequent coupon user or a non-coupon user.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id45"><!-- named anchor --></a>N ​= ​54</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id46"><!-- named anchor --></a>Randomized controlled trial. Analysis compared pre- and post- intervention values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id47"><!-- named anchor --></a>$100 max∗ not a voucher system</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id48"><!-- named anchor --></a>Variable, depending on purchasing habits</td>
+<td colspan="1" rowspan="1"><a id="id49"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id50"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id51"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id52"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id53"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id54"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id55"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id56"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id57"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id58"><!-- named anchor --></a>3 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id59"><!-- named anchor --></a>1</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id60"><!-- named anchor --></a>The incentive group’s daily vegetable intake increased over time, while the control groups did not. Both groups improved obesogenic household food availability scores over time.</td>
+</tr>
+<tr>
+<a id="id61"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id62"><!-- named anchor --></a>Sharma, 2016</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id63"><!-- named anchor --></a>Low-income parent-child dyads with children enrolled in elementary schools with ≥75% of students receiving free or reduced-price school lunch.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id64"><!-- named anchor --></a>N ​= ​717 dyads</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id65"><!-- named anchor --></a>Quasi-experimental non-randomized controlled school-based study in Houston, TX. Data analyzed at baseline, week 8, and study completion (week 16).</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id66"><!-- named anchor --></a>$0, free 50–60 servings of fresh produce per week</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id67"><!-- named anchor --></a>N/A</td>
+<td colspan="1" rowspan="1"><a id="id68"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id69"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id70"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id71"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id74"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id75"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id76"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id77"><!-- named anchor --></a>16 ​wk</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id78"><!-- named anchor --></a>16</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id79"><!-- named anchor --></a>Children in the intervention group had increased intake of fruits, vegetables, and fiber, and decreased intake of added sugar. Parental understanding of nutrition facts labels and using labels to make food purchasing decisions increased in the intervention compared to control group.</td>
+</tr>
+<tr>
+<a id="id80"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id81"><!-- named anchor --></a>Byker, 2014</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id82"><!-- named anchor --></a>Head Start preschoolers and their families</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id83"><!-- named anchor --></a>N ​= ​51 families</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id84"><!-- named anchor --></a>Pre-test/post-test design; pre-test administered 4 weeks prior to intervention. Post-test administered 4 weeks post- intervention.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id85"><!-- named anchor --></a>$0, free 21 cup equiva-lents of fresh produce weekly</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id86"><!-- named anchor --></a>N/A</td>
+<td colspan="1" rowspan="1"><a id="id87"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id88"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id89"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id90"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id91"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id92"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id93"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id94"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id95"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id96"><!-- named anchor --></a>8 ​wk</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>0</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>Increases in fiber, vitamin A, vitamin C, vegetable servings, and combined fruit and vegetable servings over time. On average, participants increased their number of cups of fruits and vegetables per day by 1.4.</td>
+</tr>
+<tr>
+<a id="id99"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>Zepeda, 2014</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id101"><!-- named anchor --></a>Across 4 sites, racially, ethnic-ally, socioeconomically diverse adults in urban and rural areas</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id102"><!-- named anchor --></a>N ​= ​82 across all sites</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>Convenience sample focus group study design at four sites consisting of both shoppers and non-shoppers of local mobile produce vendors</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id104"><!-- named anchor --></a>N/A</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id105"><!-- named anchor --></a>N/A</td>
+<td colspan="1" rowspan="1"><a id="id106"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id107"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id108"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id109"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id110"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id111"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id112"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id113"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id114"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id115"><!-- named anchor --></a>N/A</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id116"><!-- named anchor --></a>0</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id117"><!-- named anchor --></a>Mobile produce market customers, on average, consumed 1.5 more servings of fruits and vegetables per day compared to non-mobile produce market customers. None of the participants met the CDC’s recommendation of 9 servings of fruits and vegetables per day.</td>
+</tr>
+<tr>
+<a id="id118"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id119"><!-- named anchor --></a>Gorham, 2015</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id120"><!-- named anchor --></a>Low-income parents of children aged 3–13 years recruited at one of 6 mobile produce markets in Rhode Island.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id121"><!-- named anchor --></a>N ​= ​378 parents with children aged 3–13 years</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a>Non-randomized cohort study. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id123"><!-- named anchor --></a>N/A; produce at markets priced 15–25% lower than retail prices.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id124"><!-- named anchor --></a>N/A</td>
+<td colspan="1" rowspan="1"><a id="id125"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id126"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id128"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id129"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id130"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id131"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id132"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id133"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id134"><!-- named anchor --></a>5 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id135"><!-- named anchor --></a>N/A</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id136"><!-- named anchor --></a>Children’s average fruit, vegetable, and combined fruit and vegetable intake increased by ¼ cup, 1/3 cup, and nearly ½ cup, respectively, from pre- to post-program.</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="id137"><!-- named anchor --></a><p id="id138"><span class="generated">[i]</span> <b>Key</b>: FM: Farmers’ Market; GS: Grocery Store; MM: Mobile Market; NC: Nutrition Counseling; NEM: Nutrition Education Materials; NES: Nutrition Education Sessions; CEM: Culinary Education Materials; CES: Culinary Education Sessions; GS: Goal Setting; Number of Educational Contacts: # EC.</p>
+</div></div>
+</div>
+<p id="p0070">Mobile produce markets targeting multiple populations have significantly increased their customers’ fruit and vegetable intakes from baseline [<a href="#bib49">49</a>]. In a cross-sectional study that compared the reported intake of fruits and vegetables of four mobile produce markets’ customers across the U.S., Zepeda and colleagues found mobile produce market customers, on average, consumed 1.5 more servings of fruits and vegetables per day compared to non-mobile produce market customers [<a href="#bib50">50</a>]. In a separate study specifically evaluating fruit and vegetable consumption in 378 parent-child pairs utilizing mobile produce markets, the children’s average fruit, vegetable, and combined fruit and vegetable intake increased by ¼ cup, <sup>1</sup>/<sub>3</sub> cup, and nearly ½ a cup, respectively, over a 5-month period [<a href="#bib52">52</a>]. The mobile produce market design underscores the significant importance of convenience and the impact of geographic access, such as the neighborhood food environment, as a barrier to fruit and vegetable consumption [<a href="#bib49">49</a>,<a href="#bib50">50</a>,<a href="#bib52">52</a>].</p>
+<p id="p0075">School-based programs targeting fruit and vegetable consumption and healthy behavior adaptations have also been shown to be successful for improving diet quality [<a href="#bib4">4</a>,<a href="#bib51">51</a>]. One such program in Texas, Brighter Bites, operated over 16 weeks in Houston-area elementary schools where at least 75% of students received free or reduced-price school lunches. The program provided between 50 and 60 servings of fruits and vegetables per week to families with children attending the schools, along with a health education course for parents and recipe tastings featuring the provided produce. At study conclusion, children and their parents at the intervention school sites consumed more fruits, vegetables, and fiber daily, while consuming less added sugar daily, and demonstrated increased understanding and use of nutrition facts labels, compared to control school sites [<a href="#bib4">4</a>].</p>
+<p id="p0080">Another smaller fruit and vegetable provision program operating through Head Start preschools provided each participating family 21 cup-equivalents of produce per week with recipes utilizing the provided produce during an 8-week intervention. Similar to children and parents participating in Brighter Bites, these Head Start study participants reported significant increases in combined fruit and vegetable servings, vegetable servings, and fiber intake from baseline to post-intervention follow-up [<a href="#bib51">51</a>]. These results suggest that school-based programs with financial incentives, such as free produce, and culinary education materials, such as recipes, can improve fruit and vegetable intake. The addition of a social support component, such as health education for parents, can improve home cooking habits and understanding of the importance and utility of nutrition facts labels.</p>
+<p id="p0085">Universities have also operated food pharmacy programs in order to study the effect of financial incentivization on grocery purchasing behavior, dietary intake, and diet-related health outcomes. Researchers at University of Pennsylvania conducted a randomized controlled trial through the Center for Weight and Eating Disorders to observe the effect that financial incentivization of healthy grocery purchases had on dietary intake, weight, and the home food environment in 54 adults in Philadelphia. In this study, intervention participants were provided education on reading nutrition facts labels at baseline and received $1 for every healthy food or beverage they purchased, up to a maximum of $100 over the 3-month intervention period. At study conclusion, the incentive group’s daily vegetable intake had significantly increased, while the control group’s did not. However, the difference in daily vegetable intake between groups was not significant. Intriguingly, both groups demonstrated a significant decrease in obesogenic household food availability scores over time, despite the control group’s lack of nutrition education or financial incentivization for healthy grocery purchases. The decrease in obesogenic household food availability seen in the control group, as well as the intervention group, suggests that dietary monitoring alone may improve healthy food availability in the household [<a href="#bib27">27</a>].</p>
+</div>
+<div class="section">
+<a id="sec2.3.3"><!-- named anchor --></a><h4 class="subsection-title">Clinic-based healthy food prescription with a financial incentive</h4>
+<h5 class="label">2.3.3</h5>
+<p id="p0090">Healthcare organizations and clinics have partnered with community organizations to prescribe healthy foods, such as fruits and vegetables, and to provide these foods to patients free or at a reduced cost. Clinic-affiliated food pharmacy programs are shown in <a href="#tbl2">Table 2</a>. These programs commonly partner with farmers’ markets [<a href="#bib34">34</a>,<a href="#bib35">35</a>,<a href="#bib44">44</a>,<a href="#bib53">53</a>,<a href="#bib54">54</a>] as the source of produce, and some programs have partnered with other food retailers, such as grocery stores [<a href="#bib33">33</a>] and small markets [<a href="#bib55">55</a>]. The social reinforcement of physicians or other healthcare providers issuing fruit and vegetable prescriptions enhances participants’ motivation to increase consumption of fruits and vegetables [<a href="#bib33">33</a>]. All programs contained a produce prescription with a financial incentive and nutrition counseling, and several also incorporated culinary education materials and visits with a healthcare provider or medical student [<a href="#bib34">[34]</a>, <a href="#bib35">[35]</a>, <a href="#bib36">[36]</a>].</p><div class="table-wrap panel">
+<a id="tbl2"><!-- named anchor --></a><h5 class="label">Table 2</h5>
+<div class="caption"><p class="first" id="id139">Clinic-based food pharmacy programs.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id140"><!-- named anchor --></a><thead>
+<a id="id141"><!-- named anchor --></a><tr>
+<a id="id142"><!-- named anchor --></a><th colspan="1" rowspan="1">
+<a id="id143"><!-- named anchor --></a>First Author, Date<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id144"><!-- named anchor --></a>Population<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id145"><!-- named anchor --></a>Sample Size<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id146"><!-- named anchor --></a>Design<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id147"><!-- named anchor --></a>Total Voucher Value<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a>Voucher Value/Person/Day<hr class="hr">
+</th>
+<th colspan="3" rowspan="1">
+<a id="id149"><!-- named anchor --></a>Voucher Redemption Site<hr class="hr">
+</th>
+<th colspan="6" rowspan="1">
+<a id="id150"><!-- named anchor --></a>Intervention Components<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id151"><!-- named anchor --></a>Duration<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id152"><!-- named anchor --></a># EC<hr class="hr">
+</th>
+<th colspan="1" rowspan="1">
+<a id="id153"><!-- named anchor --></a>Outcome(s)<hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="id154"><!-- named anchor --></a><th colspan="1" rowspan="1"><a id="id155"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id156"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id157"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id158"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id159"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id160"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1">
+<a id="id161"><!-- named anchor --></a>FM</th>
+<th colspan="1" rowspan="1">
+<a id="id162"><!-- named anchor --></a>GS</th>
+<th colspan="1" rowspan="1">
+<a id="id163"><!-- named anchor --></a>MM</th>
+<th colspan="1" rowspan="1">
+<a id="id164"><!-- named anchor --></a>NC</th>
+<th colspan="1" rowspan="1">
+<a id="id165"><!-- named anchor --></a>NEM</th>
+<th colspan="1" rowspan="1">
+<a id="id166"><!-- named anchor --></a>NES</th>
+<th colspan="1" rowspan="1">
+<a id="id167"><!-- named anchor --></a>CEM</th>
+<th colspan="1" rowspan="1">
+<a id="id168"><!-- named anchor --></a>CES</th>
+<th colspan="1" rowspan="1">
+<a id="id169"><!-- named anchor --></a>GS</th>
+<th colspan="1" rowspan="1"><a id="id170"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id171"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id172"><!-- named anchor --></a></th>
+</tr>
+</thead>
+<tbody>
+<a id="id173"><!-- named anchor --></a><tr>
+<a id="id174"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id175"><!-- named anchor --></a>Buyuktunce, 2014</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id176"><!-- named anchor --></a>All patients &gt;16 years</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id177"><!-- named anchor --></a>N ​= ​621 enrolled, 84 ​at T1, 54 ​at T2</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id178"><!-- named anchor --></a>Non-randomized intervention. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id179"><!-- named anchor --></a>€4</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id180"><!-- named anchor --></a>$0.01</td>
+<td colspan="1" rowspan="1"><a id="id181"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id182"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id183"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id184"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id185"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id186"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id187"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id188"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id189"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id190"><!-- named anchor --></a>16 ​wk</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id191"><!-- named anchor --></a>0</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id192"><!-- named anchor --></a>76% used at least 1 voucher. Increased nutrition knowledge. No change in single day’s diet pattern.</td>
+</tr>
+<tr>
+<a id="id193"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id194"><!-- named anchor --></a>Cavanagh, 2017</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id195"><!-- named anchor --></a>Obese, hypertensive, or diabetic</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id196"><!-- named anchor --></a>N ​= ​108</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id197"><!-- named anchor --></a>Non-randomized controlled intervention. Analysis compared group changes.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id198"><!-- named anchor --></a>$91-98</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id199"><!-- named anchor --></a>$0.97</td>
+<td colspan="1" rowspan="1"><a id="id200"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id201"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id202"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id203"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id204"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id205"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id206"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id207"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id208"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id209"><!-- named anchor --></a>13 ​wk</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id210"><!-- named anchor --></a>1</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id211"><!-- named anchor --></a>Intervention group BMI decreased by 0.74 kg/m2 after study.</td>
+</tr>
+<tr>
+<a id="id212"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id213"><!-- named anchor --></a>Bryce, 2017</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id214"><!-- named anchor --></a>Uncontrolled diabetes</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id215"><!-- named anchor --></a>N ​= ​65</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id216"><!-- named anchor --></a>Non-randomized intervention. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id217"><!-- named anchor --></a>$45</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id218"><!-- named anchor --></a>$ 0.48</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id219"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id220"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id221"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id222"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id223"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id224"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id225"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id226"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id227"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id228"><!-- named anchor --></a>13 ​wk</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id229"><!-- named anchor --></a>1–4</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id230"><!-- named anchor --></a>Decrease in HbA1c (9.54%–8.83%).<br class="br">No significant change in blood pressure or weight.</td>
+</tr>
+<tr>
+<a id="id231"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id232"><!-- named anchor --></a>Trapl, 2017</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id233"><!-- named anchor --></a>Pregnant women</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id234"><!-- named anchor --></a>N ​= ​75</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id235"><!-- named anchor --></a>Non-randomized intervention. Analysis of post-intervention only.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id236"><!-- named anchor --></a>$160<br class="br">($40/mo)</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id237"><!-- named anchor --></a>$1.29</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id238"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id239"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id240"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id241"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id242"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id243"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id244"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id245"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id246"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id247"><!-- named anchor --></a>4 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id248"><!-- named anchor --></a>1–4</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id249"><!-- named anchor --></a>56% of participants used ≥ 1 voucher.<br class="br">95% found educational material useful.</td>
+</tr>
+<tr>
+<a id="id250"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id251"><!-- named anchor --></a>Trapl, 2018</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id252"><!-- named anchor --></a>Hypertensive food insecure adults</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id253"><!-- named anchor --></a>N ​= ​224 enrolled<br class="br">N ​= ​137 ​at follow up</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id254"><!-- named anchor --></a>Non-randomized intervention. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id255"><!-- named anchor --></a>$120<br class="br">($40/mo)</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id256"><!-- named anchor --></a>$1.29</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id257"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id258"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id259"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id260"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id261"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id262"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id263"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id264"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id265"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id266"><!-- named anchor --></a>3 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id267"><!-- named anchor --></a>3</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id268"><!-- named anchor --></a>Fruit intake increased from 1.6 (SD 1.3) to 2.4 (SD 1.2) servings/d.<br class="br">Vegetable intake increased from 1.7 (SD 1.1) to 2.5 (1.3) servings/d.</td>
+</tr>
+<tr>
+<a id="id269"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id270"><!-- named anchor --></a>Ridberg, 2019</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id271"><!-- named anchor --></a>Low-income families with overweight or obese children</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id272"><!-- named anchor --></a>N ​= ​883 children</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id273"><!-- named anchor --></a>Non-randomized intervention. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id274"><!-- named anchor --></a>Variable</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id275"><!-- named anchor --></a>$0.50-$1.00 per person per day</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id276"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id277"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id278"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id279"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id280"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id281"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id282"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id283"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id284"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id285"><!-- named anchor --></a>4–6 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id286"><!-- named anchor --></a>3–6</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id287"><!-- named anchor --></a>For each additional visit, participants consumed 0.32 more cups of fruits and vegetables/d.</td>
+</tr>
+<tr>
+<a id="id288"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id289"><!-- named anchor --></a>Marcinkevage, 2019</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id290"><!-- named anchor --></a>Low-income patients in clinics and community settings. SNAP participants. Specific populations differed across sites.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id291"><!-- named anchor --></a>N ​= ​144 surveyed</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id292"><!-- named anchor --></a>Mixed methods process and outcome evaluation.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id293"><!-- named anchor --></a>$10</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id294"><!-- named anchor --></a>Variable; number of vouchers provided varied across sites</td>
+<td colspan="1" rowspan="1"><a id="id295"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id296"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id297"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id298"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id299"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id300"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id301"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id302"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id303"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id304"><!-- named anchor --></a>Variable</td>
+<td colspan="1" rowspan="1"><a id="id305"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id306"><!-- named anchor --></a>Qualitative findings: Of the participants surveyed, there was a 54% voucher redemption rate. 88% of participants reported eating more fruits and vegetables as a result of the fruit and vegetable prescription. 88.2% (N ​= ​127) reported eating more fruits and vegetables than previously.</td>
+</tr>
+<tr>
+<a id="id307"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id308"><!-- named anchor --></a>Forbes, 2019</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id309"><!-- named anchor --></a>Families at risk for chronic or metabolic disease; food insecure patients expressing difficulty obtaining fruit or vegetables</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id310"><!-- named anchor --></a>N ​= ​9</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id311"><!-- named anchor --></a>Non-randomized pre-post intervention. Analysis did not include statistical analysis.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id312"><!-- named anchor --></a>$160</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id313"><!-- named anchor --></a>$5.16</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id314"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id315"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id316"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id317"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id318"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id319"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id320"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id321"><!-- named anchor --></a></td>
+<td colspan="1" rowspan="1"><a id="id322"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id323"><!-- named anchor --></a>1 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id324"><!-- named anchor --></a>4</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id325"><!-- named anchor --></a>Qualitative findings: fruit and vegetable intake increased post- program (1 ​mo). There was an increased proportion of participants who tried to include produce at every meal. Improved understanding of connection between produce and chronic disease risk.</td>
+</tr>
+<tr>
+<a id="id326"><!-- named anchor --></a><td align="left" colspan="1" rowspan="1">
+<a id="id327"><!-- named anchor --></a>Jones, 2020</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id328"><!-- named anchor --></a>Children aged 6 years or younger enrolled in the Navajo FVRx program between May 2018 and September 2018.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id329"><!-- named anchor --></a>N ​= ​122 children</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id330"><!-- named anchor --></a>Non-randomized intervention. Analysis comparing pre- and post- values.</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id331"><!-- named anchor --></a>$180 per person; $900 maximum (family of 5)</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id332"><!-- named anchor --></a>$1; maximum of $5 per day</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id333"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id334"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id335"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id336"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id337"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id338"><!-- named anchor --></a>X</td>
+<td colspan="1" rowspan="1"><a id="id339"><!-- named anchor --></a></td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id340"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id341"><!-- named anchor --></a>X</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id342"><!-- named anchor --></a>6 ​mo</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id343"><!-- named anchor --></a>6</td>
+<td align="left" colspan="1" rowspan="1">
+<a id="id344"><!-- named anchor --></a>BMI decreased over time. Fruit and vegetable consumption increased from 5.2 to 6.8 servings per day. Food security increased from 18% to 35%.</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="id345"><!-- named anchor --></a><p id="id346"><span class="generated">[i]</span> <b>Key</b>: FM: Farmers’ Market; GS: Grocery Store; MM: Mobile Market; NC: Nutrition Counseling; NEM: Nutrition Education Materials; NES: Nutrition Education Sessions; CEM: Culinary Education Materials; CES: Culinary Education Sessions; GS: Goal Setting; Number of Educational Contacts: # EC.</p>
+</div></div>
+</div>
+<p id="p0095">Adult programs demonstrated effectiveness for improving understanding of the connection between diet and health, shopping habits, and dietary behaviors. The PRxMoms and PRxHTN programs both included nutrition counseling, nutrition and/or culinary education, goal setting, and farmer’s market vouchers. The PRxMoms program provided $160 of vouchers ($40 per month, $1.29 per day), to pregnant women. Providers reported that the produce vouchers improved participants’ motivation to try new produce varieties, and participants reported that they understood the importance of eating fruits and vegetables more as a result of the program [<a href="#bib35">35</a>]. The researchers of the PRxHTN study provided $120 of produce vouchers ($40 per month, $1.29 per day) to participants with hypertension and food insecurity. After program completion, 88% of participants reported consuming more fruits and vegetables compared to before the program, significantly increasing the mean fruit intake from 1.6 (SD 1.3) to 2.4 (SD 1.2) servings per day and mean vegetable intake from 1.7 (SD 1.1) to 2.5 (SD 1.3) servings per day. Those who completed the program decreased their frequency of fast-food consumption from 1.3 days per week to 0.7 days per week [<a href="#bib34">34</a>].</p>
+<p id="p0100">The Fresh Prescription Program at federally-qualified health centers provided up to $45 in farmers’ market produce vouchers ($0.48 per day) to 65 patients with uncontrolled type 2 diabetes, defined as hemoglobin A1c (HbA1c) ​&gt; ​6.5%, within 3 months of program initiation. This 13-week program included optional goal setting and, though no cooking demonstrations or nutrition education were provided through the program, cooking demonstrations were commonly available at the farmers’ markets where vouchers were redeemed by participants. At the end of the program, participants’ HbA1c decreased by 0.71% points, on average. There were no changes observed in the participants’ weight or blood pressure [<a href="#bib54">54</a>].</p>
+<p id="p0105">Pediatric programs demonstrated effectiveness for improving dietary behaviors, reducing child obesity, and increasing food security. The Wholesome Wave Fruit and Vegetable Prescription Program (FVRx) and the pediatric Navajo FVRx programs provided health coaching or counseling and nutrition education, and the pediatric Navajo FVRx program additionally provided individualized goal setting. Wholesome Wave implemented the FVRx program in children in Connecticut, Maine, Massachusetts, New Mexico, New York, Rhode Island, and Washington, D.C. Families with one or more child with overweight or obesity received a fruit and vegetable prescription for $0.50 to $1.00 per household member per day to be redeemed at a local farmers’ market. At the end of the study, participants consumed about 0.32 more cups of fruits and vegetables per day for each additional visit they attended between 3 and 6 visits, bringing the average fruit and vegetable intake from 2.8 (SD 2.2) cups at baseline to 3.1 (SD 2.1) cups at 4–6 months [<a href="#bib44">44</a>]. This program also reported a significant decrease in food insecurity in participating households [<a href="#bib53">53</a>]. The pediatric Navajo FVRx program is a collaborative program operated through 19 healthcare facilities and 25 retailers serving the Navajo community with the goal of improving healthy food access in households with children under 6 years of age. Program participants were enrolled through their healthcare clinic and received vouchers for the purchase of fruits, vegetables, and healthy Dine (Navajo) foods, valued at $1 per household member per day (up to $5 per day). While 54% of the children (n ​= ​122) met criteria for overweight/obesity at baseline, 49% met these criteria at program completion. Of the children classified as having overweight/obesity at baseline (n ​= ​58), 38% had BMI percentiles which fell into the healthy range by the end of the program. Additionally, fruit and vegetable intake increased from 5.2 to 6.8 servings per day by program end [<a href="#bib56">56</a>].</p>
+<p id="p0110">The Washington State FVRx program was a collaboration between the Washington State Department of Health; 14 implementation partners, including private and public health care entities, public health agencies, and community organizations; and a supermarket chain with 169 stores. This larger-scale program enrolled SNAP recipients and provided $10 grocery store vouchers that could be redeemed for fresh, canned, or frozen fruit or vegetables, so long as there was no added sugar, fat, or salt. The voucher regimen varied greatly, with some partners providing only one $10 voucher and some providing up to weekly $10 vouchers for 6 months. Neither nutrition or culinary education nor nutrition counseling were included in the program. A post-intervention survey of 144 participants showed perceived improvements in fruit and vegetable consumption, the management of health conditions, and food security as a result of receiving the vouchers [<a href="#bib57">57</a>]. Despite the lack of quantitative data, these findings suggest that large--scale FVRx programs can be effective if implemented strategically.</p>
+<p id="p0115">In New York, Capital Roots partnered with the Whitney M. Young, Jr. Health Center to carry out the Veggie Rx program. In this program, an RDN provided education about the importance of fruits and vegetables and provided coupons for 13–14 weeks of free produce ($7 per week, $0.97 per day) to be redeemed at Capital Roots’ Veggie Mobile, a mobile produce market that serves low-income urban neighborhoods. Participants, who had either obesity, hypertension, or diabetes, were compared to controls who were matched for age, ethnicity, and co-morbidity status. In the intervention group, BMI decreased after the study by 0.74 ​<sup>kg</sup>/<sub>m</sub><sup>2</sup>, which was significantly different from the control group, for whom BMI increased [<a href="#bib58">58</a>].</p>
+</div>
+</div>
+<div class="section">
+<a id="sec2.4"><!-- named anchor --></a><h3 class="section-title">Characteristics of effective programs</h3>
+<h5 class="label">2.4</h5>
+<p id="p0120">Any intervention that increased nutrition knowledge, increased fruit and/or vegetable intake, or improved a risk factor for CVD, such as BMI or HbA1c, was considered effective. Effective interventions varied in duration, but most were between 3 and 6 months. Across a range of intervention styles, programs were effective at increasing fruit and vegetable intake, improving nutrition knowledge, and decreasing BMI if they were 3–4 months in duration [<a href="#bib33">33</a>,<a href="#bib54">54</a>,<a href="#bib58">58</a>] or offered financial incentives [<a href="#bib27">27</a>,<a href="#bib33">33</a>,<a href="#bib34">34</a>,<a href="#bib44">44</a>,<a href="#bib54">54</a>,<a href="#bib56">56</a>,<a href="#bib57">57</a>]. Participants in these programs reported developing habits to increase fruit intake and feeling more comfortable experimenting with new fruits and vegetables [<a href="#bib32">32</a>]. The food vendors used in effective programs included farmers’ markets [<a href="#bib35">35</a>,<a href="#bib54">54</a>], grocers [<a href="#bib27">27</a>,<a href="#bib33">33</a>,<a href="#bib56">56</a>], and mobile vendors [<a href="#bib58">58</a>].</p>
+<p id="p0125">The Fresh Prescription Program included only $45 (approximately $0.49/person/day) in farmers’ market vouchers and an optional goal-setting worksheet. Still, this program achieved a mean 0.71% point decrease in HbA1c over 13 weeks [<a href="#bib54">54</a>]. Due to the simplicity of this program and the prevalence of diabetes in the U.S., integration of this program into the clinical setting and scaling up across the country could help reduce the burden of diabetes on the population and healthcare system. The PRx programs [<a href="#bib32">32</a>,<a href="#bib34">34</a>,<a href="#bib35">35</a>,<a href="#bib42">42</a>,<a href="#bib59">59</a>] shared a theoretical framework for behavior change that included economic incentives (vouchers), social incentives (provider’s recommendation), repeated behaviors (prescriptions at monthly clinic visits), and individualized counseling [<a href="#bib35">35</a>]. Repeated behaviors, such as multiple clinic visits or multiple nutrition counseling sessions, are more effective than single visits, with the magnitude of benefit increasing with more frequent opportunities for reinforcement [<a href="#bib44">44</a>,<a href="#bib56">56</a>]. Social support is thought to be foundational to one’s ability to integrate healthy behaviors into their everyday life [<a href="#bib38">38</a>]. Programs that featured inclusive and supportive social structures were generally effective [<a href="#bib60">60</a>]. The PRxHTN program enabled participants to include family members [<a href="#bib32">32</a>], which may have strengthened social support for more healthy behaviors. This practice increased the reach of the program to include spouses and children. One participant from the PRxHTN program reported learning about fruits and vegetables, sharing that information with their family, and cooking for their family, which increased the fruit and vegetable consumption of all members of the household [<a href="#bib32">32</a>]. Similarly, the pediatric Navajo FVRx program encouraged family members to attend health coaching sessions with the primary caregiver and child to strengthen familial dietary and health habits [<a href="#bib56">56</a>]. In so doing, this program also incorporated strong social support for healthy eating habits.</p>
+<p id="p0130">Due to the paucity of well-controlled and randomized trials and the variability of outcomes evaluated in the studies available, it is not possible to compare single component interventions with multi-component interventions in this review. Further research is needed to quantify the magnitude of the change in behaviors, risk factors, and risk of CVD that can be attributed to food pharmacy programs.</p>
+</div>
+<div class="section">
+<a id="sec2.5"><!-- named anchor --></a><h3 class="section-title">Limitations of current strategies and future opportunities</h3>
+<h5 class="label">2.5</h5>
+<p id="p0135">Design of programs and evaluation methods, poor retention, and sustainability are major limitations of current strategies. The majority of interventions included activities and targets pertaining to a single level of the social ecological model: the level of the individual, which is consistent with previous observations of the health promotion literature. Programs that included provision of vouchers and changes in the neighborhood availability of fruits and vegetables, such as those with a mobile vendor, integrate both the individual and community levels of the social ecological model and therefore have the potential for a synergistic effect between the intervention components. Targeting at least two levels of the social ecological model, including the individual, interpersonal, institutional, community, or policy levels, could improve reach and impact of future programs [<a href="#bib61">61</a>].</p>
+<p id="p0140">Most produce prescription programs allow vouchers to be used only for fresh produce [<a href="#bib34">34</a>,<a href="#bib35">35</a>]. However, most of the scientific data available for the connection between fruit and vegetable intake and longer-term health outcomes consider total fruit and vegetable intake and do not differentiate between fresh, frozen, or canned fruit and vegetable intake [<a href="#bib11">11</a>]. Inclusion of frozen or canned produce without added salt, sugar, or fat may be a way to further increase the integration of fruits and vegetables into the diet. Furthermore, inclusion of options with a longer shelf-life may help reduce food waste and build dietary habits using fruit and vegetables that are more widely accessible.</p>
+<p id="p0145">Research evaluating food pharmacy programs to date has primarily been pilot studies, and rigorous designs with appropriate control groups and adjustment for covariates have yet to be utilized in evaluation of their impacts [<a href="#bib58">58</a>]. Most studies track participants only during the intervention period and there is a lack of long-term evaluation of impact [<a href="#bib39">39</a>]. Future studies should employ rigorous study designs that include randomization and the use of a control group. While multiple studies evaluated dietary intake, such as fruit and vegetable consumption, none used detailed evaluation methods, such as 24-h recalls or weighed food records. More work is needed to streamline evaluation of the outcomes, so that meta analyses can be performed. Converting findings from trials into cost-benefit analyses would increase buy-in by healthcare organizations and policy makers to support these interventions.</p>
+<p id="p0150">Most of the programs evaluated lack sustainable funding [<a href="#bib34">34</a>,<a href="#bib35">35</a>] and are not easily scalable [<a href="#bib57">57</a>]. Many of these programs rely on short-term funding, such as grants, to support the program and, therefore, are not sustainable. In order to build a sustainable and scalable model, the cost of running the program would need to be offset by a consistent source of income or support. One program, the Washington State Fruit and Vegetable Prescription Program, demonstrated that these programs can be scaled up for use in a variety of settings, so long as there is flexibility in implementation [<a href="#bib57">57</a>]. Sustainability is necessary for participants to maintain healthy behaviors that have been achieved in programs. A recurrent theme across studies is that participants struggled to maintain the habits of buying and eating more produce as a consequence of economic hardship [<a href="#bib36">36</a>,<a href="#bib59">59</a>]. Some participants of farmers’ market programs with financial incentives reported that, without the financial assistance, they were not able to purchase produce as much as when they received financial assistance [<a href="#bib59">59</a>]. Sustainable funding mechanisms are imperative to provide continued support for food-insecure individuals to maintain healthy food choices.</p>
+<p id="p0155">Most farmers’ markets have limited weekly hours, posing a scheduling challenge for participants to obtain their produce. Further, seasonality challenges the long-term efficacy of farmers’ market-based programs, because many farmers’ markets close during the winter. It is important that future programs utilize consistent food outlets with broader hours of operation to ensure longevity of program-related behavior change. Utilizing grocery stores can improve maintenance of improved produce consumption [<a href="#bib34">34</a>].</p>
+<p id="p0160">Collaborations between healthcare partners and community organizations can reduce the burden of responsibility for care by clinics, improve patient care, and increase communication about diet and the importance of fruit and vegetable consumption between providers and patients [<a href="#bib42">42</a>]. Integration of food pharmacies into the healthcare system provides the opportunity to offer these programs at scale and benefit from sustainable funding sources, such as insurance reimbursements or government funding. Efforts are already underway to loosen restrictions on the use of healthcare money to pay for food. Nutrition programs and public and private providers, as well as the U.S. government, are exploring options to increase food and nutrition offerings in the context of primary health care [<a href="#bib3">3</a>].</p>
+<p id="p0165">Traditionally---recognized barriers to healthy eating continue to hinder the implementation of healthy lifestyle modifications and the purchase and consumption of fruits and vegetables. Transportation issues continue to limit participation in current programs, exemplified by participants’ ongoing reports of difficulty accessing farmers’ markets and other program-associated food outlets [<a href="#bib35">35</a>,<a href="#bib59">59</a>]. As such, future programs should incorporate transportation assistance [<a href="#bib59">59</a>] or partner with food outlets that are easy to access via public transportation.</p>
+</div>
+<div class="section">
+<a id="sec2.6"><!-- named anchor --></a><h3 class="section-title">Building on past experience to conceptualize and realize the optimal food pharmacy program</h3>
+<h5 class="label">2.6</h5>
+<p id="p0170">The goal of food pharmacy is to empower participants to take charge of their well-being, helping them to achieve long-term health through the prevention or management of CVD and other chronic diseases. Barriers to healthy eating could be eliminated by reducing financial constraints and increasing knowledge of nutrition and food preparation techniques. By doing this, healthcare providers support patients as they integrate positive changes into their everyday dietary habits and lifestyles—going beyond simply making recommendations and increasing the likelihood that patients will achieve sustainable implementation.</p>
+<p id="p0175">Many healthcare institutions have formed on-site food pantries, providing vital access to healthy food for the most at-risk individuals. While there is great value in hospital-based food pantries and all variations of the food pharmacy concept, a novel concept has potential to become a vital component of health institutions—integrating a preventive-cardiology brick--and--mortar market into healthcare. The market would be curated by dietitians and medical staff, offering only heart-healthy options. Healthcare providers would write prescriptions for fruits, vegetables, and other heart-healthy foods that could be redeemed at the market based on patient preferences. Nutrition education would be integrated with the market, with RDNs providing MNT to patients along with grocery store tours and practical education, such as nutrition label tutorials. Culinary education would be provided using foods from the store, with participants leaving with the ingredients needed for featured recipes. Because the market would be within the healthcare system, research opportunities abound, with the ability for purchases and class attendance to be easily tracked.</p>
+<p id="p0180">This model addresses barriers that other food pharmacy models have faced. Healthcare facilities that house food pantries must find continuous sources of external funding, while an integrated market could be open to the public, thus obtaining revenue through retail sales that could support the market. Ideally, the cost-effectiveness data for prescription redemption and cardiovascular events and healthcare costs would be presented to insurance companies with the goal of obtaining partial insurance coverage of the food pharmacy prescription costs. With obesity-related healthcare spending in the U.S. exceeding $238 billion in 2016, preventive measures and out-of-the-box strategies must be implemented to improve public health [<a href="#bib62">62</a>]. Food pharmacy models that utilize farmers’ markets face challenges of limited weekly hours, seasonality, and transportation barriers. Housing a market within a healthcare facility, however, offers a convenient location where patients are already receiving medical care and will follow normal business hours. This food pharmacy model – a grocery store housed within a medical facility – is a truly unique concept that has the potential to revolutionize healthcare, providing nutritious foods, educating patients, and changing dietary habits, ultimately eliciting real change in cardiovascular outcomes.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec3"><!-- named anchor --></a><h2 class="main-title">Conclusion</h2>
+<h5 class="label">3</h5>
+<p id="p0185">Food pharmacies have a great potential to improve public health by informing people about the importance of healthy eating habits, as well as increasing their access to fruits and vegetables and teaching them how to easily prepare the produce. The programs expand on the traditional one-on-one nutrition counseling model and are positioned to reach a much greater number of people, creating the potential for health improvements on a community scale. While many food pharmacy programs exist, more high-quality research is needed to determine which food pharmacy models are most effective, whether the elicited dietary changes are durable, and which health markers are most impacted. A new model – the market-medical facility hybrid – has potential to overcome many of the barriers previously encountered with other food pharmacy models, generating health benefits and research opportunities while also being self sustaining. If widely implemented in effective ways, food pharmacies have the potential to reduce rates and complications of chronic diseases by increasing access to, knowledge about, and consumption of fruits and vegetables as well as other beneficial health behaviors.</p>
+</div>
+<div class="section">
+<a id="sec4"><!-- named anchor --></a><h2 class="main-title">Authorship statement</h2>
+<p id="p0190">Conceptualization JD TS.</p>
+<p id="p0195">Data curation NA.</p>
+<p id="p0200">Formal analysis NA.</p>
+<p id="p0205">Funding acquisition NA.</p>
+<p id="p0210">Investigation JD TS LM.</p>
+<p id="p0215">Methodology JD TS.</p>
+<p id="p0220">Project administration JD TS.</p>
+<p id="p0225">Resources NA.</p>
+<p id="p0230">Software NA.</p>
+<p id="p0235">Supervision JD TS.</p>
+<p id="p0240">Validation NA.</p>
+<p id="p0245">Visualization JD TS LM.</p>
+<p id="p0250">Roles/Writing - original draft JD TS LM;</p>
+<p id="p0255">Writing - review &amp; editing JD TS LM.</p>
+</div>
+<div class="section">
+<a id="id347"><!-- named anchor --></a><h2 class="main-title">Declaration of competing interest</h2>
+<p id="p0260">Juliana A. Donohue is an employee of Wild Rose Research. The other authors have no conflicts of interest or financial disclosures to report.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebib0010"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebib0010"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib1"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref1"><!-- named anchor --></a>C.P. Benziger G.A. Roth A.E. Moran The global burden of disease study and the preventable burden of NCDGlobal Heart11201639339710.1016/j.gheart.2016.10.02427938824</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib2"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref2"><!-- named anchor --></a>S.L. Murphy J. Xu K.D. Kochanek E. Arias Mortality in the United States, 2017NCHS Data Brief1–8201830500322</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib3"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref3"><!-- named anchor --></a>S. Downer S.A. Berkowitz T.S. Harlan D.L. Olstad D. Mozaffarian Food is medicine: actions to integrate food and nutrition into healthcareBMJ3692020m248210.1136/bmj.m248232601089PMC7322667</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib4"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref4"><!-- named anchor --></a>S.V. Sharma C. Markham J. Chow N. Ranjit M. Pomeroy M. Raber Evaluating a school-based fruit and vegetable co-op in low-income children: a quasi-experimental studyPrev Med91201681710.1016/j.ypmed.2016.07.02227471022</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib5"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref5"><!-- named anchor --></a>K. Engel E.H. Ruder Fruit and vegetable incentive programs for supplemental nutrition assistance program (SNAP) participants: a scoping review of program structureNutrients12202010.3390/nu12061676PMC735243832512758</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib6"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref6"><!-- named anchor --></a>C.M. Hales Prevalence of obesity and severe obesity among adults: United States, 2017–20182020832487284</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib7"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref7"><!-- named anchor --></a>C.M. Hales Prevalence of obesity among adults and youth: United States, 2015–20162017829155689</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib8"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref8"><!-- named anchor --></a>N. Zhang X. Yang X. Zhu B. Zhao T. Huang Q. Ji Type 2 diabetes mellitus unawareness, prevalence, trends and risk factors: national Health and Nutrition Examination Survey (NHANES) 1999–2010J Int Med Res45201759460910.1177/030006051769317828415936PMC5536674</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib9"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref9"><!-- named anchor --></a>E.J. Benjamin S.S. Virani C.W. Callaway A.M. Chamberlain A.R. Chang S. Cheng Heart disease and stroke statistics—2018 update: a report from the American heart associationCirculation137201810.1161/CIR.000000000000055829386200</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib10"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref10"><!-- named anchor --></a>A.B. Mariotto K.R. Yabroff Y. Shao E.J. Feuer M.L. Brown Projections of the cost of cancer care in the United States: 2010-2020J Natl Cancer Inst103201111712810.1093/jnci/djq49521228314PMC3107566</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib11"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref11"><!-- named anchor --></a>U.S. Department Of health and human services and U.S. Department of agriculture. 2015-2020 dietary Guidelines for Americanseighth ed.2015144</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib12"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref12"><!-- named anchor --></a>C.L. Gillies K.R. Abrams P.C. Lambert N.J. Cooper A.J. Sutton R.T. Hsu Pharmacological and lifestyle interventions to prevent or delay type 2 diabetes in people with impaired glucose tolerance: systematic review and meta-analysisBMJ334200729910.1136/bmj.39063.689375.5517237299PMC1796695</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib13"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref13"><!-- named anchor --></a>E. Brunner D. Cohen L. Toon Cost effectiveness of cardiovascular disease prevention strategies: a perspective on EU food based dietary guidelinesPubl Health Nutr4200171171510.1079/PHN200116111683566</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib14"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref14"><!-- named anchor --></a>S. Fazio M. Shapiro G. Veerakul C. Limwongse The handbook of preventive cardiology 2020first ed.2020Bangkok Dusit Medical ServiceBangkok</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib15"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref15"><!-- named anchor --></a>D. Aune E. Giovannucci P. Boffetta L.T. Fadnes N. Keum T. Norat Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality-a systematic review and dose-response meta-analysis of prospective studiesInt J Epidemiol4620171029105610.1093/ije/dyw31928338764PMC5837313</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib16"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref16"><!-- named anchor --></a>H.-C. Hung K.J. Joshipura R. Jiang F.B. Hu D. Hunter S.A. Smith-Warner Fruit and vegetable intake and risk of major chronic diseaseJNCI Journal of the National Cancer Institute9620041577158410.1093/jnci/djh29615523086</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib17"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref17"><!-- named anchor --></a>L.A. Bazzano J. He L.G. Ogden C.M. Loria S. Vupputuri L. Myers Fruit and vegetable intake and risk of cardiovascular disease in US adults: the first national health and nutrition examination survey epidemiologic follow-up studyAm J Clin Nutr762002939910.1093/ajcn/76.1.9312081821</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">18</span> <a id="bib18"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref18"><!-- named anchor --></a>D. Mozaffarian Dietary and policy priorities for cardiovascular disease, diabetes, and obesity: a comprehensive reviewCirculation133201618722510.1161/CIRCULATIONAHA.115.01858526746178PMC4814348</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">19</span> <a id="bib19"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref19"><!-- named anchor --></a>D. Mozaffarian L.J. Appel L. Van Horn Components of a cardioprotective diet: new insightsCirculation12320112870289110.1161/CIRCULATIONAHA.110.96873521690503PMC6261290</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">20</span> <a id="bib20"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref20"><!-- named anchor --></a>American Heart Association Fruits and vegetables serving sizes infographicWwwHeartOrg2020<a target="_blank" href="https://www.heart.org/en/healthy-living/healthy-eating/add-color/fruits-and-vegetables-serving-sizes" id="intref0010" rel="noopener noreferrer">https://www.heart.org/en/healthy-living/healthy-eating/add-color/fruits-and-vegetables-serving-sizes</a>accessed August 28, 2020</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">21</span> <a id="bib21"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref21"><!-- named anchor --></a>Linda Van Horn S. Carson Jo Ann J. Appel Lawrence E. Burke Lora Economos Christina Karmally Wahida Recommended dietary pattern to achieve adherence to the American heart association/American college of cardiology (AHA/ACC) guidelines: a scientific statement from the American heart associationCirculation134201610.1161/CIR.0000000000000462e505–2927789558</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">22</span> <a id="bib22"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref22"><!-- named anchor --></a>H. Stewart J. Hyman A. Carlson E. Frazao The cost of satisfying fruit and vegetable recommendations in the dietary Guidelines2016US Department of Agriculture, Economic Research Service</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">23</span> <a id="bib23"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref23"><!-- named anchor --></a>Bureau of Labor Statistics U.S. Department of labor. Dietitians and nutritionists : occupational outlook handbookn.d<a target="_blank" href="https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm" id="intref0015" rel="noopener noreferrer">https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm</a>accessed May 19, 2020</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">24</span> <a id="bib24"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref24"><!-- named anchor --></a>S.S. Lim T. Vos A.D. Flaxman G. Danaei K. Shibuya H. Adair-Rohani A comparative risk assessment of burden of disease and injury attributable to 67 risk factors and risk factor clusters in 21 regions, 1990-2010: a systematic analysis for the Global Burden of Disease Study 2010Lancet38020122224226010.1016/S0140-6736(12)61766-823245609PMC4156511</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">25</span> <a id="bib25"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref25"><!-- named anchor --></a>C.J.L. Murray C. Atkinson K. Bhalla G. Birbeck R. Burstein D. Chou The state of US health, 1990-2010: burden of diseases, injuries, and risk factorsJ Am Med Assoc310201359160810.1001/jama.2013.13805PMC543662723842577</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">26</span> <a id="bib26"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref26"><!-- named anchor --></a>S.H. Lee-Kwan L.V. Moore H.M. Blanck D.M. Harris D. Galuska Disparities in state-specific adult fruit and vegetable consumption - United States, 2015MMWR Morb Mortal Wkly Rep6620171241124710.15585/mmwr.mm6645a129145355PMC5726245</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">27</span> <a id="bib27"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref27"><!-- named anchor --></a>T.V.E. Kral A.L. Bannon R.H. Moore Effects of financial incentives for the purchase of healthy groceries on dietary intake and weight outcomes among older adults: a randomized pilot studyAppetite100201611011710.1016/j.appet.2016.02.02226879224PMC4799756</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">28</span> <a id="bib28"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref28"><!-- named anchor --></a>J. Pearson-Stuttard P. Bandosz C.D. Rehm A. Afshin J.L. Peñalvo L. Whitsel Comparing effectiveness of mass media campaigns with price reductions targeting fruit and vegetable intake on US cardiovascular disease mortality and race disparitiesAm J Clin Nutr106201719920610.3945/ajcn.116.14392528566311PMC5486193</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">29</span> <a id="bib29"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref29"><!-- named anchor --></a>K. Glanz D. Hoelscher Increasing fruit and vegetable intake by changing environments, policy and pricing: restaurant-based research, strategies, and recommendationsPrev Med39Suppl 22004S88S9310.1016/j.ypmed.2004.03.00215313077</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">30</span> <a id="bib30"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref30"><!-- named anchor --></a>J.M. Bachmann K.M. Goggins S.K. Nwosu J.S. Schildcrout S. Kripalani K.A. Wallston Perceived health competence predicts health behavior and health-related quality of life in patients with cardiovascular diseasePatient Educ Counsel9920162071207910.1016/j.pec.2016.07.020PMC552515127450479</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">31</span> <a id="bib31"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref31"><!-- named anchor --></a>D.D. Wang C.W. Leung Y. Li E.L. Ding S.E. Chiuve F.B. Hu Trends in dietary quality among adults in the United States, 1999 through 2010JAMA Intern Med1742014158710.1001/jamainternmed.2014.342225179639PMC5924699</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">32</span> <a id="bib32"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref32"><!-- named anchor --></a>A.V. Schlosser S. Smith K. Joshi A. Thornton E.S. Trapl S. Bolen “You guys really care about me…”: a qualitative exploration of a produce prescription program in safety net clinicsJ Gen Intern Med3420192567257410.1007/s11606-019-05326-731512182PMC6848686</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">33</span> <a id="bib33"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref33"><!-- named anchor --></a>Z. Buyuktuncer M. Kearney C.L. Ryan M. Thurston B. Ellahi Fruit and vegetables on prescription: a brief intervention in primary careJ Hum Nutr Diet27Suppl 2201418619310.1111/jhn.1210923651065</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">34</span> <a id="bib34"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref34"><!-- named anchor --></a>E.S. Trapl S. Smith K. Joshi A. Osborne M. Benko A.T. Matos Dietary impact of produce prescriptions for patients with hypertensionPrev Chronic Dis152018E13810.5888/pcd15.18030130447106PMC6266424</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">35</span> <a id="bib35"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref35"><!-- named anchor --></a>E.S. Trapl K. Joshi M. Taggart A. Patrick E. Meschkat D.A. Freedman Mixed methods evaluation of a produce prescription program for pregnant womenJ Hunger Environ Nutr12201752954310.1080/19320248.2016.1227749</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">36</span> <a id="bib36"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref36"><!-- named anchor --></a>J.M. Forbes C.R. Forbes E. Lehman D.R. George “Prevention produce”: integrating medical student mentorship into a fruit and vegetable prescription program for at-risk patientsPerm J23201910.7812/TPP/18-238PMC644335830939289</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">37</span> <a id="bib37"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref37"><!-- named anchor --></a>A. Coleman-Jensen Household food security in the United States in 2015201544</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">38</span> <a id="bib38"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref38"><!-- named anchor --></a>J. Murray G. Fenton S. Honey A.C. Bara K.M. Hill A. House A qualitative synthesis of factors influencing maintenance of lifestyle behaviour change in individuals with high cardiovascular riskBMC Cardiovasc Disord1320134810.1186/1471-2261-13-4823829636PMC3716917</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">39</span> <a id="bib39"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref39"><!-- named anchor --></a>J. Murray C.L. Craigs K.M. Hill S. Honey A. House A systematic review of patient reported factors associated with uptake and completion of cardiovascular lifestyle behaviour changeBMC Cardiovasc Disord12201212010.1186/1471-2261-12-12023216627PMC3522009</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">40</span> <a id="bib40"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref40"><!-- named anchor --></a>M. Niknian S.M. McKinlay W. Rakowski R.A. Carleton A comparison of perceived and objective CVD risk in a general populationAm J Publ Health7919891653165410.2105/ajph.79.12.1653PMC13497712817194</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">41</span> <a id="bib41"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref41"><!-- named anchor --></a>S.M. Byrne Psychological aspects of weight maintenance and relapse in obesityJ Psychosom Res5320021029103610.1016/s0022-3999(02)00487-712445592</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">42</span> <a id="bib42"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref42"><!-- named anchor --></a>K. Joshi S. Smith S.D. Bolen A. Osborne M. Benko E.S. Trapl Implementing a produce prescription program for hypertensive patients in safety net clinicsHealth Promot Pract2020199410410.1177/152483991775409029380633</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">43</span> <a id="bib43"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref43"><!-- named anchor --></a>J. Gittelsohn A.C.B. Trude H. Kim Pricing strategies to encourage availability, purchase, and consumption of healthy foods and beverages: a systematic reviewPrev Chronic Dis142017E10710.5888/pcd14.17021329101767PMC5672888</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">44</span> <a id="bib44"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref44"><!-- named anchor --></a>R.A. Ridberg J.F. Bell K.E. Merritt D.M. Harris H.M. Young D.J. Tancredi Effect of a fruit and vegetable prescription program on children’s fruit and vegetable consumptionPrev Chronic Dis162019E7310.5888/pcd16.18055531198165PMC6583818</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">45</span> <a id="bib45"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref45"><!-- named anchor --></a>USDA WIC farmers’ market nutrition program2018</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">46</span> <a id="bib46"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref46"><!-- named anchor --></a>Fair Food Network Double up food Bucks. Double up food Bucksn.d<a target="_blank" href="https://www.doubleupfoodbucks.org/" id="intref0020" rel="noopener noreferrer">https://www.doubleupfoodbucks.org/</a>accessed August 27, 2020</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">47</span> <a id="bib47"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref47"><!-- named anchor --></a>Usda-Fns Healthy incentives pilot. USDA food and nutrition service<a target="_blank" href="https://www.fns.usda.gov/snap/hip" id="intref0025" rel="noopener noreferrer">https://www.fns.usda.gov/snap/hip</a>2013accessed September 9, 2020</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">48</span> <a id="bib48"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref48"><!-- named anchor --></a>S. Bartlett J. Klerman L. Olsho C. Logan M. Blocklin M. Beauregard Evaluation of the healthy incentives pilot (HIP): final reportUSDA Food and Nutrition Service, Office of Policy Support2014</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">49</span> <a id="bib49"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref49"><!-- named anchor --></a>B.-S. Hsiao L. Sibeko L.M. Troy A systematic review of mobile produce markets: facilitators and barriers to use, and associations with reported fruit and vegetable intakeJ Acad Nutr Diet1192019769710.1016/j.jand.2018.02.022e129764767</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">50</span> <a id="bib50"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref50"><!-- named anchor --></a>L. Zepeda A. Reznickova L. Lohr Overcoming challenges to effectiveness of mobile markets in US food desertsAppetite792014586710.1016/j.appet.2014.03.02624727100</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">51</span> <a id="bib51"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref51"><!-- named anchor --></a>C.J. Byker C.A. Pinard S.F. Clark E.L. Serrano A Head Start farm to family pilot program increased fruit and vegetable intake among familiesvol. 120142</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">52</span> <a id="bib52"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref52"><!-- named anchor --></a>G. Gorham A. Dulin-Keita P.M. Risica J. Mello G. Papandonatos A. Nunn Effectiveness of fresh to you, a discount fresh fruit and vegetable market in low-income neighborhoods, on children’s fruit and vegetable consumption, Rhode Island2010-2011Prev Chronic Dis122015E17610.5888/pcd12.14058326469949PMC4611858</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">53</span> <a id="bib53"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref53"><!-- named anchor --></a>R.A. Ridberg J.F. Bell K.E. Merritt D.M. Harris H.M. Young D.J. Tancredi A pediatric fruit and vegetable prescription program increases food security in low-income householdsJ Nutr Educ Behav51201922423010.1016/j.jneb.2018.08.003e130224295</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">54</span> <a id="bib54"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref54"><!-- named anchor --></a>R. Bryce C. Guajardo D. Ilarraza N. Milgrom D. Pike K. Savoie Participation in a farmers’ market fruit and vegetable prescription program at a federally qualified health center improves hemoglobin A1C in low income uncontrolled diabeticsPrev Med Rep7201717617910.1016/j.pmedr.2017.06.00628702315PMC5496208</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">55</span> <a id="bib55"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref55"><!-- named anchor --></a>M.A. Sundberg A.C. Warren J. VanWassenhove-Paetzold C. George D.S. Carroll L.J. Becenti Implementation of the Navajo fruit and vegetable prescription programme to improve access to healthy foods in a rural food desertPubl Health Nutr202011210.1017/S1368980019005068PMC736351632398182</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">56</span> <a id="bib56"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref56"><!-- named anchor --></a>L.J. Jones J. VanWassenhove-Paetzold K. Thomas C. Bancroft E.Q. Ziatyk L.S.-H. Kim Impact of a fruit and vegetable prescription program on health outcomes and behaviors in young Navajo childrenCurr Dev Nutr4202010.1093/cdn/nzaa109nzaa109PMC737726232734135</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">57</span> <a id="bib57"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref57"><!-- named anchor --></a>J. Marcinkevage A. Auvinen S. Nambuthiri Washington state’s fruit and vegetable prescription program: improving affordability of healthy foods for low-income patientsPrev Chronic Dis16201910.5888/pcd16.180617PMC671642231322108</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">58</span> <a id="bib58"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref58"><!-- named anchor --></a>M. Cavanagh J. Jurkowski C. Bozlak J. Hastings A. Klein Veggie Rx: an outcome evaluation of a healthy food incentive programmePubl Health Nutr2020172636264110.1017/S1368980016002081PMC574343627539192</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">59</span> <a id="bib59"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref59"><!-- named anchor --></a>A.V. Schlosser K. Joshi S. Smith A. Thornton S.D. Bolen E.S. Trapl “The coupons and stuff just made it possible”: economic constraints and patient experiences of a produce prescription programTransl Behav Med9201987588310.1093/tbm/ibz08631570919PMC6937548</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">60</span> <a id="bib60"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref60"><!-- named anchor --></a>G. Sorensen A.M. Stoddard T. Dubowitz E.M. Barbeau J. Bigby K.M. Emmons The influence of social context on changes in fruit and vegetable consumption: results of the healthy directions studiesAm J Publ Health9720071216122710.2105/AJPH.2006.088120PMC191308417538059</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">61</span> <a id="bib61"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref61"><!-- named anchor --></a>S.D. Golden J.A.L. Earp Social ecological approaches to individuals and their contexts: twenty years of health education &amp; behavior health promotion interventionsHealth Educ Behav39201236437210.1177/109019811141863422267868</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">62</span> <a id="bib62"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sref62"><!-- named anchor --></a>H.J. Bolnick A.L. Bui A. Bulchis C. Chen A. Chapin L. Lomsadze Health-care spending attributable to modifiable risk factors in the USA: an economic attribution analysisThe Lancet Public Health52020e525e53510.1016/S2468-2667(20)30203-633007211</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="back-section">
+<a id="ack0010"><!-- named anchor --></a><h2 class="main-title">Acknowledgements</h2>
+<p id="p0265">We would like to recognize and thank OHSU’s Center for Preventive Cardiology and Knight Cardiovascular Institute for supporting the food pharmacy concept and research. The <span class="funding-source">10.13039/100006668OHSU</span> Knight Cardiovascular Institute has generously provided grant support for food pharmacy research.</p>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>State-of-the-Art Review</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Food pharmacy</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cardiovascular</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Produce</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Nutrition</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

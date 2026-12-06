@@ -17,6 +17,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "copyright": "2025",
+  "permissionNotices": "© 2025 The Author(s)2025https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "authors": [
     {
       "given": "Linjun",
@@ -63,7 +64,16 @@
   ],
   "abstract": [
     {
-      "html": "Central Illustration: The associations of lipoprotein (a) with cardiovascular diseases, and the joint effects between lipoprotein (a) and other lipids on the risk of coronary artery disease. Abbreviations: Lp(a), lipoprotein (a); Total-C, total cholesterol; LDL-C, low-density lipoprotein-cholesterol; TG, triglyceride.Image, graphical abstract"
+      "html": "<strong>Background:</strong> <strong>:</strong> Although Lipoprotein(a) (Lp(a)) is associated with cardiovascular disease, it is unclear whether the associated risk is similar in the presence of other concomitant risk factors. Here, we aimed to investigate the interactions between Lp(a) and common cardiovascular risk factors on coronary artery disease (CAD), calcific aortic valve stenosis (CAVS) and ischemic stroke (IS)."
+    },
+    {
+      "html": "<strong>Methods:</strong> <strong>:</strong> We included 127,958 unrelated European-ancestry participants from UK Biobank (54.7 % women) with data available on Lp(a) and without a baseline history of CAD, CAVS and IS. Multivariable-adjusted Cox proportional hazards interaction models were used to study whether the associations of Lp(a) with outcomes varied based on the level of total cholesterol (Total-C), low-density lipoprotein-cholesterol (LDL-C), triglycerides (TG) and other cardiovascular risk factors."
+    },
+    {
+      "html": "<strong>Results:</strong> <strong>:</strong> Higher Lp(a) levels were associated with higher risks of CAD, CAVS and IS. Per 10 mg/dL increase in Lp(a), hazard ratios [95 % confidence interval] were 1.05 [1.04, 1.06], 1.06 [1.04, 1.09], and 1.01 [0.99, 1.03] for CAD, CAVS and IS, respectively. For CAD, interactions were observed between Lp(a) and Total-C (<em>P<sub>interaction</sub></em>=0.001), LDL-C (<em>P<sub>interaction</sub></em>=4e-4) and TG (<em>P<sub>interaction</sub></em>=0.026). In more detail, participants with Lp(a) ≥ 50 mg/dL in the highest quartile of Total-C, LDL-C and TG showed evidence of additive interaction in CAD, with relative excess risk due to interaction (RERI) of 0.42 (0.17, 0.67), 0.44 (0.18, 0.71), and 0.39 (0.12, 0.67), respectively. No such interactions were observed in CAVS and IS."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Lp(a)-associated CAD risk seems to particularly affect those having levels of Total-C, LDL-C and TG above the thresholds from clinical guidelines."
     }
   ],
   "sections": [
@@ -232,8 +242,8 @@
           "caption": "<strong>The interactions between Lp(a) and the common cardiovascular risk factors, and the risk of developing coronary artery disease for per 10 mg/dL increase of Lp(a) in subgroups.</strong> Abbreviations: BMI, body mass index; CI, confidence interval; DBP, diastolic blood pressure; HbA1c: glycated haemoglobin; HD: heart disease; HDL-C, high-density lipoprotein cholesterol; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); SBP: systolic blood pressure; Total-C, total cholesterol; TG, triglycerides. LDL-C_cor and Total-C_cor represent the corrected LDL-C and Total-C. The ‘IncidenceRate’ shows the incidence rate of developing CAD per 100,000 person-years in different subgroups. The ‘Heterogeneity’ shows the <em>P</em>-values of χ<sup>2</sup> tests for HRs among subgroups. The ‘InteractionTerm’ shows the <em>P</em>-values of tests for the interaction terms between Lp(a) and the original risk factors.",
           "src": "assets/pmc/PMC12162037/gr1.jpg",
           "alt": "Fig. 1 The interactions between Lp(a) and the common cardiovascular risk factors, and the risk of developing coronary artery disease for per 10 mg/dL increase of Lp(a) in subgroups. Abbreviations: BMI, body mass index; CI, confidence interval; DBP, diastolic blood pressure; HbA1c: glycated haemoglobin; HD: heart disease; HDL-C, high-density lipoprotein cholesterol; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); SBP: systolic blood pressure; Total-C, total cholesterol; TG, triglycerides. LDL-C_cor and Total-C_cor represent the corrected LDL-C and Total-C. The ‘IncidenceRate’ shows the incidence rate of developing CAD per 100,000 person-years in different subgroups. The ‘Heterogeneity’ shows the P-values of χ2 tests for HRs among subgroups. The ‘InteractionTerm’ shows the P-values of tests for the interaction terms between Lp(a) and the original risk factors.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr1.jpg",
-          "assetETag": "\"3b8b339a1e311e2dce5a62767c81386b\""
+          "assetETag": "\"3b8b339a1e311e2dce5a62767c81386b\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr1.jpg"
         },
         {
           "type": "paragraph",
@@ -245,8 +255,8 @@
           "caption": "<strong>The joint effects between Lp(a) and (A) Total-C, (B) LDL-C, and (C) TG on coronary artery disease.</strong> LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); Total-C, total cholesterol; TG, triglycerides. Hazard ratios were calculated using Cox proportional hazards regression analysis after adjusting for age, sex, Townsend index, smoking status, alcohol consumption frequency, and physical activity. Individuals with Lp(a) &lt; 30 mg/dL and lowest levels of (A) Total-C, (B) LDL-C and (C) TG are the reference group. * indicated <em>P</em> &lt; 0.05, ** indicated <em>P</em> &lt; 0.01, *** indicated <em>P</em> &lt; 0.001, **** indicated <em>P</em> &lt; 0.0001.",
           "src": "assets/pmc/PMC12162037/gr2.jpg",
           "alt": "Fig. 2 The joint effects between Lp(a) and (A) Total-C, (B) LDL-C, and (C) TG on coronary artery disease. LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); Total-C, total cholesterol; TG, triglycerides. Hazard ratios were calculated using Cox proportional hazards regression analysis after adjusting for age, sex, Townsend index, smoking status, alcohol consumption frequency, and physical activity. Individuals with Lp(a) < 30 mg/dL and lowest levels of (A) Total-C, (B) LDL-C and (C) TG are the reference group. * indicated P < 0.05, ** indicated P < 0.01, *** indicated P < 0.001, **** indicated P < 0.0001.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr2.jpg",
-          "assetETag": "\"dd5457ca3d2a90c2b4b981ce02f1b1ca\""
+          "assetETag": "\"dd5457ca3d2a90c2b4b981ce02f1b1ca\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr2.jpg"
         },
         {
           "type": "table",
@@ -264,8 +274,8 @@
           "caption": "<strong>The interactions between <em>LPA</em> GRS and the common cardiovascular risk factors, and the risk of developing coronary artery disease for per one-SD increase of <em>LPA</em> GRS in subgroups</strong>. Abbreviations: BMI, body mass index; CI, confidence interval; DBP, diastolic blood pressure; HbA1c: glycated haemoglobin; HD: heart disease; HDL-C, high-density lipoprotein cholesterol; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); SBP: systolic blood pressure; Total-C, total cholesterol; TG, triglycerides. LDL-C_cor and Total-C_cor represent the corrected LDL-C and Total-C. The ‘IncidenceRate’ shows the incidence rate of developing CAD per 100,000 person-years in different subgroups. The ‘Heterogeneity’ shows the <em>P</em>-values of χ<sup>2</sup> tests for HRs among subgroups. The ‘InteractionTerm’ shows the <em>P</em>-values of tests for the interaction terms between <em>LPA</em> GRS and the original risk factors.",
           "src": "assets/pmc/PMC12162037/gr3.jpg",
           "alt": "Fig. 3 The interactions between LPA GRS and the common cardiovascular risk factors, and the risk of developing coronary artery disease for per one-SD increase of LPA GRS in subgroups. Abbreviations: BMI, body mass index; CI, confidence interval; DBP, diastolic blood pressure; HbA1c: glycated haemoglobin; HD: heart disease; HDL-C, high-density lipoprotein cholesterol; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); SBP: systolic blood pressure; Total-C, total cholesterol; TG, triglycerides. LDL-C_cor and Total-C_cor represent the corrected LDL-C and Total-C. The ‘IncidenceRate’ shows the incidence rate of developing CAD per 100,000 person-years in different subgroups. The ‘Heterogeneity’ shows the P-values of χ2 tests for HRs among subgroups. The ‘InteractionTerm’ shows the P-values of tests for the interaction terms between LPA GRS and the original risk factors.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr3.jpg",
-          "assetETag": "\"68d9081ea9bc0f170f37d162e7d046ca\""
+          "assetETag": "\"68d9081ea9bc0f170f37d162e7d046ca\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12162037.1/gr3.jpg"
         }
       ]
     },
@@ -528,5 +538,5 @@
     }
   ],
   "source": "PMC EFetch JATS XML",
-  "contentHash": "4a1eba1c2cd0d6f766d1c10adf93f80eda6096606f83bed18a8cebb464238f14"
+  "contentHash": "356a1825777e4ef952012dbc53961bdfb74831da4ccebee1cd15be4c9a82069f"
 }

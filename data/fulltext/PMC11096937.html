@@ -1,0 +1,1825 @@
+<!doctype html>
+<html>
+<head>
+<title>Nasir, Gullapelli, Nicolas, Bose, Nwana, Butt, Shahid, Cainzos-Achirica, Patel, Bhimaraj, Javed, Andrieni, Al-Kindi, Jones, and Zoghbi: Houston Methodist cardiovascular learning health system (CVD-LHS) registry: Methods for development and implementation of an automated electronic medical record-based registry using an informatics framework approach</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2024 Published by Elsevier B.V.</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2024, </p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>22 September 2023</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>23 April 2024</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>27 April 2024</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>June 2024</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>30 April 2024</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>18</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>458608<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>100678</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC11096937</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC11096937.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>11096937</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>11096937</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>38756692</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2024.100678</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(24)00046-1</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>100678</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">Houston Methodist cardiovascular learning health system (CVD-LHS) registry: Methods for development and implementation of an automated electronic medical record-based registry using an informatics framework approach</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Khurram Nasir<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">*</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:knasir@houstonmethodist.org" target="_blank" rel="noopener noreferrer">knasir@houstonmethodist.org</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Rakesh Gullapelli<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">*</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Juan C Nicolas<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Budhaditya Bose<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Nwabunie Nwana<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Sara Ayaz Butt<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Izza Shahid<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id9"><!-- named anchor --></a>Miguel Cainzos-Achirica<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id10"><!-- named anchor --></a>Kershaw Patel<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id11"><!-- named anchor --></a>Arvind Bhimaraj<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id12"><!-- named anchor --></a>Zulqarnain Javed<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id13"><!-- named anchor --></a>Julia Andrieni<span class="generated">[</span><a href="#aff0004">d</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id14"><!-- named anchor --></a>Sadeer Al-Kindi<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id15"><!-- named anchor --></a>Stephen L Jones<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id16"><!-- named anchor --></a>William A Zoghbi<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Division of Cardiovascular Prevention and Wellness, Department of Cardiology, Houston Methodist DeBakey Heart &amp; Vascular Center, Houston, TX, United States</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Center for Health Data Science &amp; Analytics, Houston Methodist Research Institute, Houston TX, United States</p>
+<p class="metadata-entry"><a id="aff0003"><!-- named anchor --></a><span class="generated">[</span>c<span class="generated">] </span>Hospital del Mar/Parc de Salut Mar and Barcelona Biomedical Research Park, Barcelona, Spain</p>
+<p class="metadata-entry"><a id="aff0004"><!-- named anchor --></a><span class="generated">[</span>d<span class="generated">] </span>Population Health and Primary Care, Houston Methodist Hospital, Houston, TX, United States</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id17"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎⁎<span class="generated">] </span>Corresponding author at: Division of Cardiovascular Prevention and Wellness, Department of Cardiology, Houston Methodist DeBakey Heart &amp; Vascular Center, 6550 Fannin St Suite 1801, Houston, TX 77030, United States. <a href="mailto:knasir@houstonmethodist.org" target="_blank" rel="noopener noreferrer">knasir@houstonmethodist.org</a></p>
+<p class="metadata-entry"><a id="fn1"><!-- named anchor --></a></p><p id="notep0001">⁎ Co-first Authors</p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title">Highlights</h4></div>
+<div class="cell"><p id="id18"></p><div class="list">
+<a id="celist0001"><!-- named anchor --></a><ul>
+<li><p id="para0002"><span class="label">•</span> Big data applications provide comprehensive insights into care gaps.</p></li>
+<li><p id="para0003"><span class="label">•</span> An EMR-based learning health system registry was developed to determine cardiovascular care gaps.</p></li>
+<li><p id="para0004"><span class="label">•</span> Houston Methodist CVD-LHS registry includes longitudinal data of &gt;1 million patients.</p></li>
+<li><p id="para0005"><span class="label">•</span> CVD-LHS tracks incident and recurrent ASCVD.</p></li>
+<li><p id="para0006"><span class="label">•</span> CVD-LHS identifies burden, determinants and at-risk patients for health management.</p></li>
+</ul>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell">
+<div class="section">
+<a id="id19"><!-- named anchor --></a><h3 class="section-title">Objectives</h3>
+<p id="id20">To investigate the potential value and feasibility of creating a listing system-wide registry of patients with at-risk and established Atherosclerotic Cardiovascular Disease (ASCVD) within a large healthcare system using automated data extraction methods to systematically identify burden, determinants, and the spectrum of at-risk patients to inform population health management. Additionally, the Houston Methodist Cardiovascular Disease Learning Health System (HM CVD-LHS) registry intends to create high-quality data-driven analytical insights to assess, track, and promote cardiovascular research and care.</p>
+</div>
+<div class="section">
+<a id="id21"><!-- named anchor --></a><h3 class="section-title">Methods</h3>
+<p id="id22">We conducted a retrospective multi-center, cohort analysis of adult patients who were seen in the outpatient settings of a large healthcare system between June 2016 - December 2022 to create an EMR-based registry. A common framework was developed to automatically extract clinical data from the EMR and then integrate it with the social determinants of health information retrieved from external sources. Microsoft's SQL Server Management Studio was used for creating multiple Extract-Transform-Load scripts and stored procedures for collecting, cleaning, storing, monitoring, reviewing, auto-updating, validating, and reporting the data based on the registry goals.</p>
+</div>
+<div class="section">
+<a id="id23"><!-- named anchor --></a><h3 class="section-title">Results</h3>
+<p id="id24">A real-time, programmatically deidentified, auto-updated EMR-based HM CVD-LHS registry was developed with ∼450 variables stored in multiple tables each containing information related to patient's demographics, encounters, diagnoses, vitals, labs, medication use, and comorbidities. Out of 1,171,768 adult individuals in the registry, 113,022 (9.6%) ASCVD patients were identified between June 2016 and December 2022 (mean age was 69.2 ± 12.2 years, with 55% Men and 15% Black individuals). Further, multi-level groupings of patients with laboratory test results and medication use have been analyzed for evaluating the outcomes of interest.</p>
+</div>
+<div class="section">
+<a id="id25"><!-- named anchor --></a><h3 class="section-title">Conclusions</h3>
+<p id="id26">HM CVD-LHS registry database was developed successfully providing the listing registry of patients with established ASCVD and those at risk. This approach empowers knowledge inference and provides support for efforts to move away from manual patient chart abstraction by suggesting that a common registry framework with a concurrent design of data collection tools and reporting rapidly extracting useful structured clinical data from EMRs for creating patient or specialty population registries.</p>
+</div>
+</div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title">Graphical abstract</h4></div>
+<div class="cell"><p id="id27"></p><div class="fig panel">
+<a id="fig0006"><!-- named anchor --></a><img alt="ga1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/ga1.jpg">
+</div></div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<p class="first" id="para9001">
+</p><div class="boxed-text panel">
+<a id="tbox0002"><!-- named anchor --></a><p class="first" id="para9002">
+</p><div class="fig panel">
+<a id="fig0007"><!-- named anchor --></a><div class="caption"><p class="first" id="id28">Central Illustration. Overview of the method development and implementation of an automated EMR-based patient registry</p></div>
+<img alt="gr6.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr6.jpg">
+</div>
+
+<p class="first" id="id29">Alt-text: Unlabelled box</p>
+</div>
+
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<h5 class="label">1</h5>
+<p id="para0011">Although substantial improvements in therapies for the treatment and prevention of cardiovascular disease (CVD) have been achieved over the past several decades, it remains the leading cause of morbidity and mortality in the United States. Despite efforts to identify and measure the disease burden, social determinants, persistent health disparities, and equitable healthcare gaps, the prevalence of CVD is projected to rise by 10% by 2030, posing a significant challenge to public health initiatives [<a href="#bib0001">1</a>,<a href="#bib0002">2</a>]. A better understanding of the real-world local evidence has not only the potential to exponentially support academic endeavors but also support population health initiatives.</p>
+<p id="para0012">The growing role of big data in healthcare presents an opportunity to address these challenges and improve health outcomes. The availability of vast amounts of data, including electronic medical records (EMRs), patient-reported outcomes, wearable devices, internet-derived data, and genomic information, offers a wealth of information for research and quality improvement purposes [<a href="#bib0003">[3]</a>, <a href="#bib0004">[4]</a>, <a href="#bib0005">[5]</a>]. Harnessing this data has become critical for transforming cardiovascular care and establishing evidence-based research applications <sup>[</sup><a href="#bib0006"><sup>6</sup></a><sup>]</sup>. Today, EMRs serve as valuable data sources, capturing day-to-day patient care activities and generating a repository of aggregate data than traditional randomized controlled trials (RCTs) would allow [<a href="#bib0007">[7]</a>, <a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>]. This real-world evidence data can be used to validate cohorts, monitor patient outcomes in realtime, and improve the value and efficiency of healthcare [<a href="#bib0010">[10]</a>, <a href="#bib0011">[11]</a>, <a href="#bib0012">[12]</a>, <a href="#bib0013">[13]</a>].</p>
+<p id="para0013">With the widespread adoption of EMRs and the growing investment in real-world evidence and big data analytics by healthcare systems, there exists an exceptional opportunity to develop and leverage a system-wide registry capable of providing comprehensive insights into care gaps and guiding optimal approaches for managing CVD and delivering the value in healthcare as described in <a href="#fig0001">Fig. 1</a>. Such a registry could serve as the cornerstone of a comprehensive CVD learning health system (LHS), integrating knowledge generation at the core of clinical practice and care delivery.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Fig. 1</h5>
+<div class="caption"><p class="first" id="id30">Conceptual Framework of a Learning Health System.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr1.jpg">
+</div>
+<p id="para0014">In this paper, we present the framework for the Houston Methodist CVD Learning Health System (HM-CVD LHS) registry, a uniquely integrated research platform designed to investigate the real-world prevalence and determinants of atherosclerotic cardiovascular disease (ASCVD). The HM-CVD LHS registry aims to comprehensively study disease trajectories across the spectrum of at-risk patients, inform population health management strategies, and facilitate the implementation of risk mitigation interventions. By harnessing the wealth of data available through EMRs and implementing advanced analytics, the HM-CVD LHS registry has the potential to support a wide range of cardiovascular research domains, enhance clinical decision-making, and ultimately improve population health outcomes.</p>
+</div>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<h5 class="label">2</h5>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h3 class="section-title">Study settings</h3>
+<h5 class="label">2.1</h5>
+<p id="para0015">This registry was developed at Houston Methodist (HM) Hospital in Texas, United States. The multi-center health system implements a single EMR system (Epic) across all inpatient and ambulatory settings in 8 locations including 27 cardiovascular specialty programs. Methodist Online Research Technology Initiative (MORTI) at HM Hospital determined that this research study is a non-interventional, retrospective cohort analysis, and thus a waiver of consent was approved by the institutional review board (IRB).</p>
+<p id="para0016">The study team designed and developed an automated electronic registry integrated with an EMR to identify, manage, and evaluate the patients diagnosed with established and at risk for ASCVD.</p>
+<p id="para0017">The study population consists of adult patients aged≥18 years that are presented or transferred to one of the hospitals in the health system with at least one encounter in outpatient settings between June 2016 and December 2022. De-identified clinical information on patient's demographics, vitals, diagnoses, laboratory tests &amp; results, imaging tests &amp; results, procedures, medications, comorbid conditions, clinical outcomes, International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10 CM) codes available in problems list, visit diagnosis and discharge diagnosis, the Current Procedural Terminology (CPT) codes listed in the professional billing transactions were obtained directly from the EMR for all visits and stored in the form of tables in the SQL server database. Key inclusion criteria and a list of key data elements collected for ASCVD patients and at-risk populations are described in <a href="#tbl0001">Table 1</a>. A standard operating procedure (SOP) manual was created to document all the methodological procedures including the snapshots of the key data elements which served as a user guide and training manual for all the stakeholders. The data dictionary and SOP facilitated transparency and communication between clinicians and analysts and served as an ongoing resource when questions arose about the data source or data elements. Several iterations of validation tests were conducted after every data refresh and when new data elements were added to the registry. Sufficient security and data privacy measures were implemented in terms of data collection, processing, storing, and maintaining the database as per the institutional policies and the regulations of the Health Insurance Portability and Accountability Act of 1996 (HIPAA).</p><div class="table-wrap panel">
+<a id="tbl0001"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id31">Inclusion Criteria and Key Data Elements in the CVDLHS Registry.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id32"><!-- named anchor --></a><tbody>
+<a id="id33"><!-- named anchor --></a><tr>
+<a id="id34"><!-- named anchor --></a><td align="left" valign="top" colspan="1" rowspan="1">
+<a id="id35"><!-- named anchor --></a><b>Inclusion Criteria</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id36"><!-- named anchor --></a>Only outpatient encounters (as shown in <b>Supplemental Table 1</b> in <b>Appendix A</b>) across the HM system (No hospital encounters).<br class="br">Encounter dates between 6/1/2016 and the current date.<br class="br">Having a visit diagnosis or problem list matching the expert-reviewed ICD-10 CM codes for CAD, PAD, and Stroke/Cerebrovascular diseases (for ALL encounters).<br class="br">List of current medications for ALL encounters.<br class="br">List of specific labs (order procedures and associated components) for ALL encounters.<br class="br">No canceled appointments.<br class="br">Have the primary diagnosis code within the problem list at any time.<br class="br">Only valid patients (No test patients).</td>
+</tr>
+<tr>
+<a id="id37"><!-- named anchor --></a><td rowspan="14" align="left" valign="top" colspan="1">
+<a id="id38"><!-- named anchor --></a><b>Key Variables</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id39"><!-- named anchor --></a><b>Patients</b>
+</td>
+</tr>
+<tr>
+<a id="id40"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id41"><!-- named anchor --></a>Patient ID<br class="br">MRN<br class="br">Gender<br class="br">Race<br class="br">Ethnicity<br class="br">Age (at the encounter)<br class="br">Insurance/Payor</td>
+</tr>
+<tr>
+<a id="id42"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id43"><!-- named anchor --></a><b>Encounters</b>
+</td>
+</tr>
+<tr>
+<a id="id44"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id45"><!-- named anchor --></a>Encounter ID<br class="br">Insurance type at encounter<br class="br">Encounter type<br class="br">Encounter Date<br class="br">Location of the Clinic<br class="br">List of Visit Diagnoses for the Encounter<br class="br">List of Problems for the Encounter<br class="br">Specialty/Department<br class="br">Total number of encounters and duration between the encounters</td>
+</tr>
+<tr>
+<a id="id46"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id47"><!-- named anchor --></a><b>Vitals</b>
+</td>
+</tr>
+<tr>
+<a id="id48"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id49"><!-- named anchor --></a>Systolic Blood Pressure (SBP)<br class="br">Diastolic Blood Pressure (DBP)<br class="br">Heart Rate (HR)<br class="br">Weight<br class="br">Height<br class="br">Body Mass Index (BMI)</td>
+</tr>
+<tr>
+<a id="id50"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id51"><!-- named anchor --></a><b>Labs</b>
+</td>
+</tr>
+<tr>
+<a id="id52"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id53"><!-- named anchor --></a><b><i>Lipid Panel</i>:</b> Total cholesterol, Low-Density Lipoprotein (LDL), High-Density Lipoprotein (HDL), and Triglycerides<br class="br"><b><i>Blood Sugar</i>:</b> Glucose and Hemoglobin A1C (HbA1c)<br class="br"><b><i>Other:</i></b> Lipoprotein A - LP(a), Troponin, Creatinine, C-Reactive Protein, etc.</td>
+</tr>
+<tr>
+<a id="id54"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id55"><!-- named anchor --></a><b>Medications</b>
+</td>
+</tr>
+<tr>
+<a id="id56"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id57"><!-- named anchor --></a><b><i>HMG-CoA Reductase Inhibitors:</i></b> Atorvastatin, Cerivastatin Simvastatin, Lovastatin, etc.<br class="br"><b><i>PCSK9 inhibitors:</i></b> Evolocumab, Alirocumab<br class="br"><b><i>Selective Cholesterol-Absorption Inhibitors:</i></b> Ezetimibe<br class="br"><b><i>Fibric Acid Derivatives:</i></b> Clofibrate, Fenofibrate, Etofibrate, Gemfibrozil, etc.<br class="br"><b><i>Bile Acid Sequestrants:</i></b> Colestyramine, Colestipol, Colextran, etc.<br class="br"><b><i>Adenosine Triphosphate-Citrate Lyase (ACL) Inhibitors:</i></b> Bempedoic Acid<br class="br"><b><i>Omega-3 Fatty Acids:</i></b> Omega-3-Triglycerides Incl. Other Esters and Acids<br class="br"><b><i>Small Interfering RNA (SIRNA):</i></b> Inclisiran<br class="br"><b><i>Miscellaneous Antihyperlipidemic Agents:</i></b> Icosapent Ethyl, Cardiosterol, Probucol, etc.</td>
+</tr>
+<tr>
+<a id="id58"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id59"><!-- named anchor --></a><b>Clinical Outcomes</b>
+</td>
+</tr>
+<tr>
+<a id="id60"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id61"><!-- named anchor --></a>Number of Emergency Department visits<br class="br">Number of Inpatient Visits<br class="br">Length of stay<br class="br">In-hospital mortality<br class="br">Admission and discharge diagnoses codes</td>
+</tr>
+<tr>
+<a id="id62"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id63"><!-- named anchor --></a><b>Procedures/Imaging</b>
+</td>
+</tr>
+<tr>
+<a id="id64"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id65"><!-- named anchor --></a>Procedure or Imaging date<br class="br">Procedure or Imaging name<br class="br">CPT codes<br class="br">ICD-10 PCS codes</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h3 class="section-title">Development of the CVD-LHS registry</h3>
+<h5 class="label">2.2</h5>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h4 class="subsection-title">Software tools</h4>
+<h5 class="label">2.2.1</h5>
+<p id="para0018">For this project, we employed our existing EMR, Epic's reporting data warehouse – Clarity, clinical documentation, reporting, and population health modules (all from Epic Systems, Verona WI). We also used our existing business intelligence (BI) tools such as Microsoft Visio (Version 2019, from Microsoft Corporation, Redmond, WA) to design an Entity Relationship Diagram (ERD) (as shown in <b>Supplemental Figure 1. Appendix A</b>). The ERD served as the fundamental concept of data modeling illustrating the logical relationships existing between multiple source tables in EPIC. Finally, SQL, a widely known programming language was used to pull the data at defined grains (<b>Central Illustration and</b>
+<a href="#fig0002">Fig. 2</a>) from EMR into the relational database (RDB) model using the Extract-transform-load (ETL) process in Microsoft SQL Server Management Studio (SSMS) (Version 2019, from Microsoft Corporation, Redmond, WA). SQL Server instances provide efficient and systematic storage of a high volume of data with high performance, availability, scalability, flexibility, management, and security. We developed a constructive common registry framework using Transact SQL scripts and ETL scripts to pull the core data elements from Clarity into the SQL server database model as shown in <a href="#fig0003">Fig. 3</a>.</p><div class="fig panel">
+<a id="fig0002"><!-- named anchor --></a><h5 class="label">Fig. 2</h5>
+<div class="caption"><p class="first" id="id66">An overview of data aggregation and patient-level data repository creation.</p></div>
+<img alt="gr2.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr2.jpg">
+</div><div class="fig panel">
+<a id="fig0003"><!-- named anchor --></a><h5 class="label">Fig. 3</h5>
+<div class="caption"><p class="first" id="id67">Common Registry Framework.</p></div>
+<img alt="gr3.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr3.jpg">
+</div>
+<p id="para0019">The systematic process of building the CVDLHS registry using the common registry framework involved three key steps.</p>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h3 class="title">Identification of the target population (Disease classification)</h3>
+<h5 class="label">2.2.1.1</h5>
+<p id="para0020">The schematic development of the HM CVD-LHS registry is illustrated in <b>Central Illustration</b>. The adult patient population included patients with or without established ASCVD. We reviewed existing clinical documentation of EMR's companion relational data warehouses “ICD Code Groupers” which contains several ICD-10 CM-related codes grouped under specific diagnoses and/or problems based on physicians’ recommendations at the institutional level. The study team evaluated and validated each of the ICD-10 CM codes internally and externally by cardiologists within the Department of Cardiology, Houston Methodist DeBakey Heart and Vascular Center (<a href="#tbl0003">Table 2</a>). A comprehensive list of included and excluded ICD-10 CM Codes from the ICD Code Groupers was described in <b>Appendix B.</b></p><div class="table-wrap panel">
+<a id="tbl0003"><!-- named anchor --></a><h5 class="label">Table 2</h5>
+<div class="caption"><p class="first" id="id68">Definitions of events or outcomes in the registry.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id69"><!-- named anchor --></a><thead>
+<a id="id70"><!-- named anchor --></a><tr>
+<a id="id71"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a>Event/Outcome</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>ICD-10 CM Code/Definition</th>
+</tr>
+</thead>
+<tbody>
+<a id="id74"><!-- named anchor --></a><tr>
+<a id="id75"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id76"><!-- named anchor --></a>Coronary Artery Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id77"><!-- named anchor --></a>I20 - I25</td>
+</tr>
+<tr>
+<a id="id78"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id79"><!-- named anchor --></a>Peripheral Artery Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id80"><!-- named anchor --></a>I70 - I73</td>
+</tr>
+<tr>
+<a id="id81"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id82"><!-- named anchor --></a>Stroke/Cerebrovascular Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id83"><!-- named anchor --></a>I60 – I69</td>
+</tr>
+<tr>
+<a id="id84"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id85"><!-- named anchor --></a>Atherosclerotic Cardiovascular Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id86"><!-- named anchor --></a>Any diagnosis of CAD, PAD, Stroke/Cerebrovascular disease</td>
+</tr>
+<tr>
+<a id="id87"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id88"><!-- named anchor --></a>Hypertension</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id89"><!-- named anchor --></a>I10 – I15</td>
+</tr>
+<tr>
+<a id="id90"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id91"><!-- named anchor --></a>Obesity</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id92"><!-- named anchor --></a>BMI &gt;30 kg/m<sup>2</sup>
+</td>
+</tr>
+<tr>
+<a id="id93"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id94"><!-- named anchor --></a>Diabetes Mellitus (Type I and II)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id95"><!-- named anchor --></a>E10 – E11</td>
+</tr>
+<tr>
+<a id="id96"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>Inflammatory Bowel Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>K50 – K52</td>
+</tr>
+<tr>
+<a id="id99"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>Chronic Kidney Disease</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id101"><!-- named anchor --></a>N18</td>
+</tr>
+<tr>
+<a id="id102"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>Cancer</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id104"><!-- named anchor --></a>C00 – C97</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p id="para0021">The existing data model of the data warehouse employed standard EMR data in the form of source tables. ETL scripts were programmed to query the data warehouse and to retrieve the latest grain of data starting from June 2016 for a sample of patients (∼50) having at least one outpatient encounter type (from the list provided in <b><i>Supplemental Table 1</i></b> in <b>Appendix A</b>) and having at least one of the diagnoses codes (from the listed ICD-10 CM codes in the ICD Code Groupers for coronary artery disease (CAD), peripheral artery disease (PAD), and Stroke/Cerebrovascular disease respectively in <b>Appendix B</b>) either from diagnosis or problem list tables. The sample patient medical record numbers (MRNs) were then used by cardiologists to review the patient charts in the EMR to confirm the diagnoses and other inclusion criteria. After this was done successfully, similar ETL tasks were then performed to retrieve all the patient MRNs meeting the study inclusion criteria as described in <a href="#tbl0001">Table 1</a>.</p>
+</div>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h3 class="title">Data extraction and warehousing</h3>
+<h5 class="label">2.2.1.2</h5>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h3 class="title">EMR data</h3>
+<h5 class="label">2.2.1.2.1</h5>
+<p id="para0022">Standard EMR source tables which host the majority of clinical information and a core set of EMR structured tables were used for retrieving custom data by developing customized and replicable ETL scripts for each core variable such as diagnoses, problems list, encounters, orders, procedures, medications, comorbidities, etc. except for the flowsheet data in the SQL server database in a parallel fashion. SQL-stored procedures were used to perform post-processing the data and SSIS packages were developed to execute ETL tasks for auto-updating the process of data extraction and warehousing and were scheduled once a month for auto-refreshing the complete database.</p>
+<p id="para0023">We queried the encounter table in the EMR data warehouse after applying all the inclusion checklist criteria to retrieve the list of all the encounters followed by filtering the relevant outpatient encounter types (as listed in <b>Supplemental Table 1 in Appendix A</b>) and by matching the ICD-10 CM codes in the visit diagnosis and problems list tables with respective ICD-10 CM codes (as described in <b>Appendix B</b>). Duplicate patients were dropped to make a unique cohort of the patient population. (<b>Supplementary Table 2 in Appendix A</b>) All the relevant outpatient encounters and data (vitals, laboratory measures, diagnostic codes, medications, tagged ED, and hospitalizations as shown in <b>Supplementary Tables 3–13</b> in <b>Appendix A</b>) were extracted. In addition, Federal Information Processing Standards (FIPS) codes were used to map the census block group to classify patients based on various social/environmental validated indexes (Area deprivation index (ADI), social vulnerability index (SVI), neighborhood walkability score, environmental justice score) as shown in <b>Supplementary Tables 14–17</b> in <b>Appendix A)</b></p>
+</div>
+</div>
+<div class="section">
+<a id="sec0009"><!-- named anchor --></a><h3 class="title">Data aggregation and patient-level database construction</h3>
+<h5 class="label">2.2.1.3</h5>
+<p id="para0024">Data aggregation is a multi-step process of combining all the clinical data of a single patient existing in one or more tables into one single repository or table at one row per patient grain. First, the process of data aggregation and consolidation started with building a SQL stored procedure where the query retrieved all the demographic and diagnostic information for each patient. After this step, the query extracted specific information about each patient at the first and last outpatient encounters from the respective logical tables created using the common registry framework and stored in the ‘FINAL_OUTPUT’ table. <b>Supplementary Table 18</b> includes the list of variables aggregated at the patient -level. In the next phase, the query aggregated laboratory data for the components listed in <b>Supplementary Table 19</b> for each patient at any encounter, at the first encounter, and at the last encounter. <b>Supplementary Table 20</b> includes the list of the medications used for this purpose. Further, the query aggregated the counts namely, the number of inpatient visits (hospitalizations) and ED encounters. <b>Supplementary Table 21</b> includes the counts for each patient. Lastly, the query linked the ADI and SVI data at the census tract level by geo-mapping the FIPS codes (as a linking variable) with the census block group codes available in the patient's most recent residential address. Finally, the aggregated data is iteratively tested by querying the data for various epidemiological use cases and comparing the results with that of the extracted data from each of the individual logical tables by multiple analysts. To ensure validity of data, a retrospective chart review of a randomly selected cohort of 50 patients was conducted by two independent cardiologists within the team. The cardiologists examined various EMR components, particularly the visit diagnoses, admit and discharge diagnoses, and problem lists to verify at least two occurrences of the ICD-10 codes identifying the ASCVD population, thus minimizing misclassification. This process yielded a 100% accuracy rate, confirming the internal validity of our methodology. The validation of the data was completed successfully, and the stored procedure was scheduled for auto-update or auto-aggregation once a month with the same level of data i.e., one row per patient. An overview of the data aggregation process is illustrated in <a href="#fig0002">Fig. 2</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0010"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<h5 class="label">3</h5>
+<p id="para0025">The design, validation, and technical build of the registry occurred over the past two years. The registry was successfully built and implemented within the EMR data to meet the predefined specifications (variables and functionalities) as described in <b>Central Illustration</b>. The database consists of approximately 450 wide-range variables of interest with a few examples highlighted in <a href="#tbl0001">Table 1</a>.</p>
+<div class="section">
+<a id="sec0011"><!-- named anchor --></a><h3 class="section-title">Study population and baseline characteristics</h3>
+<h5 class="label">3.1</h5>
+<div class="section">
+<a id="sec0012"><!-- named anchor --></a><h4 class="subsection-title">Demographics</h4>
+<h5 class="label">3.1.1</h5>
+<p id="para0026">The CVD-LHS registry captured data for about 1,171,768 unique individuals; age≥18 years, median age 53 years (range, 18–108), 59% Women, 55% Non-Hispanic White (NHW) individuals, 14% Non-Hispanic Black (NHB) individuals, and 16% Hispanics, with or at risk of ASCVD who had at least 1 established outpatient encounter between June 2016 and December 2022 (<a href="#fig0004">Fig. 4</a>). <a href="#tbl0002">Table 3</a> summarizes baseline characteristics of the registry population across the spectrum of ASCVD (CAD, PAD, and Stroke/Cerebrovascular Disease) and demographics, vitals, ADI, labs, medications, and comorbid conditions.</p><div class="fig panel">
+<a id="fig0004"><!-- named anchor --></a><h5 class="label">Fig. 4</h5>
+<div class="caption"><p class="first" id="id105">Yearly distribution of total unique patients in the CVD-LHS registry.</p></div>
+<img alt="gr4.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr4.jpg">
+</div><div class="table-wrap panel">
+<a id="tbl0002"><!-- named anchor --></a><h5 class="label">Table 3</h5>
+<div class="caption"><p class="first" id="id106">General Characteristics of Patients in the Registry.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id107"><!-- named anchor --></a><thead>
+<a id="id108"><!-- named anchor --></a><tr>
+<a id="id109"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id110"><!-- named anchor --></a></th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id111"><!-- named anchor --></a>TOTAL</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id112"><!-- named anchor --></a>NONASCVD</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id113"><!-- named anchor --></a>ASCVD</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id114"><!-- named anchor --></a>CAD</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id115"><!-- named anchor --></a>PAD</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id116"><!-- named anchor --></a>STROKE</th>
+</tr>
+</thead>
+<tbody>
+<a id="id117"><!-- named anchor --></a><tr>
+<a id="id118"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id119"><!-- named anchor --></a><b><i>Overall Adults, N (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id120"><!-- named anchor --></a>1171,768 (100)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id121"><!-- named anchor --></a>1058,746 (90.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a>113,022 (9.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id123"><!-- named anchor --></a>74,551 (6.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id124"><!-- named anchor --></a>22,537 (1.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id125"><!-- named anchor --></a>41,755 (3.6)</td>
+</tr>
+<tr>
+<a id="id126"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a><b><i>Sex, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id128"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id129"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id130"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id131"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id132"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id133"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id134"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id135"><!-- named anchor --></a><i>Male</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id136"><!-- named anchor --></a>484,767 (41.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id137"><!-- named anchor --></a>422,599 (39.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id138"><!-- named anchor --></a>62,168 (55)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id139"><!-- named anchor --></a>45,634 (61.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id140"><!-- named anchor --></a>12,076 (53.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id141"><!-- named anchor --></a>19,237 (46.1)</td>
+</tr>
+<tr>
+<a id="id142"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id143"><!-- named anchor --></a><i>Female</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id144"><!-- named anchor --></a>686,935 (58.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id145"><!-- named anchor --></a>636,082 (60.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id146"><!-- named anchor --></a>50,853 (45)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id147"><!-- named anchor --></a>28,916 (38.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a>10,460 (46.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id149"><!-- named anchor --></a>22,518 (53.9)</td>
+</tr>
+<tr>
+<a id="id150"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id151"><!-- named anchor --></a><b><i>Age in years, mean (±sd)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id152"><!-- named anchor --></a>52.3 ± 18.3</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id153"><!-- named anchor --></a>50.5 ± 17.9</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id154"><!-- named anchor --></a>69.2 ± 12.2</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id155"><!-- named anchor --></a>69.7 ± 11.5</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id156"><!-- named anchor --></a>71.1 ± 11.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id157"><!-- named anchor --></a>69.6 ± 12.9</td>
+</tr>
+<tr>
+<a id="id158"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id159"><!-- named anchor --></a><b><i>Age Groups in years, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id160"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id161"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id162"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id163"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id164"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id165"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id166"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id167"><!-- named anchor --></a><i>18 - 39</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id168"><!-- named anchor --></a>333,856 (28.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id169"><!-- named anchor --></a>331,721 (31.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id170"><!-- named anchor --></a>2135 (1.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id171"><!-- named anchor --></a>798 (1.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id172"><!-- named anchor --></a>298 (1.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id173"><!-- named anchor --></a>1116 (2.7)</td>
+</tr>
+<tr>
+<a id="id174"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id175"><!-- named anchor --></a><i>40 - 64</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id176"><!-- named anchor --></a>487,665 (41.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id177"><!-- named anchor --></a>455,263 (43)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id178"><!-- named anchor --></a>32,402 (28.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id179"><!-- named anchor --></a>20,833 (27.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id180"><!-- named anchor --></a>5249 (23.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id181"><!-- named anchor --></a>10,999 (26.3)</td>
+</tr>
+<tr>
+<a id="id182"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id183"><!-- named anchor --></a><i>65 - 79</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id184"><!-- named anchor --></a>274,814 (23.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id185"><!-- named anchor --></a>218,373 (20.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id186"><!-- named anchor --></a>56,441 (49.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id187"><!-- named anchor --></a>38,618 (51.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id188"><!-- named anchor --></a>11,752 (52.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id189"><!-- named anchor --></a>20,501 (49.1)</td>
+</tr>
+<tr>
+<a id="id190"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id191"><!-- named anchor --></a><i>&gt;=80</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id192"><!-- named anchor --></a>75,433 (6.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id193"><!-- named anchor --></a>53,389 (5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id194"><!-- named anchor --></a>22,044 (19.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id195"><!-- named anchor --></a>14,302 (19.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id196"><!-- named anchor --></a>5238 (23.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id197"><!-- named anchor --></a>9139 (21.9)</td>
+</tr>
+<tr>
+<a id="id198"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id199"><!-- named anchor --></a><b><i>Race-Ethnicity, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id200"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id201"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id202"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id203"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id204"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id205"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id206"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id207"><!-- named anchor --></a><i>Non-Hispanic Whites</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id208"><!-- named anchor --></a>645,319 (55.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id209"><!-- named anchor --></a>573,538 (54.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id210"><!-- named anchor --></a>71,781 (63.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id211"><!-- named anchor --></a>48,768 (65.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id212"><!-- named anchor --></a>13,331 (59.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id213"><!-- named anchor --></a>25,950 (62.1)</td>
+</tr>
+<tr>
+<a id="id214"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id215"><!-- named anchor --></a><i>Non-Hispanic Blacks</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id216"><!-- named anchor --></a>162,372 (13.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id217"><!-- named anchor --></a>145,312 (13.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id218"><!-- named anchor --></a>17,060 (15.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id219"><!-- named anchor --></a>9942 (13.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id220"><!-- named anchor --></a>4425 (19.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id221"><!-- named anchor --></a>6822 (16.3)</td>
+</tr>
+<tr>
+<a id="id222"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id223"><!-- named anchor --></a><i>Non-Hispanic Asians</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id224"><!-- named anchor --></a>82,531 (7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id225"><!-- named anchor --></a>75,914 (7.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id226"><!-- named anchor --></a>6617 (5.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id227"><!-- named anchor --></a>4704 (6.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id228"><!-- named anchor --></a>1019 (4.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id229"><!-- named anchor --></a>2623 (6.3)</td>
+</tr>
+<tr>
+<a id="id230"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id231"><!-- named anchor --></a><i>Non-Hispanic Other</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id232"><!-- named anchor --></a>43,176 (3.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id233"><!-- named anchor --></a>40,913 (3.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id234"><!-- named anchor --></a>2263 (2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id235"><!-- named anchor --></a>1535 (2.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id236"><!-- named anchor --></a>396 (1.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id237"><!-- named anchor --></a>727 (1.7)</td>
+</tr>
+<tr>
+<a id="id238"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id239"><!-- named anchor --></a><i>Hispanics</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id240"><!-- named anchor --></a>186,045 (15.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id241"><!-- named anchor --></a>172,681 (16.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id242"><!-- named anchor --></a>13,364 (11.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id243"><!-- named anchor --></a>8401 (11.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id244"><!-- named anchor --></a>3036 (13.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id245"><!-- named anchor --></a>4889 (11.7)</td>
+</tr>
+<tr>
+<a id="id246"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id247"><!-- named anchor --></a><i>Unknown Ethnicity</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id248"><!-- named anchor --></a>52,325 (4.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id249"><!-- named anchor --></a>50,388 (4.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id250"><!-- named anchor --></a>1937 (1.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id251"><!-- named anchor --></a>1201 (1.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id252"><!-- named anchor --></a>330 (1.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id253"><!-- named anchor --></a>744 (1.8)</td>
+</tr>
+<tr>
+<a id="id254"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id255"><!-- named anchor --></a><b><i>Texas State ADI Quintiles, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id256"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id257"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id258"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id259"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id260"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id261"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id262"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id263"><!-- named anchor --></a><i>Quintile 1 (Least Deprived)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id264"><!-- named anchor --></a>262,942 (22.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id265"><!-- named anchor --></a>241,814 (22.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id266"><!-- named anchor --></a>21,128 (18.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id267"><!-- named anchor --></a>14,279 (19.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id268"><!-- named anchor --></a>2994 (13.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id269"><!-- named anchor --></a>8099 (19.4)</td>
+</tr>
+<tr>
+<a id="id270"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id271"><!-- named anchor --></a><i>Quintile 2</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id272"><!-- named anchor --></a>333,796 (28.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id273"><!-- named anchor --></a>303,369 (28.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id274"><!-- named anchor --></a>30,427 (26.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id275"><!-- named anchor --></a>20,513 (27.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id276"><!-- named anchor --></a>5603 (24.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id277"><!-- named anchor --></a>11,198 (26.8)</td>
+</tr>
+<tr>
+<a id="id278"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id279"><!-- named anchor --></a><i>Quintile 3</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id280"><!-- named anchor --></a>279,249 (23.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id281"><!-- named anchor --></a>252,317 (23.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id282"><!-- named anchor --></a>26,932 (23.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id283"><!-- named anchor --></a>17,762 (23.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id284"><!-- named anchor --></a>5666 (25.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id285"><!-- named anchor --></a>9762 (23.4)</td>
+</tr>
+<tr>
+<a id="id286"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id287"><!-- named anchor --></a><i>Quintile 4</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id288"><!-- named anchor --></a>188,739 (16.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id289"><!-- named anchor --></a>167,584 (15.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id290"><!-- named anchor --></a>21,155 (18.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id291"><!-- named anchor --></a>13,622 (18.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id292"><!-- named anchor --></a>4907 (21.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id293"><!-- named anchor --></a>7853 (18.8)</td>
+</tr>
+<tr>
+<a id="id294"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id295"><!-- named anchor --></a><i>Quintile 5 (Most Deprived)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id296"><!-- named anchor --></a>95,568 (8.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id297"><!-- named anchor --></a>82,999 (7.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id298"><!-- named anchor --></a>12,569 (11.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id299"><!-- named anchor --></a>7853 (10.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id300"><!-- named anchor --></a>3245 (14.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id301"><!-- named anchor --></a>4554 (10.9)</td>
+</tr>
+<tr>
+<a id="id302"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id303"><!-- named anchor --></a><i>ADI N/A</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id304"><!-- named anchor --></a>11,474 (1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id305"><!-- named anchor --></a>10,663 (1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id306"><!-- named anchor --></a>811 (0.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id307"><!-- named anchor --></a>522 (0.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id308"><!-- named anchor --></a>122 (0.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id309"><!-- named anchor --></a>289 (0.7)</td>
+</tr>
+<tr>
+<a id="id310"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id311"><!-- named anchor --></a><b><i>Blood Pressure, mmHg, mean (±sd)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id312"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id313"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id314"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id315"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id316"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id317"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id318"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id319"><!-- named anchor --></a><i>Systolic Blood Pressure</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id320"><!-- named anchor --></a>129.1 ± 18</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id321"><!-- named anchor --></a>128.5 ± 17.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id322"><!-- named anchor --></a>134.2 ± 20.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id323"><!-- named anchor --></a>133.8 ± 20.3</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id324"><!-- named anchor --></a>136.6 ± 22.8</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id325"><!-- named anchor --></a>134.4 ± 20.9</td>
+</tr>
+<tr>
+<a id="id326"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id327"><!-- named anchor --></a><i>Diastolic Blood Pressure</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id328"><!-- named anchor --></a>78.1 ± 10</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id329"><!-- named anchor --></a>78.5 ± 9.9</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id330"><!-- named anchor --></a>75.3 ± 10.7</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id331"><!-- named anchor --></a>75.1 ± 10.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id332"><!-- named anchor --></a>73.9 ± 11</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id333"><!-- named anchor --></a>75.5 ± 10.7</td>
+</tr>
+<tr>
+<a id="id334"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id335"><!-- named anchor --></a><b><i>BMI, mean (±sd)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id336"><!-- named anchor --></a>29.1 ± 6.8</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id337"><!-- named anchor --></a>29.0 ± 6.9</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id338"><!-- named anchor --></a>29.1 ± 6.5</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id339"><!-- named anchor --></a>29.3 ± 6.4</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id340"><!-- named anchor --></a>28.6 ± 6.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id341"><!-- named anchor --></a>28.3 ± 6.3</td>
+</tr>
+<tr>
+<a id="id342"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id343"><!-- named anchor --></a><b><i>Heart Rate, mean (±sd)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id344"><!-- named anchor --></a>77.1 ± 13.7</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id345"><!-- named anchor --></a>77.5 ± 13.7</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id346"><!-- named anchor --></a>74.4 ± 13.6</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id347"><!-- named anchor --></a>73.7 ± 13.5</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id348"><!-- named anchor --></a>75.4 ± 13.8</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id349"><!-- named anchor --></a>74.8 ± 13.6</td>
+</tr>
+<tr>
+<a id="id350"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id351"><!-- named anchor --></a><b><i>Obesity, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id352"><!-- named anchor --></a>521,721</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id353"><!-- named anchor --></a>476,397</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id354"><!-- named anchor --></a>45,324</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id355"><!-- named anchor --></a>30,720</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id356"><!-- named anchor --></a>8592</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id357"><!-- named anchor --></a>15,210</td>
+</tr>
+<tr>
+<a id="id358"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id359"><!-- named anchor --></a><i>Obese Class 1+</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id360"><!-- named anchor --></a>216,012 (41.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id361"><!-- named anchor --></a>191,707 (40.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id362"><!-- named anchor --></a>24,305 (53.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id363"><!-- named anchor --></a>17,112 (55.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id364"><!-- named anchor --></a>4528 (52.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id365"><!-- named anchor --></a>8111 (53.3)</td>
+</tr>
+<tr>
+<a id="id366"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id367"><!-- named anchor --></a><i>Obese Class 2+</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id368"><!-- named anchor --></a>232,932 (44.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id369"><!-- named anchor --></a>218,378 (45.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id370"><!-- named anchor --></a>14,554 (32.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id371"><!-- named anchor --></a>9216 (30)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id372"><!-- named anchor --></a>2774 (32.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id373"><!-- named anchor --></a>5144 (33.8)</td>
+</tr>
+<tr>
+<a id="id374"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id375"><!-- named anchor --></a><i>Obese Class 3+</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id376"><!-- named anchor --></a>72,777 (13.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id377"><!-- named anchor --></a>66,312 (13.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id378"><!-- named anchor --></a>6465 (14.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id379"><!-- named anchor --></a>4392 (14.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id380"><!-- named anchor --></a>1290 (15)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id381"><!-- named anchor --></a>1955 (12.9)</td>
+</tr>
+<tr>
+<a id="id382"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id383"><!-- named anchor --></a><b><i>Labs, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id384"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id385"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id386"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id387"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id388"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id389"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id390"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id391"><!-- named anchor --></a><i>LDL in mmHg</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id392"><!-- named anchor --></a>475,705 (40.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id393"><!-- named anchor --></a>393,813 (37.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id394"><!-- named anchor --></a>81,892 (72.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id395"><!-- named anchor --></a>56,086 (75.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id396"><!-- named anchor --></a>16,000 (71)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id397"><!-- named anchor --></a>30,008 (71.9)</td>
+</tr>
+<tr>
+<a id="id398"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id399"><!-- named anchor --></a><i>HDL in mmHg</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id400"><!-- named anchor --></a>476,712 (40.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id401"><!-- named anchor --></a>394,944 (37.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id402"><!-- named anchor --></a>81,768 (72.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id403"><!-- named anchor --></a>56,001 (75.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id404"><!-- named anchor --></a>15,974 (70.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id405"><!-- named anchor --></a>29,942 (71.7)</td>
+</tr>
+<tr>
+<a id="id406"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id407"><!-- named anchor --></a><i>TRIG in mmHg</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id408"><!-- named anchor --></a>476,047 (40.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id409"><!-- named anchor --></a>393,483 (37.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id410"><!-- named anchor --></a>82,564 (73.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id411"><!-- named anchor --></a>56,521 (75.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id412"><!-- named anchor --></a>16,178 (71.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id413"><!-- named anchor --></a>30,198 (72.3)</td>
+</tr>
+<tr>
+<a id="id414"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id415"><!-- named anchor --></a><i>Creatinine in mg/dL</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id416"><!-- named anchor --></a>764,188 (65.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id417"><!-- named anchor --></a>661,838 (62.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id418"><!-- named anchor --></a>102,350 (90.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id419"><!-- named anchor --></a>68,123 (91.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id420"><!-- named anchor --></a>20,653 (91.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id421"><!-- named anchor --></a>37,420 (89.6)</td>
+</tr>
+<tr>
+<a id="id422"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id423"><!-- named anchor --></a><i>Lipoprotein A in nmol/L</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id424"><!-- named anchor --></a>6599 (0.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id425"><!-- named anchor --></a>3979 (0.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id426"><!-- named anchor --></a>2620 (2.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id427"><!-- named anchor --></a>2259 (3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id428"><!-- named anchor --></a>336 (1.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id429"><!-- named anchor --></a>682 (1.6)</td>
+</tr>
+<tr>
+<a id="id430"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id431"><!-- named anchor --></a><i>BNP in pg/mL</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id432"><!-- named anchor --></a>173,123 (14.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id433"><!-- named anchor --></a>118,713 (11.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id434"><!-- named anchor --></a>54,410 (48.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id435"><!-- named anchor --></a>38,140 (51.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id436"><!-- named anchor --></a>11,618 (51.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id437"><!-- named anchor --></a>19,725 (47.2)</td>
+</tr>
+<tr>
+<a id="id438"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id439"><!-- named anchor --></a><i>CRP in mg/dL</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id440"><!-- named anchor --></a>104,874 (9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id441"><!-- named anchor --></a>81,103 (7.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id442"><!-- named anchor --></a>23,771 (21)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id443"><!-- named anchor --></a>15,239 (20.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id444"><!-- named anchor --></a>6055 (26.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id445"><!-- named anchor --></a>9468 (22.7)</td>
+</tr>
+<tr>
+<a id="id446"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id447"><!-- named anchor --></a><i>HBA1c in% of total Hgb</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id448"><!-- named anchor --></a>475,060 (40.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id449"><!-- named anchor --></a>398,319 (37.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id450"><!-- named anchor --></a>76,741 (67.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id451"><!-- named anchor --></a>51,523 (69.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id452"><!-- named anchor --></a>15,926 (70.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id453"><!-- named anchor --></a>28,580 (68.4)</td>
+</tr>
+<tr>
+<a id="id454"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id455"><!-- named anchor --></a><i>Fib4 Score</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id456"><!-- named anchor --></a>678,309 (57.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id457"><!-- named anchor --></a>584,358 (55.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id458"><!-- named anchor --></a>93,951 (83.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id459"><!-- named anchor --></a>62,967 (84.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id460"><!-- named anchor --></a>18,960 (84.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id461"><!-- named anchor --></a>34,251 (82)</td>
+</tr>
+<tr>
+<a id="id462"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id463"><!-- named anchor --></a><b><i>Medications, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id464"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id465"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id466"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id467"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id468"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id469"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id470"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id471"><!-- named anchor --></a><i>Statin</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id472"><!-- named anchor --></a>315,479 (26.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id473"><!-- named anchor --></a>235,010 (22.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id474"><!-- named anchor --></a>80,469 (71.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id475"><!-- named anchor --></a>56,560 (75.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id476"><!-- named anchor --></a>15,500 (68.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id477"><!-- named anchor --></a>28,530 (68.3)</td>
+</tr>
+<tr>
+<a id="id478"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id479"><!-- named anchor --></a><i>High Intensity Statin</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id480"><!-- named anchor --></a>107,706 (9.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id481"><!-- named anchor --></a>65,069 (6.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id482"><!-- named anchor --></a>42,637 (37.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id483"><!-- named anchor --></a>31,594 (42.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id484"><!-- named anchor --></a>7781 (34.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id485"><!-- named anchor --></a>14,558 (34.9)</td>
+</tr>
+<tr>
+<a id="id486"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id487"><!-- named anchor --></a><i>PCSK9</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id488"><!-- named anchor --></a>4682 (0.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id489"><!-- named anchor --></a>2041 (0.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id490"><!-- named anchor --></a>2641 (2.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id491"><!-- named anchor --></a>2231 (3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id492"><!-- named anchor --></a>417 (1.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id493"><!-- named anchor --></a>797 (1.9)</td>
+</tr>
+<tr>
+<a id="id494"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id495"><!-- named anchor --></a><i>Ezetimibe</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id496"><!-- named anchor --></a>30,659 (2.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id497"><!-- named anchor --></a>18,452 (1.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id498"><!-- named anchor --></a>12,207 (10.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id499"><!-- named anchor --></a>9711 (13)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id500"><!-- named anchor --></a>2262 (10)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id501"><!-- named anchor --></a>3982 (9.5)</td>
+</tr>
+<tr>
+<a id="id502"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id503"><!-- named anchor --></a><i>Bempedoic Acid</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id504"><!-- named anchor --></a>685 (0.06)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id505"><!-- named anchor --></a>441 (0.04)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id506"><!-- named anchor --></a>244 (0.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id507"><!-- named anchor --></a>200 (0.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id508"><!-- named anchor --></a>53 (0.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id509"><!-- named anchor --></a>86 (0.2)</td>
+</tr>
+<tr>
+<a id="id510"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id511"><!-- named anchor --></a><i>Vascepa</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id512"><!-- named anchor --></a>9106 (0.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id513"><!-- named anchor --></a>6290 (0.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id514"><!-- named anchor --></a>2816 (2.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id515"><!-- named anchor --></a>2272 (3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id516"><!-- named anchor --></a>628 (2.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id517"><!-- named anchor --></a>819 (2)</td>
+</tr>
+<tr>
+<a id="id518"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id519"><!-- named anchor --></a><i>Fibric Acid Derivatives</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id520"><!-- named anchor --></a>20,059 (1.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id521"><!-- named anchor --></a>15,802 (1.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id522"><!-- named anchor --></a>4257 (3.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id523"><!-- named anchor --></a>3157 (4.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id524"><!-- named anchor --></a>916 (4.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id525"><!-- named anchor --></a>1341 (3.2)</td>
+</tr>
+<tr>
+<a id="id526"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id527"><!-- named anchor --></a><i>Bile Acid Sequestrants</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id528"><!-- named anchor --></a>5178 (0.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id529"><!-- named anchor --></a>4239 (0.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id530"><!-- named anchor --></a>939 (0.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id531"><!-- named anchor --></a>630 (0.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id532"><!-- named anchor --></a>197 (0.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id533"><!-- named anchor --></a>341 (0.8)</td>
+</tr>
+<tr>
+<a id="id534"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id535"><!-- named anchor --></a><i>Cholesterol Absorption Inhibitors</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id536"><!-- named anchor --></a>23,930 (2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id537"><!-- named anchor --></a>14,901 (1.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id538"><!-- named anchor --></a>9029 (8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id539"><!-- named anchor --></a>7229 (9.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id540"><!-- named anchor --></a>1572 (7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id541"><!-- named anchor --></a>2839 (6.8)</td>
+</tr>
+<tr>
+<a id="id542"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id543"><!-- named anchor --></a><i>Plavix</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id544"><!-- named anchor --></a>41,207 (3.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id545"><!-- named anchor --></a>16,133 (1.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id546"><!-- named anchor --></a>25,074 (22.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id547"><!-- named anchor --></a>17,834 (23.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id548"><!-- named anchor --></a>6447 (28.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id549"><!-- named anchor --></a>9085 (21.8)</td>
+</tr>
+<tr>
+<a id="id550"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id551"><!-- named anchor --></a><i>Brilinta</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id552"><!-- named anchor --></a>3971 (0.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id553"><!-- named anchor --></a>1285 (0.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id554"><!-- named anchor --></a>2686 (2.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id555"><!-- named anchor --></a>2381 (3.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id556"><!-- named anchor --></a>398 (1.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id557"><!-- named anchor --></a>558 (1.3)</td>
+</tr>
+<tr>
+<a id="id558"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id559"><!-- named anchor --></a><i>SGLT2</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id560"><!-- named anchor --></a>21,956 (1.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id561"><!-- named anchor --></a>15,709 (1.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id562"><!-- named anchor --></a>6247 (5.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id563"><!-- named anchor --></a>4946 (6.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id564"><!-- named anchor --></a>1355 (6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id565"><!-- named anchor --></a>1764 (4.2)</td>
+</tr>
+<tr>
+<a id="id566"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id567"><!-- named anchor --></a><i>GLP1RAi</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id568"><!-- named anchor --></a>36,968 (3.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id569"><!-- named anchor --></a>30,160 (2.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id570"><!-- named anchor --></a>6808 (6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id571"><!-- named anchor --></a>4984 (6.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id572"><!-- named anchor --></a>1505 (6.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id573"><!-- named anchor --></a>2002 (4.8)</td>
+</tr>
+<tr>
+<a id="id574"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id575"><!-- named anchor --></a><i>Aspirin</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id576"><!-- named anchor --></a>172,530 (14.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id577"><!-- named anchor --></a>112,916 (10.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id578"><!-- named anchor --></a>59,614 (52.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id579"><!-- named anchor --></a>43,050 (57.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id580"><!-- named anchor --></a>11,127 (49.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id581"><!-- named anchor --></a>20,309 (48.6)</td>
+</tr>
+<tr>
+<a id="id582"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id583"><!-- named anchor --></a><i>ARBs</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id584"><!-- named anchor --></a>99,232 (8.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id585"><!-- named anchor --></a>79,345 (7.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id586"><!-- named anchor --></a>19,887 (17.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id587"><!-- named anchor --></a>14,186 (19)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id588"><!-- named anchor --></a>3881 (17.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id589"><!-- named anchor --></a>7052 (16.9)</td>
+</tr>
+<tr>
+<a id="id590"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id591"><!-- named anchor --></a><i>ARNIs</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id592"><!-- named anchor --></a>6251 (0.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id593"><!-- named anchor --></a>3114 (0.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id594"><!-- named anchor --></a>3137 (2.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id595"><!-- named anchor --></a>2734 (3.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id596"><!-- named anchor --></a>568 (2.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id597"><!-- named anchor --></a>746 (1.8)</td>
+</tr>
+<tr>
+<a id="id598"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id599"><!-- named anchor --></a><i>ACE Inhibitors</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id600"><!-- named anchor --></a>120,504 (10.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id601"><!-- named anchor --></a>98,257 (9.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id602"><!-- named anchor --></a>22,247 (19.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id603"><!-- named anchor --></a>14,918 (20)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id604"><!-- named anchor --></a>4436 (19.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id605"><!-- named anchor --></a>7728 (18.5)</td>
+</tr>
+<tr>
+<a id="id606"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id607"><!-- named anchor --></a><i>Omega-3 Fatty Acids</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id608"><!-- named anchor --></a>70,956 (6.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id609"><!-- named anchor --></a>57,053 (5.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id610"><!-- named anchor --></a>13,903 (12.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id611"><!-- named anchor --></a>10,228 (13.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id612"><!-- named anchor --></a>2588 (11.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id613"><!-- named anchor --></a>4716 (11.3)</td>
+</tr>
+<tr>
+<a id="id614"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id615"><!-- named anchor --></a><i>Warfarin</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id616"><!-- named anchor --></a>9290 (0.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id617"><!-- named anchor --></a>6309 (0.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id618"><!-- named anchor --></a>2981 (2.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id619"><!-- named anchor --></a>1999 (2.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id620"><!-- named anchor --></a>717 (3.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id621"><!-- named anchor --></a>1119 (2.7)</td>
+</tr>
+<tr>
+<a id="id622"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id623"><!-- named anchor --></a><i>NOACs/DOACs</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id624"><!-- named anchor --></a>53,549 (4.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id625"><!-- named anchor --></a>35,608 (3.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id626"><!-- named anchor --></a>17,941 (15.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id627"><!-- named anchor --></a>11,733 (15.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id628"><!-- named anchor --></a>4251 (18.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id629"><!-- named anchor --></a>7270 (17.4)</td>
+</tr>
+<tr>
+<a id="id630"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id631"><!-- named anchor --></a><b><i>Comorbidities, n (%)</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id632"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id633"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id634"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id635"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id636"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id637"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id638"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id639"><!-- named anchor --></a><i>Diabetes Mellitus</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id640"><!-- named anchor --></a>195,965 (16.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id641"><!-- named anchor --></a>147,006 (13.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id642"><!-- named anchor --></a>48,959 (43.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id643"><!-- named anchor --></a>33,830 (45.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id644"><!-- named anchor --></a>12,426 (55.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id645"><!-- named anchor --></a>17,119 (41)</td>
+</tr>
+<tr>
+<a id="id646"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id647"><!-- named anchor --></a><i>Inflammatory Bowel Disease</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id648"><!-- named anchor --></a>14,252 (1.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id649"><!-- named anchor --></a>12,439 (1.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id650"><!-- named anchor --></a>1813 (1.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id651"><!-- named anchor --></a>1206 (1.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id652"><!-- named anchor --></a>388 (1.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id653"><!-- named anchor --></a>677 (1.6)</td>
+</tr>
+<tr>
+<a id="id654"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id655"><!-- named anchor --></a><i>Hypertension</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id656"><!-- named anchor --></a>493,674 (42.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id657"><!-- named anchor --></a>393,005 (37.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id658"><!-- named anchor --></a>100,669 (89.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id659"><!-- named anchor --></a>68,154 (91.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id660"><!-- named anchor --></a>20,833 (92.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id661"><!-- named anchor --></a>36,449 (87.3)</td>
+</tr>
+<tr>
+<a id="id662"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id663"><!-- named anchor --></a><i>Renal Disease</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id664"><!-- named anchor --></a>95,350 (8.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id665"><!-- named anchor --></a>60,523 (5.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id666"><!-- named anchor --></a>34,827 (30.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id667"><!-- named anchor --></a>24,168 (32.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id668"><!-- named anchor --></a>9890 (43.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id669"><!-- named anchor --></a>10,475 (25.1)</td>
+</tr>
+<tr>
+<a id="id670"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id671"><!-- named anchor --></a><i>Cancer</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id672"><!-- named anchor --></a>104,515 (8.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id673"><!-- named anchor --></a>84,429 (8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id674"><!-- named anchor --></a>20,086 (17.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id675"><!-- named anchor --></a>13,813 (18.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id676"><!-- named anchor --></a>4279 (19)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id677"><!-- named anchor --></a>7354 (17.6)</td>
+</tr>
+<tr>
+<a id="id678"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id679"><!-- named anchor --></a><i>Chronic Pulmonary Disease</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id680"><!-- named anchor --></a>186,814 (15.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id681"><!-- named anchor --></a>152,171 (14.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id682"><!-- named anchor --></a>34,643 (30.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id683"><!-- named anchor --></a>24,115 (32.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id684"><!-- named anchor --></a>8486 (37.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id685"><!-- named anchor --></a>12,164 (29.1)</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="id686"><!-- named anchor --></a><p id="id687"><span class="generated">[i]</span> <b>Footnote:</b> Results are presented as either number (%) or mean (standard deviation).</p>
+</div></div>
+</div>
+</div>
+<div class="section">
+<a id="sec0013"><!-- named anchor --></a><h4 class="subsection-title">Outpatient visits, ED visits, and hospitalizations</h4>
+<h5 class="label">3.1.2</h5>
+<p id="para0027">We found that, of all the participants in the CVD-LHS registry, a total of 8,130,730 outpatient encounters, 496,363 linked hospital admissions, and 633,991 emergency department encounters occurred between June 2016 and December 2022 across all the locations of the health system. Of the total population, 231,786 participants had at least one hospital admission while 293,965 participants had at least one emergency department visit during the study period. Overall, 18,517 adults (Men = 10,705; Women = 7812) had established MACE events recorded (Angina = 384; MI = 13,057; Stroke = 1391; Revascularization = 7550). The mean follow-up duration was 6 months from the first outpatient visit.</p>
+</div>
+<div class="section">
+<a id="sec0014"><!-- named anchor --></a><h4 class="subsection-title">Vitals</h4>
+<h5 class="label">3.1.3</h5>
+<p id="para0028">When the latest data is considered for total participants, the mean (±sd) SBP and DBP were found to be 129.1 (±18) mmHg and 78.1 (±10) mmHg, respectively. Their mean (±sd) heart rate and BMI was found to be 77.1 (±13.7) bpm and 29.1 (±6.8) kg/m<sup>2</sup>, respectively. Among those with BMI, much of the population (45%) was found to be having BMI &gt;35 kg/m<sup>2</sup> (obese class 2+) followed by 41% with BMI &gt;30 kg/m<sup>2</sup> (obese class 1+) and 14% with BMI &gt;40 kg/m<sup>2</sup> (obese class3+).</p>
+</div>
+<div class="section">
+<a id="sec0015"><!-- named anchor --></a><h4 class="subsection-title">Laboratory</h4>
+<h5 class="label">3.1.4</h5>
+<p id="para0029">At baseline, for those participants with recorded laboratory data available, the lipid panel results were found to be symmetric. 40% of the participants had LDL-C, HDL-C, and Triglycerides results. More than half of the participants have laboratory data available for creatinine (65%) and Fib-4 score (58%). About 40% had HbA1c, 15% had brain natriuretic peptide (BNP), 9% had c-reactive protein (CRP), and 0.6% lipoprotein A (LPA).</p>
+</div>
+<div class="section">
+<a id="sec0016"><!-- named anchor --></a><h4 class="subsection-title">ASCVD burden</h4>
+<h5 class="label">3.1.5</h5>
+<p id="para0030">We identified 113,022 ASCVD patients (9.6%), ≥18 years of age at the time of diagnosis and having at least one diagnosis of CAD or PAD, or Stroke/Cerebrovascular Disease across all the encounters using the ICD-10 CM codes available in visit diagnosis and problems list tables in the EMR. Men (55%) were found to have a high prevalence of ASCVD when compared to women (45%). The older population (age ≥65) showed a high prevalence (&gt;50%) of cardiovascular disease across the spectrum of ASCVD. NHW were found to have a high prevalence of ASCVD (64%) followed by NHB (15%), and Hispanics (12%). The unadjusted prevalence of CAD, PAD, and Stroke/Cerebrovascular disease is found to be 74,551 (6%), 22,537 (2%), and 41,755 (3.6%) respectively.</p>
+</div>
+<div class="section">
+<a id="sec0017"><!-- named anchor --></a><h4 class="subsection-title">Comorbidities</h4>
+<h5 class="label">3.1.6</h5>
+<p id="para0031">At the time of listing the registry, almost 17% of the total participants had a history of diabetes mellitus, while other comorbid conditions are found to be prominent including hypertension (42%), cancer (9%), renal disease (8%), chronic obstructive pulmonary disease (COPD) (16%), inflammatory bowel disease (IBD) (1.2%) as shown in <a href="#tbl0002">Table 3</a>. The history of the same conditions when compared between ASCVD vs non-ASCVD were diabetes 43% vs 14%, hypertension 89% vs 37%, renal disease 31% vs 6%, COPD 31% vs 14%, IBD 1.6% vs 1.2%, cancer 18% vs 8%, respectively.</p>
+</div>
+<div class="section">
+<a id="sec0018"><!-- named anchor --></a><h4 class="subsection-title">Medications</h4>
+<h5 class="label">3.1.7</h5>
+<p id="para0032">Overall statin use was found to be 27% in the total population as compared to 71% in those who were diagnosed with ASCVD and 22% in the non-ASCVD cohort. A similar trend was observed for high-dose statin use 9% in the total population vs 38% in ASCVD patients vs 6% in the non-ASCVD group. The prescription rates for any statin were found to be consistent in ASCVD patients across the spectrum including CAD (76%), PAD (69%), and Stroke (68%), and the rates for high-dose statins were found to be CAD (42%), PAD (34%), Stroke (35%). The medication utilization rates for non-lipid-lowering medications were shown in <a href="#tbl0002">Table 3</a>.</p>
+</div>
+<div class="section">
+<a id="sec0019"><!-- named anchor --></a><h4 class="subsection-title">Area deprivation index as measure of social vulnerability</h4>
+<h5 class="label">3.1.8</h5>
+<p id="para0033">About 22% of our registry population is seen in lower ADI quintiles (least deprived) compared to 8% in higher ADI quintiles (most deprived). Interestingly, we found a higher prevalence of ASCVD (27%) in the ADI quintile 2 (second least deprived) than in the ADI quintile 5 (11%). (Most deprived). The same pattern was observed across the ASCVD spectrum, indicating that the ADI quintile 2 contains much of the population at risk.</p>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0020"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<h5 class="label">4</h5>
+<p id="para0034">Cardiovascular disease (CVD) remains a leading cause of global morbidity and mortality, necessitating comprehensive population health initiatives and innovative research approaches. The availability of robust and integrated data is pivotal in effectively managing and preventing CVD, as it enables a deeper understanding of the disease and informs evidence-based clinical practice. Traditional patient registries have long served as invaluable resources in CVD research, providing insights into disease patterns, treatment outcomes, and population health trends. However, these registries often encounter challenges related to fragmented data sources, incomplete data capture, and labor-intensive manual processes, impeding their potential to drive impactful research and optimize clinical outcomes. Recent advancements in information technology and the widespread implementation of electronic medical records (EMRs) have revolutionized healthcare data management.</p>
+<p id="para0035">The HM CVD-LHS registry delineates an informatics-based registry framework, which incorporates existing EMR data to ascertain individual-level longitudinal information of patients with and spectrum of risk of ASCVD, with at least 1 outpatient encounter. The registry was able to accurately curate ASCVD data of &gt;1 million patients from a large EMR system. In addition, the current registry also captures structured data of ∼450 clinical variables directly from EMR, thereby facilitating the identification, burden, clinical and social predictors, and outcomes of ASCVD patients in a large integrated healthcare system. Designing an informatics-based common registry framework can be a complex endeavor, including the sequential review and construction of ICD-10 CM codes, definitions, data extraction, and warehousing frameworks and deploying them in EMR's warehouse and native SQL environment. However, pragmatic registries utilizing data obtained directly from EMR are often more practical than manual chart abstraction and amass a larger patient population [<a href="#bib0014">14</a>]. Our study underscores the potential of an automatized in supporting evidence-based decision-making, offering a seamless flow of timely, comprehensive, and standardized data with the potential to enable in-depth investigations into CVD prevention, treatment, and outcomes as well as in supporting evidence-based decision-making and optimizing local clinical CVD prevention and management practices. This registry, which is one of the largest of its nature in the US to date confers several advantages.</p>
+<p id="para0036">First, the longitudinal nature of an individual person-level EMR data on ASCVD burden and risk enables the assessment of several important clinical and social surveillance variables which inform cardiovascular health, such as incident rates, reporting of adverse cardiovascular events, recurrent hospital admissions, the efficacy of medication, monitoring of individual-level risk factor trajectories, and appraisal of preventive strategies employed for high-risk patients [<a href="#bib0015">15</a>]. The observed ASCVD prevalence of 9.6% in this CVD-LHS registry is comparable to the national prevalence of ASCVD in the US, which is suggested to be 8.0%. The minor variance may be attributed to several factors, such as age distribution, socioeconomic status, and underlying comorbidities. Additionally, the access to and utilization of healthcare services within our system might lead to more frequent diagnosis and reporting of ASCVD cases.</p>
+<p id="para0037">Second, the integration of social and clinical determinants can aid in identifying social vulnerabilities, care gaps, incidence, prevalence, and socioeconomic burden in conjunction with biological determinants which may be valuable to inform holistic and patient-centric decision-making [<a href="#bib0016">16</a>]. Select socioeconomic, racial, and ethnic groups in the US have consistently demonstrated an increased burden of cardiovascular risk factors and adverse cardiovascular events <sup>16</sup>. Reasons for this are multifactorial and can largely be attributed to disparities in healthcare literacy, socioeconomic deprivation, implicit bias, and lack of access to optimal healthcare, all of which contribute to excess disparities in access and provision of cardiovascular care. To delineate the prevalence and influence of these factors in cardiovascular risk and disease in a community-based cohort, our registry includes a detailed appraisal of SVI and ADI. Patients in ADI quintile 2 had the highest prevalence of ASCVD compared with other ADI quintiles. This demonstrates that the ASCVD burden is not limited to the most socioeconomically vulnerable populations, but also extends to populations in the upper quintile.</p>
+<p id="para0038">Third, the detailed appraisal of this common registry framework can be reused for creating multiple patient registries across multiple specialties and patient sub-populations. Individual pipelines are being developed leading to the creation of additional patient registries such as diabetes mellitus, heart failure, etc. Ancillary grains of standard clinical data, irrespective of whether known to be associated with the current project, were also extracted, and stored in the database (<a href="#fig0005">Fig. 5</a>) with the respective ETL frameworks to ensure that any future project needing the same grain of data could also be supported simultaneously. By integrating and analyzing data obtained from these registries, it would be possible to delineate the disease burden, biological risk factors, social determinants, medication utilization patterns, and clinical outcomes across diverse practices and populations. For example, ongoing individual pipelines are being developed leading to the creation of additional patient registries such as diabetes mellitus, heart failure, and other conditions.</p><div class="fig panel">
+<a id="fig0005"><!-- named anchor --></a><h5 class="label">Fig. 5</h5>
+<div class="caption"><p class="first" id="id688">The granularity of the data in the CVDLHS Registry.</p></div>
+<img alt="gr5.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/gr5.jpg">
+</div>
+<p id="para0039">As with other EMR-based registries, this study has certain limitations. First, this is a single-center registry. Despite a large sample size, the geographical limitation of this registry suggests that the study population is not nationally representative. Second, although data obtained from EMR includes information across multiple domains, health profiles extracted from a single organization's EMR may contain missing information. Third, patients who initially reported at Houston Methodist outpatient center may have received follow-up or inpatient care elsewhere. This may cause some events to not be captured in the current database causing variable participation. Given these limitations, continuous efforts are needed to combine the registries with other robust data sources such as claims and administrative data to maximize their benefits. Fourth, current disease conditions are identified based on ICD-10 codes, however, for specific and targeted projects collaboration between data informatics and domain experts will be needed for ‘phenotypic refinement’ learning from prior experiences and validated algorithms developed by Phenotype Knowledge base and Health Dara Research UK Phenotype [<a href="#bib0017">17</a>].</p>
+</div>
+<div class="section">
+<a id="sec0021"><!-- named anchor --></a><h2 class="main-title">Conclusions</h2>
+<h5 class="label">5</h5>
+<p id="para0040">In summary, a new EMR-based automatized curated and harmonized CVD-LHS longitudinal real-world registry was designed and an interactive database with ∼450 variables was developed successfully by extracting the clinical data for the patients with established ASCVD using their medical records. Designing the informatics-based common registry framework has proven to be a complex endeavor, including the sequential review and construction of ICD-10 CM codes, definitions, data extraction, and warehousing frameworks and deploying them in EMR's warehouse and native SQL environment. The registry enables earlier CVD diagnosis, creating longitudinal trajectories for the incident and recurrent ASCVD to study the impact of traditional and nontraditional factors on the presence/incidence of ASCVD, support for recruiting patients for clinical trials, developing EMR-based dramatic studies, and addressing quality of care projects with deeper real-time insights on current gaps and best practices, among other benefits. A learning health system model of this kind involves patients and their families partnering with clinicians and care teams, directly linked to a registry to support the health system's networks for outcomes improvement and research and offers an ideal framework for measuring what matters to a range of stakeholders interested in improving care for this special population. We believe the CVD-LHS registry has the potential to concord naturally with other registries of the institution bringing value to the health system and supporting patient-centered care, quality improvement, and scientific research.</p>
+</div>
+<div class="section">
+<a id="sec0022"><!-- named anchor --></a><h2 class="main-title">Funding</h2>
+<p id="para0041">No funding was utilized in the preparation of this manuscript.</p>
+</div>
+<div class="section">
+<a id="sec0001a"><!-- named anchor --></a><h2 class="main-title">CRediT authorship contribution statement</h2>
+<p id="para9002a"><b>Khurram Nasir:</b> Conceptualization, Data curation, Investigation, Methodology, Project administration, Supervision, Validation, Writing – review &amp; editing, Resources. <b>Rakesh Gullapelli:</b> Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Writing – original draft, Visualization. <b>Juan C Nicolas:</b> Data curation, Formal analysis, Investigation, Methodology, Software, Validation. <b>Budhaditya Bose:</b> Data curation, Formal analysis, Investigation, Software, Validation. <b>Nwabunie Nwana:</b> Data curation, Formal analysis, Investigation, Software, Validation. <b>Sara Ayaz Butt:</b> Data curation, Formal analysis, Investigation. <b>Izza Shahid:</b> Investigation, Visualization, Writing – original draft, Writing – review &amp; editing. <b>Miguel Cainzos-Achirica:</b> Data curation, Methodology, Project administration, Resources, Supervision, Validation. <b>Kershaw Patel:</b> Investigation, Methodology, Supervision, Writing – review &amp; editing. <b>Arvind Bhimaraj:</b> Investigation, Methodology, Writing – review &amp; editing. <b>Zulqarnain Javed:</b> Data curation, Investigation, Methodology, Project administration, Writing – review &amp; editing. <b>Julia Andrieni:</b> Investigation, Methodology, Project administration, Resources, Supervision, Writing – review &amp; editing. <b>Sadeer Al-Kindi:</b> Investigation, Methodology, Project administration, Supervision, Writing – review &amp; editing. <b>Stephen L Jones:</b> Conceptualization, Investigation, Methodology, Project administration, Resources, Supervision, Writing – review &amp; editing. <b>William A Zoghbi:</b> Conceptualization, Investigation, Methodology, Project administration, Resources, Supervision, Writing – review &amp; editing.</p>
+</div>
+<div class="section">
+<a id="id689"><!-- named anchor --></a><h2 class="main-title">Declaration of competing interest</h2>
+<p id="para0043">The authors declare the following financial interests/personal relationships which may be considered as potential competing interests:</p>
+<p id="para0044">Khurram Nasir reports a relationship with Nova Nordisk, Novartis, Esperion, Amgen, National Institutes of Health, and the Jerold B. Katz Academy of Translational Research that includes: consulting or advisory, funding grants, and speaking and lecture fees. All other authors report no relevant disclosures.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>R. Mohebi  Cardiovascular disease projections in the United States based on the 2020 census estimatesJ Am Coll Cardiol80620225655783592692910.1016/j.jacc.2022.05.033PMC9396356</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>Prevention, C.f.D.C.aHeart disease facts2023[cited 2023 June 15]; Available from<a target="_blank" href="https://www.cdc.gov/heartdisease/facts.htm" id="interref0002" rel="noopener noreferrer">https://www.cdc.gov/heartdisease/facts.htm</a></p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>H. Lin  Using big data to improve cardiovascular care and outcomes in china: a protocol for the CHinese electronic health records research in yinzhou (CHERRY) study82018BMJ Open<span class="object-id">e019698</span>10.1136/bmjopen-2017-019698PMC582994929440217</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>H.M. Krumholz Big data and new knowledge in medicine: the thinking, training, and tools needed for a learning health system332014Health Affairs1163117010.1377/hlthaff.2014.0053PMC545939425006142</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>D.W. Bates  Big data in health care: using analytics to identify and manage high-risk and high-cost patients332014Health affairs1123113110.1377/hlthaff.2014.004125006137</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>J.S. Rumsfeld K.E. Joynt T.M. Maddox Big data analytics to improve cardiovascular care: promise and challengesNat Rev Cardiol13620163503592700942310.1038/nrcardio.2016.42</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>R.E. Gliklich M.B. Leavy N.A. Dreyer Tools and Technologies for Registry Interoperability, Registries for Evaluating Patient Outcomes: A User's GuideAddendum 2 [Internet]201931891455</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib0008"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0008"><!-- named anchor --></a>M. Yang  Design and Implementation of a Depression Registry for Primary CareAm J Med Qual341201959663000822710.1177/1062860618787056PMC6751137</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib0009"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0009"><!-- named anchor --></a>S.N. Meltzer W.S. Weintraub The role of national registries in improving quality of care and outcomes for cardiovascular diseaseMethodist Debakey Cardiovasc J16320202053313335610.14797/mdcj-16-3-205PMC7587311</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib0010"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0010"><!-- named anchor --></a>Y.R. Patel  Development and validation of a heart failure with preserved ejection fraction cohort using electronic medical recordsBMC Cardiovasc Disord182018182995433710.1186/s12872-018-0866-5PMC6022342</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib0011"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0011"><!-- named anchor --></a>M.M. Pike  Improvement in cardiovascular risk prediction with electronic health recordsJ Cardiovasc Transl Res920162142222696056810.1007/s12265-016-9687-zPMC4874910</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib0012"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0012"><!-- named anchor --></a>J.S. Floyd  Validation of methods for assessing cardiovascular disease using electronic health data in a cohort of Veterans with diabetesPharmacoepidemiol Drug Saf25420164674712655502510.1002/pds.3921PMC4826840</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib0013"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0013"><!-- named anchor --></a>J.A. Casey  Using electronic health records for population health research: a review of methods and applicationsAnnu Rev Public Health37201661812666760510.1146/annurev-publhealth-032315-021353PMC6724703</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib0014"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0014"><!-- named anchor --></a>B.A. Williams  Establishing a national cardiovascular disease surveillance system in the United States using electronic health record data: Key strengths and limitationsAm Heart Assoc202210.1161/JAHA.121.024409PMC923846735411783</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib0015"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0015"><!-- named anchor --></a>R.S. Vasan E.J. Benjamin The future of cardiovascular epidemiologyCirculation133252016262626332732435810.1161/CIRCULATIONAHA.116.023528PMC4974092</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib0016"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0016"><!-- named anchor --></a>E.P. Havranek  Social determinants of risk and outcomes for cardiovascular disease: a scientific statement from theAmerican Heart Association13292015873898Circulation10.1161/CIR.000000000000022826240271</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib0017"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0017"><!-- named anchor --></a>UK, H.D.R. Phenotypes. [cited 2023 July 12]; Available from: <a target="_blank" href="https://phenotypes.healthdatagateway.org/phenotypes" id="interref0003" rel="noopener noreferrer">https://phenotypes.healthdatagateway.org/phenotypes</a>/?</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0024"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0042a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id690" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="ack0001"><!-- named anchor --></a><h2 class="main-title">Acknowledgments</h2>
+<p id="para0045">None.</p>
+</div>
+<div class="back-section">
+<a id="id691"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="sec0023"><!-- named anchor --></a><p id="para0011a"><span class="generated">[2]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2024.100678" id="interref0001" rel="noopener noreferrer">doi:10.1016/j.ajpc.2024.100678</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Original Research Contribution</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Patient registries</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Population health</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cardiovascular research</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Electronic medical records</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Health outcomes-process assessment</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Information retrieval-warehousing</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

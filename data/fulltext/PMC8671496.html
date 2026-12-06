@@ -1,0 +1,754 @@
+<!doctype html>
+<html>
+<head>
+<title>Gobbel, Matheny, Reeves, Akeroyd, Turchin, Ballantyne, Petersen, and Virani: Leveraging structured and unstructured electronic health record data to detect reasons for suboptimal statin therapy use in patients with atherosclerotic cardiovascular disease</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>10 August 2021</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>19 October 2021</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>27 November 2021</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>March 2022</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>03 December 2021</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>9</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>395700<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>100300</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC8671496</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC8671496.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>8671496</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>8671496</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>34950914</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2021.100300</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(21)00155-0</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>100300</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">Leveraging structured and unstructured electronic health record data to detect reasons for suboptimal statin therapy use in patients with atherosclerotic cardiovascular disease</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Glenn T. Gobbel<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Michael E. Matheny<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Ruth R. Reeves<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Julia M. Akeroyd<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Alexander Turchin<span class="generated">[</span><a href="#aff0004">d</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0005">e</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Christie M. Ballantyne<span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Laura A. Petersen<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id9"><!-- named anchor --></a>Salim S. Virani<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:virani@bcm.edu" target="_blank" rel="noopener noreferrer">virani@bcm.edu</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Geriatric Research, Education and Clinical Center, Tennessee Valley Healthcare System, Department of Veterans Affairs, Nashville, TN, USA</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Department of Biomedical Informatics, School of Medicine, Vanderbilt University, Nashville, TN, USA</p>
+<p class="metadata-entry"><a id="aff0003"><!-- named anchor --></a><span class="generated">[</span>c<span class="generated">] </span>Health Policy, Quality &amp; Informatics Program, Michael E. DeBakey VA Medical Center Health Services Research &amp; Development Center for Innovations, Houston, Texas; and Section of Health Services Research, Department of Medicine, Baylor College of Medicine, Houston, TX, USA</p>
+<p class="metadata-entry"><a id="aff0004"><!-- named anchor --></a><span class="generated">[</span>d<span class="generated">] </span>Harvard Medical School, Boston, MA, USA</p>
+<p class="metadata-entry"><a id="aff0005"><!-- named anchor --></a><span class="generated">[</span>e<span class="generated">] </span>Division of Endocrinology, Brigham and Women's Hospital, Boston, MA, USA</p>
+<p class="metadata-entry"><a id="aff0006"><!-- named anchor --></a><span class="generated">[</span>f<span class="generated">] </span>Section of Cardiology and Cardiovascular Research, Department of Medicine, Baylor College of Medicine, Houston, TX, USA</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id10"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎<span class="generated">] </span>Corresponding author at: Health Services Research and Development (152), Michael E. DeBakey Veterans Affairs Medical Center, 2002 Holcombe Blvd., Houston, TX 77030. <a href="mailto:virani@bcm.edu" target="_blank" rel="noopener noreferrer">virani@bcm.edu</a></p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell">
+<div class="section">
+<a id="id11"><!-- named anchor --></a><h3 class="section-title">Objective</h3>
+<p id="id12">To determine whether natural language processing (NLP) of unstructured medical text can improve identification of ASCVD patients not using high-intensity statin therapy (HIST) due to statin-associated side effects (SASEs) and other reasons.</p>
+</div>
+<div class="section">
+<a id="id13"><!-- named anchor --></a><h3 class="section-title">Methods</h3>
+<p id="id14">Reviewers annotated reasons for not prescribing HIST in notes of 1152 randomly selected patients from across the VA healthcare system treated for ASCVD but not receiving HIST. Developers used reviewer annotations to train the Canary NLP tool to detect and extract notes containing one or more of these reasons. Negative predictive value (NPV), sensitivity, specificity and Area Under the Curve (AUC) were used to assess accuracy at detecting documents containing reasons when using structured data, NLP-extracted unstructured data, or both data sources combined.</p>
+</div>
+<div class="section">
+<a id="id15"><!-- named anchor --></a><h3 class="section-title">Results</h3>
+<p id="id16">At least one documented reason for not prescribing HIST occurred in 47% of notes. The most frequent reasons were SASEs (41%) and general intolerance (20%). When identifying notes containing any documented reason for not using HIST, adding NLP-extracted, unstructured data significantly (<i>p</i>&lt;0.05) increased sensitivity (0.69 (95% confidence interval [CI] 0.60–0.76) to 0.89 (95% CI 0.81–0.93)), NPV (0.90 (95% CI 0.87 to 0.93) to 0.96 (95% CI 0.93–0.98)), and AUC (0.84 (95% confidence interval [CI] 0.81–0.88) to 0.91 (95% CI 0.90–0.93)) compared to structured data alone.</p>
+</div>
+<div class="section">
+<a id="id17"><!-- named anchor --></a><h3 class="section-title">Conclusions</h3>
+<p id="id18">NLP extraction of data from unstructured text can improve identification of reasons for patients not being on HIST over structured data alone. The additional information provided through NLP of unstructured free text should help in tailoring and implementing system-level interventions to improve HIST use in patients with ASCVD.</p>
+</div>
+</div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<p class="first" id="para0006">Statin therapy, especially high-intensity statin therapy (HIST), significantly reduces all-cause mortality and the incidence of recurrent cardiovascular events in high-risk patients, particularly those with established atherosclerotic cardiovascular disease (ASCVD) <a href="#bib0001">[1]</a>, <a href="#bib0002">[2]</a>, <a href="#bib0003">[3]</a>. Based on multiple randomized clinical trials demonstrating a direct relationship between the magnitude of low-density lipoprotein (LDL-C) reduction and improvement in recurrent ASCVD events, [<a href="#bib0002">2</a>, <a href="#bib0004">[4]</a>, <a href="#bib0005">[5]</a>, <a href="#bib0006">[6]</a>] the 2018 American Heart Association/ American College of Cardiology (AHA/ACC) multi-society cholesterol guideline strongly recommends treatment of patients with ASCVD with HIST as a Class I recommendation <a href="#bib0007">[7]</a>.</p>
+<p id="para0007">While treatment guidelines continue to recommend HIST in patients with ASCVD, [<a href="#bib0008">8</a>,<a href="#bib0009">9</a>] statin utilization and, especially, HIST use continues to lag despite their clear benefits in high-risk patients including those with ASCVD <a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>, <a href="#bib0010">[10]</a>, <a href="#bib0011">[11]</a>, <a href="#bib0012">[12]</a>, <a href="#bib0013">[13]</a>, <a href="#bib0014">[14]</a>, <a href="#bib0015">[15]</a>, <a href="#bib0016">[16]</a>, <a href="#bib0017">[17]</a>. Although statin associated side effects (SASEs), often denoted as intolerance and commonly related to myalgia, may account for a substantial proportion of this treatment gap, studies have also shown clinical inertia (failure to initiate or intensify therapy when clinically indicated) as another important reason [<a href="#bib0018">18</a>,<a href="#bib0019">19</a>]. It is important to identify ways to efficiently understand these reasons so specific interventions could then be designed to address each of these gaps.</p>
+<p id="para0008">Some electronic health record (EHR) systems, like that of the Department of Veterans Affairs (VA), provide data regarding medication adverse events in structured form. However, such events are commonly entered only as unstructured free text in clinical notes <a href="#bib0020">[20]</a>. In a previous report, we demonstrated that structured data alone can be used to detect SASEs in patients with ASCVD receiving care in the VA health care system with a sensitivity and negative predictive value (NPV) of 63.4% and 85.3%, respectively, compared to manual chart review by human annotators <a href="#bib0021">[21]</a>. Although NPV was within an acceptable range for precisely identifying patients without SASEs, the lower sensitivity indicated that over a third of patients with SASEs could be missed using structured data alone. Review and extraction of SASEs from free text entered in the EHR by clinicians, if made practical, might improve sensitivity. Given the volume of unstructured text, manual note review for detecting SASEs and tailoring the information delivered to clinicians is not feasible, but natural language processing (NLP) can automate note review, SASE identification, and system throughput [<a href="#bib0020">20</a>,<a href="#bib0022">[22]</a>, <a href="#bib0023">[23]</a>, <a href="#bib0024">[24]</a>]. Here we describe the augmentation of the Canary NLP tool to identify the SASE-containing notes of patients with ASCVD treated within the VA healthcare system [<a href="#bib0020">20</a>, <a href="#bib0022">[22]</a>, <a href="#bib0023">[23]</a>, <a href="#bib0024">[24]</a>]. We test the performance of the tool before and after adaptation for use on ASCVD patient notes generated within the VA, and we describe the process of adapting this tool for use. Furthermore, we assessed whether the tool adds information beyond that provided by identification of SASEs using structured data alone.</p>
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<h5 class="label">1</h5>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h3 class="section-title">Study design and patient cohort</h3>
+<h5 class="label">1.1</h5>
+<p id="para0009">We sought to develop an accurate NLP-based tool that would analyze unstructured text and determine if that text contained one or more documented reasons for not placing a patient with ASCVD on guideline-concordant statin therapy. To accomplish this, we first defined ASCVD patients based on the presence of any ICD-9 code for ischemic heart disease, ischemic cerebrovascular disease, or peripheral artery disease within the patient's record. The methodology for the ascertainment of ASCVD is described in detail in our prior studies and showed a positive predictive value of 95% for the identification of ASCVD patients using our methodology compared with manual chart review <a href="#bib0021">[21]</a>. Given our aim to identify the presence or absence of one or more reasons, such as SASEs, for non-guideline concordant statin use in ASCVD patients (i.e. ASCVD patients not on HIST), we restricted the cohort to patients with ASCVD either not on a statin or being treated with low to moderate intensity therapy. In view of our eventual goal of creating a clinical decision support tool to assist clinicians in the outpatient setting to optimizing statin intensity to the highest dose in patients with ASCVD as recommended by the cholesterol guidelines, we further restricted our study to veterans with one or more outpatient encounters in a VA clinic between October 1, 2014 and September 30, 2015. We then randomly selected 1152 of these patients for inclusion in our study. Previous work has shown that the number of notes needed to train an NLP system is dependent on both the variation in phrases used to express a particular concept, like SASE, and the prevalence of the concept in notes. Based on a preliminary review of SASE documentation in our cohort, we estimated that 1152 patients would provide a representative and sufficient number of notes for developing our NLP system and statistically testing its accuracy. To ensure that our NLP system training accounts for both absolute and relative intolerance to statin therapy, our sample included 50% of the patients not on any statin therapy, 25% on low-intensity statin therapy, and 25% of the patients on moderate-intensity statin therapy.</p>
+</div>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h3 class="section-title">Anchor date based note selection</h3>
+<h5 class="label">1.2</h5>
+<p id="para0010">The Corporate Data Warehouse (CDW) of the Veterans Health Administration was the source for all notes used in this study. Due to concern regarding the potentially low prevalence of notes documenting a reason for prescribing a suboptimal statin intensity, we developed an algorithm to increase that prevalence within the corpus to ensure there would be sufficient notes for developing, training, and testing the NLP tool. Using available patient data, the algorithm proceeded through an ordered, sequential set of criteria to identify an “anchor date,” defined as the most likely date for documentation of a reason for suboptimal statin therapy (<a href="#fig0001">Fig. 1</a>). Because of the presumption that reasons for changing statin dosage were more likely to be documented around the anchoring event, we used a one-year window from 9 months prior to 3 months after the anchor date for note selection.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Fig. 1</h5>
+<div class="caption"><p class="first" id="id19">Flow diagram used to identify dates for selecting notes more likely to include a rationale for statin therapy guideline non-adherence (AST – aspartate transaminase; ALT – alanine transaminase; CK creatine kinase.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC8671496.1/gr1.jpg">
+</div>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h3 class="section-title">Study sample</h3>
+<h5 class="label">1.3</h5>
+<p id="para0011">We restricted the corpus to notes corresponding to the 1152 patients mentioned in the previous “Study Design and Patient Cohort” subsection and written by clinicians likely to document reasons for non-adherence to statin therapy guidelines, including physicians, nurse practitioners, physician assistants, and pharmacists working in primary care or cardiology clinics. The average number of notes per patient was 79, and we randomly selected a single note from each set of patient notes. We randomly divided the resulting corpus of 1152 notes into 3 batches of 57 notes for training of annotators and 9 batches of 128 notes for NLP system development. Patients within each batch were stratified to include those not on a statin (50%), those on low intensity therapy (25%), and those on moderate intensity therapy (25%).</p>
+<p id="para0012">To ensure that notes used for developing and testing the system contained a wide range of phrases that might be used to express the concepts of interest (such as SASEs), each note in the corpus was selected from a distinct patient. To enhance the inclusion of gender and ethnicity specific language as a part of the NLP model development process and to improve the representativeness and external validity of our findings, we oversampled notes from female and African-American patients (underrepresented among VA population) to ensure that each development and testing batch had 25% female and 25% African-American patients.</p>
+</div>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h3 class="section-title">Structured data for SASE identification</h3>
+<h5 class="label">1.4</h5>
+<p id="para0013">The adverse drug event reporting system (VA ADERS) within the VA is a robust source for post-marketing drug surveillance, and VA healthcare providers can enter adverse drug events (ADRs) into the system on a voluntary basis <a href="#bib0025">[25]</a>. This information is deposited in a central repository (ADR files), and these files served as the source of the structured data used in our study. Inclusion of any of 7 commonly used statin medications (simvastatin, lovastatin, rosuvastatin, atorvastatin, pravastatin, fluvastatin, and pitavastatin) within the ADR files associated with a given patient was accepted as confirmatory evidence for the presence of one or more SASEs within that patient.</p>
+</div>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h3 class="section-title">Annotation schema development</h3>
+<h5 class="label">1.5</h5>
+<p id="para0014">The annotation schema defined and provided examples of specific concepts of interest for reviewers to identify SASEs within the clinical, unstructured text notes. The goal was to use the concept-related phrases captured by the reviewers to evaluate NLP tool accuracy and to identify approaches for optimizing concept recognition performance. To develop the schema, clinical experts and the annotation team first delineated specific concepts that might be used to document why a patient was not on HIST. The annotation team then annotated small subsets of 20–30 trial notes for the various concepts, and the entire group then reviewed the annotations for further schema refinement. This continued iteratively until no further changes to the schema were indicated. Concepts of interest corresponded to sequences of tokens in the text, and we defined tokens as strings of characters corresponding to minimal elements of meaning such as words, numbers, and units of measure. The schema included four broad, mention level concepts, including references to 1) statins and other lipid-lowering pharmaceutical agents, 2) symptoms associated with statin use (subdivided into musculoskeletal, gastrointestinal, neurocognitive, hepatobiliary, allergic, cutaneous, and those associated with other organ systems) and general intolerance (presence of symptoms but no further specification of symptom or organ system), 3) patient refusal, and 4) perception of a lack of statin efficacy. Reviewers also assigned assertion status (positive or negative) to all annotated concepts. Once reviewers completed annotating mention level concepts, they annotated the note at the document level to indicate whether the note contained any reason (i.e., positive assertion of symptom associated with statin use, patient refusal, or lack of statin efficacy) for a patient not taking a high-intensity statin.</p>
+</div>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h3 class="section-title">Annotation of unstructured notes</h3>
+<h5 class="label">1.6</h5>
+<p id="para0015">For annotation purposes, two nurse annotators sequentially reviewed batches of 57 notes. Training was stopped once inter-annotator agreement (IAA) exceeded 0.80, which occurred after the third batch. Annotator agreement at the document level was evaluated based on Cohen's Kappa <a href="#bib0026">[26]</a>. Both annotators then reviewed the same 9 batches of 128 notes (1152 notes total), and a third reviewer compared the two sets of annotated notes and adjudicated any disagreements. This adjudicated note set constituted the reference standard for training the NLP tool and testing its performance. IAA at the concept level was defined as the F1-measure between the mention level annotations of two reviewers with the annotations of one reviewer serving as a reference. F1-measure is used as the IAA metric at the concept level because, unlike patient level assessments, true negatives (TNs) used in calculating Cohen's Kappa are not present in that analytic frame.</p>
+</div>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h3 class="section-title">NLP tool development</h3>
+<h5 class="label">1.7</h5>
+<p id="para0016">We generated the NLP system for SASE extraction for analysis of VA clinical notes by adapting an existing NLP model, which was originally developed for identifying SASEs in provider notes from Mass General Brigham using a publicly available NLP platform, Canary [<a href="#bib0023">23</a>,<a href="#bib0024">24</a>]. Users of Canary can configure the platform to identify concepts in the text by first defining the grouping of words within “word classes”, which are user-generated categories of words with similar semantic meaning. Users can then craft grammatical rules known as “phrase structures” organized into sequential levels or “tiers”, which enables Canary to synthesize higher-level concepts based on the recursive combination of lower-level word classes and phrase structures. The parallel processing provided by the Canary tool can support a throughput of 10.4 MB of text per minute, which equates to 1651 notes per minute based on the average note size of our test corpus of 6.3 kB <a href="#bib0023">[23]</a>. Because sentence boundaries found in clinical notes are often ill defined, which can interfere with concept detection and reduce performance of NLP systems that rely on accurate boundary delineation, we identified sentence boundaries using the RapTAT NLP tool that had been previously optimized for sentence detection in VA notes <a href="#bib0027">[27]</a>. RapTAT removed line wrapping and delineated sentence boundaries as a pre-processing step prior to concept detection by the Canary-based NLP tool.</p>
+<p id="para0017">Using an iterative development process (<a href="#fig0002">Fig. 2</a>, <b>Left</b>), we gradually modified the rules of the original Canary model to adapt to the VA system, employing cycles of system performance testing on batches of 128 notes randomly selected from the full note corpus, which was followed by root error analysis of false positive (FP) and false negative (FN) errors at the mention level and any modifications to Canary word classes or phrase structures indicated by that analysis. After iterating through 5 note batches (<i>n</i> = 640), we detected no further increases in performance. We refer to those first 5 batches as the development set. The remaining 4 batches (<i>n</i> = 512) constituted the testing set (<a href="#fig0002">Fig. 2</a>, <b>Right</b>), which was used to assess final tool performance.</p><div class="fig panel">
+<a id="fig0002"><!-- named anchor --></a><h5 class="label">Fig. 2</h5>
+<div class="caption"><p class="first" id="id20">Flow diagram demonstrating the process used to develop the NLP system (left) responsible for identifying reasons for VA atherosclerotic cardiovascular disease (ASCVD) patients not being on high-intensity statin therapy (HIST). Also shown (right) is the process used to test the accuracy of the system with respect to classifying patients according to whether such a reason existed in a) structured data stored in the VA adverse drug event (ADERS) system, b) unstructured form within the text of clinical notes, or c) neither, indicating potential clinical inertia.</p></div>
+<img alt="gr2.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC8671496.1/gr2.jpg">
+</div>
+</div>
+<div class="section">
+<a id="sec0009"><!-- named anchor --></a><h3 class="section-title">Error evaluation</h3>
+<h5 class="label">1.8</h5>
+<p id="para0018">We evaluated system errors at two levels of granularity. The most granular level was based on the agreement between concept mentions identified by the NLP system and those identified by the reference standard from human annotation, which allowed us to measure tool performance when optimizing the tool to detect the specific phrases corresponding to concepts outlined in the annotation schema. At this level of granularity, we defined a true positive (TP) as a concept mention detected by the tool that overlapped any of the characters of a phrase contained in the reference standard from human annotation and corresponding to the same concept. FPs were phrases detected by the tool but not found in the reference standard, and FNs were phrases in the reference standard but undetected by the tool.</p>
+<p id="para0019">Because we plan to use our tool to generate clinical decision support for improving statin therapy use in ASCVD patients, and because we will base those guidelines on whether there are documented reasons for not using HIST, our primary focus was performance at the less granular patient level. Because all notes used in our study were from distinct patients, performance at the patient level on the unstructured data alone was equivalent to that at the notes level. When assessing system performance based on unstructured data alone, the number of true positive patients equaled the number of notes for which both the annotated reference standard and the NLP-based analysis indicated the presence of at least one positive assertion of a reason for lack of HIST use. The number of true negative patients corresponded to the number of notes for which neither the NLP tool nor the annotated reference standard identified any reason for lack of HIST use. We also assessed system performance at the patient level when using only structured data or both unstructured and structured combined. When assessing system performance using structured data alone, finding that a SASE had been recorded in the ADR file of a patient was accepted as ground truth, and all patients identified as having a history of SASEs based on structured data alone were accepted as TPs. When assessing system performance based on evaluation of both structured and unstructured data from a patient, we considered a finding of statin refusal or perceived lack of efficacy in the unstructured data or an SASE in either dataset as positive evidence of a reason for not using HIST in that patient (<a href="#fig0002">Fig. 2</a>, right).</p>
+</div>
+<div class="section">
+<a id="sec0010"><!-- named anchor --></a><h3 class="section-title">System performance analysis</h3>
+<h5 class="label">1.9</h5>
+<p id="para0020">Measures used to assess NLP performance with respect to identifying specific mentions of SASEs, patient refusal, and lack of statin efficacy in the text at an individual concept level included positive-predictive value (PPV; equivalent to precision), sensitivity (equivalent to recall), and F1-measure (harmonic mean of PPV and sensitivity) for mentions within all NLP-processed notes. Measures used to assess system performance at the patient level included specificity, NPV, PPV, sensitivity and AUC. For the patient assessments, the area under the receiver-operating characteristic (ROC) curve (AUC) was calculated from the true and false positive rates (TPR and FPR, respectively) for each system evaluated, where TPR was the ratio of TPs to the sum of TPs and FNs (i.e., positive findings of any reason for not being on HIST in the reference set), and FPR was the ratio of FPs to the sum of TNs and FPs (i.e., negative findings in the reference set). When a single point defines the ROC curve as in this study, it can be shown that the AUC is equivalent to (1+TPR-FPR)/2. We used McNemar's test to assess statistical significance (<i>p</i>&lt;0.05) of the differences in patient level performance when using different data types (structured, unstructured, and both types combined) to detect the presence or absence of reasons for not adhering to statin guidelines. Bootstrap analysis generated 95% confidence intervals for performance values.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0011"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<h5 class="label">2</h5>
+<p id="para0021">The annotators identified one or more reasons for not using the indicated statin therapy in 543 (47.1%) of the 1152 reviewed notes. There was substantial variation in the nature of the reason and the way it was documented, and many notes contained more than one reason. A total of 115 notes documented statin-associated musculoskeletal side effects, 109 documented general statin intolerance, 107 provided evidence of SASEs experienced in non-musculoskeletal organ systems, 49 indicated patient refusal to take statins in the absence of SASEs, 14 suggested lack of statin efficacy in the patient, and 207 of the notes documented the general presence of SASEs in the patient by including one or more statins in a list of medications placed under the heading of “adverse effects” or “allergies.”</p>
+<p id="para0022">To calibrate NLP system performance relative to that of the reviewers, we assessed agreement between the annotators specifically within the note set used for final NLP system testing (<a href="#tbl0001">Table 1</a>). Mention level IAA measured over all 4 concepts and calculated based on F1 was 0.89 (<a href="#tbl0001">Table 1</a><b>; last row</b>), ranging from a low of 0.41 for mentions implying possible lack of statin efficacy to a high of 0.91 for mentions of medications in the statin drug class and SASEs. The Cohen's Kappa of 0.89 indicated a high level of IAA at the note level, which was the agreement between annotators when assessing whether a given note contained any reason for a clinician not prescribing HIST <b>(</b><a href="#tbl0002">Table 2</a><b>)</b>.</p><div class="table-wrap panel">
+<a id="tbl0001"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id21">Inter-annotator agreement for mentions of statins, patient refusal of a statin medication, and statin-associated side effects within the 512-note evaluation set.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id22"><!-- named anchor --></a><thead>
+<a id="id23"><!-- named anchor --></a><tr>
+<a id="id24"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id25"><!-- named anchor --></a><b><i>Concept</i></b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id26"><!-- named anchor --></a><b>Agreements</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id27"><!-- named anchor --></a><b>Disagreements</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id28"><!-- named anchor --></a><b>F1</b>
+</th>
+</tr>
+</thead>
+<tbody>
+<a id="id29"><!-- named anchor --></a><tr>
+<a id="id30"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id31"><!-- named anchor --></a><i>Statin Mention</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id32"><!-- named anchor --></a>373</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id33"><!-- named anchor --></a>76</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id34"><!-- named anchor --></a>0.91</td>
+</tr>
+<tr>
+<a id="id35"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id36"><!-- named anchor --></a><i>Statin-Associated Side Effect</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id37"><!-- named anchor --></a>399</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id38"><!-- named anchor --></a>19</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id39"><!-- named anchor --></a>0.91</td>
+</tr>
+<tr>
+<a id="id40"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id41"><!-- named anchor --></a><i>Statin Refusal</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id42"><!-- named anchor --></a>48</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id43"><!-- named anchor --></a>19</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id44"><!-- named anchor --></a>0.83</td>
+</tr>
+<tr>
+<a id="id45"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id46"><!-- named anchor --></a><i>Perceived Lack of Efficacy</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id47"><!-- named anchor --></a>10</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id48"><!-- named anchor --></a>29</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id49"><!-- named anchor --></a>0.41</td>
+</tr>
+<tr>
+<a id="id50"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id51"><!-- named anchor --></a><b><i>Totals</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id52"><!-- named anchor --></a><b>830</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id53"><!-- named anchor --></a><b>202</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id54"><!-- named anchor --></a><b>0.89</b>
+</td>
+</tr>
+</tbody>
+</table>
+</div><div class="table-wrap panel">
+<a id="tbl0002"><!-- named anchor --></a><h5 class="label">Table 2</h5>
+<div class="caption"><p class="first" id="id55">Confusion matrix comparing the two annotators, A1 and A2, with respect to detection of the presence (+) or absence (-) of explicit justification for patients not being on guideline-concordant statin therapy within the evaluation set of 512 notes.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id56"><!-- named anchor --></a><thead>
+<a id="id57"><!-- named anchor --></a><tr>
+<a id="id58"><!-- named anchor --></a><th colspan="2" align="left" valign="top" rowspan="1"><a id="id59"><!-- named anchor --></a></th>
+<th colspan="2" align="left" valign="top" rowspan="1">
+<a id="id60"><!-- named anchor --></a><b>A1</b><hr class="hr">
+</th>
+<th align="left" valign="top" colspan="1" rowspan="1">
+<a id="id61"><!-- named anchor --></a><b><i>Totals</i></b>
+</th>
+</tr>
+<tr>
+<a id="id62"><!-- named anchor --></a><th colspan="1" rowspan="1"><a id="id63"><!-- named anchor --></a></th>
+<th colspan="1" rowspan="1"><a id="id64"><!-- named anchor --></a></th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id65"><!-- named anchor --></a><b>+</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id66"><!-- named anchor --></a><b>–</b>
+</th>
+<th colspan="1" rowspan="1"><a id="id67"><!-- named anchor --></a></th>
+</tr>
+</thead>
+<tbody>
+<a id="id68"><!-- named anchor --></a><tr>
+<a id="id69"><!-- named anchor --></a><td rowspan="2" align="left" valign="top" colspan="1">
+<a id="id70"><!-- named anchor --></a><b>A2</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id71"><!-- named anchor --></a><b>+</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a>165</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>21</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id74"><!-- named anchor --></a><i>186</i>
+</td>
+</tr>
+<tr>
+<a id="id75"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id76"><!-- named anchor --></a><b>–</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id77"><!-- named anchor --></a>4</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id78"><!-- named anchor --></a>322</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id79"><!-- named anchor --></a><i>326</i>
+</td>
+</tr>
+<tr>
+<a id="id80"><!-- named anchor --></a><td colspan="2" align="left" valign="top" rowspan="1">
+<a id="id81"><!-- named anchor --></a><b><i>Totals</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id82"><!-- named anchor --></a><i>169</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id83"><!-- named anchor --></a><i>343</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id84"><!-- named anchor --></a><b><i>512</i></b>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p id="para0023">When the original, unmodified Canary NLP model was run on the first development set of 128 notes, PPV, sensitivity and AUC with regard to detecting notes with one or more reasons for not adhering to statin guidelines were 0.82, 0.17, and 0.28, respectively. The low sensitivity was due to the tool missing concept level mentions of reasons for SASE-based and other reasons noted by the annotators. There were 102 reasons documented in the first batch of notes in the development set, including 78 SASEs, 19 patient refusals, and 1 lack of perceived efficacy; 4 were uncategorized (e.g., anticipated liver transplant). The original Canary model detected 14 of the reasons, all of which were SASEs. Failure analyses revealed that undetected reasons arose from three sources. The first was that the Canary tool often split text on non-sentence boundaries. Because we used and optimized the RapTAT NLP system for detection of sentence boundaries specifically in notes from the VA EHR <a href="#bib0027">[27]</a>, we decided to pre-process each note and explicitly delineate sentences using RapTAT before further Canary processing. Other errors were associated with the inability of the existing Canary model to identify phrases that may be particular to VA providers when documenting SASEs. Lastly, the original Canary model was not designed to capture two of the reasons for not prescribing statins, patient refusal and perceived lack of efficacy. We addressed these last two error sources by augmenting the original Canary model with additional word classes, reducing the number of “phrase structures” in the Canary model from 1246 to 103 and increasing the number of “tiers” from 3 to 8.</p>
+<p id="para0024">Once iterative error analysis and model modifications led to no further improvements in NLP system performance when detecting reasons for not prescribing high intensity statins, we tested the system on 4, randomly selected note batches (i.e., notes from 512 distinct patients) with respect to its ability to detect the presence or absence of at least one reason (i.e., SASE, refusal, or lack of efficacy) for a patient not being on HIST (<a href="#fig0002">Fig. 2</a>, <b>Right</b>). Within these notes, there were 132 notes containing one or more reasons for an ASCVD patient not being on HIST. Using structured data alone, we detected only 91 of these patients for a sensitivity of 0.69 (<a href="#tbl0003">Table 3</a><b>, Column 1</b>). The original Canary model detected just 47 of the patients <b>(</b><a href="#tbl0003">Table 3</a><b>, Column 2)</b>, but iterative model modifications improved detection to 108 patients <b>(</b><a href="#tbl0003">Table 3</a><b>, Column 3).</b> Combining unique patients identified using structured data with those identified using the optimized Canary model detected the highest number of patients, 117 <b>(</b><a href="#tbl0003">Table 3</a><b>, Column 4)</b>, which corresponded to a significant increase in sensitivity over structured data alone, from 0.69 to 0.89. NPV also increased from 0.90 to 0.96 as the number of false negatives decreased from 41 for structured data alone to 15 when structured and unstructured data were combined. Any SASEs found within the structured data were accepted as representative of truth, and, accordingly, PPV and specificity were 1.00 for such data. The incorrect identification of 22 patients as having a rationale for not being on high-intensity statins (false positives) by the use of unstructured data provided by the optimized NLP system corresponded to a significant reduction in PPV and specificity to 0.84 and 0.94, respectively. The highest AUC, which accounts for both sensitivity and specificity, was 0.91, was achieved by combining both structured and unstructured data in the assessment and was significantly higher than the AUC of 0.84 for structured data alone.</p><div class="table-wrap panel">
+<a id="tbl0003"><!-- named anchor --></a><h5 class="label">Table 3</h5>
+<div class="caption"><p class="first" id="id85">Impact of data type (structured, unstructured, or both types combined) and NLP model optimization on detecting one or more reasons for a patient with cardiovascular disease not being on a high-intensity statin.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id86"><!-- named anchor --></a><thead>
+<a id="id87"><!-- named anchor --></a><tr>
+<a id="id88"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id89"><!-- named anchor --></a></th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id90"><!-- named anchor --></a><b>Structured Data Only</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id91"><!-- named anchor --></a><b>Unstructured Data Only</b><i>(OriginalCanary Model)</i>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id92"><!-- named anchor --></a><b>Unstructured  Data Only</b><i>(Optimized Canary Model)</i>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id93"><!-- named anchor --></a><b>Structured &amp; Unstructured</b><i>(OptimizedCanary Model)</i>
+</th>
+</tr>
+</thead>
+<tbody>
+<a id="id94"><!-- named anchor --></a><tr>
+<a id="id95"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id96"><!-- named anchor --></a><b><i>True Positives</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>91</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>47</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id99"><!-- named anchor --></a>108</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>117</td>
+</tr>
+<tr>
+<a id="id101"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id102"><!-- named anchor --></a><b><i>False Positives</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>0</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id104"><!-- named anchor --></a>7</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id105"><!-- named anchor --></a>22</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id106"><!-- named anchor --></a>22</td>
+</tr>
+<tr>
+<a id="id107"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id108"><!-- named anchor --></a><b><i>True Negatives</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id109"><!-- named anchor --></a>380</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id110"><!-- named anchor --></a>367</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id111"><!-- named anchor --></a>358</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id112"><!-- named anchor --></a>358</td>
+</tr>
+<tr>
+<a id="id113"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id114"><!-- named anchor --></a><b><i>False Negatives</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id115"><!-- named anchor --></a>41</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id116"><!-- named anchor --></a>91</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id117"><!-- named anchor --></a>24</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id118"><!-- named anchor --></a>15</td>
+</tr>
+<tr>
+<a id="id119"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id120"><!-- named anchor --></a><b><i>Sensitivity</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id121"><!-- named anchor --></a>0.69 <i>(0.60–0.76)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a><b><i><sup>b</sup></i></b>0.34 <i>(0.25–0.41)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id123"><!-- named anchor --></a>0.82 <i>(0.74–0.87)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id124"><!-- named anchor --></a><b><i><sup>a</sup></i></b>0.89 <i>(0.81–0.93)</i>
+</td>
+</tr>
+<tr>
+<a id="id125"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id126"><!-- named anchor --></a><b><i>Specificity</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a>1.00 <i>(1.00–1.00)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id128"><!-- named anchor --></a><sup>b</sup> 0.98 <i>(0.97–0.99)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id129"><!-- named anchor --></a><sup>b</sup> 0.94 <i>(0.92–0.96)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id130"><!-- named anchor --></a><sup>b</sup> 0.94 <i>(0.92–0.96)</i>
+</td>
+</tr>
+<tr>
+<a id="id131"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id132"><!-- named anchor --></a><b><i>PPV</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id133"><!-- named anchor --></a>1.00 <i>(1.00–1.00)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id134"><!-- named anchor --></a><b><i><sup>b</sup></i></b>0.87 <i>(0.76–0.96)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id135"><!-- named anchor --></a><b><i><sup>b</sup></i></b> 0.83 <i>(0.76–0.88)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id136"><!-- named anchor --></a><b><i><sup>b</sup></i></b>0.84 <i>(0.69–0.90)</i>
+</td>
+</tr>
+<tr>
+<a id="id137"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id138"><!-- named anchor --></a><b><i>NPV</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id139"><!-- named anchor --></a>0.90 <i>(0.87–0.93)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id140"><!-- named anchor --></a><b><i><sup>b</sup></i></b> 0.80 <i>(0.76–0.83)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id141"><!-- named anchor --></a>0.94 <i>(0.91–0.96)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id142"><!-- named anchor --></a><b><i><sup>a</sup></i></b>0.96 <i>(0.93–0.98)</i>
+</td>
+</tr>
+<tr>
+<a id="id143"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id144"><!-- named anchor --></a><b><i>AUC</i></b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id145"><!-- named anchor --></a>0.84 <i>(0.81–0.88)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id146"><!-- named anchor --></a><b><i><sup>b</sup></i></b>0.66 <i>(0.63–0.69)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id147"><!-- named anchor --></a>0.88 (<i>0.85–0.91)</i>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a><b><i><sup>a</sup></i></b>0.91 (<i>0.90–0.93</i>)</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot">
+<div class="footnote">
+<a id="spara006"><!-- named anchor --></a><p id="id149"><span class="generated">[i]</span> The bottom half of the table provides performance values and their bootstrap-generated 95% confidence intervals.</p>
+</div>
+<div class="footnote">
+<a id="spara007"><!-- named anchor --></a><p id="id150"><span class="generated">[ii]</span> PPV – Positive Predictive Value; NPV – Negative Predictive Value; a,b  – significant (<i>p</i>&lt;0.05) increase (a) or decrease (b) in performance value relative to structured data alone.</p>
+</div>
+</div>
+</div>
+<p id="para0025">System performance varied depending on the intensity of statin therapy (<b>Supplemental Table 1</b>). In the low-intensity statin therapy group, combining structured and unstructured data increased AUC only slightly, from 0.77 to 0.79. In this particular group, the improvement in sensitivity afforded by the inclusion of unstructured data was partially offset by a larger decrease in PPV than observed in the other statin intensity groups. In patients not on statins or on moderate-intensity statin therapy, adding unstructured to the structured data increased AUC from 0.83 to 0.89 and from 0.82 to 0.87, respectively.</p>
+</div>
+<div class="section">
+<a id="sec0012"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<h5 class="label">3</h5>
+<p id="para0026">Despite the demonstrated benefit of HIST on reducing recurrent cardiovascular event risk and mortality in ASCVD patients, many such patients are treated at doses below those indicated based on current treatment guidelines. Identifying the barriers hindering the use of optimal statin doses could help ascertain the type of information and assistance needed by clinicians to improve guideline-concordant statin use in high-risk patients with ASCVD. The results of the present study demonstrate that NLP can improve detection clinical notes containing documented reasons that might account for a less than optimal statin dose, including SASE, patient refusal, and perceived lack of drug efficacy <b>(Central Illustration)</b>. Additionally, there were benefits to using NLP-based analysis of unstructured data in combination with structured data. Adding NLP-based analysis increased both the sensitivity for detecting patients for which there are documented reasons for not using HIST from 0.69 to 0.89 and the AUC from 0.84 to 0.91 (<a href="#tbl0003">Table 3</a>) over the use of structured data alone.</p>
+<p id="para0027">The VA EHR, like many others, allows for entry of structured elements when documenting patient-specific adverse events associated with particular drugs or other therapeutic interventions, but many clinicians choose to only use free text when entering these events. Although reasons for this are not known, those could include lack of time, clinician's belief that these are not true side effects or adverse events and clinician aversion to entering these in the structured datasets as allergies. Although we did not attempt to determine why a clinician might choose not to create a structured entry, EHR design can influence structured data entry by influencing the effort taken to enter a drug-related adverse event <a href="#bib0020">[20]</a>. Another potential contributing factor is the limited expressivity inherent in structured entries <a href="#bib0028">[28]</a>, which may prevent inclusion of contextual information and exclude entry of other factors contributing to patient not being on HIST. Using only structured data could therefore lead to an incomplete determination of the factors contributing to guideline non-adherence, which could interfere with providing clinicians with information most useful in overcoming the true, patient-specific barriers to HIST. Based on the sensitivity for detection of statin-related adverse events (<a href="#tbl0003">Table 3</a>), our current results suggest that using unstructured data alone may also miss approximately one -third (31%) of the adverse events and other reasons for lack of HIST use. In our analyses, structured data helped identify clinical anchors around which we pulled the notes for processing by our NLP algorithm. Therefore, an informatics-based approach leveraging both structured and unstructured data seems to be the most effective strategy in identifying why patients with ASCVD are not on guideline concordant statin therapy.</p>
+<p id="para0028">Our results are important in several ways. First, these results demonstrate that we can very accurately identify the proportion of patients with ASCVD whose clinical records contain documented justification for not prescribing guideline-concordant statin therapy. Our results show that the overall yield of identifying patients with documented justification is highest when using both structured and unstructured data. Implementation of these results at the level of a facility or a health care system could identify what proportion of ASCVD patients are not on guideline-concordant statin therapy due to reasons documented in the clinical record versus no documented reasons. Lack of documented reasons in such cases could indicate presence of clinical inertia (i.e. failure to initiate or intensify therapy when clinically indicated).</p>
+<p id="para0029">Even with detailed clinical note review by experienced annotators, documented reasons for ASCVD patients not being on HIST could only be ascertained in ∼47% of those patients. Although failure to document reasons for a patient not being on HIST could partially explain this, our results also show that clinical inertia does play a significant role in low use of HIST among patients with ASCVD.</p>
+<p id="para0030">We have recently initiated a clustered clinical trial that will use the NLP system described herein in a subset of VA medical care centers with a goal of improving HIST prescribing among patients with ASCVD. In this trial, once clinical inertia or the reason for lack of HIST use is identified by the NLP system, appropriate informatics supported tools are being deployed in the EHR to provide point-of-care cognitive support to clinicians to address each of the reasons associated with a lack of guideline- concordant HIST use in ASCVD patients. By leveraging unstructured data from clinician text notes, our analyses also show that this tool can also identify patient refusal to statin therapy in the absence of SASEs, which was identified in 49 patients. This is important when clinicians, facilities, and health care systems are evaluating their performance against national benchmarks.</p>
+<p id="para0031">Optimizing performance of NLP systems commonly requires creating language models carefully molded to the targeted environment and use case, which can limit generalizability of such systems to other healthcare systems and tasks. The NLP tool used in our study, Canary, had been previously developed and used for detection of statin-related adverse events <a href="#bib0022">[22]</a>. Given the similarity of that task to our own and that both tasks involved similar note types (progress notes) and environments (large medical centers), we were hopeful that adapting it for VA notes would require only minimal changes. When the previous Canary-based NLP model was used on VA notes to detect potential causes of statin guideline non-adherence, limited sensitivity at the phrase (0.17) and patient (0.36; <a href="#tbl0003">Table 3</a>) levels indicated that attaining adequate performance would require changes to both the tool and model. Because VA notes 1) can originate from over 130 different medical facilities, each with their own institutional note titles, and 2) may contain facility-specific text automatically inserted for documentation purposes, they likely have greater structural and language variations than notes from a single institution such as the one where the tool was originally developed. Generalizing NLP systems across use cases and institutions is often challenging, and our results indicate that even seemingly minor differences in domain or use case can have a substantial impact on performance of a previously developed NLP system. Our results highlight the need to first adapt each NLP tool to a health care system before its system wide implementation for quality assessment and quality improvement. Given the considerable inter-institutional variation in the language and forms used to document VA patient encounters, we anticipate that the additional Canary NLP system development effected through this study should improve its generalizability and performance when used in other health care organizations. However, optimal performance would likely require further refinement with respect to Canary word classes and phrase structure definition and sentence boundary detection.</p>
+<p id="para0032">When encouraging providers to change from a current therapy plan, tailored guidance would likely have the greatest impact because the optimal therapeutic options may vary depending on the barrier to guideline adherence. For example, clinical inertia would best be addressed by providing different forms of cognitive assistance than those used when helping to circumvent particular SASEs. For the former, identifying ASCVD patients not on guideline-concordant doses of statin therapy, benefits of high-intensity statin therapy, and what constitutes various intensities of statin therapy would suffice. On the other hand, management of patients with SASE may require cognitive support for clinicians on how to discuss risk-benefits of statin therapy in such patients and treatment algorithms geared towards maximizing the tolerated dose of statin therapy followed by the use of non-statin lipid lowering therapies shown to be of benefit in clinical trials. Given the much greater speed of analysis by NLP compared to manual review together with the high NPV (0.94; <a href="#tbl0003">Table 3</a>) of the system when structured and unstructured data are combined, automatic provisioning of appropriate cognitive assistance tools, such as providing reminders of ASCVD patients not on high-intensity statins and guided decision trees in modifying statin therapy given the underlying barrier, should be possible. Preliminary testing suggests that the system can be engineered to handle even the daily stream of documents produced in a large healthcare system like the VA. Initial analyses indicate a rate of 50 thousand documents per day running as a single process using modest computational resources (4-core virtual CPU with 6 GB of random-access memory). With parallelization, the Canary NLP system can reportedly process over 2 million documents of the size used in our study <a href="#bib0023">[23]</a>.</p>
+<p id="para0033">One of the limitations of using NLP and unstructured data noted in our analyses is that it can reduce PPV and specificity relative to data entered in structured form or extracted through manual review. One contributing factor to this reduction is that we assume these data sources are correct and that PPV and specificity are perfect (<a href="#tbl0003">Table 3</a>) even though inaccuracies in structured and manually extracted data do occur. Also contributing are the ambiguities introduced into unstructured text through use of non-standard and highly variable acronyms and abbreviations and syntactic constructs implemented to efficiently document clinical conditions and treatments of patients. Such ambiguities can be difficult to resolve consistently even with manual review, so measures to improve sensitivity using NLP have to be carefully weighed against potential reductions in precision. When using this system for clinical decision support, we will reduce the reliance on precision with respect to identifying specific reasons (e.g., musculoskeletal versus hepatobiliary dysfunction) for lack of HIST use and instead only assess presence or absence of any documented reason for not being on guideline-concordant statin therapy. Our testing of final NLP system performance was at the patient note and not the concept mention level, but further refinements of the Canary model and addition of alternative NLP approaches could make it possible to identify specific reasons for non-adherence and where these are expressed in clinical text. Such a capability would allow for the system to reveal the exact SASEs and other factors that may impact statin therapy and show how these factors are documented in the historical record.</p>
+<p id="para0034">Data obtained through NLP regarding statin therapy of ASCVD patients can augment that found in structured form. When searching for documented reasons for not treating a patient in accordance with treatment guidelines, combining structured with unstructured data can significantly improve sensitivity and NPV over the use of structured data alone while continuing to maintain high specificity and an acceptable level of precision. The additional information provided through NLP of unstructured free text should help in tailoring and implementing system-level interventions to improve HIST use due to SASEs or clinical inertia in patients with ASCVD</p>
+</div>
+<div class="section">
+<a id="sec0013"><!-- named anchor --></a><h2 class="main-title">Authors' contributions</h2>
+<p id="para0035">All authors have contributed to the conceptualization and design of the study and/or the data curation, formal analysis, drafting or reviewing and editing the manuscript. Each author has approved the final article.</p>
+</div>
+<div class="section">
+<a id="sec0014"><!-- named anchor --></a><h2 class="main-title">Funding</h2>
+<p id="para0036">This work was supported by research funding from the <span class="funding-source">Department of Veterans Affairs Health Services Research &amp; Development</span> (IIR 16-072). This work was also supported by the <span class="funding-source">Houston VA HSR&amp;D Center for Innovations grant</span> CIN 13-413.</p>
+<p id="para0037">
+<img alt="fx1.gif" src="../../assets/pmc/PMC8671496/fx1.gif">
+</p>
+</div>
+<div class="section">
+<a id="id151"><!-- named anchor --></a><h2 class="main-title">Conflicts of interest/Competing interests</h2>
+<p id="para0038"><b>Dr. Virani</b> receives research support from the Department of Veterans Affairs, World Heart Federation, Tahir and Jooma Family and honorarium from the American College of Cardiology (Associate Editor for Innovations, acc.org). <b>Dr. Ballantyne</b>: Grant/Research Support- All significant. (All paid to institution, not individual): Abbott Diagnostic, Akcea, Amgen, Esperion, Ionis, Novartis, Regeneron, Roche Diagnostic, NIH, AHA, ADA. Consultant- Abbott Diagnostics, Althera, Amarin*, Amgen, Arrowhead, Astra Zeneca, Corvidia, Denka Seiken*, Esperion, Genentech, Gilead, Matinas BioPharma Inc, New Amsterdam*, Novartis, Novo Nordisk, Pfizer, Regeneron, Roche Diagnostic, Sanofi-Synthelabo*<b>Dr. Turchin</b>: Grant/Research support: Astra Zeneca, Edwards, Eli Lilli, Novo Nordisk, Sanofi. <b>Others</b>: None</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>F. Rodriguez D.J. Maron P.A. Heidenreich Intensity of statin treatment and mortality-replyJAMA Cardiol2201792892910.1001/jamacardio.2017.054928445560</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>F. Rodriguez D.J. Maron J.W. Knowles S.S. Virani S. Lin P.A. Heidenreich Association between intensity of statin therapy and mortality in patients with atherosclerotic cardiovascular diseaseJAMA Cardiol22017475410.1001/jamacardio.2016.405227829091</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>M.C. Serban L.D. Colantonio A.D. Manthripragada K.L. Monda V.A. Bittner M. Banach L. Chen L. Huang R. Dent S.T. Kent P. Muntner R.S. Rosenson Statin intolerance and risk of coronary heart events and all-cause mortality following myocardial infarctionJ Am Coll Cardiol6920171386139510.1016/j.jacc.2016.12.03628302290</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>C.P. Cannon B.A. Steinberg S.A. Murphy J.L. Mega E. Braunwald Meta-analysis of cardiovascular outcomes trials comparing intensive versus moderate statin therapyJ Am Coll Cardiol48200643844510.1016/j.jacc.2006.04.07016875966</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>C.P. Cannon E. Braunwald C.H. McCabe D.J. Rader J.L. Rouleau R. Belder S.V. Joyal K.A. Hill M.A. Pfeffer A.M. Skene Pravastatin or atorvastatin evaluation and infection therapy-thrombolysis in myocardial infarction 22 investigators. Intensive versus moderate lipid lowering with statins after acute coronary syndromesN Engl J Med350200410.1056/NEJMoa04058315007110</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>J.C. LaRosa S.M. Grundy D.D. Waters C. Shear P. Barter J.C. Fruchart A.M. Gotto H. Greten J.J. Kastelein J. Shepherd N.K. Wenger Treating to New Targets (TNT) Investigators. Intensive lipid lowering with atorvastatin in patients with stable coronary diseaseN Engl J Med35220051425143510.1056/NEJMoa05046115755765</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>S.M. Grundy N.J. Stone A.L. Bailey C. Beam K.K. Birtcher R.S. Blumenthal L.T. Braun S. de Ferranti J. Faiella-Tommasino D.E. Forman R. Goldberg P.A. Heidenreich M.A. Hlatky D.W. Jones D. Lloyd-Jones N. Lopez-Pajares C.E. Ndumele C.E. Orringer C.A. Peralta J.J. Saseen S.C. Smith Jr L. Sperling S.S. Virani J Yeboah AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: a report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice GuidelinesCirculation1392018e1082e114310.1161/CIR.0000000000000625201930586774PMC7403606</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib0008"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0008"><!-- named anchor --></a>V. Nguyen E.M. deGoma E. Hossain D.S Jacoby Updated cholesterol guidelines and intensity of statin therapyJ Clin Lipidol9201535735910.1016/j.jacl.2014.12.00926073394</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib0009"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0009"><!-- named anchor --></a>M. Valentino J. Al Danaf A. Panakos L. Ragupathi D. Duffy D Whellan Impact of the 2013 American College of Cardiology/American Heart Association cholesterol guidelines on the prescription of high-intensity statins in patients hospitalized for acute coronary syndrome or strokeAm Heart J181201613013610.1016/j.ahj.2016.07.02427823684</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib0010"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0010"><!-- named anchor --></a>M.G. Nanna A.M. Navar T.Y. Wang S. Li S.S. Virani Z. Li J.G. Robinson V.L. Roger P.W.F. Wilson A.C. Goldberg A. Koren M.J. Louie E.D. Peterson Practice-level variation in statin use and low-density lipoprotein cholesterol control in the United States: results from the Patient and Provider Assessment of Lipid Management (PALM) registryAm Heart J214201911312410.1016/j.ahj.2019.05.00931202098PMC6639125</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib0011"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0011"><!-- named anchor --></a>R.S. Rosenson S.T. Kent T.M. Brown M.E. Farkouh E.B. Levitan H. Yun P. Sharma M.M. Safford M. Kilgore P. Muntner V. Bittner Underutilization of high-intensity statin therapy after hospitalization for coronary heart diseaseJ Am Coll Cardiol65201527027710.1016/j.jacc.2014.09.08825614424</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib0012"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0012"><!-- named anchor --></a>D. Mahtta D.J. Ramsey M. Al Rifai K. Nasir Z. Samad D. Aguilar H. Jneid C.M. Ballantyne L.A. Petersen S.S Virani Evaluation of aspirin and statin therapy use and adherence in patients with premature atherosclerotic cardiovascular diseaseJAMA Netw Open32020<span class="object-id">e2011051</span>10.1001/jamanetworkopen.2020.11051PMC744136132816031</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib0013"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0013"><!-- named anchor --></a>S.S. Virani L.D. Woodard D.J. Ramsey T.H. Urech J.M. Akeroyd T. Shah A. Deswal B. Bozkurt C.M. Ballantyne L.A. Petersen Gender disparities in evidence-based statin therapy in patients with cardiovascular diseaseAm J Cardiol1152015212610.1016/j.amjcard.2014.09.04125456865</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib0014"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0014"><!-- named anchor --></a>R.S. Hira J.B. Cowart J.M. Akeroyd D.J. Ramsey Y. Pokharel V. Nambi H. Jneid A. Deswal A. Denktas A. Taylor K. Nasir C.M. Ballantyne L.A. Petersen S.S. Virani Risk factor optimization and guideline-directed medical therapy in US veterans with peripheral arterial and ischemic cerebrovascular disease compared to veterans with coronary heart diseaseAm J Cardiol11820161144114910.1016/j.amjcard.2016.07.02727553104</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib0015"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0015"><!-- named anchor --></a>F. Rodriguez S. Lin D.J. Maron J.W. Knowles S.S. Virani P.A. Heidenreich Use of high-intensity statins for patients with atherosclerotic cardiovascular disease in the Veterans Affairs Health System: practice impact of the new cholesterol guidelinesAm Heart J18220169710210.1016/j.ahj.2016.09.00727914506</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib0016"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0016"><!-- named anchor --></a>D. Mahtta S.T. Ahmed D.J. Ramsey J.M. Akeroyd M.T. Lee F. Rodriguez E.D. Michos D. Itchhaporia K. Nasir M. Alam H. Jneid C.M. Ballantyne L.A. Petersen S.S. Virani Statin prescription rates, adherence, and associated clinical outcomes among women with PAD and ICVDCardiovasc Drugs Ther34202074575410.1007/s10557-020-07057-y32840709</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib0017"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0017"><!-- named anchor --></a>S.S. Virani K.F. Kennedy J.M. Akeroyd P.B. Morris V.A. Bittner F.A. Masoudi N.J. Stone L.A. Petersen C.M. Ballantyne Variation in lipid-lowering therapy use in patients with low-density lipoprotein cholesterol &gt;/=190mg/dL: insights From the National Cardiovascular Data Registry-Practice Innovation and Clinical Excellence RegistryCirc Cardiovasc Qual Outcomes112018<span class="object-id">e004652</span>10.1161/CIRCOUTCOMES.118.004652PMC595139729748356</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">18</span> <a id="bib0018"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0018"><!-- named anchor --></a>D.L. Dixon G. Sharma P.B. Sandesara E. Yang L.T. Braun G.A. Mensah L.S. Sperling P.C. Deedwania S.S Virani Therapeutic inertia in cardiovascular disease prevention: time to move the barJ Am Coll Cardiol7420191728173110.1016/j.jacc.2019.08.01431558257</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">19</span> <a id="bib0019"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0019"><!-- named anchor --></a>S.S. Virani L.D. Woodard S.S. Chitwood C.R. Landrum T.H. Urech D. Wang J. Murawsky C.M. Ballantyne L.A. Petersen Frequency and correlates of treatment intensification for elevated cholesterol levels in patients with cardiovascular diseaseAm Heart J162201172573210.1016/j.ahj.2011.07.013e72121982666</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">20</span> <a id="bib0020"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0020"><!-- named anchor --></a>S. Skentzos M. Shubina J. Plutzky A. Turchin Structured vs. unstructured: factors affecting adverse drug reaction documentation in an EMR repositoryAMIA Annu Symp Proc201120111270127922195188PMC3243255</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">21</span> <a id="bib0021"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0021"><!-- named anchor --></a>S.S. Virani J.M. Akeroyd S.T. Ahmed C. Krittanawong L.A. Martin J. Slagle G.T. Gobbel M.E. Matheny C.M. Ballantyne L.A. Petersen The use of structured data elements to identify ASCVD patients with statin-associated side effects: insights from the Department of Veterans AffairsJ Clin Lipidol13201910.1016/j.jacl.2019.08.002797–803 e791PMC839388031501043</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">22</span> <a id="bib0022"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0022"><!-- named anchor --></a>S. Malmasi N. Hosomura L.S. Chang C.J. Brown S. Skentzos A. Turchin Extracting healthcare quality information from unstructured dataAMIA Annu Symp Proc201720171243125229854193PMC5977624</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">23</span> <a id="bib0023"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0023"><!-- named anchor --></a>S. Malmasi N.L. Sandor N. Hosomura M. Goldberg S. Skentzos A. Turchin Canary: an NLP platform for clinicians and researchersAppl Clin Inform8201744745310.4338/ACI-2017-01-IE-001828466087PMC6241741</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">24</span> <a id="bib0024"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0024"><!-- named anchor --></a>Canary A user-friendly information extraction tool2021Available at<a target="_blank" href="http://canary.bwh.harvard.edu" id="interref0002" rel="noopener noreferrer">http://canary.bwh.harvard.edu</a>Accessed February 16</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">25</span> <a id="bib0025"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0025"><!-- named anchor --></a>VA Center for Medication Safety (VA MedSAFE) Adverse events tracking tools2021Available at<a target="_blank" href="https://www.pbm.va.gov/vacenterformedicationsafety/vacenterformedicationsafetyadverseeventtrackingtools.asp" id="interref0003" rel="noopener noreferrer">https://www.pbm.va.gov/vacenterformedicationsafety/vacenterformedicationsafetyadverseeventtrackingtools.asp</a>Accessed May 5</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">26</span> <a id="bib0026"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0026"><!-- named anchor --></a>J.R. Landis G.G. Koch The measurement of observer agreement for categorical dataBiometrics3311977159174doi:10.2307/2529310. JSTOR 2529310. PMID 843571843571</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">27</span> <a id="bib0027"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0027"><!-- named anchor --></a>G.T. Gobbel R.M. Reeves B.R. South W.W. Chapman J. Jarman S. Lay M.E. Matheny RapTAT: a tool for assisted annotation and reviewer training via online machine learning<i>AMIA Annu Symp Proc</i> San Francisco2021CA2015</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">28</span> <a id="bib0028"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0028"><!-- named anchor --></a>S.T. Rosenbloom J.C. Denny H. Xu N. Lorenzi W.W. Stead K.B. Johnson Data from clinical notes: a perspective on the tension between structure and flexible documentationJ Am Med Inform Assoc18201118118610.1136/jamia.2010.00723721233086PMC3116264</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0018"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0037a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id152" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC8671496.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="ack0001"><!-- named anchor --></a><h2 class="main-title">Acknowledgements</h2>
+<div class="section">
+<a id="sec0015"><!-- named anchor --></a><h3 class="section-title">Ethics approval and consent to participate</h3>
+<p id="para0039">This study was performed in line with the principles of the Declaration of Helsinki. The Institutional Review Boards at Baylor College of Medicine and the Michael E. DeBakey VA Medical Center approved the protocol. Informed consent from individual patients was waived due to the observational design of this study.</p>
+</div>
+<div class="section">
+<a id="sec0016"><!-- named anchor --></a><h3 class="section-title">Acknowledgments</h3>
+<p id="para0040">The authors thank Mark Kuebeler, MS, for his efforts and expertise in identification and acquisition of the data used in this project.</p>
+</div>
+</div>
+<div class="back-section">
+<a id="id153"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="d35e436"><!-- named anchor --></a><p id="notep0001"><span class="generated">[3]</span> The views expressed in this article are those of the authors and do not necessarily represent the views of the Department of Veterans Affairs.</p>
+</div>
+<div class="footnote">
+<a id="sec0017"><!-- named anchor --></a><p id="para0006a"><span class="generated">[4]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2021.100300" id="interref0001" rel="noopener noreferrer">doi:10.1016/j.ajpc.2021.100300</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Original Research Contribution</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Clinical decision support</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Natural language processing</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Clinical informatics</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Lipid-lowering therapy</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cholesterol management</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Statins</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cardiovascular disease</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Atherosclerosis</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Clinical inertia</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Side effects</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

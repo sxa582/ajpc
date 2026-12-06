@@ -1,0 +1,114 @@
+{
+  "pmcid": "PMC8671496",
+  "pmid": "34950914",
+  "doi": "10.1016/j.ajpc.2021.100300",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8671496/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Leveraging structured and unstructured electronic health record data to detect reasons for suboptimal statin therapy use in patients with atherosclerotic cardiovascular disease",
+  "articleType": "Research Article",
+  "published": "2021-12-03",
+  "issueDate": "2022-03-01",
+  "pmcidVersion": "PMC8671496.1",
+  "year": "2021",
+  "volume": "9",
+  "issue": "",
+  "articleNumber": "100300",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "The Authors",
+  "permissionNotices": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Glenn T.",
+      "surname": "Gobbel",
+      "display": "Glenn T. Gobbel"
+    },
+    {
+      "given": "Michael E.",
+      "surname": "Matheny",
+      "display": "Michael E. Matheny"
+    },
+    {
+      "given": "Ruth R.",
+      "surname": "Reeves",
+      "display": "Ruth R. Reeves"
+    },
+    {
+      "given": "Julia M.",
+      "surname": "Akeroyd",
+      "display": "Julia M. Akeroyd"
+    },
+    {
+      "given": "Alexander",
+      "surname": "Turchin",
+      "display": "Alexander Turchin"
+    },
+    {
+      "given": "Christie M.",
+      "surname": "Ballantyne",
+      "display": "Christie M. Ballantyne"
+    },
+    {
+      "given": "Laura A.",
+      "surname": "Petersen",
+      "display": "Laura A. Petersen"
+    },
+    {
+      "given": "Salim S.",
+      "surname": "Virani",
+      "display": "Salim S. Virani"
+    }
+  ],
+  "affiliations": [
+    "aGeriatric Research, Education and Clinical Center, Tennessee Valley Healthcare System, Department of Veterans Affairs, Nashville, TN, USA",
+    "bDepartment of Biomedical Informatics, School of Medicine, Vanderbilt University, Nashville, TN, USA",
+    "cHealth Policy, Quality & Informatics Program, Michael E. DeBakey VA Medical Center Health Services Research & Development Center for Innovations, Houston, Texas; and Section of Health Services Research, Department of Medicine, Baylor College of Medicine, Houston, TX, USA",
+    "dHarvard Medical School, Boston, MA, USA",
+    "eDivision of Endocrinology, Brigham and Women's Hospital, Boston, MA, USA",
+    "fSection of Cardiology and Cardiovascular Research, Department of Medicine, Baylor College of Medicine, Houston, TX, USA"
+  ],
+  "keywords": [
+    "Clinical decision support",
+    "Natural language processing",
+    "Clinical informatics",
+    "Lipid-lowering therapy",
+    "Cholesterol management",
+    "Statins",
+    "Cardiovascular disease",
+    "Atherosclerosis",
+    "Clinical inertia",
+    "Side effects"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Objective:</strong> To determine whether natural language processing (NLP) of unstructured medical text can improve identification of ASCVD patients not using high-intensity statin therapy (HIST) due to statin-associated side effects (SASEs) and other reasons."
+    },
+    {
+      "html": "<strong>Methods:</strong> Reviewers annotated reasons for not prescribing HIST in notes of 1152 randomly selected patients from across the VA healthcare system treated for ASCVD but not receiving HIST. Developers used reviewer annotations to train the Canary NLP tool to detect and extract notes containing one or more of these reasons. Negative predictive value (NPV), sensitivity, specificity and Area Under the Curve (AUC) were used to assess accuracy at detecting documents containing reasons when using structured data, NLP-extracted unstructured data, or both data sources combined."
+    },
+    {
+      "html": "<strong>Results:</strong> At least one documented reason for not prescribing HIST occurred in 47% of notes. The most frequent reasons were SASEs (41%) and general intolerance (20%). When identifying notes containing any documented reason for not using HIST, adding NLP-extracted, unstructured data significantly (<em>p</em>&lt;0.05) increased sensitivity (0.69 (95% confidence interval [CI] 0.60–0.76) to 0.89 (95% CI 0.81–0.93)), NPV (0.90 (95% CI 0.87 to 0.93) to 0.96 (95% CI 0.93–0.98)), and AUC (0.84 (95% confidence interval [CI] 0.81–0.88) to 0.91 (95% CI 0.90–0.93)) compared to structured data alone."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> NLP extraction of data from unstructured text can improve identification of reasons for patients not being on HIST over structured data alone. The additional information provided through NLP of unstructured free text should help in tailoring and implementing system-level interventions to improve HIST use in patients with ASCVD."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "6012d366c385ee005b484682b91fccd7c4a7ee2a0c3ae8230d6721f08bf048a4",
+  "sourceMedia": {
+    "fx1.gif": {
+      "src": "assets/pmc/PMC8671496/fx1.gif",
+      "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8671496/supplementaryFiles",
+      "sha256": "3cc37edbebcc4dd560ff352099a546cad41bd3f326ffa6e495a296e5d39d6132"
+    }
+  },
+  "sourceXml": "data/sources/PMC8671496.xml",
+  "sourceXmlSha256": "12d53eb26889b47221bb0bbd5a986d7207449094498299e6f2c79b31a2244828",
+  "sourceHtml": "data/fulltext/PMC8671496.html",
+  "sourceHtmlSha256": "bb85fe2162d150e206cc3db66c1d3cc6285eee691e81f9c347010b1d43a898de",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8671496.1/PMC8671496.1.pdf",
+  "fullTextFormat": "source-html"
+}

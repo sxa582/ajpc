@@ -17,6 +17,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "copyright": "2025",
+  "permissionNotices": "© 2025 The Author(s)2025https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "authors": [
     {
       "given": "Anthony",
@@ -57,7 +58,19 @@
   ],
   "abstract": [
     {
-      "html": "The dosage of Lp(a) seems informative in healthy adults with atherosclerotic findings.- A high Lp(a) level is a marker of carotid atherosclerosis even though in the absence of traditional cardiovascular risk factors.- No association exists between Lp(a) and all-cause of death after very-long term of follow up."
+      "html": "<strong>Background:</strong> Lipoprotein (a) Lp(a) is a genetically inherited low-density lipoprotein like particle with proinflammatory, prothrombotic and proatherogenic properties. Current guidelines recommend at least one-time measurement of Lp(a) in cardiovascular risk assessment in each adult person’s lifetime."
+    },
+    {
+      "html": "<strong>Aims:</strong> The present study evaluates the association between exposure to a high circulating level of Lp(a) (≥50mg/dl or ≥125nmol/L) and atherosclerosis and all-cause of death after a very long-term follow-up."
+    },
+    {
+      "html": "<strong>Methods:</strong> A retrospective analysis was performed on 11,990 subjects admitted to the department of preventive cardiology at Toulouse University Hospital, Rangueil, France and who underwent at least one Lp (a) measurement between September 1995 and December 2023. The living status (alive or dead) of each of study’s participants was assessed by March 2024. The study population was divided into two groups: first, according to Lp (a) level (normal versus high circulating Lp (a) level), and second, according to the living status."
+    },
+    {
+      "html": "<strong>Results:</strong> High-Lp(a) level group includes 3195 participants. They were significantly more women (47.5 % vs.41.4 %), non-obese (89.1 % vs.84.7 %), sportier (71 % vs. 68.1 %) and normotensive (70.5 % vs. 67.6 %). The adjusted logistic regression on traditional cardiovascular risk factors reveal a positive association between High Lp(a) level and atherogenic findings on doppler ultrasound of carotid arteries [ORa = 1.308;95 %CI(1.182–1.447), <em>p</em> = 0.001]. The all-cause mortality rate was comparable between the two study groups over 13 years of follow-up (7.4 % vs. 8 %). Survival analyses with Kaplan-Meier curves (<em>p</em> = 0.643) and Cox regression [HR = 0.981, 95 %CI (0.844–1.141), <em>p</em> = 0.811] showed no significant difference in survival outcomes."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> Long-term exposure to high Lp(a) is a predictor for atherosclerotic cardiovascular disease, but not significantly associated with risk of death from any cause."
     }
   ],
   "sections": [
@@ -142,8 +155,8 @@
           "caption": "Kaplan Meier curves showed no significant differences in survival over time between high versus normal Lp(a) level (log rank test, <em>p</em> = 0.643).",
           "src": "assets/pmc/PMC12177137/gr1.jpg",
           "alt": "Fig. 1 Kaplan Meier curves showed no significant differences in survival over time between high versus normal Lp(a) level (log rank test, p = 0.643).",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12177137.1/gr1.jpg",
-          "assetETag": "\"8e71e4b0e30da1ef9d523c7c357c308d\""
+          "assetETag": "\"8e71e4b0e30da1ef9d523c7c357c308d\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12177137.1/gr1.jpg"
         },
         {
           "type": "table",
@@ -332,5 +345,5 @@
     }
   ],
   "source": "PMC EFetch JATS XML",
-  "contentHash": "9c13e717c0407c2261645d65ace053014b768cf3a67ab0f23046a7b09290bcfc"
+  "contentHash": "3d56ec9ecf270814d5420e3adf2bbf144bfd61aea0d3e0cdd4c1bc601ed3d4fd"
 }

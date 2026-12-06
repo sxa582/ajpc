@@ -17,6 +17,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors. Published by Elsevier B.V.2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "authors": [
     {
       "given": "Bingtao",
@@ -71,7 +72,16 @@
   ],
   "abstract": [
     {
-      "html": "•Using two large cohorts, associations between CRAR patterns and CKM progression were analyzed.•Adverse CRAR patterns may raise cardiovascular and mortality risks, possibly via inflammatory pathways.•Incorporating CRAR parameters may enhance predictive performance and effectively identify high-risk individuals.•CRAR may play an important role in preventing cardiovascular events in early CKM (0–3) and in reducing mortality in advanced CKM (1–4)."
+      "html": "<strong>Background:</strong> Circadian rest–activity rhythm (CRAR) is a modifiable determinant of metabolic and cardiovascular health, yet its role in cardiovascular events and mortality among individuals with cardiovascular–kidney–metabolic (CKM) syndrome remains unclear."
+    },
+    {
+      "html": "<strong>Methods:</strong> Accelerometer-derived CRAR parameters were analyzed in two nationally representative cohorts. Primary outcomes included cardiovascular incidence among participants with CKM stages 0–3 and all-cause and cardiovascular mortality among those with stages 1–4. Multinomial logistic and Cox proportional hazards models assessed associations of CRAR with CKM progression and subsequent outcomes. Mediation analyses examined inflammatory biomarkers, and improvements in prediction were evaluated using changes in C-statistics."
+    },
+    {
+      "html": "<strong>Results:</strong> Among 74,777 participants, higher relative amplitude (RA) tertiles were associated with slower CKM progression and lower risks of cardiovascular incidence (T2: HR 0.87, 95% CI 0.82–0.93; T3: HR 0.79, 95% CI 0.73–0.85), all-cause mortality (T2: HR 0.70, 95% CI 0.64–0.77; T3: HR 0.60, 95% CI 0.54–0.67), and cardiovascular mortality (T2: HR 0.70, 95% CI 0.57–0.86; T3: HR 0.45, 95% CI 0.34–0.61). Higher intradaily variability (IV) was associated with increased all-cause mortality (T2: HR 1.12, 95% CI 1.02–1.22; T3: HR 1.19, 95% CI 1.08–1.30). Inflammatory biomarkers modestly mediated these associations (1%–5%). Optimal thresholds were RA = 0.87 for cardiovascular incidence, RA = 0.81 and IV = 0.68 for mortality. Adding CRAR to basic models improved prediction of all-cause and cardiovascular mortality (ΔC-statistic = 0.019 and 0.017). Results were validated in an independent cohort of 6046 participants."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> Adverse CRAR is associated with CKM progression and elevated risks of cardiovascular events and mortality, highlighting its utility in identifying high-risk individuals and guiding targeted interventions through risk stratification and incremental prediction."
     }
   ],
   "sections": [
@@ -221,8 +231,8 @@
           "caption": "<strong>Association between RA tertiles and CKM staging (stages 0–4).</strong><em>P</em> values from multinomial logistic regression models adjusted for age, sex, race, education, TDI, BMI, smoking status, drinking status, healthy diet score, shift work, SBP, HbA1c, total cholesterol, MVPA, sleep duration, sleep efficiency, and season of accelerometer wear. <strong>Abbreviations:</strong> RA, relative amplitude; CKM, cardiovascular-kidney-metabolic syndrome; RA, relative amplitude; OR, odds ratio; CI, confidence interval; TDI, Townsend deprivation index; BMI, body mass index; SBP, systolic blood pressure; HbA1c, glycated hemoglobin; MVPA, moderate to vigorous physical activity.",
           "src": "assets/pmc/PMC12830231/gr1.jpg",
           "alt": "Fig. 1 Association between RA tertiles and CKM staging (stages 0–4).P values from multinomial logistic regression models adjusted for age, sex, race, education, TDI, BMI, smoking status, drinking status, healthy diet score, shift work, SBP, HbA1c, total cholesterol, MVPA, sleep duration, sleep efficiency, and season of accelerometer wear. Abbreviations: RA, relative amplitude; CKM, cardiovascular-kidney-metabolic syndrome; RA, relative amplitude; OR, odds ratio; CI, confidence interval; TDI, Townsend deprivation index; BMI, body mass index; SBP, systolic blood pressure; HbA1c, glycated hemoglobin; MVPA, moderate to vigorous physical activity.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr1.jpg",
-          "assetETag": "\"53e1890048831fc9c49353807fcfd1d2\""
+          "assetETag": "\"53e1890048831fc9c49353807fcfd1d2\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr1.jpg"
         }
       ]
     },
@@ -260,8 +270,8 @@
           "caption": "<strong>Associations between major CRAR and the risk of all-cause and CVD mortality in patients with CKM stages 1–4. <sup>a</sup></strong> Since the continuous variable has a narrow range (1–2), it was scaled by a factor of ten for the analysis. The HR reflects the hazard ratio for a 0.1 unit change in the variable. <strong><sup>b</sup></strong><em>P</em> for trend was calculated using multivariable Cox regression models to evaluate the differences in the medians of continuous variables across different tertile groups. <strong>Abbreviations</strong>: CRAR, circadian rest-activity rhythm; RA, relative amplitude; IS, interdaily stability; IV, intradaily variability; CVD, cardiovascular disease; HR, hazard ratio; CI, confidence interval; CKM, cardiovascular-kidney-metabolic syndrome.",
           "src": "assets/pmc/PMC12830231/gr2.jpg",
           "alt": "Fig. 2 Associations between major CRAR and the risk of all-cause and CVD mortality in patients with CKM stages 1–4. a Since the continuous variable has a narrow range (1–2), it was scaled by a factor of ten for the analysis. The HR reflects the hazard ratio for a 0.1 unit change in the variable. bP for trend was calculated using multivariable Cox regression models to evaluate the differences in the medians of continuous variables across different tertile groups. Abbreviations: CRAR, circadian rest-activity rhythm; RA, relative amplitude; IS, interdaily stability; IV, intradaily variability; CVD, cardiovascular disease; HR, hazard ratio; CI, confidence interval; CKM, cardiovascular-kidney-metabolic syndrome.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr2.jpg",
-          "assetETag": "\"94464eaf916630b52d59bb5de901f2b4\""
+          "assetETag": "\"94464eaf916630b52d59bb5de901f2b4\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr2.jpg"
         },
         {
           "type": "paragraph",
@@ -283,8 +293,8 @@
           "caption": "<strong>Mediation analyses of inflammation biomarkers in the associations of RA with CVD incidence, all-cause and CVD mortality in CKM individuals. <sup>a</sup></strong> Since the continuous variable has a narrow range (1–2), it was scaled by a factor of ten for the analysis. The HR reflects the hazard ratio for a 0.1 unit change in the variable. <strong><sup>b</sup></strong><em>P</em> values from multivariable logistic regression models for major CRAR and inflammation biomarkers. <strong><sup>c</sup></strong><em>P</em> values from multivariable Cox proportional hazards models for inflammation biomarkers and all-cause mortality. (A) CVD incidence, (B) all-cause mortality, (C) CVD mortality. <strong>Abbreviations</strong>: RA, relative amplitude; NLR, neutrophil-to-lymphocyte ratio; SIRI, systemic inflammation response index; AISI, absolute inflammatory score index; RDW, red cell distribution width; RAR, red cell distribution width to albumin ratio; HR, hazard ratio; CI, confidence interval; ACME: average causal mediation effect; ADE: average direct effect; CRAR, circadian rest-activity rhythm; CKM, cardiovascular-kidney-metabolic syndrome.",
           "src": "assets/pmc/PMC12830231/gr3.jpg",
           "alt": "Fig. 3 Mediation analyses of inflammation biomarkers in the associations of RA with CVD incidence, all-cause and CVD mortality in CKM individuals. a Since the continuous variable has a narrow range (1–2), it was scaled by a factor of ten for the analysis. The HR reflects the hazard ratio for a 0.1 unit change in the variable. bP values from multivariable logistic regression models for major CRAR and inflammation biomarkers. cP values from multivariable Cox proportional hazards models for inflammation biomarkers and all-cause mortality. (A) CVD incidence, (B) all-cause mortality, (C) CVD mortality. Abbreviations: RA, relative amplitude; NLR, neutrophil-to-lymphocyte ratio; SIRI, systemic inflammation response index; AISI, absolute inflammatory score index; RDW, red cell distribution width; RAR, red cell distribution width to albumin ratio; HR, hazard ratio; CI, confidence interval; ACME: average causal mediation effect; ADE: average direct effect; CRAR, circadian rest-activity rhythm; CKM, cardiovascular-kidney-metabolic syndrome.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr3.jpg",
-          "assetETag": "\"f8d5914010c7180e19f6939a2c78ff44\""
+          "assetETag": "\"f8d5914010c7180e19f6939a2c78ff44\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr3.jpg"
         },
         {
           "type": "paragraph",
@@ -312,8 +322,8 @@
           "caption": "<strong>ROC curves for basic and incremental prediction models of CVD incidence, all-cause and CVD mortality.</strong> (A) CVD incidence, (B) all-cause mortality, (C) CVD mortality. The study population for CVD incidence includes individuals with CKM stages 0–3, while those for all-cause and CVD mortality consist of patients with CKM stages 1–4. <strong>Abbreviations</strong>: ROC, receiver operating characteristic; AUC, area under the curve; CVD, cardiovascular disease; CKM, cardiovascular-kidney-metabolic syndrome.",
           "src": "assets/pmc/PMC12830231/gr4.jpg",
           "alt": "Fig. 4 ROC curves for basic and incremental prediction models of CVD incidence, all-cause and CVD mortality. (A) CVD incidence, (B) all-cause mortality, (C) CVD mortality. The study population for CVD incidence includes individuals with CKM stages 0–3, while those for all-cause and CVD mortality consist of patients with CKM stages 1–4. Abbreviations: ROC, receiver operating characteristic; AUC, area under the curve; CVD, cardiovascular disease; CKM, cardiovascular-kidney-metabolic syndrome.",
-          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr4.jpg",
-          "assetETag": "\"af05ec15370b412c61d53cfacfdba911\""
+          "assetETag": "\"af05ec15370b412c61d53cfacfdba911\"",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830231.1/gr4.jpg"
         }
       ]
     },
@@ -572,5 +582,5 @@
     }
   ],
   "source": "PMC EFetch JATS XML",
-  "contentHash": "dc2601fb9565d2ffc30bcd6c95fd0eb222b1fcacea75abd2efff5822cf799232"
+  "contentHash": "0e7ae102bb045138a69643a31e509f1b197f5eb5a6b06c96fcf192baf694de66"
 }

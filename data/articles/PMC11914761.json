@@ -1,0 +1,100 @@
+{
+  "pmcid": "PMC11914761",
+  "pmid": "40103686",
+  "doi": "10.1016/j.ajpc.2025.100951",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914761/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Individualized prediction of atrial fibrillation onset risk based on lifelogs",
+  "articleType": "Research Article",
+  "published": "2025-02-23",
+  "issueDate": "2025-03-01",
+  "pmcidVersion": "PMC11914761.1",
+  "year": "2025",
+  "volume": "21",
+  "issue": "",
+  "articleNumber": "100951",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2025",
+  "permissionNotices": "© 2025 The Author(s)2025https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Takehiro",
+      "surname": "Kimura",
+      "display": "Takehiro Kimura"
+    },
+    {
+      "given": "Masahiro",
+      "surname": "Jinzaki",
+      "display": "Masahiro Jinzaki"
+    },
+    {
+      "given": "Hiroshi",
+      "surname": "Miyama",
+      "display": "Hiroshi Miyama"
+    },
+    {
+      "given": "Kenji",
+      "surname": "Hashimoto",
+      "display": "Kenji Hashimoto"
+    },
+    {
+      "given": "Terumasa",
+      "surname": "Yamashita",
+      "display": "Terumasa Yamashita"
+    },
+    {
+      "given": "Yoshinori",
+      "surname": "Katsumata",
+      "display": "Yoshinori Katsumata"
+    },
+    {
+      "given": "Seiji",
+      "surname": "Takatsuki",
+      "display": "Seiji Takatsuki"
+    },
+    {
+      "given": "Keiichi",
+      "surname": "Fukuda",
+      "display": "Keiichi Fukuda"
+    },
+    {
+      "given": "Masaki",
+      "surname": "Ieda",
+      "display": "Masaki Ieda"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Cardiology, Keio University School of Medicine, 35 Shinanomachi Shinjuku-ku, Tokyo, Japan",
+    "bDepartment of Radiology, Keio University School of Medicine, 35 Shinanomachi Shinjuku-ku, Tokyo, Japan"
+  ],
+  "keywords": [
+    "Apple watch",
+    "Atrial fibrillation",
+    "Machine-learning",
+    "Irregular rhythm notification",
+    "Early detection"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background and Objective:</strong> The Apple Watch alerts users to irregular heart rhythms and potential atrial fibrillation (AF), but delays in obtaining electrocardiograms (ECGs) after notifications can impede accurate disease diagnosis. We aimed to predict personalized AF risk using continuous Apple Watch lifelog data to facilitate timely ECG acquisition. We conducted two analyses: Keio and national. In the Keio analysis, AF patients underwent continuous 2-week Holter ECG monitoring, and a machine-learning model combining gradient-boosting decision trees and deep learning was developed. The national analysis recruited Apple Watch users across Japan to assess the model; data and survey responses were collected for seven days via a dedicated iPhone app."
+    },
+    {
+      "html": "<strong>Results:</strong> A total of 100 subjects (age: 63.9 ± 12.4 years, AF burden: 37.7 %) participated in the Keio analysis, while 8,935 subjects participated in the national analysis. Significant differences in Apple Watch data, including pulse rate (<em>p</em> &lt; 0.001) and step count (<em>p</em> &lt; 0.001), were observed between days with and without AF onset. Healthcare data measured by the Apple Watch, including sleep patterns, were significantly correlated with subjective survey responses (<em>p</em> &lt; 0.001) and incorporated into the model. The model achieved an F-value of 90.7 % compared to diagnosis based on a 2-week Holter ECG. The model showed an additive benefit to Apple Watch irregular-rhythm notifications for AF detection (irregular-rhythm notification vs. model: 68.8 % vs. 88.2 % for paroxysmal AF and 84.4 % vs. 100.0 % for persistent AF)."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Apple Watch-derived lifelogs enabled individualized AF onset risk assessment and the development of a machine-learning model for optimizing ECG timing for early AF detection."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "5130234fa914a942aa5ccbc77d2fa8cad25590d917935d1da11e279507d5c0d3",
+  "sourceXml": "data/sources/PMC11914761.xml",
+  "sourceXmlSha256": "b23a1f498015c04a5af79f801056952c625f2c2c76cd38a4f1c01c929213720f",
+  "sourceHtml": "data/fulltext/PMC11914761.html",
+  "sourceHtmlSha256": "fac1e1fe6322080b4b3043a09a3b783f5ca290952f9073fe5ffb8b13df025ede",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11914761.1/PMC11914761.1.pdf",
+  "fullTextFormat": "source-html"
+}

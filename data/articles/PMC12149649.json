@@ -1,0 +1,101 @@
+{
+  "pmcid": "PMC12149649",
+  "pmid": "40496758",
+  "doi": "10.1016/j.ajpc.2025.101006",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12149649/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Machine learning applied to wearable fitness tracker data and the risk of hospitalizations and cardiovascular events",
+  "articleType": "Research Article",
+  "published": "2025-05-17",
+  "issueDate": "2025-06-01",
+  "pmcidVersion": "PMC12149649.1",
+  "year": "2025",
+  "volume": "22",
+  "issue": "",
+  "articleNumber": "101006",
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "copyright": "2025",
+  "permissionNotices": "© 2025 The Author(s)2025https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "authors": [
+    {
+      "given": "John",
+      "surname": "Kundrick",
+      "display": "John Kundrick"
+    },
+    {
+      "given": "Aditi",
+      "surname": "Naniwadekar",
+      "display": "Aditi Naniwadekar"
+    },
+    {
+      "given": "Virginia",
+      "surname": "Singla",
+      "display": "Virginia Singla"
+    },
+    {
+      "given": "Krishna",
+      "surname": "Kancharla",
+      "display": "Krishna Kancharla"
+    },
+    {
+      "given": "Aditya",
+      "surname": "Bhonsale",
+      "display": "Aditya Bhonsale"
+    },
+    {
+      "given": "Andrew",
+      "surname": "Voigt",
+      "display": "Andrew Voigt"
+    },
+    {
+      "given": "Alaa",
+      "surname": "Shalaby",
+      "display": "Alaa Shalaby"
+    },
+    {
+      "given": "N.A. Mark",
+      "surname": "Estes",
+      "display": "N.A. Mark Estes"
+    },
+    {
+      "given": "Sandeep K",
+      "surname": "Jain",
+      "display": "Sandeep K Jain"
+    },
+    {
+      "given": "Samir",
+      "surname": "Saba",
+      "display": "Samir Saba"
+    }
+  ],
+  "affiliations": [
+    "Heart and Vascular Institute, Division of Cardiology, University of Pittsburgh Medical Center, Pittsburgh, PA, United States"
+  ],
+  "keywords": [
+    "Heart rate",
+    "Step count",
+    "Hospitalization",
+    "Cardiovascular disease",
+    "Prediction"
+  ],
+  "abstract": [
+    {
+      "html": "Background: Wearable fitness trackers generate extensive physiological and activity data, offering potential to monitor health and predict outcomes. Machine learning (ML) techniques applied to these data may enable early identification of adverse health conditions, such as hospitalizations and development of cardiovascular diseases (CVD). This study aimed to evaluate ML models&#x27; ability to forecast the incidence of (1) hospitalizations from any cause and (2) of new diagnosis of CVD, including a composite of heart failure (HF), coronary artery disease or myocardial infarction (CAD-MI), cardiomyopathy (CMP), and atrial fibrillation (AF). Method and Results: Data from 14,157 participants in the All of Us study that included both Fitbit and electronic health record (EHR) information were censored on the date preceding events and analyzed using various ML classifiers for extracted feature data. Performance metrics included accuracy, area under the receiver operating characteristic (AUROC) curve, and F1 scores. Our overall study population was young (median age 54 years), with good representation of women (67%). For hospitalizations, a Random Forest classifier achieved the best performance (AUROC=0.95, accuracy=0.99, F1 score=0.92). For the CVD events, the best prediction model was gradient boosting (AUROC=0.80, accuracy=0.71, F1 score=0.15)."
+    },
+    {
+      "html": "Conclusion: ML models applied to Fitbit data demonstrate promise in predicting clinical outcomes with strong performance for predicting all-cause hospitalizations and modest performance for predicting incident CVD. Wearable technology could play a role in risk assessment and patient management."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "e41589469d59177016399e54e84e59156e492548f11764956d6de16df6d9dff5",
+  "sourceXml": "data/sources/PMC12149649.xml",
+  "sourceXmlSha256": "1bd36a9fc6a5354a5925cf4be3cd9884ff3183f711d53be82b8982cf4d971613",
+  "sourceHtml": "data/fulltext/PMC12149649.html",
+  "sourceHtmlSha256": "8391fc4ec07a44bcec366d168f0ce27494fe0d70529f6e7f4278a0a91427ddce",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149649.1/PMC12149649.1.pdf",
+  "fullTextFormat": "source-html"
+}

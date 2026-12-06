@@ -1,0 +1,114 @@
+{
+  "pmcid": "PMC13261225",
+  "pmid": "42291046",
+  "doi": "10.1016/j.ajpc.2026.101539",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13261225/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Artificial intelligence-enabled electrocardiography to triage echocardiography for structural heart disease diagnosis in a low-resource setting",
+  "articleType": "Research Article",
+  "published": "2026-03-24",
+  "issueDate": "2026-06-01",
+  "pmcidVersion": "PMC13261225.1",
+  "year": "2026",
+  "volume": "27",
+  "issue": "",
+  "articleNumber": "101539",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Aline F.",
+      "surname": "Pedroso",
+      "display": "Aline F. Pedroso"
+    },
+    {
+      "given": "Bruno Ramos",
+      "surname": "Nascimento",
+      "display": "Bruno Ramos Nascimento"
+    },
+    {
+      "given": "Lovedeep S",
+      "surname": "Dhingra",
+      "display": "Lovedeep S Dhingra"
+    },
+    {
+      "given": "Sumukh V.",
+      "surname": "Shankar",
+      "display": "Sumukh V. Shankar"
+    },
+    {
+      "given": "Wanessa C.",
+      "surname": "Vinhal",
+      "display": "Wanessa C. Vinhal"
+    },
+    {
+      "given": "Raldner Borges e",
+      "surname": "Reges",
+      "display": "Raldner Borges e Reges"
+    },
+    {
+      "given": "Clareci S.",
+      "surname": "Cardoso",
+      "display": "Clareci S. Cardoso"
+    },
+    {
+      "given": "Craig",
+      "surname": "Sable",
+      "display": "Craig Sable"
+    },
+    {
+      "given": "Antonio L.P.",
+      "surname": "Ribeiro",
+      "display": "Antonio L.P. Ribeiro"
+    },
+    {
+      "given": "Rohan",
+      "surname": "Khera",
+      "display": "Rohan Khera"
+    }
+  ],
+  "affiliations": [
+    "aSection of Cardiovascular Medicine, Department of Internal Medicine, Yale School of Medicine, New Haven, CT, USA",
+    "bCardiovascular Data Science (CarDS) Lab, Yale School of Medicine, New Haven, CT, USA",
+    "cDepartamento de Clinica Medica, Faculdade de Medicina, Universidade Federal de Minas Gerais, Belo Horizonte, MG, Brasil",
+    "dInterventional Cardiology, Hospital Madre Teresa, Belo Horizonte, MG, Brazil",
+    "eCongenital Heart Center, Ochsner Children’s Hospital, New Orleans, LA, United States",
+    "fCentro de Telessaude, Hospital das Clínicas & Departamento de Clinica Medica, Faculdade de Medicina, Universidade Federal de Minas Gerais, Belo Horizonte, MG, Brazil",
+    "gCenter for Outcomes Research and Evaluation, Yale-New Haven Hospital, New Haven, CT, USA",
+    "hDepartment of Biomedical Informatics, Yale School of Medicine, New Haven, CT, USA",
+    "iSection of Health Informatics, Department of Biostatistics, Yale School of Public Health, New Haven, CT, USA"
+  ],
+  "keywords": [
+    "Artificial intelligence",
+    "Structural heart disease",
+    "Triaging",
+    "Low-resource settings"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Timely diagnosis of structural heart disease (SHD) is often constrained by limited access to echocardiography in low-resource settings. Although electrocardiography (ECG) is widely available, traditional interpretation poorly reflects underlying SHD risk, leading to inefficient referral for echocardiography."
+    },
+    {
+      "html": "<strong>Methods:</strong> We used data from PROVAR+, a large community-based cardiovascular screening program in operation since 2014 in Brazil. In this program, adults underwent 12-lead ECGs paired with either screening point-of-care ultrasound (POCUS) (screening cohort) or comprehensive transthoracic echocardiography (TTE) (imaging cohort). We evaluated the performance of a validated artificial intelligence model in identifying probable SHD from ECG images compared with Minnesota Code–defined major ECG abnormalities, with POCUS as a screening reference. We then assessed the health-system impact of AI-ECG–guided echocardiography referral using paired ECG–TTE data by simulating standard versus AI-prioritized referral strategies under an established health-system echocardiography capacity."
+    },
+    {
+      "html": "<strong>Results:</strong> Among 3282 individuals in the screening cohort, AI-ECG demonstrated substantially higher discrimination for probable SHD than Minnesota Code–based major ECG abnormalities (area under the curve 0.73 vs 0.52), with higher positive predictive value and significant net reclassification improvement (35%), driven primarily by improved identification of individuals without disease. Decision-curve analysis showed consistently greater net benefit for AI-ECG across clinically relevant referral thresholds. In the imaging cohort (<em>n</em> = 1475), AI-ECG–guided prioritization accelerated SHD diagnosis under a previously known system capacity of 200 echocardiograms per month. The time to identify 50% of SHD cases was shorter with AI-guided care, with 19 days using AI-ECG-based triage vs 81 days under standard referral, which was consistent across demographic and clinical subgroups."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> AI-enabled ECG interpretation improved the identification of SHD beyond conventional ECG assessment. Applying AI-ECG to echocardiography referral workflows can substantially accelerate diagnosis under limited imaging capacity, supporting more efficient and equitable use of cardiovascular diagnostic resources."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "c546e17e33ca08f3f61e18754a7436af065f3f0307dbb923efa9cc97a34cbb1f",
+  "sourceXml": "data/sources/PMC13261225.xml",
+  "sourceXmlSha256": "ba60c82393489900a3660c74ca500a6766101900ea339b141db7be5cd6332d66",
+  "sourceHtml": "data/fulltext/PMC13261225.html",
+  "sourceHtmlSha256": "64cc92e5d59325bb4ca4c58b45e6377981846f4253aec0287d8503c6e4db2724",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13261225.1/PMC13261225.1.pdf",
+  "fullTextFormat": "source-html"
+}

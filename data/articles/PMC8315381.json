@@ -1,0 +1,110 @@
+{
+  "pmcid": "PMC8315381",
+  "pmid": "34327478",
+  "doi": "10.1016/j.ajpc.2020.100118",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8315381/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "County-level phenomapping to identify disparities in cardiovascular outcomes: An unsupervised clustering analysis",
+  "articleType": "Research Article",
+  "published": "2020-11-20",
+  "issueDate": "2020-12-01",
+  "pmcidVersion": "PMC8315381.1",
+  "year": "2020",
+  "volume": "4",
+  "issue": "",
+  "articleNumber": "100118",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2020",
+  "permissionNotices": "© 2020 The Author(s)2020https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Matthew W.",
+      "surname": "Segar",
+      "display": "Matthew W. Segar"
+    },
+    {
+      "given": "Shreya",
+      "surname": "Rao",
+      "display": "Shreya Rao"
+    },
+    {
+      "given": "Ann Marie",
+      "surname": "Navar",
+      "display": "Ann Marie Navar"
+    },
+    {
+      "given": "Erin D.",
+      "surname": "Michos",
+      "display": "Erin D. Michos"
+    },
+    {
+      "given": "Alana",
+      "surname": "Lewis",
+      "display": "Alana Lewis"
+    },
+    {
+      "given": "Adolfo",
+      "surname": "Correa",
+      "display": "Adolfo Correa"
+    },
+    {
+      "given": "Mario",
+      "surname": "Sims",
+      "display": "Mario Sims"
+    },
+    {
+      "given": "Amit",
+      "surname": "Khera",
+      "display": "Amit Khera"
+    },
+    {
+      "given": "Amy E.",
+      "surname": "Hughes",
+      "display": "Amy E. Hughes"
+    },
+    {
+      "given": "Ambarish",
+      "surname": "Pandey",
+      "display": "Ambarish Pandey"
+    }
+  ],
+  "affiliations": [
+    "aDivision of Cardiology, Department of Internal Medicine, University of Texas Southwestern Medical Center, Dallas, TX, USA",
+    "bDivision of Cardiology, Johns Hopkins University School of Medicine, Baltimore, MD, USA",
+    "cDepartment of Preventive Medicine, Northwestern University, Chicago, IL, USA",
+    "dDepartment of Medicine, University of Mississippi Medical Center, Jackson, MS, USA",
+    "eDepartment of Population and Data Sciences, University of Texas Southwestern Medical Center, Dallas, TX, USA"
+  ],
+  "keywords": [
+    "Cardiovascular disease",
+    "Epidemiology",
+    "Risk factors",
+    "Machine learning"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Introduction:</strong> Significant heterogeneity in cardiovascular disease (CVD) risk and healthcare resource allocation has been demonstrated in the United States, but optimal methods to capture heterogeneity in county-level characteristics that contribute to CVD mortality differences are unclear. We evaluated the feasibility of unsupervised machine learning (ML)-based phenomapping in identifying subgroups of county-level social and demographic risk factors with differential CVD outcomes."
+    },
+    {
+      "html": "<strong>Methods:</strong> We performed a cross-sectional study using county-level data from 2008 to 2018 from the Centers for Disease Control (CDC) WONDER platform and the 2020 Robert Wood Johnson County Health Rankings program. Unsupervised clustering was performed on 46 facets of population characteristics spanning the demographic, health behaviors, socioeconomic, and healthcare access domains. Spatial autocorrelation was assessed using the Moran’s I test, and temporal trends in age-adjusted CVD outcomes were evaluated using linear mixed effect models and least square means."
+    },
+    {
+      "html": "<strong>Results:</strong> Among 2676 counties, 4 county-level phenogroups were identified (Moran’s I p-value &lt;0.001). Phenogroup 1 (N ​= ​924; 24.5%) counties were largely white, suburban households with high income and access to healthcare. Phenogroup 2 counties (N ​= ​451; 16.9%) included predominantly Hispanic residents and below-average prevalence of CVD risk factors. Phenogroup 3 (N ​= ​951; 35.5%) counties included rural, white residents with the lowest levels of access to healthcare. Phenogroup 4 (350; 13.1%) comprised counties with predominantly Black residents, substantial cardiovascular comorbidities, and physical and socioeconomic burdens. Least square means in age-adjusted cardiovascular mortality over time increased in a stepwise fashion from 223 in phenogroup 1 to 317 per 100,000 residents in phenogroup 4."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Unsupervised ML-based clustering on county-level population characteristics can identify unique phenogroups with differential risk of CVD mortality. Phenogroup identification may aid in developing a uniform set of preventive initiatives for clustered counties to address regional differences in CVD mortality."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "ae0e886e1a7c765e4d9a8b4a4343640d002be100049c222e9282fcc476366c24",
+  "sourceXml": "data/sources/PMC8315381.xml",
+  "sourceXmlSha256": "23dc19d5339229e40d19e51822a8c6efae69280791abf21729f0a453fe703ff0",
+  "sourceHtml": "data/fulltext/PMC8315381.html",
+  "sourceHtmlSha256": "dae7bcf4662cc00eff99379b807f3709964e121f9335d96ad4191b379a485f27",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8315381.1/PMC8315381.1.pdf",
+  "fullTextFormat": "source-html"
+}
