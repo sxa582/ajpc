@@ -1,1 +1,59 @@
-{}
+{
+  "PMC13676043": {
+    "sourceHash": "ecad3ffa6ca687106a6a177da3106dc698f3259793fddce11fd7ac6f2cc22b1c",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T19:49:11.160261+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T19:49:11.160276+00:00",
+    "transcript": "data/transcripts/PMC13676043-ecad3ffa6ca68710-95cca2ab.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "This exploratory post hoc analysis of ODYSSEY OUTCOMES examined whether lipoprotein(a), current smoking, and diabetes jointly predicted cardiovascular events in 18,924 patients with recent acute coronary syndrome and elevated atherogenic lipoproteins despite intensive or maximally tolerated statin therapy. The analysis used an expanded cardiovascular endpoint rather than the original trial’s primary endpoint. In the placebo group, estimated four-year event incidence was 21.3% at or above the median lipoprotein(a) level versus 18.1% below it. Higher lipoprotein(a), current smoking, and diabetes each remained associated with higher risk after adjustment, with no evidence of the tested interactions in the Cox models. Overall, estimated four-year incidence was 17.4% with alirocumab and 19.7% with placebo. The relative treatment effect appeared stronger at or above the median lipoprotein(a) level, but within either lipoprotein(a) category there was no evidence that it differed by smoking or diabetes status.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s brief report is “Lipoprotein A, smoking, and diabetes are additive but not interactive risk factors for major adverse cardiovascular events after acute coronary syndrome,” by Gregory G. Schwartz and colleagues. The authors asked whether these three factors each marked higher risk after acute coronary syndrome, or whether their associations with risk changed when the factors occurred together.\n\nThey looked back at data from the randomized, double blind ODYSSEY OUTCOMES trial, which compared alirocumab with placebo in eighteen thousand nine hundred twenty-four patients. Participants had recently had acute coronary syndrome and still had elevated levels of lipoproteins linked to cardiovascular risk despite high intensity or maximally tolerated statin therapy. The trial’s original primary outcome combined death from coronary heart disease, nonfatal heart attack, ischemic stroke, and hospitalization for unstable angina. This analysis broadened that outcome to include death from any cardiovascular cause and procedures to restore coronary blood flow when reduced blood flow was the reason for the procedure.\n\nFor that expanded outcome, the estimated four-year event rate was seventeen point four percent with alirocumab and nineteen point seven percent with placebo. The hazard ratio was zero point eight seven. In the placebo group, the estimated rate was twenty-one point three percent at or above the median lipoprotein A level, compared with eighteen point one percent below it. In both groups, risk rose when current smoking, diabetes, or both were present.\n\nAfter adjustment, the hazard was thirty percent higher in the highest versus the lowest quarter of lipoprotein A levels. It was twenty-five percent higher with current smoking and sixty-four percent higher with diabetes. The models found no evidence that the association with lipoprotein A differed by smoking or diabetes, and no evidence of a three-way interaction. That does not prove that interactions are absent.\n\nIn the exploratory treatment comparison, alirocumab appeared to have a greater relative effect at or above the median lipoprotein A level. Within either lipoprotein A group, there was no evidence that the relative treatment effect differed according to smoking or diabetes status.\n\nThis was an analysis conducted after the fact, and smoking status was not tracked during follow-up. The trial selected patients with elevated cholesterol or other atherogenic lipoproteins despite statin therapy, limiting how broadly the results apply. The analysis also did not assess interaction with hypertension. The clinical point is that each of the three factors marked additional cardiovascular risk in this population, even after the others were taken into account. For the full methods, subgroup results, and context, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The analysis was post hoc and exploratory. Alirocumab was randomized, but the baseline risk factors were not, so their associations do not establish causation. The report used an expanded endpoint rather than the parent trial’s primary endpoint. Median splits were used for the descriptive and treatment subgroup analyses; the median is not an established clinical threshold. Smoking status during follow-up was not documented. Selection for elevated atherogenic lipoproteins despite statin therapy limits generalizability, and the authors state that selection for elevated LDL cholesterol precluded an unbiased test of its interaction with lipoprotein(a). Interaction with hypertension was not explored. The null interaction tests do not establish that interactions are absent or that risks add exactly on an absolute-risk scale. The parent trial was funded by Sanofi and Regeneron Pharmaceuticals.",
+    "claims": [
+      {
+        "claim": "The report is a post hoc analysis of a randomized, double-blind, placebo-controlled trial involving 18,924 patients with recent acute coronary syndrome.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "We addressed this question in a post hoc analysis of the ODYSSEY OUTCOMES trial (clinicaltrials.gov NCT01663402), an international randomized, double-blind, placebo-controlled evaluation of the effects of the proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitor, alirocumab, on major adverse cardiovascular events (MACE) in 18,924 patients with recent acute coronary syndrome and elevated atherogenic lipoproteins despite high-intensity or maximum tolerated statin treatment [4]."
+      },
+      {
+        "claim": "The analysis used an expanded cardiovascular composite that included all cardiovascular deaths and ischemia-driven coronary revascularization.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "We examined an expanded MACE endpoint (comprising all cardiovascular deaths and ischemia-driven coronary revascularization in addition to non-fatal myocardial infarction, ischemic stroke, and hospitalization for unstable angina) since each component was directly associated with lipoprotein(a) levels and/or reduced by alirocumab."
+      },
+      {
+        "claim": "Estimated four-year expanded event incidence was 17.4% with alirocumab versus 19.7% with placebo; the hazard ratio was 0.87.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "The 4-year Kaplan Meier incidence of the expanded MACE endpoint was 19.7% (1474 events) in the placebo group and 17.4% (1301 events) in the alirocumab group (hazard ratio [HR] 0.87; 95% confidence interval [CI] 0.81, 0.94)."
+      },
+      {
+        "claim": "In the placebo group, four-year incidence was higher at or above median lipoprotein(a), and risk rose with smoking, diabetes, or both in each lipoprotein(a) category.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "In the placebo group (n = 9462), Lp(a) ≥median was associated with greater risk of MACE than Lp(a) <median (21.3% versus 18.1%, P < 0.0001). In both Lp(a) categories, risk of MACE increased when active smoking, diabetes, or both were present (Fig. 1 Part A )."
+      },
+      {
+        "claim": "In the joint adjusted model, the hazard ratios were 1.30 for the highest versus lowest lipoprotein(a) quartile, 1.25 for smoking, and 1.64 for diabetes. The three-way interaction was not statistically significant.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Finally, when adjusted for both diabetes and smoking Lp(a) remained a significant predictor of MACE (HR Lp(a) Q4 vs Q1 1.30; 95% CI 1.13, 1.51; Lp(a) quartile P trend =0.0001) while both smoking (HR 1.25; 95% CI 1.11, 1.41; P = 0.0003) and diabetes (HR 1.64; 95% CI 1.47, 1.82; P < 0.0001) remained independent predictors of risk. There was no 3-way interaction on MACE among Lp(a), smoking, and diabetes (P interaction =0.28)."
+      },
+      {
+        "claim": "The models found no evidence of a pairwise interaction between lipoprotein(a) and smoking or between lipoprotein(a) and diabetes.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "In a model incorporating smoking, Lp(a) quartile remained associated with risk of MACE (HR Lp(a) Q4 vs Q1 1.27; 95% CI 1.10, 1.47; Lp(a) quartile P trend =0.0004) while smoking was an independent risk factor (HR 1.23; 95% CI 1.09, 1.39; P = 0.0007), but without Lp(a) x smoking interaction (P interaction =0.86). Similarly, in a model incorporating diabetes, Lp(a) quartile remained associated with risk of MACE (HR Lp(a) Q4 vs Q1 1.29; 95% CI 1.12, 1.49; Lp(a) quartile P trend =0.0002) while diabetes was an independent risk factor (HR 1.63; 95% CI 1.47, 1.81; P < 0.0001), but without Lp(a) x diabetes interaction (P interaction =0.31)."
+      },
+      {
+        "claim": "The relative treatment effect appeared stronger at or above median lipoprotein(a), with no detected differences by smoking or diabetes within either lipoprotein(a) category.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "When dichotomized at median Lp(a), treatment HR was more robust with Lp(a) ≥median (P interaction = 0.047). In each combination of Lp(a) category with smoking or diabetes, the treatment HR was numerically more robust in the Lp(a) ≥median category. However, within each Lp(a) category there was no heterogeneity of the treatment HR according to the presence of smoking or diabetes."
+      }
+    ],
+    "pmcid": "PMC13676043",
+    "doi": "10.1016/j.ajpc.2026.101747",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  }
+}
