@@ -23,11 +23,13 @@ jobs:
           python-version: "3.12"
       - name: Test importer safeguards
         run: python -m unittest discover -s tests -v
-      - name: Import CC BY articles
+      - name: Import articles permitted for this noncommercial site
         env:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
         run: python scripts/sync_ajpc.py --download-assets --keep-going --report sync-report.json
+      - name: Verify article files and unmodified original PDFs
+        run: python -m unittest discover -s tests -p test_library.py -v
       - name: Save sync report
         if: always()
         uses: actions/upload-artifact@v7
@@ -48,6 +50,10 @@ jobs:
                   summary.write(f'- {key}: {report.get(key, "—")}\n')
               summary.write(f'- failed: {len(report["failures"])}\n')
               summary.write(f'- warnings: {len(report["warnings"])}\n')
+              for license, count in report.get('licenseCounts', {}).items():
+                  summary.write(f'- {license}: {count}\n')
+              for excluded in report.get('exclusions', []):
+                  summary.write(f'- Excluded for unverified reuse permission: {excluded["pmcid"]}\n')
               if report.get('error'):
                   summary.write(f'\n{report["error"]}\n')
           PY

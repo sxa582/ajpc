@@ -11,7 +11,7 @@
     })[character]);
   }
 
-  const { sanitizeHTML, citationRIS } = window.AJPCArticleUtils;
+  const { sanitizeHTML, citationRIS, licenseMessage, allowsAutomatedBriefing } = window.AJPCArticleUtils;
 
   const slugify = (value, index) => {
     const slug = String(value || `section-${index + 1}`).toLowerCase()
@@ -53,12 +53,15 @@
   }
 
   function render(article, podcast, briefings) {
+    if (!allowsAutomatedBriefing(article)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
-    const briefing = article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
+    const briefing = allowsAutomatedBriefing(article) && article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
     document.title = `${article.title} | AJPC`;
     const sections = Array.isArray(article.sections) ? article.sections : [];
+    const originalPdf = article.fullTextFormat === 'original-pdf' && /^assets\/pmc\/PMC\d+\/PMC\d+\.\d+\.pdf$/.test(article.originalPdf || '') ? article.originalPdf : null;
     const toc = [
       ...(article.abstract?.length ? [{ title: 'Abstract', id: 'abstract' }] : []),
+      ...(originalPdf ? [{ title: 'Full article PDF', id: 'full-article' }] : []),
       ...sections.map((section, index) => ({ title: section.title || `Section ${index + 1}`, id: slugify(section.title, index), level: section.level || 1 })),
       ...(article.references?.length ? [{ title: 'References', id: 'references' }] : [])
     ];
@@ -88,7 +91,8 @@
             <span>${article.volume ? `Volume ${escapeHTML(article.volume)}` : ''}${article.articleNumber ? ` · ${escapeHTML(article.articleNumber)}` : ''}</span>
             <span>${escapeHTML(article.pmcid || '')}</span>
           </div>
-          <div class="article-license"><strong>${escapeHTML(article.license || 'CC BY 4.0')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. This article may be shared and adapted with appropriate attribution. <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. The article has been reformatted for display on the AJPC website; scientific content is not intentionally altered.</div>
+          <div class="article-license"><strong>${escapeHTML(article.license || 'Source license')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. ${escapeHTML(licenseMessage(article))} <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. ${originalPdf ? 'The full article is reproduced as the unmodified original PDF from PMC.' : 'The article has been reformatted for display; source content is retained.'}
+          ${article.permissionNotices || article.licenseText ? `<details><summary>Original rights notices</summary><p>${escapeHTML(article.permissionNotices || article.licenseText)}</p></details>` : ''}</div>
           ${notice}
         </div>
       </section>
@@ -100,6 +104,7 @@
         <article class="article-body" id="articleBody">
           ${briefing ? `<aside class="abstract-box"><div class="kicker">AI-generated article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Automatically generated from this article and checked against its source text. It may contain errors; the full paper below remains authoritative.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
+          ${originalPdf ? `<section class="article-section" id="full-article"><h2>Full article</h2><p>The original PDF preserves the paper’s text, figures, tables, references, and rights notices.</p><div class="intro-actions"><a class="btn btn-accent" href="${escapeHTML(originalPdf)}" target="_blank" rel="noopener noreferrer">Open original PDF</a><a class="btn btn-outline" href="${escapeHTML(originalPdf)}" download>Download PDF</a></div><p class="source-note"><a href="${escapeHTML(article.pmcUrl)}" target="_blank" rel="noopener noreferrer">Read the full text on PMC</a> if your browser cannot display the PDF or you prefer its HTML reader.</p><object class="article-original-pdf" data="${escapeHTML(originalPdf)}" type="application/pdf" aria-label="Original PDF of ${escapeHTML(article.title)}"><p><a href="${escapeHTML(originalPdf)}">Open the full article PDF</a>.</p></object></section>` : ''}
           ${sections.map(sectionHTML).join('')}
           ${references}
         </article>

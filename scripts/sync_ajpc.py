@@ -18,7 +18,8 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from import_pmc import fetch_xml, normalize_pmcid, parse_article, write_article, download_assets, enrich_reference_authors, LicenseRejected  # noqa: E402
+from import_pmc import fetch_xml, normalize_pmcid, parse_article, write_article, download_assets, download_original_pdf, enrich_reference_authors, LicenseRejected  # noqa: E402
+from content_policy import requires_original_pdf  # noqa: E402
 from ncbi_http import request_bytes  # noqa: E402
 from briefing_content import fingerprint  # noqa: E402
 from site_metadata import write_sitemap  # noqa: E402
@@ -132,6 +133,7 @@ def index_entry(article: dict[str, Any]) -> dict[str, Any]:
         "articleType": article.get("articleType", "Article"),
         "theme": classify_theme(article),
         "license": article.get("license", "CC BY"),
+        "fullTextFormat": article.get('fullTextFormat', 'html'),
         "abstractText": article_abstract(article),
         "summary": article_summary(article),
     }
@@ -182,7 +184,7 @@ def main() -> int:
     if args.limit is not None and args.limit <= 0:
         parser.error('--limit must be positive')
     report: dict[str, Any] = {'startedAt': datetime.now(timezone.utc).isoformat(), 'status': 'failed',
-                              'found': 0, 'imported': 0, 'skipped': 0, 'failures': [], 'warnings': [],
+                              'found': 0, 'imported': 0, 'skipped': 0, 'failures': [], 'warnings': [], 'exclusions': [], 'licenseCounts': {},
                               'scope': 'selected' if args.pmcid or args.limit else 'full'}
     try:
         pmcids = list(dict.fromkeys(normalize_pmcid(value) for value in args.pmcid)) if args.pmcid else fetch_pmcids(args.email, args.api_key, args.limit)
@@ -207,10 +209,20 @@ def main() -> int:
                     article = parse_article(fetch_xml(pmcid, args.email, args.api_key), pmcid)
                     if article['pmcid'] != pmcid or article['journal'] != 'American Journal of Preventive Cardiology':
                         raise ValueError('PMC returned an unexpected article identity or journal')
-                    if not article.get('title') or not any(section.get('blocks') for section in article.get('sections', [])):
+                    pdf_required = requires_original_pdf(article)
+                    if not article.get('title') or (not pdf_required and not any(section.get('blocks') for section in article.get('sections', []))):
                         raise ValueError('PMC returned an article without readable body content')
-                    enrich_reference_authors(article, args.email, args.api_key)
-                    if args.download_assets:
+                    if pdf_required:
+                        old_path = stage / 'data' / 'articles' / f'{pmcid}.json'
+                        if old_path.exists():
+                            old = json.loads(old_path.read_text(encoding='utf-8'))
+                            for key in ('originalPdfUrl', 'originalPdfETag', 'originalPdfSha256'):
+                                if key in old:
+                                    article[key] = old[key]
+                        print(f'  downloaded {download_original_pdf(article, stage, args.email)} original PDFs', flush=True)
+                    else:
+                        enrich_reference_authors(article, args.email, args.api_key)
+                    if args.download_assets and not pdf_required:
                         # Reuse version/ETag metadata only for matching figure filenames.
                         old_path = stage / 'data' / 'articles' / f'{pmcid}.json'
                         if old_path.exists():
@@ -229,11 +241,14 @@ def main() -> int:
                     write_article(article, stage)
                     entries[pmcid] = index_entry(article)
                     report['imported'] += 1
+                    name = article.get('license', 'Unknown')
+                    report['licenseCounts'][name] = report['licenseCounts'].get(name, 0) + 1
                 except LicenseRejected as exc:
                     print(f'  skipped: {exc}', flush=True)
                     entries.pop(pmcid, None)
                     (stage / 'data' / 'articles' / f'{pmcid}.json').unlink(missing_ok=True)
                     report['skipped'] += 1
+                    report['exclusions'].append({'pmcid': pmcid, 'reason': str(exc)})
                 except Exception as exc:
                     report['failures'].append({'pmcid': pmcid, 'message': str(exc)})
                     print(f'  error: {exc}', file=sys.stderr, flush=True)
@@ -254,7 +269,7 @@ def main() -> int:
                     (args.project_root / 'data' / 'articles' / f'{entry["pmcid"]}.json').unlink(missing_ok=True)
             write_sitemap(list(entries.values()), args.project_root)
             report.update(status='success', indexed=len(entries))
-            print(f'Published {len(entries)} CC BY articles', flush=True)
+            print(f'Published {len(entries)} licensed articles', flush=True)
         return 0
     except Exception as exc:
         report['error'] = str(exc)

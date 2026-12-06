@@ -4,7 +4,9 @@ All website updates are published from Git commits. The three publishing workflo
 
 ## Paper synchronization
 
-`Sync AJPC articles from PMC` runs daily and can be dispatched manually. It paginates the PMC journal query, imports eligible CC BY full text, validates downloaded figures, and stages the whole batch before publication. Failures preserve the published batch and produce a JSON report and Actions summary.
+`Sync AJPC articles from PMC` runs daily and can be dispatched manually. It paginates the PMC journal query, imports articles under verified CC BY, CC BY-NC, and CC BY-NC-ND licenses for this noncommercial site, validates downloaded figures and original PDFs, and stages the whole batch before publication. Failures preserve the published batch and produce a JSON report and Actions summary.
+
+CC BY-NC and CC BY-NC-ND articles retain their original PDF files unchanged, with source links, copyright notices, and license-specific reuse text. Their public JSON contains metadata and the source abstract rather than a reworked body. The sync report includes license counts and individual exclusions. `config/site.json` records the owner’s confirmation that this site is noncommercial.
 
 The current issue uses collection/print dates, not the highest volume number. The library retains forthcoming papers and supports full author, abstract, DOI, PMCID, volume, year, and audio searches.
 
@@ -20,7 +22,7 @@ The preview shows its last checked date and disappears after three days without 
 
 The pipeline is implemented but **disabled by default**. It makes no paid calls in this state. It is separate from the AI Voice Generator chat plugin: a GitHub Actions runner cannot invoke that personal chat connection as its unattended narrator.
 
-The workflow runs after a successful PMC synchronization on `main`, or through manual dispatch. Newly indexed eligible articles are candidates. Existing library records are baselined to avoid an unexpected 230-paper backfill. A manual dispatch can request one PMCID within the same limits.
+The workflow runs after a successful PMC synchronization on `main`, or through manual dispatch. Only newly indexed CC BY articles are automatic-briefing candidates. CC BY-NC and CC BY-NC-ND sources are blocked both before reserving a budget and immediately before a paid generation request; their full-text reproduction does not imply permission for automated adaptations. Existing library records are baselined to avoid an unexpected 230-paper backfill. A manual dispatch can request one PMCID within the same limits.
 
 Before enabling:
 

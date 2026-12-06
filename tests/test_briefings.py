@@ -65,7 +65,7 @@ class GenerationBudgetTests(unittest.TestCase):
         self.config.update(enabled=True, monthlyBudgetUsd=2, pricesReviewedOn=datetime.now(timezone.utc).date().isoformat())
         entries = []
         for number in range(1, 5):
-            article = {'pmcid': f'PMC{number}', 'doi': '10.1/test', 'title': 'Study', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'A source finding.'}]}]}
+            article = {'pmcid': f'PMC{number}', 'doi': '10.1/test', 'title': 'Study', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'A source finding.'}]}]}
             path = self.root / f'data/articles/PMC{number}.json'
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(article))
@@ -98,6 +98,16 @@ class GenerationBudgetTests(unittest.TestCase):
                 generation.prepare(self.root, self.config, self.batch)
         self.assertFalse((self.root / generation.STATE_PATH).exists())
 
+    def test_noncommercial_sources_do_not_reserve_paid_briefings_even_when_selected(self):
+        for path in (self.root / 'data/articles').glob('*.json'):
+            article = json.loads(path.read_text())
+            article['licenseUrl'] = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
+            path.write_text(json.dumps(article))
+        with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
+            self.assertEqual(generation.prepare(self.root, self.config, self.batch)['items'], [])
+            self.assertEqual(generation.prepare(self.root, self.config, self.batch, 'PMC1')['items'], [])
+        self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'], [])
+
     def test_existing_baseline_is_not_automatically_backfilled(self):
         state = {'seen': {f'PMC{i}': 'existing' for i in range(1, 5)}, 'reservations': []}
         (self.root / generation.STATE_PATH).write_text(json.dumps(state))
@@ -105,11 +115,16 @@ class GenerationBudgetTests(unittest.TestCase):
             self.assertEqual(generation.prepare(self.root, self.config, self.batch)['items'], [])
             self.assertEqual(len(generation.prepare(self.root, self.config, self.batch, 'PMC1')['items']), 1)
 
-    def run_mock_generation(self, fail_metadata=False):
+    def run_mock_generation(self, fail_metadata=False, changed_license=False):
         self.config['maxEpisodesPerRun'] = 1
         with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
             batch = generation.prepare(self.root, self.config, self.batch)
         durable = (self.root / generation.STATE_PATH).read_bytes()
+        if changed_license:
+            path = self.root / f'data/articles/{batch["items"][0]["pmcid"]}.json'
+            article = json.loads(path.read_text())
+            article['licenseUrl'] = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
+            path.write_text(json.dumps(article))
         script = content.DISCLOSURE + ' Source-backed narration.' * 110
         draft = {'summary': 'Source-backed summary. ' * 60, 'script': script, 'limitations': 'Observational data.', 'claims': []}
         def encode(command, **kwargs):
@@ -126,10 +141,12 @@ class GenerationBudgetTests(unittest.TestCase):
              patch.dict(sys.modules, {'openai': SimpleNamespace(OpenAI=Mock(return_value=object()))}), \
              patch.object(generation.subprocess, 'check_output', side_effect=['head', 'head\trefs/heads/main', durable]), \
              patch.object(generation.subprocess, 'run', side_effect=encode), \
-             patch.object(generation, 'create_draft', return_value=draft), \
+             patch.object(generation, 'create_draft', return_value=draft) as writer, \
              patch.object(generation, 'narrate', new=AsyncMock(return_value=(b'\x01\x00' * 24000 * 100, script))), \
              patch.object(generation, 'write_json', side_effect=write):
             result = generation.generate(self.root, self.config, batch)
+            if changed_license:
+                writer.assert_not_called()
         return result, batch['items'][0]
 
     def test_successful_generation_publishes_versioned_audio_and_transcript(self):
@@ -147,6 +164,12 @@ class GenerationBudgetTests(unittest.TestCase):
         self.assertEqual(result, 1)
         self.assertEqual(json.loads((self.root / 'data/podcasts.json').read_text()), {})
         self.assertEqual(list((self.root / 'assets/podcasts').glob('*.mp3')), [])
+        self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'failed')
+
+    def test_rechecks_license_before_any_paid_generation(self):
+        result, item = self.run_mock_generation(changed_license=True)
+        self.assertEqual(result, 1)
+        self.assertFalse((self.root / 'data/podcasts.json').exists())
         self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'failed')
 
 

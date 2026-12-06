@@ -32,6 +32,7 @@
   let renderedCount = 0;
   const normalized = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const podcastFor = article => {
+    if (article.license && !/^CC BY (3|4)\.0$/.test(article.license)) return null;
     const podcast = podcastIndex[article.pmcid];
     return podcast && (!podcast.sourceHash || podcast.sourceHash === article.contentHash) ? podcast : null;
   };
@@ -326,7 +327,7 @@
         const label = updated && !Number.isNaN(updated.valueOf())
           ? ` Updated ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(updated)}.` : '';
         const forthcoming = data.forthcomingVolumes?.length ? ` Includes forthcoming volume ${data.forthcomingVolumes.join(', ')} papers.` : '';
-        status.textContent = `${articleIndex.length} CC BY articles available from PubMed Central.${label}${forthcoming} The library includes eligible articles available in PMC; see Articles in Press for publisher releases.`;
+        status.textContent = `${articleIndex.length} open-access articles available from PubMed Central.${label}${forthcoming} Includes CC BY, CC BY-NC, and CC BY-NC-ND articles for this noncommercial site. Noncommercial-licensed full text uses original PDFs. See Articles in Press for publisher releases.`;
       }
     })
     .catch(error => {

@@ -27,8 +27,11 @@ def article_source(article):
         value = ' '.join(part for part in parts if part)
         if value:
             sections.append({'id': f'section-{index}', 'title': section.get('title', ''), 'text': value})
-    return {'pmcid': article['pmcid'], 'doi': article.get('doi', ''), 'title': article.get('title', ''),
-            'articleType': article.get('articleType', ''), 'published': article.get('published', ''), 'sections': sections}
+    source = {'pmcid': article['pmcid'], 'doi': article.get('doi', ''), 'title': article.get('title', ''),
+              'articleType': article.get('articleType', ''), 'published': article.get('published', ''), 'sections': sections}
+    if article.get('originalPdfSha256'):
+        source['originalPdfSha256'] = article['originalPdfSha256']
+    return source
 
 
 def fingerprint(article):

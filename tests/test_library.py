@@ -1,4 +1,5 @@
 import importlib
+import hashlib
 import json
 import sys
 import unittest
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 pmc = importlib.import_module('import_pmc')
 content = importlib.import_module('briefing_content')
+policy = importlib.import_module('content_policy')
 
 
 class LibraryIntegrityTests(unittest.TestCase):
@@ -22,10 +24,20 @@ class LibraryIntegrityTests(unittest.TestCase):
                 article = json.loads((ROOT / 'data' / 'articles' / f'{pmcid}.json').read_text(encoding='utf-8'))
                 self.assertEqual(article['pmcid'], pmcid)
                 self.assertEqual(article['journal'], 'American Journal of Preventive Cardiology')
-                self.assertIn(article['license'], {'CC BY 3.0', 'CC BY 4.0'})
+                self.assertIsNotNone(policy.license_code(article.get('licenseUrl')))
                 self.assertTrue(article.get('issueDate'))
                 self.assertEqual(article.get('contentHash'), content.fingerprint(article))
-                self.assertTrue(article['sections'])
+                if policy.requires_original_pdf(article):
+                    self.assertEqual(article.get('fullTextFormat'), 'original-pdf')
+                    self.assertFalse(article['sections'])
+                    self.assertFalse(article['references'])
+                    source = article['originalPdf']
+                    self.assertTrue(source.startswith(f'assets/pmc/{pmcid}/'))
+                    pdf = (ROOT / source).read_bytes()
+                    self.assertTrue(pmc.valid_pdf(pdf), source)
+                    self.assertEqual(hashlib.sha256(pdf).hexdigest(), article['originalPdfSha256'])
+                else:
+                    self.assertTrue(article['sections'])
                 for section in article['sections']:
                     for block in section.get('blocks', []):
                         if block.get('type') != 'figure':
@@ -44,6 +56,7 @@ class LibraryIntegrityTests(unittest.TestCase):
                 continue
             with self.subTest(pmcid=pmcid):
                 article = json.loads((ROOT / f'data/articles/{pmcid}.json').read_text(encoding='utf-8'))
+                self.assertTrue(policy.allows_automated_briefing(article))
                 summary = summaries[pmcid]
                 # Old versions may remain archived; the UI hides them until regenerated.
                 if podcast['sourceHash'] != content.fingerprint(article):

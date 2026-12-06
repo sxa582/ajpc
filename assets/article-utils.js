@@ -45,5 +45,13 @@
   }
   target.safeURL = safeURL;
   target.citationRIS = citationRIS;
+  target.licenseMessage = article => {
+    const license = article.license || '';
+    if (/^CC BY-NC-ND (3|4)\.0$/.test(license)) return 'Noncommercial redistribution with attribution is permitted. Sharing adaptations is not permitted under this license.';
+    if (/^CC BY-NC (3|4)\.0$/.test(license)) return 'Sharing and adaptation with attribution are permitted for noncommercial purposes.';
+    if (/^CC BY (3|4)\.0$/.test(license)) return 'Sharing and adaptation with attribution are permitted.';
+    return 'See the original source license for reuse conditions.';
+  };
+  target.allowsAutomatedBriefing = article => /^CC BY (3|4)\.0$/.test(article.license || '');
   target.sanitizeHTML = sanitizeHTML;
 })(typeof module === 'object' && module.exports ? module.exports : (window.AJPCArticleUtils = {}));
