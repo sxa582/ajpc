@@ -64,6 +64,7 @@ class GenerationBudgetTests(unittest.TestCase):
 
     def test_disabled_configuration_reserves_nothing(self):
         self.config['enabled'] = False
+        self.config['pricesReviewedOn'] = '2020-01-01'
         result = generation.prepare(self.root, self.config, self.batch)
         self.assertEqual(result['items'], [])
         self.assertFalse((self.root / generation.STATE_PATH).exists())

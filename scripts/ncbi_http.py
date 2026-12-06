@@ -31,7 +31,9 @@ def request_bytes(request: urllib.request.Request, api_key: str | None = None,
         except (urllib.error.URLError, http.client.IncompleteRead, TimeoutError, ConnectionError) as exc:
             retry_after = None
             if isinstance(exc, urllib.error.HTTPError):
-                if exc.code not in RETRYABLE_HTTP:
+                # E-utilities occasionally returns 400 for a valid, available record.
+                # Retry it within the same bounded policy; persistent 400s still fail.
+                if exc.code not in RETRYABLE_HTTP and not (is_eutils and exc.code == 400):
                     raise
                 retry_after = exc.headers.get('Retry-After') if exc.headers else None
             if attempt + 1 == attempts:

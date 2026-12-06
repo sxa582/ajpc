@@ -30,6 +30,13 @@ class RequestTests(unittest.TestCase):
                 http.request_bytes(urllib.request.Request('https://example.org'))
         self.assertEqual(opener.call_count, 1)
 
+    def test_retries_transient_eutils_bad_request(self):
+        url = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi'
+        error = urllib.error.HTTPError(url, 400, 'Bad Request', {}, None)
+        with patch.object(http.urllib.request, 'urlopen', side_effect=[error, io.BytesIO(b'available record')]) as opener, patch.object(http.time, 'sleep'):
+            self.assertEqual(http.request_bytes(urllib.request.Request(url)), b'available record')
+        self.assertEqual(opener.call_count, 2)
+
     def test_paces_consecutive_eutils_requests(self):
         request = urllib.request.Request('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi')
         with patch.object(http, '_last_eutils_request', None), patch.object(http.time, 'monotonic', return_value=10), patch.object(http.time, 'sleep') as sleep, patch.object(http.urllib.request, 'urlopen', side_effect=[io.BytesIO(b'a'), io.BytesIO(b'b')]):

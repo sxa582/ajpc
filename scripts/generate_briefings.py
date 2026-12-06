@@ -48,7 +48,6 @@ def validate_config(config):
 
 
 def prepare(root, config, batch_path, selected=None):
-    validate_config(config)
     state = read_json(root / STATE_PATH, {'seen': {}, 'reservations': []})
     index = read_json(root / 'data/articles.json', {'articles': []})
     podcasts = read_json(root / 'data/podcasts.json', {})
@@ -57,6 +56,7 @@ def prepare(root, config, batch_path, selected=None):
         batch['status'] = 'disabled: configure an API key and budget before enabling paid generation'
         write_json(batch_path, batch)
         return batch
+    validate_config(config)
     if not os.environ.get('OPENAI_API_KEY'):
         raise ValueError('OPENAI_API_KEY is missing; no generation was reserved')
     month = datetime.now(timezone.utc).strftime('%Y-%m')
@@ -175,9 +175,9 @@ async def narrate(script, config, api_key):
 
 
 def generate(root, config, batch):
-    validate_config(config)
     if not config['enabled'] or not batch['items']:
         return 0
+    validate_config(config)
     # A paid request may only follow a successful, durable reservation push.
     committed = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
     remote = subprocess.check_output(['git', 'ls-remote', '--exit-code', 'origin', 'refs/heads/main'], cwd=root, text=True).split()[0]

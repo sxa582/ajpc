@@ -30,8 +30,8 @@ async function page(hash = '', options = {}) {
   ];
   const data = { articles, currentVolume: '30', currentIssueDate: '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/site.js'), 'utf8'), {
-    document, window, Intl, Date, console,
-    fetch: async url => ({ ok: true, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
+    document, window, Intl, Date, console: { ...console, error() {} },
+    fetch: async url => ({ ok: !options.failIndex || url.includes('podcasts'), status: 503, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
   });
   await new Promise(resolve => setImmediate(resolve));
   return { ids, disclosure, nav, topic };
@@ -60,6 +60,13 @@ test('topic and library navigation open the disclosure', async () => {
 
 test('library deep links open the disclosure on load', async () => {
   assert.equal((await page('#library')).disclosure.open, true);
+});
+
+test('an unavailable index replaces loading messages and offers the publisher library', async () => {
+  const { ids } = await page('', { failIndex: true });
+  assert.equal(ids.libraryCount.textContent, 'Unavailable');
+  assert.match(ids.libraryStatus.textContent, /temporarily unavailable/);
+  assert.match(ids.libraryGrid.innerHTML, /https:\/\/www.sciencedirect.com\/journal\/american-journal-of-preventive-cardiology\/issues/);
 });
 
 test('current issue excludes forthcoming articles and labels its collection date', async () => {

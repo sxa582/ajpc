@@ -334,8 +334,12 @@
       const featured = document.getElementById('featuredArticle');
       const issue = document.getElementById('currentIssueThemes');
       const grid = document.getElementById('libraryGrid');
-      if (featured) featured.innerHTML = '<div class="error-reader">The local article index could not be loaded. Serve this folder through a web server rather than opening the HTML file directly.</div>';
+      if (featured) featured.innerHTML = '<div class="error-reader">The article library is temporarily unavailable. Please try again shortly.</div>';
       if (issue) issue.innerHTML = '<p class="feed-status">Article feed unavailable.</p>';
-      if (grid) grid.innerHTML = '<div class="empty-state">Article library unavailable.</div>';
+      if (grid) grid.innerHTML = '<div class="empty-state">Please try again shortly or <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/issues">browse AJPC on the publisher’s website</a>.</div>';
+      const status = document.getElementById('libraryStatus');
+      const count = document.getElementById('libraryCount');
+      if (status) status.textContent = 'The article library is temporarily unavailable.';
+      if (count) count.textContent = 'Unavailable';
     });
 })();
