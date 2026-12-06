@@ -23,3 +23,4 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: node --test tests/*.cjs
       - run: node --check assets/site.js
+      - run: node --check assets/source-reader.js && node --check assets/article.js
