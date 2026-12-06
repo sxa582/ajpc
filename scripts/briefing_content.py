@@ -36,7 +36,8 @@ def fingerprint(article):
 
 
 def normalized_words(value):
-    return re.findall(r'\w+', unicodedata.normalize('NFKC', value).lower())
+    value = unicodedata.normalize('NFKC', value).lower().replace('−', '-')
+    return re.findall(r'[+-](?=\s*\d)|\w+|[%‰‱<>=≤≥±/⁄×÷]', value)
 
 
 def validate_draft(draft, source):
@@ -47,6 +48,8 @@ def validate_draft(draft, source):
         raise ValueError('Narration must contain 200–420 words')
     if not script.startswith(DISCLOSURE):
         raise ValueError('Narration must begin with the AI disclosure')
+    if any(character.isnumeric() or unicodedata.category(character) == 'Sm' or character in '%‰‱/' for character in script):
+        raise ValueError('Narration must use spoken words for numbers, units, and mathematical comparisons')
     if not draft.get('limitations'):
         raise ValueError('Briefing must state study limitations')
     claims = draft.get('claims', [])

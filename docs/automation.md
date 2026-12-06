@@ -37,7 +37,7 @@ The current implementation uses `gpt-6.1-terra` for writing and an independent f
 - Use the complete local article source within the reviewed input-size bound. Longer sources are skipped for manual review, not silently truncated.
 - Require a short summary, limitations, a 200–420 word narration script, and 3–8 claims with exact evidence quotes from named source sections.
 - Run a separate model request to check the entire summary and script against the source. Any reported issue blocks publication.
-- Generate narration and require its normalized transcript to match the checked script exactly. Changed words, negations, or numbers fail this check.
+- Require spoken numbers, units, and comparisons in the narration script. Generate narration and require its normalized transcript to match the checked script exactly. Changed words, negations, signs, percentages, or thresholds fail this check.
 - Validate audio conversion, publish the text transcript, disclose the AI voice, and retain a stable source fingerprint. The reader hides automated summaries/audio when the source fingerprint changes.
 
 These are automated checks, not a guarantee of scientific accuracy or complete detection of new publisher notices. The original paper remains authoritative. Routine editorial spot checks are still useful, especially after changing models, prompts, or voices. PubMed can lag publisher notices.

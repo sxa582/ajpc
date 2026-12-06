@@ -128,6 +128,7 @@ def create_draft(client, article, config):
         'and a 200–420 word spoken script. Include the study question, design, findings, uncertainty, and source title. '
         'Each material finding requires one of 3–8 claims with an exact evidence quote and its section id. '
         f'The script must begin exactly: {DISCLOSURE} '
+        'In the spoken script, write all numbers, percentages, comparisons, and units in words; no digits or mathematical symbols. '
         'Keep the script suitable for verbatim narration; no stage directions, headings, URLs, or invented host dialogue.')
     draft = validate_draft(response_json(client, config['textModel'], instructions, source, schema), source)
     verdict_schema = object_schema({'approved': {'type': 'boolean'}, 'issues': {'type': 'array', 'items': {'type': 'string'}}})

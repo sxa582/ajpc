@@ -41,6 +41,20 @@ class ContentTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 content.validate_narration('This did not reduce risk by 10%.', transcript)
 
+    def test_narration_cannot_drop_signs_comparators_or_percentages(self):
+        for script, transcript in [('Change was -10%.', 'Change was 10%.'), ('Risk was <5%.', 'Risk was >5%.'), ('Risk was 10%.', 'Risk was 10.'), ('Change was minus ten percent.', 'Change was ten percent.')]:
+            with self.subTest(script=script), self.assertRaises(ValueError):
+                content.validate_narration(script, transcript)
+
+    def test_narration_draft_requires_spoken_numbers_and_comparisons(self):
+        draft = {'summary': 'Summary ' * 60, 'script': content.DISCLOSURE + ' Study ' * 210, 'limitations': 'Observational study',
+                 'claims': [{'claim': 'An observational study', 'sourceSection': 'section-1', 'evidenceQuote': self.article()['sections'][0]['blocks'][0]['text']}] * 3}
+        source = content.article_source(self.article())
+        content.validate_draft(draft, source)
+        for finding in ('Change was −10%.', 'The threshold was <5.', 'The dose was 5 mg.', 'The dose was ½ tablet.'):
+            with self.subTest(finding=finding), self.assertRaisesRegex(ValueError, 'spoken words'):
+                content.validate_draft({**draft, 'script': draft['script'] + finding}, source)
+
 
 class GenerationBudgetTests(unittest.TestCase):
     def setUp(self):
