@@ -1075,7 +1075,11 @@
       "sourceHash": "868cf7c38700b8e52f4ce107e044074acca0b7a4846cd7001462d2b91d1948c5",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.083302,
+      "inputTokens": 27971,
+      "outputTokens": 2736
     },
     {
       "id": "baf2a5a30c8246d7ae671d33c1a12115",
@@ -1083,7 +1087,12 @@
       "sourceHash": "222c5c9dd8f4d9f24d8cb93b377ee95f08be52c22a38aead00b5a99b16e4bcab",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "usageSettled": true,
+      "usageUsd": 0.036586,
+      "inputTokens": 9538,
+      "outputTokens": 1751
     }
   ]
 }
