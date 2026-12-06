@@ -73,7 +73,7 @@ class LibraryIntegrityTests(unittest.TestCase):
                 if podcast['sourceHash'] != content.fingerprint(article):
                     continue
                 self.assertEqual(summary['sourceHash'], podcast['sourceHash'])
-                content.validate_draft(summary, content.article_source(article))
+                content.validate_draft(summary, content.generation_source(article))
                 transcript = (ROOT / podcast['transcript']).read_text(encoding='utf-8')
                 content.validate_narration(summary['script'], transcript)
                 self.assertTrue((ROOT / podcast['audio']).is_file())

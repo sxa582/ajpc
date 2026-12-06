@@ -6,6 +6,9 @@ import re
 import unicodedata
 
 DISCLOSURE = 'This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.'
+SCRIPT_FORMAT = 'ajpc-kokoro-v1'
+OPENING = 'Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology.'
+CLOSING = 'Thank you for listening to AJPC Briefing.'
 
 
 def plain(value):
@@ -38,6 +41,15 @@ def fingerprint(article):
     return hashlib.sha256(json.dumps(article_source(article), ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
+def generation_source(article):
+    # Add attribution to the writing input without changing published source hashes.
+    source = article_source(article)
+    source['authors'] = [author.get('display') or ' '.join(filter(None, (author.get('given'), author.get('surname'))))
+                         for author in article.get('authors', [])]
+    source['authors'] = [name for name in source['authors'] if name.strip()]
+    return source
+
+
 def normalized_words(value):
     value = unicodedata.normalize('NFKC', value).lower().replace('−', '-')
     return re.findall(r'[+-](?=\s*\d)|\w+|[%‰‱<>=≤≥±/⁄×÷]', value)
@@ -47,9 +59,21 @@ def validate_draft(draft, source):
     if not isinstance(draft.get('summary'), str) or not 50 <= len(draft['summary'].split()) <= 200:
         raise ValueError('Briefing summary must contain 50–200 words')
     script = draft.get('script', '')
-    if not isinstance(script, str) or not 200 <= len(script.split()) <= 420:
-        raise ValueError('Narration must contain 200–420 words')
-    if not script.startswith(DISCLOSURE):
+    modern = draft.get('scriptFormat') == SCRIPT_FORMAT
+    minimum, maximum = (450, 480) if modern else (200, 420)
+    if not isinstance(script, str) or not minimum <= len(script.split()) <= maximum:
+        raise ValueError(f'Narration must contain {minimum}–{maximum} words')
+    if modern:
+        if not script.startswith(OPENING) or not script.endswith(CLOSING) or DISCLOSURE not in script:
+            raise ValueError('Narration must retain the AJPC opening, closing, and AI disclosure')
+        authors = source.get('authors', [])
+        intro = normalized_words(script[:1600])
+        name = normalized_words(authors[0]) if authors else []
+        if not name or not any(intro[i:i + len(name)] == name for i in range(len(intro))):
+            raise ValueError('Narration must introduce the supplied first author')
+        if len(authors) > 1 and 'and colleagues' not in script[:1600].lower():
+            raise ValueError('Narration must acknowledge the first author and colleagues')
+    elif not script.startswith(DISCLOSURE):
         raise ValueError('Narration must begin with the AI disclosure')
     if any(character.isnumeric() or unicodedata.category(character) == 'Sm' or character in '%‰‱/' for character in script):
         raise ValueError('Narration must use spoken words for numbers, units, and mathematical comparisons')

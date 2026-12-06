@@ -55,6 +55,20 @@ class ContentTests(unittest.TestCase):
             with self.subTest(finding=finding), self.assertRaisesRegex(ValueError, 'spoken words'):
                 content.validate_draft({**draft, 'script': draft['script'] + finding}, source)
 
+    def test_attached_pipeline_format_keeps_attribution_and_disclosure(self):
+        article = self.article()
+        article['authors'] = [{'display':'Jane Smith'}, {'display':'John Doe'}]
+        source = content.generation_source(article)
+        intro = content.OPENING + ' ' + content.DISCLOSURE + ' We discuss A study by Jane Smith and colleagues. '
+        words = 470 - len(intro.split()) - len(content.CLOSING.split())
+        script = intro + 'Evidence ' * words + content.CLOSING
+        draft = {'summary':'Summary ' * 60, 'script':script, 'scriptFormat':content.SCRIPT_FORMAT, 'limitations':'Observational data.',
+                 'claims':[{'claim':'Source finding', 'sourceSection':'section-1', 'evidenceQuote':article['sections'][0]['blocks'][0]['text']}] * 3}
+        content.validate_draft(draft, source)
+        for changed in (script.replace('Jane Smith','An invented author'), script.replace(content.DISCLOSURE,''), script.replace(content.CLOSING,'')):
+            with self.assertRaises(ValueError): content.validate_draft({**draft,'script':changed},source)
+        self.assertEqual(content.fingerprint(article), content.fingerprint({**article,'authors':[{'display':'Another name'}]}))
+
 
 class GenerationBudgetTests(unittest.TestCase):
     def setUp(self):
@@ -65,7 +79,7 @@ class GenerationBudgetTests(unittest.TestCase):
         self.config.update(enabled=True, monthlyBudgetUsd=2, pricesReviewedOn=datetime.now(timezone.utc).date().isoformat())
         entries = []
         for number in range(1, 5):
-            article = {'pmcid': f'PMC{number}', 'doi': '10.1/test', 'title': 'Study', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'A source finding.'}]}]}
+            article = {'pmcid': f'PMC{number}', 'doi': '10.1/test', 'title': 'Study', 'authors': [{'display':'Jane Smith'}], 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'sections': [{'title': 'Results', 'blocks': [{'type': 'paragraph', 'text': 'A source finding with measured results and stated limitations. ' * 12}]}]}
             path = self.root / f'data/articles/PMC{number}.json'
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(article))
@@ -97,6 +111,36 @@ class GenerationBudgetTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 generation.prepare(self.root, self.config, self.batch)
         self.assertFalse((self.root / generation.STATE_PATH).exists())
+
+    def test_known_token_usage_releases_the_unused_reservation(self):
+        self.config['monthlyBudgetUsd'] = 2.05
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            generation.prepare(self.root,self.config,self.batch)
+            state=json.loads((self.root/generation.STATE_PATH).read_text())
+            for item in state['reservations']: item.update(status='published',usageSettled=True,usageUsd=.01)
+            (self.root/generation.STATE_PATH).write_text(json.dumps(state))
+            self.assertEqual(len(generation.prepare(self.root,self.config,self.batch)['items']),2)
+
+    def test_uncertain_requests_keep_the_entire_budget_hold(self):
+        self.config['monthlyBudgetUsd'] = 2.05
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            generation.prepare(self.root,self.config,self.batch)
+            state=json.loads((self.root/generation.STATE_PATH).read_text())
+            for item in state['reservations']: item.update(status='failed',usageSettled=False,usageUsd=0)
+            (self.root/generation.STATE_PATH).write_text(json.dumps(state))
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch)['items'])
+
+    def test_supplied_podcast_is_never_replaced_by_a_manual_backfill(self):
+        (self.root/'data/podcasts.json').write_text(json.dumps({'PMC1':{'audio':'supplied.mp3'}}))
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
+
+    def test_abstract_without_full_article_is_not_reserved(self):
+        path=self.root/'data/articles/PMC1.json'
+        article=json.loads(path.read_text());article['abstract']=[{'text':'An abstract.'}];article['sections']=[]
+        path.write_text(json.dumps(article))
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
 
     def test_noncommercial_sources_do_not_reserve_paid_briefings_even_when_selected(self):
         for path in (self.root / 'data/articles').glob('*.json'):
@@ -142,7 +186,7 @@ class GenerationBudgetTests(unittest.TestCase):
              patch.object(generation.subprocess, 'check_output', side_effect=['head', 'head\trefs/heads/main', durable]), \
              patch.object(generation.subprocess, 'run', side_effect=encode), \
              patch.object(generation, 'create_draft', return_value=draft) as writer, \
-             patch.object(generation, 'narrate', new=AsyncMock(return_value=(b'\x01\x00' * 24000 * 100, script))), \
+             patch.object(generation, 'narrate', return_value=(b'ID3' + b'\x01' * 1200, script, 200)), \
              patch.object(generation, 'write_json', side_effect=write):
             result = generation.generate(self.root, self.config, batch)
             if changed_license:
@@ -171,6 +215,18 @@ class GenerationBudgetTests(unittest.TestCase):
         self.assertEqual(result, 1)
         self.assertFalse((self.root / 'data/podcasts.json').exists())
         self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'failed')
+
+
+class UsageTests(unittest.TestCase):
+    def test_text_usage_is_priced_and_unreported_requests_are_not_settled(self):
+        meter=generation.UsageMeter();meter.begin()
+        self.assertTrue(meter.pending)
+        meter.record(SimpleNamespace(input_tokens=1000,output_tokens=500))
+        self.assertEqual(str(meter.usd),'0.007')
+        self.assertFalse(meter.pending)
+        meter.begin()
+        with self.assertRaises(ValueError):meter.record(None)
+        self.assertTrue(meter.pending)
 
 
 if __name__ == '__main__':
