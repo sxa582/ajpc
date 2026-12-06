@@ -1,0 +1,89 @@
+{
+  "pmcid": "PMC12775966",
+  "pmid": "41509672",
+  "doi": "10.1016/j.ajpc.2025.101367",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775966/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Sex-specific cardiovascular risk prediction using AI-derived epicardial adipose tissue measurements on CT calcium scoring exams",
+  "articleType": "Research Article",
+  "published": "2025-12-08",
+  "issueDate": "2026-02-01",
+  "pmcidVersion": "PMC12775966.1",
+  "year": "2025",
+  "volume": "25",
+  "issue": "",
+  "articleNumber": "101367",
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "copyright": "2025",
+  "permissionNotices": "© 2025 The Author(s)2025https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "authors": [
+    {
+      "given": "Prerna",
+      "surname": "Singh",
+      "display": "Prerna Singh"
+    },
+    {
+      "given": "Tao",
+      "surname": "Hu",
+      "display": "Tao Hu"
+    },
+    {
+      "given": "Ammar",
+      "surname": "Hoori",
+      "display": "Ammar Hoori"
+    },
+    {
+      "given": "Sadeer",
+      "surname": "Al-Kindi",
+      "display": "Sadeer Al-Kindi"
+    },
+    {
+      "given": "David L.",
+      "surname": "Wilson",
+      "display": "David L. Wilson"
+    },
+    {
+      "given": "Sanjay",
+      "surname": "Rajagopalan",
+      "display": "Sanjay Rajagopalan"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Biomedical Engineering, Case Western Reserve University, Cleveland, OH, 44106, USA",
+    "bDeBakey Heart and Vascular Center, Houston Methodist, Houston, TX 77030, USA",
+    "cDepartment of Radiology, Case Western Reserve University, Cleveland, OH, 44106, USA",
+    "dHarrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center, Cleveland, OH, 44106, USA"
+  ],
+  "keywords": [
+    "Epicardial adipose tissue",
+    "Coronary artery calcium scoring",
+    "Computed tomography",
+    "Sex-specific risk prediction"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> The Agatston CAC score from CT-calcium scoring (CTCS) is a standard guideline recommended measure for cardiovascular risk assessment that quantifies calcified plaque burden. However, many studies have reported lower discrimination of CTCS in females. Embedded epicardial adipose tissue (EAT) features have previously been shown to improve prediction of calcium scoring, and we hypothesized that it may provide incremental prognostic information in females. In this study, we evaluate whether integrating epicardial “fat-omics” with CAC score improves major adverse cardiac events (MACE) prediction from CTCS in females and assess the added value of sex-specific modeling."
+    },
+    {
+      "html": "<strong>Methods:</strong> 40,851 individuals undergoing CTCS for primary prevention (CLARIFY Registry, NCT04075162) were analyzed. MACE was defined as myocardial infarction, stroke, revascularization, or mortality. A validated deep learning model segmented EAT, and 211 “fat-omics” features were extracted. Cox models were trained using CAC score, CAC with fat-omics (EAT-CAC), and sex-specific EAT-CAC models trained. Performance was evaluated on a held-out test set (20 %) using C-index, calibration, and decision curves."
+    },
+    {
+      "html": "<strong>Results:</strong> The cohort had a mean age of 59.2 years, with 49.4 % females, and 1017 MACE events (2.49 %) over a mean follow-up of 1.7 years. On the test set (<em>N</em> = 8169), CAC had lower discrimination in females (C-index: 0.671) than males (0.769). EAT-CAC improved performance in females (0.691, <em>p</em> &lt; 0.01 vs. CAC), with further improvement using the female-specific model (0.714, <em>p</em> &lt; 0.0001 vs. CAC). No significant changes were observed in males. EAT-CAC models demonstrated good calibration, improved net benefit, and remained independently predictive after comorbidity adjustment (HR = 2.96, p &lt; 0.001)."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Sex-specific risk models incorporating epicardial fat-omics from CTCS improve risk prediction in females and equity in cardiovascular risk assessment."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "09ec550203176b93a08fbdb8d17cd6566e118a7842bda75d128042eb9148c88d",
+  "sourceXml": "data/sources/PMC12775966.xml",
+  "sourceXmlSha256": "e9175125da50da76a64b45b0961610db72d90ec794c1f6ead25f5e19781347fd",
+  "sourceHtml": "data/fulltext/PMC12775966.html",
+  "sourceHtmlSha256": "c8d2ada83e6a0e3f976bb86557bf0cf6fe84f1515767850d031c6326131a827f",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12775966.1/PMC12775966.1.pdf",
+  "fullTextFormat": "source-html"
+}

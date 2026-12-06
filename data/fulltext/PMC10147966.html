@@ -1,0 +1,791 @@
+<!doctype html>
+<html>
+<head>
+<title>Witting, Azizi, Gomez, Zammit, Sarraju, Ngo, Hernandez-Boussard, and Rodriguez: Natural language processing to identify reasons for sex disparity in statin prescriptions</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2023 The Authors. Published by Elsevier B.V.</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2023, </p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>15 December 2022</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>27 March 2023</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>10 April 2023</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>June 2023</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>11 April 2023</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>14</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>431112<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>100496</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC10147966</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC10147966.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>10147966</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>10147966</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>37128554</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2023.100496</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(23)00037-5</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>100496</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">Natural language processing to identify reasons for sex disparity in statin prescriptions</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Celeste Witting<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Zahra Azizi<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Sofia Elena Gomez<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Alban Zammit<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Ashish Sarraju<span class="generated">[</span><a href="#aff0004">d</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Summer Ngo<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Tina Hernandez-Boussard<span class="generated">[</span><a href="#aff0005">e</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0007">g</a><span class="generated">]</span><span class="generated">[</span><a href="#fn2">2</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id9"><!-- named anchor --></a>Fatima Rodriguez<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#fn2">2</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:frodrigu@stanford.edu" target="_blank" rel="noopener noreferrer">frodrigu@stanford.edu</a></p>
+<p class="metadata-entry"><span class="generated">External link: </span><a target="_blank" href="https://twitter.com/FaRodriguezMD" id="id10" rel="noopener noreferrer">@FaRodriguezMD</a></p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Stanford University Division of Cardiovascular Medicine and Cardiovascular Institute, Department of Medicine, Stanford University, Center for Academic Medicine, Mail Code 5687, 453 Quarry Road, Palo Alto, Stanford, CA, USA</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Center for Digital Health, Stanford University, Stanford, CA, USA</p>
+<p class="metadata-entry"><a id="aff0003"><!-- named anchor --></a><span class="generated">[</span>c<span class="generated">] </span>Institute for Computational and Mathematical Engineering, Stanford University, Stanford, CA, USA</p>
+<p class="metadata-entry"><a id="aff0004"><!-- named anchor --></a><span class="generated">[</span>d<span class="generated">] </span>Department of Cardiovascular Medicine, Heart, Vascular &amp; Thoracic Institute, Cleveland Clinic, Cleveland, OH, USA</p>
+<p class="metadata-entry"><a id="aff0005"><!-- named anchor --></a><span class="generated">[</span>e<span class="generated">] </span>Department of Medicine, Biomedical Informatics, Stanford University, Stanford, CA, USA</p>
+<p class="metadata-entry"><a id="aff0006"><!-- named anchor --></a><span class="generated">[</span>f<span class="generated">] </span>Department of Biomedical Data Science, Stanford University, Stanford, CA, USA</p>
+<p class="metadata-entry"><a id="aff0007"><!-- named anchor --></a><span class="generated">[</span>g<span class="generated">] </span>Department of Surgery, Stanford University School of Medicine, Stanford, CA, USA</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id11"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎<span class="generated">] </span>Corresponding author. <a href="mailto:frodrigu@stanford.edu" target="_blank" rel="noopener noreferrer">frodrigu@stanford.edu</a><a target="_blank" href="https://twitter.com/FaRodriguezMD" id="id12" rel="noopener noreferrer">@FaRodriguezMD</a></p>
+<p class="metadata-entry"><a id="fn1"><!-- named anchor --></a></p><p id="notep0001">1 These authors contributed equally to this work.</p>
+<p class="metadata-entry"><a id="fn2"><!-- named anchor --></a></p><p id="notep0002">2 Joint senior authors.</p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell">
+<div class="section">
+<a id="id13"><!-- named anchor --></a><h3 class="section-title">Background</h3>
+<p id="id14">Statins are the cornerstone of treatment of patients with atherosclerotic cardiovascular disease (ASCVD). Despite this, multiple studies have shown that women with ASCVD are less likely to be prescribed statins than men. The objective of this study was to use Natural Language Processing (NLP) to elucidate factors contributing to this disparity.</p>
+</div>
+<div class="section">
+<a id="id15"><!-- named anchor --></a><h3 class="section-title">Methods</h3>
+<p id="id16">Our cohort included adult patients with two or more encounters between 2014 and 2021 with an ASCVD diagnosis within a multisite electronic health record (EHR) in Northern California. After reviewing structured EHR prescription data, we used a benchmark deep learning NLP approach, Clinical Bidirectional Encoder Representations from Transformers (BERT), to identify and interpret discussions of statin prescriptions documented in clinical notes. Clinical BERT was evaluated against expert clinician review in 20% test sets.</p>
+</div>
+<div class="section">
+<a id="id17"><!-- named anchor --></a><h3 class="section-title">Results</h3>
+<p id="id18">There were 88,913 patients with ASCVD (mean age 67.8±13.1 years) and 35,901 (40.4%) were women. Women with ASCVD were less likely to be prescribed statins compared with men (56.6% vs 67.6%, <i>p</i> &lt;0.001), and, when prescribed, less likely to be prescribed guideline-directed high-intensity dosing (41.4% vs 49.8%, <i>p</i> &lt;0.001). These disparities were more pronounced among younger patients, patients with private insurance, and those for whom English is their preferred language. Among those not prescribed statins, women were less likely than men to have statins mentioned in their clinical notes (16.9% vs 19.1%, <i>p</i> &lt;0.001). Women were less likely than men to have statin use reported in clinical notes despite absence of recorded prescription (32.8% vs 42.6%, <i>p</i> &lt;0.001). Women were slightly more likely than men to have statin intolerance documented in structured data or clinical notes (6.0% vs 5.3%, <i>p</i>=0.003).</p>
+</div>
+<div class="section">
+<a id="id19"><!-- named anchor --></a><h3 class="section-title">Conclusions</h3>
+<p id="id20">Women with ASCVD were less likely to be prescribed guideline-directed statins compared with men. NLP identified additional sex-based statin disparities and reasons for statin non-prescription in clinical notes of patients with ASCVD.</p>
+</div>
+</div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title">Graphical abstract</h4></div>
+<div class="cell"><p id="id21"></p><div class="fig panel">
+<a id="fig0006"><!-- named anchor --></a><img alt="ga1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/ga1.jpg">
+</div></div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<p class="first" id="para9001">
+</p><div class="def-list">
+<a id="id22"><!-- named anchor --></a><h4 class="block-title">Non-standard Abbreviations and Acronyms</h4>
+<div class="def-list table">
+<div class="def-item row" id="id23">
+<div class="def-term cell" id="dt0001"><p>ASCVD</p></div>
+<div class="def-def cell" id="id24"><p class="first" id="para0008">atherosclerotic cardiovascular disease</p></div>
+</div>
+<div class="def-item row" id="id25">
+<div class="def-term cell" id="dt0002"><p>BERT</p></div>
+<div class="def-def cell" id="id26"><p class="first" id="para0009">Bidirectional Encoder Representations from Transformers</p></div>
+</div>
+<div class="def-item row" id="id27">
+<div class="def-term cell" id="dt0003"><p>EHR</p></div>
+<div class="def-def cell" id="id28"><p class="first" id="para0010">electronic health record</p></div>
+</div>
+<div class="def-item row" id="id29">
+<div class="def-term cell" id="dt0004"><p>ICD</p></div>
+<div class="def-def cell" id="id30"><p class="first" id="para0011">International Classification of Diseases</p></div>
+</div>
+<div class="def-item row" id="id31">
+<div class="def-term cell" id="dt0005"><p>NLP</p></div>
+<div class="def-def cell" id="id32"><p class="first" id="para0012">natural language processing</p></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<h5 class="label">1</h5>
+<p id="para0013">Cardiovascular disease is the leading cause of death for men and women worldwide <a href="#bib0001">[1]</a>. Contemporary practice guidelines recommend statins for all patients with atherosclerotic cardiovascular disease (ASCVD) <a href="#bib0002">[2]</a>. A large body of evidence supports the efficacy and safety of statins for secondary prevention of major adverse cardiovascular events, with comparable efficacy among both women and men <a href="#bib0003">[3]</a>, <a href="#bib0004">[4]</a>, <a href="#bib0005">[5]</a>. However, women with ASCVD are significantly less likely to be treated with statins as compared with men [<a href="#bib0001">1</a>,<a href="#bib0006">[6]</a>, <a href="#bib0007">[7]</a>, <a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>]. The reasons for this disparity are multifactorial. Women are less likely than men to be informed on their ASCVD risk and offered a statin by their clinician [<a href="#bib0009">9</a>,<a href="#bib0010">10</a>], but are also less likely to fill their prescription and more likely to discontinue their statin <a href="#bib0011">[11]</a>, in part because women may experience greater side effects from statins [<a href="#bib0009">9</a>,<a href="#bib0010">10</a>].</p>
+<p id="para0014">Prior studies seeking to identify reasons for sex-based disparities in statin use have often relied on patient and clinician surveys from specialty practice sites [<a href="#bib0009">9</a>,<a href="#bib0010">10</a>,<a href="#bib0012">12</a>], which may limit generalizability to real-world practice settings. Free-text notes in the electronic health record (EHR) provide a more direct view into clinical practice and are increasingly accessible on a large scale with the expansion of artificial intelligence technologies including natural language processing (NLP) <a href="#bib0013">[13]</a>. The aim of this study was to use NLP to analyze clinical notes in the EHR of patients with ASCVD, with a goal of identifying drivers behind sex-based disparities in statin use.</p>
+</div>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<h5 class="label">2</h5>
+<p id="para0015">This is a multi-site retrospective cohort study at Stanford Health Care Alliance (SHA) from 2014 to 2021. SHA is an integrated health system which comprises three sites (academic, community hospital and community practice network). The study was approved by the Stanford University Institutional Review Board (Protocol 47644). Informed consent was waived under exemption 4: research on existing data.</p>
+<p id="para0016">All patients between the ages of 18 and 89 years diagnosed with ASCVD between 2014 and 2021, and with at least 2 encounters in SHA databases were included. The diagnosis of ASCVD was defined using International Classification of Diseases (ICD) codes 9 and 10. These codes encompass coronary artery disease, cerebrovascular disease, and peripheral artery disease (Table S1). Polyvascular disease was defined as the presence of atherosclerosis in two or more vascular beds. The index diagnosis was considered at the time of first diagnosis. Socio-demographic (age, sex, race and ethnicity, insurance type, preferred language), clinical (comorbidities) and laboratory (cholesterol, hemoglobin A1C) data were obtained within 6 months prior to the initial diagnosis.</p>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h3 class="section-title">Outcomes</h3>
+<h5 class="label">2.1</h5>
+<p id="para0017">The primary endpoint of this study was the presence of a statin prescription and prescribed dosage (intensity). We first identified statin prescriptions and dosage using EHR structured data fields and RxNorm codes (Table S2). Statin prescriptions were included at the time of index ASCVD diagnosis, or within six months prior or one month after index diagnosis. Statin dosages were classified to high versus low or moderate dose using well-established definitions <a href="#bib0014">[14]</a>.</p>
+<p id="para0018">The secondary endpoint of the study was the reason for statin non-prescription. For patients without a statin prescription or a statin allergy documented in structured data, we analyzed EHR clinical notes for mentions of statins, using an NLP model (<a href="#fig0001">Fig. 1</a>). Clinical notes were included from inpatient and outpatient encounters. Statin mentions were extracted from clinical notes within one month after the index diagnosis. The reasons for statin non-prescription were classified into adherence reported (e.g., patient taking a statin that is not captured in structured data), patient side effects (muscle and non-muscle), guideline-discordant practice (e.g., clinician not thinking a statin is indicated in patient with history of ASCVD), patient preference (e.g., patient does not want to take a statin), and non-specific. We also analyzed statin intolerance among non-prescribed patients, defined as having a statin allergy in structured data or side effects mentioned in clinical notes.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Fig. 1</h5>
+<div class="caption"><p class="first" id="id33">Schematic of training, internal validation, and application of a deep learning model (Clinical BERT) for identifying prevalence and reasons of statin non-use from unstructured clinical notes of patients with ASCVD.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/gr1.jpg"><p class="attrib"><b>Legend:</b> Abbreviations: BERT: Bidirectional Encoder Representations from Transformers, NLP: natural language processing.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h3 class="section-title">Natural language processing</h3>
+<h5 class="label">2.2</h5>
+<p id="para0019">We used Clinical Bidirectional Encoder Representations from Transformers (Clinical BERT), an NLP deep learning model pretrained on clinical notes from the MIMIC III dataset <a href="#bib0015">[15]</a>, as previously described <a href="#bib0013">[13]</a>. We finetuned this model to predict the reason for statin non-prescription (downstream task). To develop a gold standard (ground truth) for NLP training, we manually annotated a random sample of clinical notes (N=1742). Four co-authors manually annotated the notes to determine statin prescription, or, in case of statin non-prescription, extracted reasons for non-prescription according to the aforementioned categories. To assess agreement between reviewers, overlapping review was performed in a set of 50 patients and a set of 100 patients. In case of discrepancy between reviewers, the notes were reviewed by a third reviewer (clinician expert). After manual annotation, the dataset was randomly split to 80% training set and 20% test set. We used 10-fold cross-validation to validate the model and tune the hyperparameters (learning rate, number of epochs, strength of weight decay, and Adam's epsilon value). For assessing statin prescription and non-prescription, a first fine-tuned model consisted of a binary classification for mention in clinical notes versus no mention in clinical notes. Extracting reasons for statin non-prescription involved a second model, namely a multi-class classification according to the aforementioned categories. To evaluate model performance, we assessed precision, recall, Area Under Curve score and F1 score. We used bootstrapping to calculate 95% confidence intervals for model performances. After training the datasets and evaluation, the highest performing model was applied across all clinical notes to determine the primary and secondary outcomes.</p>
+</div>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h3 class="section-title">Statistical analysis</h3>
+<h5 class="label">2.3</h5>
+<p id="para0020">Descriptive results were reported as means and standard deviations for continuous variables and percentages for categorical variables. Chi-squared and t-test were used for categorical variables and continuous variables, respectively, to assess the differences in baseline characteristics between women and men in normally distributed data. Wilcoxon Rank test was used for non-normally distributed continuous variables. Multivariable Logistic Regression models were used to identify sociodemographic factors associated with statin prescription and non-prescription. The models were adjusted for clinical factors associated with statin use. Pre-defined subgroup analyses were conducted to assess the consistency of the associations between sex and statin prescription and intensity across each of the demographic, social and clinical factors. Within each subgroup, the model was adjusted for other covariates including socio-demographic (age, sex, race and ethnicity, insurance type, preferred language, and provider location),and clinical factors (ASCVD type, comorbidities, and other prescribed lipid lowering agents). Analyses were performed using Python (v.3.7) for NLP models and R software (v.4.2) for other models.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<h5 class="label">3</h5>
+<p id="para0021">Of 88,913 patients with ASCVD (mean age 67.8 ± 13.1 years), 40.4% were women. Compared with men, women were less likely to have private insurance and more likely to have a non-English preferred language (<a href="#tbl0001">Table 1</a>). Moreover, women were less likely to smoke, had lower rates of comorbidities or polyvascular disease, and had higher cholesterol levels.</p><div class="table-wrap panel">
+<a id="tbl0001"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id34">Baseline patient characteristics.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id35"><!-- named anchor --></a><thead>
+<a id="id36"><!-- named anchor --></a><tr>
+<a id="id37"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id38"><!-- named anchor --></a></th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id39"><!-- named anchor --></a><b>Overall N=88,913</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id40"><!-- named anchor --></a><b>Women N=35,901</b>
+</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id41"><!-- named anchor --></a><b>Men N=53,012</b>
+</th>
+</tr>
+</thead>
+<tbody>
+<a id="id42"><!-- named anchor --></a><tr>
+<a id="id43"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id44"><!-- named anchor --></a><b>Socio-demographics</b>
+</td>
+</tr>
+<tr>
+<a id="id45"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id46"><!-- named anchor --></a><b>Sex</b>
+</td>
+</tr>
+<tr>
+<a id="id47"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id48"><!-- named anchor --></a>Female</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id49"><!-- named anchor --></a>35,901 (40.4)</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id50"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id51"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id52"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id53"><!-- named anchor --></a><b>Age (years)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id54"><!-- named anchor --></a>67.8 (13.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id55"><!-- named anchor --></a>68.3 (14.0)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id56"><!-- named anchor --></a>67.4 (12.5)</td>
+</tr>
+<tr>
+<a id="id57"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id58"><!-- named anchor --></a><b>Race/Ethnicity</b>
+</td>
+</tr>
+<tr>
+<a id="id59"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id60"><!-- named anchor --></a>Hispanic</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id61"><!-- named anchor --></a>9009 (10.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id62"><!-- named anchor --></a>4080 (11.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id63"><!-- named anchor --></a>4929 (9.3)</td>
+</tr>
+<tr>
+<a id="id64"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id65"><!-- named anchor --></a>Non-Hispanic Asian</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id66"><!-- named anchor --></a>13,811 (15.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id67"><!-- named anchor --></a>5713 (15.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id68"><!-- named anchor --></a>8098 (15.3)</td>
+</tr>
+<tr>
+<a id="id69"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id70"><!-- named anchor --></a>Non-Hispanic Black</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id71"><!-- named anchor --></a>4871 (5.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a>2478 (6.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>2393 (4.5)</td>
+</tr>
+<tr>
+<a id="id74"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id75"><!-- named anchor --></a>Non-Hispanic White</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id76"><!-- named anchor --></a>49,189 (55.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id77"><!-- named anchor --></a>19,063 (53.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id78"><!-- named anchor --></a>30,126 (56.8)</td>
+</tr>
+<tr>
+<a id="id79"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id80"><!-- named anchor --></a>Other</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id81"><!-- named anchor --></a>9149 (10.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id82"><!-- named anchor --></a>3517 (9.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id83"><!-- named anchor --></a>5632 (10.6)</td>
+</tr>
+<tr>
+<a id="id84"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id85"><!-- named anchor --></a>Unknown</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id86"><!-- named anchor --></a>2884 (3.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id87"><!-- named anchor --></a>1050 (2.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id88"><!-- named anchor --></a>1834 (3.5)</td>
+</tr>
+<tr>
+<a id="id89"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id90"><!-- named anchor --></a><b>Insurance Type</b>
+</td>
+</tr>
+<tr>
+<a id="id91"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id92"><!-- named anchor --></a>Private</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id93"><!-- named anchor --></a>18,548 (20.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id94"><!-- named anchor --></a>6602 (18.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id95"><!-- named anchor --></a>11,946 (22.5)</td>
+</tr>
+<tr>
+<a id="id96"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>Medicaid</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>6207 (7.0)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id99"><!-- named anchor --></a>2759 (7.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>3448 (6.5)</td>
+</tr>
+<tr>
+<a id="id101"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id102"><!-- named anchor --></a>Medicare</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>48,567 (54.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id104"><!-- named anchor --></a>20,486 (57.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id105"><!-- named anchor --></a>28,081 (53.0)</td>
+</tr>
+<tr>
+<a id="id106"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id107"><!-- named anchor --></a>Other</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id108"><!-- named anchor --></a>9073 (10.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id109"><!-- named anchor --></a>3379 (9.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id110"><!-- named anchor --></a>5694 (10.7)</td>
+</tr>
+<tr>
+<a id="id111"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id112"><!-- named anchor --></a>Unknown</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id113"><!-- named anchor --></a>6518 (7.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id114"><!-- named anchor --></a>2675 (7.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id115"><!-- named anchor --></a>3843 (7.2)</td>
+</tr>
+<tr>
+<a id="id116"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id117"><!-- named anchor --></a><b>Preferred Language</b>
+</td>
+</tr>
+<tr>
+<a id="id118"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id119"><!-- named anchor --></a>Non-English</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id120"><!-- named anchor --></a>11,223 (12.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id121"><!-- named anchor --></a>5341 (14.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a>5882 (11.1)</td>
+</tr>
+<tr>
+<a id="id123"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id124"><!-- named anchor --></a><b>Comorbidities</b>
+</td>
+</tr>
+<tr>
+<a id="id125"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id126"><!-- named anchor --></a><b>Smoking</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a>4695 (5.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id128"><!-- named anchor --></a>1617 (4.5)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id129"><!-- named anchor --></a>3078 (5.8)</td>
+</tr>
+<tr>
+<a id="id130"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id131"><!-- named anchor --></a><b>BMI (kg/m<sup>2</sup>)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id132"><!-- named anchor --></a>28.2 (31.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id133"><!-- named anchor --></a>27.8 (22.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id134"><!-- named anchor --></a>28.5 (36.7)</td>
+</tr>
+<tr>
+<a id="id135"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id136"><!-- named anchor --></a><b>ASCVD type</b>
+</td>
+</tr>
+<tr>
+<a id="id137"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id138"><!-- named anchor --></a>Cerebrovascular</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id139"><!-- named anchor --></a>19,493 (21.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id140"><!-- named anchor --></a>10,708 (29.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id141"><!-- named anchor --></a>8785 (16.6)</td>
+</tr>
+<tr>
+<a id="id142"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id143"><!-- named anchor --></a>Coronary Artery</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id144"><!-- named anchor --></a>46,619 (52.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id145"><!-- named anchor --></a>15,372 (42.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id146"><!-- named anchor --></a>31,247 (58.9)</td>
+</tr>
+<tr>
+<a id="id147"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a>Peripheral Arterial</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id149"><!-- named anchor --></a>8282 (9.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id150"><!-- named anchor --></a>4223 (11.8)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id151"><!-- named anchor --></a>4059 (7.7)</td>
+</tr>
+<tr>
+<a id="id152"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id153"><!-- named anchor --></a>Polyvascular</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id154"><!-- named anchor --></a>14,519 (16.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id155"><!-- named anchor --></a>5598 (15.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id156"><!-- named anchor --></a>8921 (16.8)</td>
+</tr>
+<tr>
+<a id="id157"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id158"><!-- named anchor --></a><b>CKD</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id159"><!-- named anchor --></a>14,732 (16.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id160"><!-- named anchor --></a>5268 (14.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id161"><!-- named anchor --></a>9464 (17.9)</td>
+</tr>
+<tr>
+<a id="id162"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id163"><!-- named anchor --></a><b>Liver Disease</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id164"><!-- named anchor --></a>6521 (7.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id165"><!-- named anchor --></a>2737 (7.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id166"><!-- named anchor --></a>3784 (7.1)</td>
+</tr>
+<tr>
+<a id="id167"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id168"><!-- named anchor --></a><b>Diabetes</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id169"><!-- named anchor --></a>21,940 (24.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id170"><!-- named anchor --></a>8455 (23.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id171"><!-- named anchor --></a>13,485 (25.4)</td>
+</tr>
+<tr>
+<a id="id172"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id173"><!-- named anchor --></a><b>Hypertension</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id174"><!-- named anchor --></a>22,326 (25.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id175"><!-- named anchor --></a>8605 (24.0)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id176"><!-- named anchor --></a>13,721 (25.9)</td>
+</tr>
+<tr>
+<a id="id177"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id178"><!-- named anchor --></a><b>2-year Charlson Index</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id179"><!-- named anchor --></a>2.5 (2.7)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id180"><!-- named anchor --></a>2.6 (2.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id181"><!-- named anchor --></a>2.5 (2.7)</td>
+</tr>
+<tr>
+<a id="id182"><!-- named anchor --></a><td colspan="4" align="left" valign="top" rowspan="1">
+<a id="id183"><!-- named anchor --></a><b>Lab data</b>
+</td>
+</tr>
+<tr>
+<a id="id184"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id185"><!-- named anchor --></a><b>Total Cholesterol (mg/dL)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id186"><!-- named anchor --></a>169.5 (46.2)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id187"><!-- named anchor --></a>182.2 (46.3)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id188"><!-- named anchor --></a>160.4 (44.0)</td>
+</tr>
+<tr>
+<a id="id189"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id190"><!-- named anchor --></a><b>LDL (mg/dL)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id191"><!-- named anchor --></a>95.8 (38.1)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id192"><!-- named anchor --></a>101.3 (38.9)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id193"><!-- named anchor --></a>91.9 (37.0)</td>
+</tr>
+<tr>
+<a id="id194"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id195"><!-- named anchor --></a><b>HDL (mg/dL)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id196"><!-- named anchor --></a>53.7 (18.6)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id197"><!-- named anchor --></a>61.0 (20.0)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id198"><!-- named anchor --></a>48.5 (15.5)</td>
+</tr>
+<tr>
+<a id="id199"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id200"><!-- named anchor --></a><b>HbA1C (%)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id201"><!-- named anchor --></a>6.3 (1.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id202"><!-- named anchor --></a>6.3 (1.4)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id203"><!-- named anchor --></a>6.4 (1.4)</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot">
+<div class="footnote">
+<a id="spara007"><!-- named anchor --></a><p id="id204"><span class="generated">[i]</span> Categorical: Number (Percentage), Numerical: Mean (Standard Deviation).</p>
+</div>
+<div class="footnote">
+<a id="spara008"><!-- named anchor --></a><p id="id205"><span class="generated">[ii]</span> Abbreviations: BMI: body mass index, ASCVD: atherosclerotic cardiovascular disease, CKD: Chronic Kidney Disease, LDL: Low Density Lipoprotein, HDL: High Density Lipoprotein, HbA1C: Hemoglobin A1c.</p>
+</div>
+</div>
+</div>
+<p id="para0022">Overall, 56,147 (63.1%) of patients with ASCVD were prescribed a statin (<a href="#fig0002">Fig. 2</a>, <a href="#fig0003">Fig. 3</a>). Women were less likely to be prescribed statins as compared with men (56.6% vs 67.6%, <i>p</i> &lt; 0.001, OR: 0.63 with 95% CI 0.61–0.64; <a href="#fig0002">Figs. 2</a> and <a href="#fig0003">3</a>). The results were consistent across subgroups, although the magnitude of effect differed by age, race, ethnicity, ASCVD type, insurance status, preferred language, and comorbidities (<a href="#fig0004">Fig. 4</a>). The sex disparity was more prominent in younger patients, non-Hispanic white patients, English speakers, those with a diagnosis of coronary artery disease, and those without diabetes. In additional subgroup analyses, Black and Hispanic patients and patients on Medicaid were less likely to be prescribed statins than non-Hispanic White and privately insured patients, respectively (Fig. S1); however, the sex disparity in statin use was less prominent in these subgroups (<a href="#fig0004">Fig. 4</a>).</p><div class="fig panel">
+<a id="fig0002"><!-- named anchor --></a><h5 class="label">Fig. 2</h5>
+<div class="caption"><p class="first" id="id206">Statin prescriptions and high-intensity statin prescription in men and women with atherosclerotic cardiovascular disease.</p></div>
+<img alt="gr2.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/gr2.jpg"><p class="attrib"><b>Legend: A</b>: Statin prescription rates, in all patients with atherosclerotic cardiovascular disease (ASCVD), stratified by sex. <b>B</b>: High-intensity statin use, in patients with ASCVD who were prescribed statins with known dose, stratified by sex.</p>
+</div><div class="fig panel">
+<a id="fig0003"><!-- named anchor --></a><h5 class="label">Fig. 3</h5>
+<div class="caption"><p class="first" id="id207">Statin Prescriptions by Intensity and NLP analysis of clinical notes.</p></div>
+<img alt="gr3.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/gr3.jpg"><p class="attrib"><b>Legend</b>: ASCVD: atherosclerotic cardiovascular disease, NLP: natural language processing.</p>
+</div><div class="fig panel">
+<a id="fig0004"><!-- named anchor --></a><h5 class="label">Fig. 4</h5>
+<div class="caption"><p class="first" id="id208">Subgroup analysis of association between sex and statin prescription.</p></div>
+<img alt="gr4.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/gr4.jpg"><p class="attrib"><b>Legend:</b> Subgroup analyses were conducted to assess the consistency of the associations between sex and statin use across each of the demographic, social and clinical factors. Within each subgroup the model is adjusted for other covariates including socio-demographic (age, sex, race and ethnicity, insurance type, preferred language, and provider location), and clinical factors (ASCVD type, comorbidities, and other prescribed lipid lowering agents). ASCVD: atherosclerotic cardiovascular disease.</p>
+</div>
+<p id="para0023">Among those who were prescribed statins, less than half (46.8%) were on guideline-recommended therapy with a high-intensity statin (compared with low- or moderate-intensity). Women were less likely to be prescribed a high-intensity statin than men (41.4% vs 49.8%, <i>p</i> &lt;0.001, OR: 0.71 with 95% CI 0.68–0.73; <a href="#fig0002">Figs. 2</a> and <a href="#fig0003">3</a>). Similar to rates of statin prescription overall, sex differences in the prescription of high-intensity statins were present in all subgroups (<a href="#fig0005">Fig. 5</a>).</p><div class="fig panel">
+<a id="fig0005"><!-- named anchor --></a><h5 class="label">Fig. 5</h5>
+<div class="caption"><p class="first" id="id209">Subgroup analysis of association between sex and rate of high-intensity statin prescription.</p></div>
+<img alt="gr5.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/gr5.jpg"><p class="attrib"><b>Legend:</b> Subgroup analyses were conducted to assess the consistency of the associations between sex and statin intensity (high vs low or moderate), amongst patients with statin prescription with known dose, across each of the demographic, social and clinical factors. Within each subgroup the model is adjusted for other covariates including socio-demographic (age, sex, race and ethnicity, insurance type, preferred language, and provider location), and clinical factors (ASCVD type, comorbidities, and other prescribed lipid lowering agents).</p>
+</div>
+<p id="para0024">Women were more likely to have a statin allergy documented in structured data fields (3.7% women vs 2.8% men, <i>p</i> &lt; 0.001). Among patients without statin prescriptions in structured data fields or documented statin allergies, NLP analysis of clinical notes showed that nearly 20% of patients had mentions of statins in their clinical notes (<a href="#fig0003">Fig. 3</a>). Women were less likely to have a mention of statin in their clinical notes as compared with men (16.9% women vs 19.1% men, <i>p</i> &lt; 0.001). Women were also less likely than men to have notes indicating that they do in fact take a statin, despite lack of prescription in structured data (32.8% women vs 42.6% of men, <i>p</i> &lt; 0.001). Women were more likely than men to have statin intolerance indicated in their structured data or clinical notes (6.0% women vs 5.3% men, <i>p</i> = 0.003). Other reasons for non-prescription were not significantly different by sex.</p>
+</div>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<h5 class="label">4</h5>
+<p id="para0025">In this study of over 80,000 patients with ASCVD receiving care within a large health care system, we found persistent sex disparities in guideline-directed statin prescriptions and documented reasons for statin non-prescription. Review of clinical notes uncovered greater sex-based disparities in statin prescription than seen with structured data alone, and that women were more likely than men to have statin intolerance as their reason for statin non-prescription.</p>
+<p id="para0026">We found that women were less likely to be prescribed a statin than men, and, among patients prescribed statins, women were less likely than men to be prescribed a guideline-recommended high-intensity statin. This is in alignment with previous research on sex disparities in statin prescription in patients with ASCVD, with women using statins approximately 7–11% less than men <a href="#bib0006">[6]</a>, <a href="#bib0007">[7]</a>, <a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>. While women are less likely to be prescribed statins in all age groups, we found a more pronounced disparity in statin prescription by sex among younger patients (age 20–50 years old). This finding may be explained due to the pervasive under-recognition and undertreatment of heart disease in younger women and concerns of around statin use in women of reproductive age, both from patients and providers <a href="#bib0016">[16]</a>. Our subgroup analyses also revealed that there is greater sex disparity in statin prescription among non-Hispanic White patients (compared with non-Hispanic Black patients), among patients with private insurance (compared with Medicare or Medicaid), and among patients for whom English is their preferred language (compared with those with another preferred language). These differences highlight the importance of considering intersectionality in unpacking reasons behind disparities. It is possible that groups which are under- prescribed statins overall (in our patients, Black, Hispanic, and patients on Medicaid) have a less prominent sex disparity because both sexes are under-prescribed statins [<a href="#bib0017">17</a>,<a href="#bib0018">18</a>].</p>
+<p id="para0027">The use of NLP in this study expands on prior research by allowing large-scale analysis of unstructured data in clinical notes. Prior research pointing to patient and clinician factors for sex disparities in statin use have relied on targeted survey data [<a href="#bib0009">9</a>,<a href="#bib0010">10</a>], which is prone to bias and fails to capture the magnitude of each factor on statin non-prescription. In analyzing reasons for statin non-prescription within clinical notes, we aimed to assess the relative weight of patient and clinician factors by how often different factors are mentioned. Although patients and clinicians may report reasons for statin non-prescription when given a survey, these discussions may not be routinely happening in real-world practice settings or may point to a lack of documentations. Further investigation is needed to better understand the reasons for statin non-prescription in whom there is no documentation of a statin discussion, and why there is a sex disparity in documentation.</p>
+<p id="para0028">Our NLP analysis of clinical notes showed that, among patients without statin prescriptions in structured data and with mentions of statins in their notes, women are less likely than men to have statin adherence reported in their notes. In these patients, although structured EHR fields do not capture statin use through prescription data, the clinician documents that the patient is taking statin. This may represent an outside prescription but highlights the need to consider data from clinical notes to understand practice patterns and opportunities for targeted interventions to reduce care gaps. This shows that the inclusion of unstructured data from clinical notes may allow for more accurate quantification of disparities in medication use. We found that addition of statin use captured in clinical notes magnified the sex-based disparities in statin prescriptions. Our analysis also showed that women were more likely than men to be intolerant of statins, when combining structured allergy data with mentions of side effects in clinical notes. This finding has been previously documented [<a href="#bib0019">19</a>,<a href="#bib0020">20</a>], but it is noteworthy that statin intolerance was only documented in 6.0% of women without statin prescriptions, and that the difference between men and women, although statistically significant, was only 0.7% of unprescribed patients, which is of questionable clinical significance. Prior survey-based studies have reported higher rates of statin side effects in women, ranging from 8 to 31% [<a href="#bib0009">9</a>,<a href="#bib0010">10</a>], compared with 6.0% in our study. This is likely due to differences in methodology, where patients self-report statin side effects in surveys at a higher rate than their providers are aware of and documenting in clinical notes.</p>
+<p id="para0029">Possible interventions to address disparities in statin therapy include decision support tools and prompts when clinicians are seeing patients with an ASCVD diagnosis <a href="#bib0021">[21]</a>, <a href="#bib0022">[22]</a>, <a href="#bib0023">[23]</a>. If statins are not prescribed, clear documentation of the reasons why can then be used to develop targeted interventions or alternative non-statin therapies. Further use of NLP approaches in unstructured clinical documentation may identify other barriers to statin use. Effective interventions will need to target the patient, clinician, and system reasons for statin nonadherence, while considering that certain patient groups such as women and racial and ethnic minorities face additional treatment gaps <a href="#bib0024">[24]</a>.</p>
+<p id="para0030">This study should be interpreted within the context of several limitations. First, this was a single health system study in Northern California which limits generalizability to other populations across the United States, although our system comprises an academic hospital, a community hospital, and a community practice network. Second, although we restricted our cohort to those with at least two ASCVD encounters within our system, some patients also received care elsewhere leading to data fragmentation, as evidenced by our patients who did not have a structured statin prescription but had notes indicating that they were taking a statin. Third, we were unable to disaggregate racial and ethnic groups further or include more robust socioeconomic information due to data limitations. Finally, although BERT performed well with internal validity assessment, further study of NLP models’ external generalizability and cost-effectiveness is needed prior to widespread use in clinical practice.</p>
+<p id="para0031">In conclusion, we found that women with ASCVD were under-prescribed statins as compared with men, and this disparity was more prominent when including analysis of clinical notes using NLP. Documentation of reasons for statin non-prescription was less common in clinical notes for women, and women were slightly more likely to have statin intolerance than men. Further work is needed to identify targeted solutions to close this persistent sex-based care gap in secondary ASCVD prevention.</p>
+</div>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h2 class="main-title">Sources of funding</h2>
+<p id="para0033">Dr. Rodriguez was funded by grants from the NIH National Heart, Lung, and Blood Institute (1K01HL144607), the American Heart Association/Harold Amos Faculty Development program, and the Doris Duke Charitable Foundation (Grant #2022051). Dr. Azizi was funded by the American Heart Association Health Tech SFRN Fellowship. The funders of the study had no role in study design, data collection, data analysis, data interpretation, or writing of the report.</p>
+</div>
+<div class="section">
+<a id="sec0008a"><!-- named anchor --></a><h2 class="main-title">CRediT authorship contribution statement</h2>
+<p id="para0033a"><b>Celeste Witting:</b> Conceptualization, Methodology, Investigation. <b>Zahra Azizi:</b> Methodology, Formal analysis, Investigation. <b>Sofia Elena Gomez:</b> Investigation. <b>Alban Zammit:</b> . <b>Ashish Sarraju:</b> Conceptualization, Methodology, Investigation. <b>Summer Ngo:</b> Investigation. <b>Tina Hernandez-Boussard:</b> Conceptualization, Methodology, Investigation, Supervision. <b>Fatima Rodriguez:</b> Conceptualization, Methodology, Investigation, Supervision, Funding acquisition.</p>
+</div>
+<div class="section">
+<a id="id210"><!-- named anchor --></a><h2 class="main-title">Declaration of Competing Interest</h2>
+<p id="para0034">The authors declare the following financial interests/personal relationships which may be considered as potential competing interests.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>S.S. Virani A. Alonso H.J. Aparicio  Heart disease and stroke statistics-2021 update: a report from the American Heart AssociationCirculation14382021e254e74310.1161/CIR.000000000000095033501848PMC13036842</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>S.M. Grundy N.J. Stone A.L. Bailey  2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA guideline on the management of blood cholesterol: Executive summary: a report of the American College of Cardiology/American Heart Association task force on clinical practice guidelinesJ Am Coll Cardiol732420193168320910.1016/j.jacc.2018.11.00230423391</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>J.C. LaRosa S.M. Grundy D.D. Waters  Intensive lipid lowering with atorvastatin in patients with stable coronary diseaseN Engl J Med3521420051425143510.1056/NEJMoa05046115755765</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>Q.A. Truong S.A. Murphy C.H. McCabe A. Armani C.P. Cannon T.I.M.I. Study Group Benefit of intensive statin therapy in women: results from PROVE IT-TIMI 22Circ Cardiovasc Qual Outcomes43201132833610.1161/CIRCOUTCOMES.110.95772021487089PMC3097284</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>Cholesterol Treatment Trialists Collaboration J. Fulcher R. O'Connell  Efficacy and safety of LDL-lowering therapy among men and women: meta-analysis of individual data from 174,000 participants in 27 randomised trialsLancet385997620151397140510.1016/S0140-6736(14)61368-425579834</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>S.A.E. Peters L.D. Colantonio H. Zhao  Sex differences in high-intensity statin use following myocardial infarction in the United StatesJ Am Coll Cardiol711620181729173710.1016/j.jacc.2018.02.03229673463</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>S.S. Virani L.D. Woodard D.J. Ramsey  Gender disparities in evidence-based statin therapy in patients with cardiovascular diseaseAm J Cardiol11512015212610.1016/j.amjcard.2014.09.04125456865</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib0008"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0008"><!-- named anchor --></a>D.C. Eindhoven A.D. Hilt T.C. Zwaan M.J. Schalij C.J.W. Borleffs Age and gender differences in medical adherence after myocardial infarction: women do not receive optimal treatment - the Netherlands claims databaseEur J Prev Cardiol252201818118910.1177/204748731774436329164916</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib0009"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0009"><!-- named anchor --></a>M.G. Nanna T.Y. Wang Q. Xiang  Sex differences in the use of statins in community practiceCirc Cardiovasc Qual Outcomes1282019<span class="object-id">e005562</span>10.1161/CIRCOUTCOMES.118.005562PMC690340431416347</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib0010"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0010"><!-- named anchor --></a>D.G. Karalis R.A. Wild K.C. Maki  Gender differences in side effects and attitudes regarding statin use in the understanding statin use in America and gaps in patient education (USAGE) studyJ Clin Lipidol104201683384110.1016/j.jacl.2016.02.01627578114</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib0011"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0011"><!-- named anchor --></a>E. Olmastroni M.T. Boccalari E. Tragni  Sex-differences in factors and outcomes associated with adherence to statin therapy in primary care: need for customisation strategiesPharmacol Res1552020<span class="object-id">104514</span>10.1016/j.phrs.2019.10451431678211</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib0012"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0012"><!-- named anchor --></a>J.D. Cohen E.A. Brinton M.K. Ito T.A. Jacobson Understanding statin use in America and Gaps in Patient Education (USAGE): an internet-based survey of 10,138 current and former statin usersJ Clin Lipidol63201220821510.1016/j.jacl.2012.03.00322658145</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib0013"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0013"><!-- named anchor --></a>A. Sarraju J. Coquet A. Zammit  Using deep learning-based natural language processing to identify reasons for statin nonuse in patients with atherosclerotic cardiovascular diseaseCommun Med1520228810.1038/s43856-022-00157-wPMC928729535856080</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib0014"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0014"><!-- named anchor --></a>D.K. Arnett R.S. Blumenthal M.A. Albert  2019 ACC/AHA guideline on the primary prevention of cardiovascular disease: executive summary: a report of the American College of Cardiology/American Heart Association task force on clinical practice guidelinesCirculation140112019e563e59510.1161/CIR.000000000000067730879339PMC8351755</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib0015"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0015"><!-- named anchor --></a>A.E.W. Johnson T.J. Pollard L. Shen  Mimic-III, A freely accessible critical care databaseSci Data32016<span class="object-id">160035</span>10.1038/sdata.2016.35PMC487827827219127</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib0016"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0016"><!-- named anchor --></a>U.S. Food &amp; Drug Administration Statins: drug safety communication - FDA requests removal of strongest warning against using cholesterol-lowering statins during pregnancyFDA2022Published online July 20, 2021. Accessed December 2, 2022.<a target="_blank" href="https://www.fda.gov/safety/medical-product-safety-information/statins-drug-safety-communication-fda-requests-removal-strongest-warning-against-using-cholesterol" id="interref0002" rel="noopener noreferrer">https://www.fda.gov/safety/medical-product-safety-information/statins-drug-safety-communication-fda-requests-removal-strongest-warning-against-using-cholesterol</a>Published online July 20, 2021. Accessed December 2, 2022.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib0017"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0017"><!-- named anchor --></a>J. Lewey W.H. Shrank A.D.K. Bowry E. Kilabuk T.A. Brennan N.K. Choudhry Gender and racial disparities in adherence to statin therapy: a meta-analysisAm Heart J1655201366567810.1016/j.ahj.2013.02.011678.e123622903</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">18</span> <a id="bib0018"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0018"><!-- named anchor --></a>M.G. Nanna A.M. Navar P. Zakroysky  Association of patient perceptions of cardiovascular risk and beliefs on statin drugs with racial differences in statin use: insights from the patient and provider assessment of lipid management registryJAMA Cardiol38201873974810.1001/jamacardio.2018.151129898219PMC6656582</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">19</span> <a id="bib0019"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0019"><!-- named anchor --></a>M. Petretta P. Costanzo P. Perrone-Filardi M. Chiariello Impact of gender in primary prevention of coronary heart disease with statin therapy: a meta-analysisInt J Cardiol13812010253110.1016/j.ijcard.2008.08.00118793814</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">20</span> <a id="bib0020"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0020"><!-- named anchor --></a>R.N. Bukkapatnam N.B. Gabler W.R. Lewis Statins for primary prevention of cardiovascular mortality in women: a systematic review and meta-analysisPrev Cardiol1322010849010.1111/j.1751-7141.2009.00059.x20377811</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">21</span> <a id="bib0021"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0021"><!-- named anchor --></a>A. Vani K. Kan E. Iturrate  Leveraging clinical decision support tools to improve guideline-directed medical therapy in patients with atherosclerotic cardiovascular disease at hospital dischargeCardiol J295202279179710.5603/CJ.a2020.012632986236PMC9550339</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">22</span> <a id="bib0022"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0022"><!-- named anchor --></a>S. Adusumalli J.E. Westover D.S. Jacoby  Effect of passive choice and active choice interventions in the electronic health record to cardiologists on statin prescribing: a cluster randomized clinical trialJAMA Cardiol612021404810.1001/jamacardio.2020.473033031534PMC7542520</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">23</span> <a id="bib0023"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0023"><!-- named anchor --></a>N.N. Shah L. Ghazi Y. Yamamoto  Rationale and design of a pragmatic trial aimed at improving treatment of hyperlipidemia in outpatients with very high risk atherosclerotic cardiovascular disease: a pragmatic trial of messaging to providers about treatment of hyperlipidemia (PROMPT-LIPID)Am Heart J2532022768510.1016/j.ahj.2022.07.00235841944PMC9936562</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">24</span> <a id="bib0024"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0024"><!-- named anchor --></a>K.C. Ferdinand F.F. Senatore H. Clayton-Jeter  Improving medication adherence in cardiometabolic disease: practical and regulatory implicationsJ Am Coll Cardiol694201743745110.1016/j.jacc.2016.11.03428126162PMC5604316</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0010"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0032a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id211" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC10147966.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="ack0001"><!-- named anchor --></a><h2 class="main-title">Disclosures</h2>
+<p id="para0035">Dr. Rodriguez reports consulting fees from HealthPals, Novartis, NovoNordisk, and AstraZeneca outside the submitted work. ZA was funded by the American Heart Association Health Tech SFRN Fellowship. The remaining authors have nothing to disclose.</p>
+</div>
+<div class="back-section">
+<a id="id212"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="sec0009"><!-- named anchor --></a><p id="para0008a"><span class="generated">[3]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2023.100496" id="interref0001" rel="noopener noreferrer">doi:10.1016/j.ajpc.2023.100496</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Original Research Contribution</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Statins</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Sex</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Atherosclerotic cardiovascular disease</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

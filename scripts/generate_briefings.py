@@ -18,6 +18,7 @@ from pathlib import Path
 
 from briefing_content import DISCLOSURE, article_source, fingerprint, validate_draft, validate_narration
 from publication_status import verify_publication
+from content_policy import allows_automated_briefing
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = 'data/podcast-state.json'
@@ -67,6 +68,10 @@ def prepare(root, config, batch_path, selected=None):
     for entry in index['articles']:
         pmcid = entry['pmcid']
         article = read_json(root / f'data/articles/{pmcid}.json', {})
+        if not allows_automated_briefing(article):
+            if selected == pmcid:
+                print(f'{pmcid}: automated briefings currently require CC BY; not reserved', flush=True)
+            continue
         source_hash = fingerprint(article)
         previous = podcasts.get(pmcid, {})
         newly_seen = pmcid not in state['seen']
@@ -205,6 +210,8 @@ def generate(root, config, batch):
         previous_summary = summaries.get(pmcid)
         try:
             article = read_json(root / f'data/articles/{pmcid}.json', {})
+            if not allows_automated_briefing(article):
+                raise ValueError('The source license is not eligible for automated briefings')
             if fingerprint(article) != item['sourceHash']:
                 raise ValueError('The source changed after generation was reserved')
             verify_publication(article)

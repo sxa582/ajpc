@@ -1,6 +1,6 @@
 # AJPC Native Article Reader
 
-This project converts the supplied AJPC landing-page concept into a static journal website that can display eligible **CC BY** articles directly on the AJPC domain.
+This project converts the supplied AJPC landing-page concept into a static journal website that can display eligible **CC BY, CC BY-NC, and CC BY-NC-ND** articles for this noncommercial site directly on the AJPC domain.
 
 ## What is included
 
@@ -12,9 +12,9 @@ This project converts the supplied AJPC landing-page concept into a static journ
 - `data/articles.json` — journal article index
 - `data/articles/PMC....json` — one structured JSON file per article
 - `scripts/import_pmc.py` — imports one PMC JATS XML record
-- `scripts/sync_ajpc.py` — finds AJPC records in PMC, accepts only strict CC BY articles, and rebuilds the site index
+- `scripts/sync_ajpc.py` — finds AJPC records in PMC, checks verified article-level reuse licenses, and rebuilds the site index
 
-The library contains JATS-derived full text for eligible articles. It covers strict CC BY articles available in PMC; it is not a complete publisher catalog, and newly published papers can appear on the publisher's site before they reach PMC.
+The library contains JATS-derived full text for eligible articles. CC BY articles use the HTML reader; CC BY-NC and CC BY-NC-ND articles retain their complete original JATS XML and use source-preserving HTML generated with NLM’s pinned JATS stylesheet. Original PDFs remain linked from PMC. It covers verified reusable articles available in PMC; it is not a complete publisher catalog, and newly published papers can appear on the publisher's site before they reach PMC.
 
 ## Preview locally
 
@@ -33,6 +33,8 @@ http://localhost:8000/
 
 ## Import all eligible AJPC articles
 
+Install the reviewed source-rendering dependency first: `python -m pip install 'lxml==6.1.1'`.
+
 NCBI asks automated clients to identify themselves with a contact email. Set it before running the synchronization:
 
 ```bash
@@ -47,7 +49,7 @@ $env:NCBI_EMAIL="your-email@journal.org"
 python scripts/sync_ajpc.py --download-assets --keep-going
 ```
 
-The script paginates all PMC search results, downloads JATS XML through NCBI EFetch, checks each article’s license, and skips anything that is not strict CC BY. There is no default 1,000-record cap. `--limit N` explicitly limits a refresh; `--pmcid` refreshes selected records. Both retain unrelated existing entries.
+The script paginates all PMC search results, downloads JATS XML through NCBI EFetch, checks each article’s license, and accepts CC BY, CC BY-NC, and CC BY-NC-ND versions 3.0 and 4.0 for the confirmed noncommercial use recorded in `config/site.json`. Other or unverified licenses are excluded and identified in the sync report. Noncommercial-licensed articles retain an exact copy of their original JATS XML and a complete HTML rendering generated with NLM’s pinned stylesheet. SHA-256 checks validate the stored XML and rendered HTML. A text-conservation check rejects missing body/back-matter passages. Figures and supplemental files use official versioned PMC Cloud URLs; original inline graphics missing there are restored from Europe PMC’s public supplementary-file archive, preserving credits and rights notices in the rendered work. Automated rewriting and reference-author enrichment are not applied to these sources. There is no default 1,000-record cap. `--limit N` explicitly limits a refresh; `--pmcid` refreshes selected records. Both retain unrelated existing entries.
 
 E-utilities requests share one rate limiter, including PubMed reference enrichment. Transient errors, HTTP 429 responses, and incomplete downloads are retried with bounded backoff. Figure files come from the official versioned [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/), rather than scraped article pages. Image signatures are checked before files replace existing assets, and unchanged cloud ETags allow valid local figures to be reused.
 
@@ -68,6 +70,7 @@ This maintenance command updates local files as it goes and returns failure if a
 Run the offline checks before publishing:
 
 ```bash
+python -m pip install 'lxml==6.1.1'
 python -m unittest discover -s tests -v
 node --test tests/test_site.cjs
 ```
@@ -101,7 +104,7 @@ For a production journal site, run `sync_ajpc.py` on a schedule, commit or publi
 2. Do not import articles that are merely present in PMC but are not reusable under the required license.
 3. Review figure and table credit lines for third-party material excluded from the article-level CC license.
 4. Use the PubMed status checks for automated briefings and continue to review publisher notices; PubMed can lag corrections and retractions.
-5. Have Elsevier or the journal’s publishing contact approve use of publisher trademarks, logos, and branded PDF files separately from article copyright.
+5. Article reuse licenses do not grant standalone publisher branding or endorsement rights. Preserve the original article notices and review separate website branding with the journal.
 
 ## Official technical references
 

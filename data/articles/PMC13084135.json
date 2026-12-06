@@ -17,6 +17,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
   "authors": [
     {
       "given": "Adi",
@@ -67,7 +68,19 @@
   ],
   "abstract": [
     {
-      "html": "•Machine-learning model developed to estimate biological age from CBC parameters.•Model trained in 53,355 NHANES participants and applied to 109,844 hospital patients.•CBC-derived HemeAge phenotypes is associated mortality independent of demographics and comorbidities.•Accelerated aging showed higher mortality and MACE risk; resilient aging showed lower risk.•CBC-based biological age offers an accessible tool for cardiovascular risk stratification."
+      "html": "<strong>Background:</strong> Chronological age inadequately reflects aging variability and cardiovascular risk. Biological age derived from routine complete blood count (CBC) parameters may provide a more actionable marker."
+    },
+    {
+      "html": "<strong>Objective:</strong> To develop a machine learning model of biological age using CBC data (HemeAge) and evaluate associations with mortality and major adverse cardiovascular events (MACE) in two large cohorts."
+    },
+    {
+      "html": "<strong>Methods:</strong> An XGBoost model was trained on 53,355 NHANES participants (1999–2010) to predict chronological age from CBC parameters. The model was applied to 109,844 Houston Methodist CVD Registry patients, generating &quot;delta age&quot; (predicted minus chronological age). Patients were classified as Resilient (delta &lt; –10), Proportionate (–10 ≤ delta ≤ 10), or Accelerated (delta &gt; 10). Cox models assessed mortality and MACE risk, adjusting for demographics and clinical factors."
+    },
+    {
+      "html": "<strong>Results:</strong> Red cell distribution width, mean cell volume, and neutrophil count were key age predictors. Accelerated aging associated with increased mortality risk (HR 3.05, 95% CI 2.41–3.85) and MACE (HR 1.37, 95% CI 1.24–1.51) versus proportionate aging. Resilient aging conferred reduced risk for mortality (HR 0.59, 95% CI 0.52–0.68) and MACE (HR 0.76, 95% CI 0.72–0.81). Associations were strongest in midlife (ages 40–80) and for death and heart failure outcomes and persisted across age-stratified and continuous models."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> HemeAge independently predicts mortality and cardiovascular risk beyond chronological age. These accessible hematologic markers may enhance risk stratification and inform targeted prevention strategies."
     }
   ],
   "sections": [
@@ -501,5 +514,5 @@
     }
   ],
   "source": "PMC EFetch JATS XML",
-  "contentHash": "d8b8eb3a7d39099c90392859cc4add218bd7b02dd3903c8ef49544f1f33d881c"
+  "contentHash": "098d958756748910785ca12d23243174af0d9afc4469b15610e69536a262a28d"
 }

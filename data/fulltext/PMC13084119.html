@@ -1,0 +1,346 @@
+<!doctype html>
+<html>
+<head>
+<title>De Filippo, Codicè, Tavelli, Sanavia, Sartori, Bosio, Ranzenigo, Guida, Gori, Taramasso, Squillace, Meynet, De Guidi, Vergori, Guaraldi, Fariselli, De Ferrari, D’Ascenzo, and Calcagno: A machine learning-derived cardiovascular risk score in people with HIV: the ML-ICONA score</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2026 The Authors. Published by Elsevier B.V.</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2026, </p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc/4.0/<p id="id1">This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>24 July 2025</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>24 February 2026</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>25 February 2026</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>April 2026</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>26 February 2026</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>26</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>505646<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>101511</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC13084119</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC13084119.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>13084119</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>13084119</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>42006410</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2026.101511</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(26)00105-4</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>101511</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">A machine learning-derived cardiovascular risk score in people with HIV: the ML-ICONA score</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Ovidio De Filippo<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Francesco Codicè<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Alessandro Tavelli<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0004">d</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Tiziana Sanavia<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Flavio Sartori<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Andrea Bosio<span class="generated">[</span><a href="#aff0005">e</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Martina Ranzenigo<span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0007">g</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id9"><!-- named anchor --></a>Alessandra Guida<span class="generated">[</span><a href="#aff0008">h</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id10"><!-- named anchor --></a>Andrea Gori<span class="generated">[</span><a href="#aff0009">i</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0010">j</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id11"><!-- named anchor --></a>Lucia Taramasso<span class="generated">[</span><a href="#aff0011">k</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id12"><!-- named anchor --></a>Nicola Squillace<span class="generated">[</span><a href="#aff0012">l</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id13"><!-- named anchor --></a>Pierre Meynet<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0013">m</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id14"><!-- named anchor --></a>Benedetta De Guidi<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0013">m</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id15"><!-- named anchor --></a>Alessandra Vergori<span class="generated">[</span><a href="#aff0014">n</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id16"><!-- named anchor --></a>Giovanni Guaraldi<span class="generated">[</span><a href="#aff0015">o</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0016">p</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id17"><!-- named anchor --></a>Piero Fariselli<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id18"><!-- named anchor --></a>Gaetano Maria De Ferrari<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0013">m</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id19"><!-- named anchor --></a>Fabrizio D’Ascenzo<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0013">m</a><span class="generated">]</span><span class="generated">[</span><a href="#fn2">2</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:fabrizio.dascenzo@gmail.com" target="_blank" rel="noopener noreferrer">fabrizio.dascenzo@gmail.com</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id20"><!-- named anchor --></a>Andrea Calcagno<span class="generated">[</span><a href="#aff0005">e</a><span class="generated">]</span><span class="generated">[</span><a href="#aff0017">q</a><span class="generated">]</span><span class="generated">[</span><a href="#fn2">2</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Division of Cardiology, Cardiovascular and Thoracic Department, "Citta della Salute e della Scienza" Hospital, Turin, Italy</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Computational Biomedicine Unit, Department of Medical Sciences, University of Torino, Turin, Italy</p>
+<p class="metadata-entry"><a id="aff0003"><!-- named anchor --></a><span class="generated">[</span>c<span class="generated">] </span>Icona Foundation, Milan, Italy</p>
+<p class="metadata-entry"><a id="aff0004"><!-- named anchor --></a><span class="generated">[</span>d<span class="generated">] </span>National PhD Programme in One Health approaches to infectious diseases and life science research, Department of Public Health, Experimental and Forensic Medicine, University of Pavia, Pavia, 27100, Italy</p>
+<p class="metadata-entry"><a id="aff0005"><!-- named anchor --></a><span class="generated">[</span>e<span class="generated">] </span>Unit of Infectious Diseases, Department of Medical Sciences, University of Turin, Turin, Italy</p>
+<p class="metadata-entry"><a id="aff0006"><!-- named anchor --></a><span class="generated">[</span>f<span class="generated">] </span>San Raffaele Vita-Salute University, Milan, Italy</p>
+<p class="metadata-entry"><a id="aff0007"><!-- named anchor --></a><span class="generated">[</span>g<span class="generated">] </span>IRCCS San Raffaele Scientific Institute, Department of Infectious Diseases, Milan, Italy</p>
+<p class="metadata-entry"><a id="aff0008"><!-- named anchor --></a><span class="generated">[</span>h<span class="generated">] </span>Infectious Diseases and Gender Medicine Unit, Cotugno Hospital, AORN dei Colli, Naples, Italy</p>
+<p class="metadata-entry"><a id="aff0009"><!-- named anchor --></a><span class="generated">[</span>i<span class="generated">] </span>Infectious Diseases and Immunopathology, Department of Clinical Sciences, University of Milan, Luigi Sacco Hospital, Milan, Italy</p>
+<p class="metadata-entry"><a id="aff0010"><!-- named anchor --></a><span class="generated">[</span>j<span class="generated">] </span>III Division of Infectious Diseases, ASST Fatebenefratelli Sacco, Luigi Sacco Hospital, Milan, Italy</p>
+<p class="metadata-entry"><a id="aff0011"><!-- named anchor --></a><span class="generated">[</span>k<span class="generated">] </span>Infectious Disease Clinic, IRCCS Ospedale Policlinico San Martino, Genova, Italy</p>
+<p class="metadata-entry"><a id="aff0012"><!-- named anchor --></a><span class="generated">[</span>l<span class="generated">] </span>Clinic of Infectious Disease, Fondazione IRCCS San Gerardo dei Tintori, Monza, Italy</p>
+<p class="metadata-entry"><a id="aff0013"><!-- named anchor --></a><span class="generated">[</span>m<span class="generated">] </span>Department of Medical Sciences, University of Turin, Turin, Italy</p>
+<p class="metadata-entry"><a id="aff0014"><!-- named anchor --></a><span class="generated">[</span>n<span class="generated">] </span>Viral Immunodeficiencies Unit, National Institute for Infectious Diseases Lazzaro Spallanzani IRCCS, Rome, Italy</p>
+<p class="metadata-entry"><a id="aff0015"><!-- named anchor --></a><span class="generated">[</span>o<span class="generated">] </span>Department of Infectious Diseases, Azienda Ospedaliero-Universitaria di Modena, Policlinico di Modena, Modena, Italy</p>
+<p class="metadata-entry"><a id="aff0016"><!-- named anchor --></a><span class="generated">[</span>p<span class="generated">] </span>Department of Surgical, Medical, Dental, and Morphological Sciences University of Modena and Reggio Emilia, Modena, Italy</p>
+<p class="metadata-entry"><a id="aff0017"><!-- named anchor --></a><span class="generated">[</span>q<span class="generated">] </span>Department of Translational Medicine, University of Eastern Piedmont, Novara, Italy</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id21"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎<span class="generated">] </span>Corresponding author at: Division of Cardiology, University of Turin, Corso Bramante n 88. <a href="mailto:fabrizio.dascenzo@gmail.com" target="_blank" rel="noopener noreferrer">fabrizio.dascenzo@gmail.com</a></p>
+<p class="metadata-entry"><a id="fn1"><!-- named anchor --></a></p><p id="notep0001">1 These authors equally contributed to this work and share first authorship</p>
+<p class="metadata-entry"><a id="fn2"><!-- named anchor --></a></p><p id="notep0002">2 joint last authorship</p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<h5 class="label">1</h5>
+<p id="para0003">By the end of 2022, approximately 39 million people worldwide were living with Human Immunodeficiency Virus (HIV). Widespread adoption of combination active antiretroviral therapy (cART) has substantially prolonged the lifespan of people living with HIV (PWH). Nevertheless, morbidity and mortality remain higher than in the general population, largely driven by cardiovascular (CV) disease [<a href="#bib0001">1</a>].</p>
+<p id="para0004">Epidemiological studies report a 1.5– to 2–fold higher CV risk in PWH, even among those with full viral suppression, reflecting a complex interplay of poor control of CV risk factors, immune dysregulation, inflammation, metabolic derangements, and exposure to antiretroviral drugs. Nevertheless, the association between integrase strand transfer inhibitors (INSTIs) and CV events remains a matter of ongoing and substantial debate [<a href="#bib0001">1</a>,<a href="#bib0002">2</a>]. European Society of Cardiology (ESC) guidelines recommend the use of SCORE2 [<a href="#bib0003">3</a>] for risk estimation in PWH; however, this tends to underestimate their CV risk. HIV-specific models (e.g. D:A:D score) partially address this gap but still show limited discrimination and calibration across cohorts [<a href="#bib0004">4</a>].</p>
+<p id="para0005">Machine learning (ML) approaches, allowing for integration of multiple variables, may improve risk prediction, particularly in populations with low event rates. In this context, we developed and validated a ML-based CV risk prediction model for PWH, named ICONA-ML, derived from the Italian Cohort Naïve Antiretrovirals (ICONA) Foundation Study [<a href="#bib0005">5</a>]. Model performance in predicting the risk of long-term major cardiovascular events was compared with ESC SCORE-2.</p>
+</div>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<h5 class="label">2</h5>
+<p id="para0006">The ICONA Foundation Study is a multicentre, prospective observational cohort enrolling PWH across Italy since 2008. Epidemiological, clinical, laboratory, and treatment-related data were systematically collected in an electronic case report form (<a target="_blank" href="http://www.icona.org" id="interref0001" rel="noopener noreferrer">www.icona.org</a>). All participants provided written informed consent, in accordance with the ethical standards of the committee on human experimentation and the Helsinki Declaration (last amendment October 2013).</p>
+<p id="para0007">The derivation cohort included all participants without previous CV events and with at least 10 years of follow-up. Baseline features included age, sex at birth, smoking status, hypertension, diabetes mellitus, dyslipidaemia, blood pressure, lipid profile, baseline CD4+ cell count at ART initiation, HIV RNA levels at ART initiation, and cumulative exposure to cART drugs. The primary endpoint was a composite of mutually exclusive events, including CV death, myocardial infarction, unplanned coronary revascularization, or stroke, assessed over 10 years.</p>
+<p id="para0008">Categorical variables are reported as counts and percentages, and continuous variables as mean ± standard deviation or median and interquartile range (IQR). Differences between continuous variables were assessed using parametric tests (T-test) or non-parametric tests (Mann-Whitney U test), depending on data distribution. The chi-square test was employed to evaluate differences between categorical variables.</p>
+<p id="para0009">The ICONA-ML model was developed using a regularized logistic regression algorithm implemented using Python 3.10 programming language and the Scikit-learn library. L1–L2 regularization was applied to mitigate overfitting and improve model generalizability. Associated hyperparameters were fine-tuned through a 5-fold cross-validation within the training set. The a priori candidate feature set (see Supplementary Table 3) included traditional CV predictors (e.g. age, sex, smoking, diabetes, BMI, systolic blood pressure/antihypertensive treatment, lipid measures/lipid-lowering treatment, family history), routine laboratory measures (e.g. renal function), and HIV-related factors (e.g. current/nadir CD4, HIV RNA and cumulative exposure to major cART drug classes); all candidates were entered into the modelling pipeline and retained only if they provided incremental predictive value, with non-contributory variables excluded when they did not improve discrimination and overall performance during cross-validation. Overall performance was evaluated using ten-fold cross-validation across the full ICONA dataset. In each iteration, nine folds were used for training and one for testing, with performance metrics averaged across folds (<b>see</b>
+<a href="#fig0001">Central Illustration</a>). Model performance was compared with ESC SCORE2 applied to the same cohort. Sensitivity, specificity, Area Under the Receiver Operating Characteristic Curve (AUC-ROC), and Area Under the Precision-Recall Curve (AUCPRC) were calculated for both models.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Central Illustration</h5>
+<div class="caption"><p class="first" id="id22"><b>ICONA-ML score</b>. <i>Top panel</i>: SHapley Additive exPlanations (SHAP) Summary Plot: Feature Contributions to Cardiovascular Risk Prediction. <i>Bottom left panel</i>: process of development of ICONA-ML model. The model was trained using L1-L2 regularization to minimize overfitting and enhance generalizability. Associated hyperparameters were fine-tuned through a 5-fold cross-validation within the training set. The model's performance was assessed using 10-fold cross-validation within the main ICONA dataset. In each iteration, nine folds were used for training and one for testing, with metrics calculated by averaging the results across all folds. <i>Bottom right panel</i>: Receiver Operating Characteristic (ROC) curve Comparison: ICONA-ML Score vs European Society of Cardiology (ESC) Score 2. <i>Legend</i>. PI: Protease Inhibitors; DM: diabetes mellitus; NNRTI: Non-nucleoside reverse transcriptase inhibitors; INSTI: integrase Strand Transfer Inhibitor; HDL: high density lipoprotein. ROC: Receiver Operating Characteristic.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084119.1/gr1.jpg">
+</div>
+</div>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<h5 class="label">3</h5>
+<p id="para0010">In the derivation cohort of 10,825 participants, 193 (1.7 %) experienced the primary endpoint at 10 years follow-up (<b>Supplementary Table 1</b>). Participants with events were older (mean age 52 ± 11 vs. 37±12 years, <i>p</i> &lt; 0.001), more frequently smokers (55 % vs. 42 %, <i>p</i> &lt; 0.001), and had a higher prevalence of hypertension, diabetes mellitus, dyslipidaemia, and family history of CVD. They also showed lower baseline CD4+ cell counts (292±259 vs. 354±268.7 cells/mm<sup>3</sup>, <i>p</i> = 0.002). Exposure to protease inhibitors (PIs) and INSTIs was more common among participants with events (54 % and 75.6 %, vs. 40.5 % and 64 %, respectively, both <i>p</i> &lt; 0.001), although the duration of exposure did not differ significantly (<b>Supplementary Table 2</b>).</p>
+<p id="para0011">In the ML analysis, age, sex at birth, smoking status at enrolment, hypertension, dyslipidaemia (along with total cholesterol and low-density lipoprotein), and diabetes mellitus showed the strongest association with the primary endpoint. By contrast, CD4+ count and cART drugs were not among the most relevant features (<b>see</b>
+<a href="#fig0001">Central Illustration</a>). Mean Absolute SHapley Additive exPlanations (SHAP) values of relevant variables are reported in the <a href="#fig0001">Central Illustration</a><b>.</b></p>
+<p id="para0012">In the derivation cohort, the ICONA-ML model achieved an AUC of 0.87 ± 0.04, with high sensitivity (0.94 ± 0.04) and moderate specificity (0.62 ± 0.03). In comparison, SCORE2 yielded an AUC of 0.83 ± 0.02, with a slightly lower sensitivity (0.92 ± 0.05) and a lower specificity (0.53 ± 0.03) than ICONA-ML. ICONA-ML also demonstrated higher precision (0.04 ± 0.00 vs. 0.03 ± 0.00) and a superior AUCPRC (0.13 ± 0.04 vs. 0.11 ± 0.04) (<b>Supplementary Table 4</b>).</p>
+<p id="para0013">Participants were ranked by predicted 10-year cardiovascular risk and stratified into deciles to examine risk gradients and calibration across the full prediction spectrum. Observed 10-year event rates increased monotonically across deciles, with the greatest separation in the highest two deciles (observed 10-year event rate 9.6 %). For clinical interpretability, adjacent deciles were collapsed into three strata: low (deciles 1–4), moderate (deciles 5–8), and high (deciles 9–10), and observed and predicted event rates were compared across strata (<b>Supplementary Figures 1–2</b>).</p>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<h5 class="label">4</h5>
+<p id="para0014">To the best of our knowledge, this is the first study to apply a ML–based model to long-term cardiovascular risk prediction for primary prevention in PWH. ICONA-ML demonstrated high discrimination and sensitivity, with improved precision and AUCPRC compared with ESC SCORE2, underscoring the superiority of ML-based approaches in handling class imbalances [<a href="#bib0006">6</a>].</p>
+<p id="para0015">Although overall accuracy was comparable between ICONA-ML and SCORE2 [<a href="#bib0003">3</a>], the latter may underestimate CV risk in PWH due to the absence of HIV-related variables. Notably, even if both traditional CV and HIV-specific risk factors were included in our model, conventional CV risk factors contributed most strongly to risk prediction, while CD4+ cell count and antiretroviral drug exposure had a more limited impact. This suggests that chronic metabolic and lifestyle-related conditions might outweigh immunological and virological parameters in long-term cardiovascular risk estimation. Despite its strong association with CV risk [<a href="#bib0007">7</a>], the relatively limited contribution of CD4+ cell count may reflect its ability to capture inflammatory status only within a limited temporal window. With respect to cART, it should be acknowledged that certain drugs may be prescribed preferentially to individuals with specific characteristics, such as renal dysfunction or resistance-associated mutations, which could indirectly influence CV risk [<a href="#bib0002">2</a>].</p>
+<p id="para0016">From a clinical standpoint, ICONA-ML high sensitivity could be particularly useful for early identification of high-risk participants who could benefit from intensive primary prevention strategies. Furthermore, ICONA-ML can guide clinicians in categorizing participants into risk levels (low, moderate, high), tailoring management plans.</p>
+</div>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h2 class="main-title">Limitations</h2>
+<h5 class="label">5</h5>
+<p id="para0017">This study has several limitations. The evolving nature of antiretroviral therapy and management may not be fully captured, especially considering the retrospective nature of the study. The relatively low number of CV events may have led to some degree of overfitting, despite cross-validation. Some immune-history metrics (e.g. CD4/CD8 ratio, CD4 nadir and cumulative viremia) were unavailable, not reliably ascertainable, or not retained after cross-validated feature selection; thus, their potential incremental contribution to prediction could not be fully evaluated. The decile-based stratification was used to describe calibration and clinically interpretable risk gradients; the resulting categories should not be interpreted as treatment thresholds and would require external validation and clinical-utility assessment before being used for decision-making. Furthermore, the study cohort consisted predominantly of Caucasian individuals of Italian origin, potentially limiting generalizability. Finally, emerging biomarkers and imaging markers of subclinical atherosclerosis were not included and may further enhance risk prediction in future iterations of the model.</p>
+</div>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h2 class="main-title">Conclusion</h2>
+<h5 class="label">6</h5>
+<p id="para0018">ICONA-ML is a novel ML-based tool for CV risk prediction in PWH for primary prevention. By providing high sensitivity and clinically actionable risk stratification, it may support earlier and more personalized preventive interventions. External validation in diverse populations is warranted before widespread clinical implementation.</p>
+</div>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h2 class="main-title">Disclosures</h2>
+<p id="para0019">Conflict of interest: none declared.</p>
+</div>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h2 class="main-title">Funding</h2>
+<p id="para0020">This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. The Icona Foundation is supported by unrestricted grants from <span class="funding-source">Gilead Sciences, ViiV Healthcare, Merck Sharp &amp; Dohme, and Janssen-Cilag</span>. The funders of the ICONA Foundation had no role in the study design, data collection, analysis, decision to publish, or preparation of this study.</p>
+</div>
+<div class="section">
+<a id="sec0009"><!-- named anchor --></a><h2 class="main-title">Data availability statement</h2>
+<p id="para0021">The datasets generated during the current study are not publicly available because they contain sensitive data to be treated under data protection laws and regulations. Appropriate agreement of data sharing can be arranged after a reasonable request to the corresponding author.</p>
+</div>
+<div class="section">
+<a id="sec0009a"><!-- named anchor --></a><h2 class="main-title">CRediT authorship contribution statement</h2>
+<p id="para0021a"><b>Ovidio De Filippo:</b> Writing – review &amp; editing, Writing – original draft, Validation, Supervision, Project administration, Methodology, Data curation, Conceptualization. <b>Francesco Codicè:</b> Writing – review &amp; editing, Writing – original draft, Validation, Supervision, Software, Methodology, Investigation, Formal analysis, Data curation. <b>Alessandro Tavelli:</b> Writing – review &amp; editing, Validation, Supervision, Methodology, Investigation, Data curation. <b>Tiziana Sanavia:</b> Writing – review &amp; editing, Writing – original draft, Validation, Supervision, Software, Methodology, Formal analysis, Data curation. <b>Flavio Sartori:</b> Writing – review &amp; editing, Supervision. <b>Andrea Bosio:</b> Writing – review &amp; editing, Investigation, Data curation. <b>Martina Ranzenigo:</b> Writing – review &amp; editing, Investigation, Data curation. <b>Alessandra Guida:</b> Writing – review &amp; editing, Investigation, Data curation. <b>Andrea Gori:</b> Writing – review &amp; editing, Validation, Supervision. <b>Lucia Taramasso:</b> Writing – review &amp; editing, Validation, Supervision. <b>Nicola Squillace:</b> Writing – review &amp; editing, Validation, Supervision. <b>Pierre Meynet:</b> Writing – review &amp; editing, Writing – original draft, Investigation, Data curation. <b>Benedetta De Guidi:</b> Writing – review &amp; editing, Writing – original draft, Investigation, Data curation. <b>Alessandra Vergori:</b> Writing – review &amp; editing. <b>Giovanni Guaraldi:</b> Writing – review &amp; editing, Validation, Supervision. <b>Piero Fariselli:</b> Writing – review &amp; editing, Software, Formal analysis. <b>Gaetano Maria De Ferrari:</b> Writing – review &amp; editing, Validation, Supervision. <b>Fabrizio D’Ascenzo:</b> Writing – review &amp; editing, Writing – original draft, Validation, Supervision, Project administration, Methodology, Investigation, Data curation, Conceptualization. <b>Andrea Calcagno:</b> Writing – review &amp; editing, Writing – original draft, Validation, Supervision, Project administration, Methodology, Data curation, Conceptualization.</p>
+</div>
+<div class="section">
+<a id="coi0001"><!-- named anchor --></a><h2 class="main-title">Declaration of competing interest</h2>
+<p id="para0023">The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>A.S.V. Shah D. Stelzle K.K. Lee  Global burden of atherosclerotic cardiovascular disease in people living with HIVCirculation1381120181100111210.1161/CIRCULATIONAHA.117.03336929967196PMC6221183</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>B. Neesgaard L. Greenberg J.M. Miró  Associations between integrase strand-transfer inhibitors and cardiovascular disease in people living with HIV: a multicentre prospective study from the RESPOND cohort consortiumLancet HIV972022e474e48510.1016/S2352-3018(22)00094-735688166</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>S. Hageman L. Pennells F. Ojeda  SCORE2 risk prediction algorithms: new models to estimate 10-year risk of cardiovascular disease in EuropeEur Heart J422520212439245410.1093/eurheartj/ehab30934120177PMC8248998</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>J. Yu X. Liu Z. Zhu  Prediction models for cardiovascular disease risk among people living with HIV: a systematic review and meta-analysisFront Cardiovasc Med10202310.3389/fcvm.2023.1138234PMC1007715237034346</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>Monforte A d’Arminio Lepri AC G. Rezza  Insights into the reasons for discontinuation of the first highly active antiretroviral therapy ART regimen in a cohort of antiretroviral naïve participantsAIDS145200049950710.1097/00002030-200003310-0000510780712</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>T.F. Lüscher F.A. Wenzl F. D’Ascenzo P.A. Friedman C. Antoniades Artificial intelligence in cardiovascular medicine: clinical applicationsEur Heart J454020244291430410.1093/eurheartj/ehae46539158472</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>K.A. Lichtenstein C. Armon K. Buchacz  Low CD4+ T cell count is a risk factor for cardiovascular disease events in the HIV outpatient studyClin Infect Dis.514201043544710.1086/65514420597691</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0011"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0022a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id23" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084119.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="ack0001"><!-- named anchor --></a><h2 class="main-title">Acknowledgments</h2>
+<p id="para0024">Icona Foundation Study Group</p>
+<p id="para0025"><span>BOARD OF DIRECTORS</span>: A d’Arminio Monforte (President), A Antinori (Vice-President), S Antinori, A Castagna, R Cauda, G Di Perri, E Girardi, R Iardino, A Lazzarin, GC Marchetti, C Mussini, E Quiros-Roldan, L Sarmati, B Suligoi, F von Schloesser, P Viale.</p>
+<p id="para0026"><span>SCIENTIFIC SECRETARY</span>: A d’Arminio Monforte, A Antinori, A Castagna, F Ceccherini-Silberstein, A Cingolani, A Cozzi-Lepri, A Di Biagio, E Girardi, A Gori, S Lo Caputo, G Marchetti, F Maggiolo, C Mussini, M Puoti, CF Perno, C Torti.</p>
+<p id="para0027"><span>STEERING COMMITTEE</span>: A Antinori, A Bandera, S Bonora, A Calcagno, D Canetti, A Castagna, F Ceccherini-Silberstein, A Cervo, A Cingolani, P Cinque, A Cozzi-Lepri, A d’Arminio Monforte, A Di Biagio, R Gagliardini, A Giacomelli, E Girardi, N Gianotti, A Gori, G Guaraldi, S Lanini, G Lapadula, M Lichtner, A Lai, S Lo Caputo, G Madeddu, F Maggiolo, V Malagnino, G Marchetti, A Mondi, V Mazzotta, C Mussini, S Nozza, CF Perno, S Piconi, C Pinnetti, M Puoti, E Quiros Roldan, R Rossotti, S Rusconi, MM Santoro, A Saracino, L Sarmati, V Spagnuolo, N Squillace, V Svicher, L Taramasso, C Torti, A Vergori.</p>
+<p id="para0028"><span>STATISTICAL AND MONITORING TEAM</span>: A Cozzi-Lepri, S De Benedittis, I Fanti, M Giotta, C Marelli, A Rodano’, A Tavelli.</p>
+<p id="para0029"><span>COMMUNITY ADVISORY BOARD</span>: M Cernuschi, L Cosmaro, A Perziano, V Calvino, D Russo, M Farinella, N Policek, VL Del Negro.</p>
+<p id="para0030"><span>BIOLOGICAL BANK INMI AND SAN PAOLO</span>: M Augello, S Carrara, S Graziano, G Prota, S Truffa, D Vincenti, R Rovito, M Sgarlata.</p>
+<p id="para0031"><span>PARTICIPATING PHYSICIANS AND CENTERS</span>: Italy A Giacometti, A Costantini, V Barocci (Ancona); A Saracino, C Santoro, E Milano (Bari); L Comi, C Suardi (Bergamo); P Viale, L Badia, S Cretella (Bologna); EM Erne, A Pieri (Bolzano); E Quiros Roldan, E Focà (Brescia); B Menzaghi, C Abeli (Busto Arsizio); L Chessa, F Pes (Cagliari); P Maggi, L Alessio (Caserta); G Nunnari, BM Celesia (Catania); J Vecchiet, K Falasca (Chieti); A Pan, S Dal Zoppo (Cremona); D Segala (Ferrara); F Bartalesi, A Bartoloni, B Borchi, C Costa (Firenze); S Lo Caputo, S Ferrara (Foggia); M Bassetti, E Pontali, S Blanchi, N Bobbio (Genova); C. Del Borgo, R. Marocco, G. Mancarella (Latina); S Piconi, C Molteni (Lecco); S Rusconi, G Canavesi (Legnano); G Pellicanò, Russotto Y (Messina); G Marchetti, S Antinori, A Gori, M Puoti, A Castagna, A Bandera, V Bono, MV Cossu, A Giacomelli, R Lolatto, MC Moioli, L Pezzati, S Diotallevi, C Tincati (Milano); C Mussini, M Menozzi (Modena); P Bonfanti, G Lapadula (Monza); V Sangiovanni, I Gentile, V Esposito, N Coppola, FM Fusco, G Di Filippo, V Rizzo, N Sangiovanni, S Martini (Napoli); AM Cattelan, D Leoni (Padova); A Cascio, M Trizzino (Palermo); D Francisci, E Schiaroli (Perugia); G Parruti, F Sozio (Pescara); D Messeri, SI Bonelli (Pistoia); C Lazzaretti, R Corsini (Reggio Emilia); A Antinori, R Cauda, C Mastroianni, L Sarmati, A Latini, A Cingolani, I Mastrorosa, S Lamonica, M Capozzi, M Camici, I Mezzaroma, M Rivano Capparuccia, G Iaiani, C Stingone, L Gianserra, J Paulicelli, MM Plazzi, G d’Ettore, M Fusto (Roma); I Coledan (Rovigo); G Madeddu, A De Vito (Sassari); M Fabbiani, F Montagnani (Siena); A Franco, R Fontana Del Vecchio (Siracusa); D Francisci, C Di Giuli (Terni); GC Orofino, G Calleri, G Di Perri, S Bonora, G Accardo (Torino); C Tascini, A Londero (Udine); G Battagin, S Nicolè (Vicenza); G Starnini, S Dell’Isola (Viterbo).</p>
+</div>
+<div class="back-section">
+<a id="id24"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="sec0010"><!-- named anchor --></a><p id="para0003a"><span class="generated">[1]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2026.101511" id="interref0002" rel="noopener noreferrer">doi:10.1016/j.ajpc.2026.101511</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Short Report</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Human immunodeficiency virus</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cardiovascular prevention</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Risk score</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Machinelearning</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Antiretrovirals</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

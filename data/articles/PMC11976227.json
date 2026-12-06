@@ -1,0 +1,95 @@
+{
+  "pmcid": "PMC11976227",
+  "pmid": "40200918",
+  "doi": "10.1016/j.ajpc.2025.100964",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976227/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Composite socio-environmental risk score for cardiovascular assessment: An explainable machine learning approach",
+  "articleType": "Research Article",
+  "published": "2025-03-17",
+  "issueDate": "2025-06-01",
+  "pmcidVersion": "PMC11976227.1",
+  "year": "2025",
+  "volume": "22",
+  "issue": "",
+  "articleNumber": "100964",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2025",
+  "permissionNotices": "© 2025 The Authors. Published by Elsevier B.V.2025https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Zhuo",
+      "surname": "Chen",
+      "display": "Zhuo Chen"
+    },
+    {
+      "given": "Jean-Eudes",
+      "surname": "Dazard",
+      "display": "Jean-Eudes Dazard"
+    },
+    {
+      "given": "Pedro Rafael Vieira de Oliveira",
+      "surname": "Salerno",
+      "display": "Pedro Rafael Vieira de Oliveira Salerno"
+    },
+    {
+      "given": "Santosh Kumar",
+      "surname": "Sirasapalli",
+      "display": "Santosh Kumar Sirasapalli"
+    },
+    {
+      "given": "Mohamed HE",
+      "surname": "Makhlouf",
+      "display": "Mohamed HE Makhlouf"
+    },
+    {
+      "given": "Sanjay",
+      "surname": "Rajagopalan",
+      "display": "Sanjay Rajagopalan"
+    },
+    {
+      "given": "Sadeer",
+      "surname": "Al-Kindi",
+      "display": "Sadeer Al-Kindi"
+    }
+  ],
+  "affiliations": [
+    "aHerman K Hellerstein Professor of Cardiovascular Research, Director, Cardiovascular Research Institute, Harrington Heart and Vascular Institute, University Hospitals, and School of Medicine, Case Western Reserve University, 11100 Euclid Ave, Cleveland, OH 44106, United States",
+    "bAssociate Professor of Cardiology, Associate Director, Cardiovascular Prevention & Wellness, Center for CV Computational & Precision Health, Jerold B Katz Investigator, Academy of Translational Research, Houston Methodist DeBakey Heart & Vascular Center, Medical Director, Center for Health and Nature and Department of Cardiology, Houston Methodist, Houston, TX, United States"
+  ],
+  "keywords": [
+    "Socio-environmental risk factors",
+    "Major adverse cardiovascular events",
+    "Machine learning",
+    "Exposome"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Cardiovascular disease (CVD) is the leading global cause of death, with socio-environmental factors significantly influencing morbidity and mortality. Understanding these factors is essential for improving risk assessments and interventions."
+    },
+    {
+      "html": "<strong>Objective:</strong> To develop and evaluate the predictive power of a composite socio-environmental (SE) cardiovascular risk score in forecasting major adverse cardiovascular events (MACE) among patients, considering both traditional and novel socio-environmental risk factors."
+    },
+    {
+      "html": "<strong>Methods:</strong> A Survival Random Forest (RSF) model was used to create a composite socio-environmental (SE) cardiovascular risk score using 22 census-tract level variables from 62,438 patients in the CLARIFY registry undergoing coronary artery calcium (CAC) scoring. A Cox Proportional Hazard (CPH) model was then applied to assess the association between the SE-MACE risk score and MACE in a hold-out test set. SHapley Additive exPlanations (SHAP) values were used to identify variable importance."
+    },
+    {
+      "html": "<strong>Results:</strong> The study included 62,438 individuals (mean age 59.6 years, 53.2 % female, 87.7 % White). Hypertension (55.4 %), diabetes (15.7 %), and dyslipidemia (72.3 %) were common, with a median CAC score of 168. The RSF model showed a concordance index of 0.58, with significant factors including smoking prevalence, insurance status, and median household income impacting cardiovascular risk. The SE-MACE risk score was robustly associated with MACE (HR, 1.21 [95 % CI, 1.11-1.32]), independent of clinical variables and the CAC score. Kaplan-Meier analysis highlighted clear risk stratification across SE-MACE score quartiles."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> The SE-MACE risk score effectively incorporates socio-environmental factors into cardiovascular risk assessment, identifying individuals at higher risk for MACE and supporting the need for holistic assessment frameworks. Further validation in diverse settings is recommended to confirm these findings."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "8418c0319dccc3ec02e7473334002d26dc8d8ff608d5ae45030160e5e936f823",
+  "sourceXml": "data/sources/PMC11976227.xml",
+  "sourceXmlSha256": "1145b9ff2c3e5eaa21226f53524119049eaadefb7cd4386475d5068288b67ae5",
+  "sourceHtml": "data/fulltext/PMC11976227.html",
+  "sourceHtmlSha256": "a8a51df038112f349276e65d2aa56b60f3f41c02690965f2f9fabf13fa1bdbf7",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/PMC11976227.1.pdf",
+  "fullTextFormat": "source-html"
+}

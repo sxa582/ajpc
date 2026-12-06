@@ -3,6 +3,7 @@ import sys
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from unittest.mock import patch
 
 
 MODULE_PATH = Path(__file__).resolve().parents[1] / "scripts" / "import_pmc.py"
@@ -31,20 +32,22 @@ class ExtractLicenseTests(unittest.TestCase):
         )
         self.assertEqual(license_data["name"], "CC BY 4.0")
 
-    def test_rejects_cc_by_nc_url(self):
-        with self.assertRaises(PermissionError):
-            import_pmc.extract_license(
-                self.article("https://creativecommons.org/licenses/by-nc/4.0/")
-            )
+    def test_accepts_cc_by_nc_for_confirmed_noncommercial_site(self):
+        self.assertEqual(import_pmc.extract_license(self.article('https://creativecommons.org/licenses/by-nc/4.0/'))['name'], 'CC BY-NC 4.0')
 
-    def test_rejects_cc_by_nc_nd_url(self):
-        with self.assertRaises(PermissionError):
-            import_pmc.extract_license(
-                self.article("https://creativecommons.org/licenses/by-nc-nd/4.0/")
-            )
+    def test_accepts_cc_by_nc_nd_without_relabeling_its_terms(self):
+        license_data = import_pmc.extract_license(self.article('https://creativecommons.org/licenses/by-nc-nd/4.0/'))
+        self.assertEqual(license_data['name'], 'CC BY-NC-ND 4.0')
+        self.assertEqual(license_data['url'], 'https://creativecommons.org/licenses/by-nc-nd/4.0/')
+
+    def test_nc_licenses_are_rejected_if_noncommercial_confirmation_is_removed(self):
+        with patch.object(import_pmc, 'site_is_noncommercial', return_value=False):
+            for code in ('by-nc', 'by-nc-nd'):
+                with self.subTest(code=code), self.assertRaises(PermissionError):
+                    import_pmc.extract_license(self.article(f'https://creativecommons.org/licenses/{code}/4.0/'))
 
     def test_figure_license_cannot_override_article_license(self):
-        article = self.article('https://creativecommons.org/licenses/by-nc-nd/4.0/')
+        article = self.article('All rights reserved.')
         figure = ET.SubElement(ET.SubElement(article, 'body'), 'fig')
         license_node = ET.SubElement(figure, 'license')
         license_node.text = 'https://creativecommons.org/licenses/by/4.0/'
@@ -56,8 +59,17 @@ class ExtractLicenseTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(PermissionError):
                 import_pmc.extract_license(self.article(value))
 
+    def test_unknown_license_versions_are_not_assumed_reusable(self):
+        with self.assertRaises(PermissionError):
+            import_pmc.extract_license(self.article('https://creativecommons.org/licenses/by-nc-nd/99.0/'))
+
 
 class ParseSectionsTests(unittest.TestCase):
+    def test_primary_abstract_is_preferred_to_preceding_author_highlights(self):
+        article = ET.fromstring('<article><front><article-meta><abstract abstract-type="author-highlights"><title>Highlights</title><p>A highlight.</p></abstract><abstract><title>Abstract</title><sec><title>Methods</title><p>The complete study methods.</p></sec></abstract></article-meta></front></article>')
+        abstract = import_pmc.extract_abstract(article)
+        self.assertEqual(abstract, [{'html': '<strong>Methods:</strong> The complete study methods.'}])
+
     def test_keeps_direct_body_paragraphs_before_titled_sections(self):
         article = ET.fromstring(
             """

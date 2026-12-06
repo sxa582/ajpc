@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { citationRIS, safeURL } = require('../assets/article-utils.js');
+const { citationRIS, safeURL, licenseMessage, allowsAutomatedBriefing } = require('../assets/article-utils.js');
 
 test('RIS export preserves author names and bibliographic fields', () => {
   const result = citationRIS({ title: 'A study', journal: 'AJPC', published: '2026-12-01', volume: '30', articleNumber: '101790', doi: '10.1/example', authors: [{ given: 'Jane A.', surname: 'Smith' }] });
@@ -8,6 +8,14 @@ test('RIS export preserves author names and bibliographic fields', () => {
   assert.match(result, /DO  - 10\.1\/example/);
   assert.match(result, /PY  - 2026/);
   assert.ok(result.endsWith('ER  - \r\n'));
+});
+
+test('reuse notices retain noncommercial and no-derivatives restrictions', () => {
+  assert.match(licenseMessage({license:'CC BY-NC-ND 4.0'}), /Sharing adaptations is not permitted/);
+  assert.match(licenseMessage({license:'CC BY-NC 4.0'}), /noncommercial purposes/);
+  assert.equal(allowsAutomatedBriefing({license:'CC BY-NC-ND 4.0'}), false);
+  assert.equal(allowsAutomatedBriefing({license:'CC BY-NC 4.0'}), false);
+  assert.equal(allowsAutomatedBriefing({license:'CC BY 4.0'}), true);
 });
 
 test('unsafe URLs are rejected while article and email links remain usable', () => {

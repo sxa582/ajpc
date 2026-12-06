@@ -1,0 +1,136 @@
+{
+  "pmcid": "PMC11096937",
+  "pmid": "38756692",
+  "doi": "10.1016/j.ajpc.2024.100678",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11096937/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Houston Methodist cardiovascular learning health system (CVD-LHS) registry: Methods for development and implementation of an automated electronic medical record-based registry using an informatics framework approach",
+  "articleType": "Research Article",
+  "published": "2024-04-30",
+  "issueDate": "2024-06-01",
+  "pmcidVersion": "PMC11096937.1",
+  "year": "2024",
+  "volume": "18",
+  "issue": "",
+  "articleNumber": "100678",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "copyright": "2024",
+  "permissionNotices": "© 2024 Published by Elsevier B.V.2024https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "authors": [
+    {
+      "given": "Khurram",
+      "surname": "Nasir",
+      "display": "Khurram Nasir"
+    },
+    {
+      "given": "Rakesh",
+      "surname": "Gullapelli",
+      "display": "Rakesh Gullapelli"
+    },
+    {
+      "given": "Juan C",
+      "surname": "Nicolas",
+      "display": "Juan C Nicolas"
+    },
+    {
+      "given": "Budhaditya",
+      "surname": "Bose",
+      "display": "Budhaditya Bose"
+    },
+    {
+      "given": "Nwabunie",
+      "surname": "Nwana",
+      "display": "Nwabunie Nwana"
+    },
+    {
+      "given": "Sara Ayaz",
+      "surname": "Butt",
+      "display": "Sara Ayaz Butt"
+    },
+    {
+      "given": "Izza",
+      "surname": "Shahid",
+      "display": "Izza Shahid"
+    },
+    {
+      "given": "Miguel",
+      "surname": "Cainzos-Achirica",
+      "display": "Miguel Cainzos-Achirica"
+    },
+    {
+      "given": "Kershaw",
+      "surname": "Patel",
+      "display": "Kershaw Patel"
+    },
+    {
+      "given": "Arvind",
+      "surname": "Bhimaraj",
+      "display": "Arvind Bhimaraj"
+    },
+    {
+      "given": "Zulqarnain",
+      "surname": "Javed",
+      "display": "Zulqarnain Javed"
+    },
+    {
+      "given": "Julia",
+      "surname": "Andrieni",
+      "display": "Julia Andrieni"
+    },
+    {
+      "given": "Sadeer",
+      "surname": "Al-Kindi",
+      "display": "Sadeer Al-Kindi"
+    },
+    {
+      "given": "Stephen L",
+      "surname": "Jones",
+      "display": "Stephen L Jones"
+    },
+    {
+      "given": "William A",
+      "surname": "Zoghbi",
+      "display": "William A Zoghbi"
+    }
+  ],
+  "affiliations": [
+    "aDivision of Cardiovascular Prevention and Wellness, Department of Cardiology, Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, United States",
+    "bCenter for Health Data Science & Analytics, Houston Methodist Research Institute, Houston TX, United States",
+    "cHospital del Mar/Parc de Salut Mar and Barcelona Biomedical Research Park, Barcelona, Spain",
+    "dPopulation Health and Primary Care, Houston Methodist Hospital, Houston, TX, United States"
+  ],
+  "keywords": [
+    "Patient registries",
+    "Population health",
+    "Cardiovascular research",
+    "Electronic medical records",
+    "Health outcomes-process assessment",
+    "Information retrieval-warehousing"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Objectives:</strong> To investigate the potential value and feasibility of creating a listing system-wide registry of patients with at-risk and established Atherosclerotic Cardiovascular Disease (ASCVD) within a large healthcare system using automated data extraction methods to systematically identify burden, determinants, and the spectrum of at-risk patients to inform population health management. Additionally, the Houston Methodist Cardiovascular Disease Learning Health System (HM CVD-LHS) registry intends to create high-quality data-driven analytical insights to assess, track, and promote cardiovascular research and care."
+    },
+    {
+      "html": "<strong>Methods:</strong> We conducted a retrospective multi-center, cohort analysis of adult patients who were seen in the outpatient settings of a large healthcare system between June 2016 - December 2022 to create an EMR-based registry. A common framework was developed to automatically extract clinical data from the EMR and then integrate it with the social determinants of health information retrieved from external sources. Microsoft&#x27;s SQL Server Management Studio was used for creating multiple Extract-Transform-Load scripts and stored procedures for collecting, cleaning, storing, monitoring, reviewing, auto-updating, validating, and reporting the data based on the registry goals."
+    },
+    {
+      "html": "<strong>Results:</strong> A real-time, programmatically deidentified, auto-updated EMR-based HM CVD-LHS registry was developed with ∼450 variables stored in multiple tables each containing information related to patient&#x27;s demographics, encounters, diagnoses, vitals, labs, medication use, and comorbidities. Out of 1,171,768 adult individuals in the registry, 113,022 (9.6%) ASCVD patients were identified between June 2016 and December 2022 (mean age was 69.2 ± 12.2 years, with 55% Men and 15% Black individuals). Further, multi-level groupings of patients with laboratory test results and medication use have been analyzed for evaluating the outcomes of interest."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> HM CVD-LHS registry database was developed successfully providing the listing registry of patients with established ASCVD and those at risk. This approach empowers knowledge inference and provides support for efforts to move away from manual patient chart abstraction by suggesting that a common registry framework with a concurrent design of data collection tools and reporting rapidly extracting useful structured clinical data from EMRs for creating patient or specialty population registries."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "4deb6589d0f65202c9cb6b72b8042e95c9b75e6b96fbbd7ea515c835ef7f51b5",
+  "sourceXml": "data/sources/PMC11096937.xml",
+  "sourceXmlSha256": "5bc263170ad893cf38afcd5bd2a2c71d2ece9d6a22d84fccb994620c407eecc3",
+  "sourceHtml": "data/fulltext/PMC11096937.html",
+  "sourceHtmlSha256": "aea167816a467515e8e1424ca3afe5269f0985530df2f01202bccad90cdec594",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11096937.1/PMC11096937.1.pdf",
+  "fullTextFormat": "source-html"
+}

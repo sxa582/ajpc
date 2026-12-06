@@ -1,0 +1,1272 @@
+<!doctype html>
+<html>
+<head>
+<title>Vieira de Oliveira Salerno, Chen, Swain, Sharma, Lozano, Elamm, Dong, Nasir, Javed, Deo, Rajagopalan, and Al-Kindi: The socio-environmental exposome and maternal cardiometabolic health in the us: a machine learning approach</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2026 The Author(s)</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2026</p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>27 July 2025</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>15 December 2025</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>25 January 2026</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>April 2026</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>26 January 2026</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>26</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>505646<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>101455</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC13084102</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC13084102.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>13084102</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>13084102</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>42006431</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2026.101455</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(26)00049-8</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>101455</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">The socio-environmental exposome and maternal cardiometabolic health in the us: a machine learning approach</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Pedro Rafael Vieira de Oliveira Salerno<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Zhuo Chen<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Ian Swain<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Garima Sharma<span class="generated">[</span><a href="#aff0004">d</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Patricia F. Rodriguez Lozano<span class="generated">[</span><a href="#aff0005">e</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Chantal Elamm<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Weichuan Dong<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id9"><!-- named anchor --></a>Khurram Nasir<span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id10"><!-- named anchor --></a>Zulqarnain Javed<span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id11"><!-- named anchor --></a>Salil V Deo<span class="generated">[</span><a href="#aff0007">g</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id12"><!-- named anchor --></a>Sanjay Rajagopalan<span class="generated">[</span><a href="#aff0003">c</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id13"><!-- named anchor --></a>Sadeer Al-Kindi<span class="generated">[</span><a href="#aff0006">f</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:sal-kindi@houstonmethodist.org" target="_blank" rel="noopener noreferrer">sal-kindi@houstonmethodist.org</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Department of Medicine, NYC Health + Hospitals/Elmhurst, Icahn School of Medicine at Mt. Sinai, Queens, NY, USA</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center, Cleveland, OH, USA</p>
+<p class="metadata-entry"><a id="aff0003"><!-- named anchor --></a><span class="generated">[</span>c<span class="generated">] </span>Case Western Reserve University School of Medicine, Cleveland, OH, USA</p>
+<p class="metadata-entry"><a id="aff0004"><!-- named anchor --></a><span class="generated">[</span>d<span class="generated">] </span>Department of Medicine, Cardiovascular Division, University of Virginia Health, Charlottesville, VA, USA</p>
+<p class="metadata-entry"><a id="aff0005"><!-- named anchor --></a><span class="generated">[</span>e<span class="generated">] </span>Department of Radiology and Medical Imaging, University of Virginia Health, Charlottesville, VA, USA</p>
+<p class="metadata-entry"><a id="aff0006"><!-- named anchor --></a><span class="generated">[</span>f<span class="generated">] </span>Division of Cardiovascular Prevention and Wellness, Houston Methodist Hospital, Texas, USA</p>
+<p class="metadata-entry"><a id="aff0007"><!-- named anchor --></a><span class="generated">[</span>g<span class="generated">] </span>Louis Stokes Cleveland VA Medical Center, Cleveland, USA</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id14"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎<span class="generated">] </span>Corresponding author at: Division of Cardiovascular Prevention and Wellness, Houston Methodist Hospital, 6550 Fannin Street, Suite 1801, Houston, TX 77030, USA. <a href="mailto:sal-kindi@houstonmethodist.org" target="_blank" rel="noopener noreferrer">sal-kindi@houstonmethodist.org</a></p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell">
+<div class="section">
+<a id="id15"><!-- named anchor --></a><h3 class="section-title">Background</h3>
+<p id="id16">There are substantial disparities in American maternal health, with certain groups experiencing disproportionately high rates of pregnancy-related complications and adverse outcomes. Social and Environmental Determinants of Health (SEDH) may play a role in influencing maternal health in pre-pregnancy and gestational scenarios, but remain poorly understood.</p>
+</div>
+<div class="section">
+<a id="id17"><!-- named anchor --></a><h3 class="section-title">Objectives</h3>
+<p id="id18">We aimed to investigate the association between SEDH with pre-pregnancy and gestational conditions related to maternal cardiometabolic health throughout the US using a machine learning approach.</p>
+</div>
+<div class="section">
+<a id="id19"><!-- named anchor --></a><h3 class="section-title">Methods</h3>
+<p id="id20">We conducted a cross-sectional study analyzing US county-level first live birth data from mothers between 20 and 34 years of age from 2016 to 2022 sourced from the Natality dataset (CDC-WONDER database). We employed the random forest analysis to assess the relationship between 48 SEDH and six distinct outcomes, representing three pre-pregnancy conditions (pre-pregnancy obesity, pre-pregnancy diabetes, and pre-pregnancy hypertension) and three pregnancy conditions (gestational diabetes, gestational hypertension, and eclampsia).</p>
+</div>
+<div class="section">
+<a id="id21"><!-- named anchor --></a><h3 class="section-title">Results</h3>
+<p id="id22">Our study included data from 573 US counties. The three most important SEDH identified were per capita income for pre-pregnancy obesity, percentage of Hispanic population for pre-pregnancy hypertension, and severe housing problems for gestational hypertension. We provide prevalence predictions of cardiometabolic maternal risk factors for the majority of US counties (2731 out of 3194), revealing a clustering of these conditions in the southeastern US.</p>
+</div>
+<div class="section">
+<a id="id23"><!-- named anchor --></a><h3 class="section-title">Conclusion</h3>
+<p id="id24">We uncovered relevant associations between SEDH and pre-pregnancy/gestational conditions. Our findings help improve understanding of the complex dynamics driving maternal health disparities and emphasize the pressing need to implement targeted interventions to address underlying determinants of health inequities.</p>
+</div>
+<div class="section">
+<a id="id25"><!-- named anchor --></a><h3 class="section-title">Condensed abstract</h3>
+<p id="id26">In the US, certain groups experience disproportionately high rates of pregnancy-related complications and adverse outcomes. In this study, we investigate the association between Social and Environmental Determinants of Health (SEDH) with pre-pregnancy and gestational conditions related to maternal cardiometabolic health. We conducted a cross-sectional study analyzing U.S. county-level first live birth data from mothers between 20 and 34 years of age from 2016 to 2022, sourced from the Natality dataset (CDC-WONDER database).We employed the random forest analysis to assess the relationship between 48 SEDH and six distinct outcomes, representing three pre-pregnancy conditions (pre-pregnancy obesity, pre-pregnancy diabetes, and pre-pregnancy hypertension) and three pregnancy conditions (gestational diabetes, gestational hypertension, and eclampsia). Our study included data from 573 US counties. The three most important SEDH identified were per capita income for pre-pregnancy obesity, percentage of Hispanic population for pre-pregnancy hypertension, and severe housing problems for gestational hypertension. Our findings help improve understanding of the complex dynamics driving maternal health disparities and emphasize the pressing need to implement targeted interventions to address underlying determinants of health inequities.</p>
+</div>
+</div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<p id="para0007">Maternal health is an important national indicator of health and socioeconomic development [<a href="#bib0001">1</a>]. Current maternal mortality rates in the United States are the highest within industrialized countries and have been steadily rising since 1990 despite a notable concurrent increase in national healthcare spending [<a href="#bib0002">2</a>,<a href="#bib0003">3</a>]. While maternal mortality rates have been increasing for the entire population, certain groups are disproportionately affected. For example, between 2007 and 2014, Non-Hispanic Black women experienced the fastest rate of increase in maternal deaths and, in some cities, have maternal death rates up to 12 times higher than non-Hispanic White women [<a href="#bib0004">4</a>]</p>
+<p id="para0008">There is an increased recognition that common pre-gestational conditions, such as obesity, diabetes mellitus, and hypertension, serve as key drivers for complications during pregnancy, including the onset of conditions such as pre-eclampsia and eclampsia [<a href="#bib0005">[5]</a>, <a href="#bib0006">[6]</a>, <a href="#bib0007">[7]</a>]. Studies have shown that the prevalence of pregestational diabetes is increasing among pregnant females in the United States, often with a significant prevalence among minorities, and that comorbidities such as pregestational hypertension are also common [<a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>, <a href="#bib0010">[10]</a>]. The onset of these conditions during pregnancy, such as gestational diabetes and hypertensive disorders, are also increasingly common [<a href="#bib0011">11</a>,<a href="#bib0012">12</a>]. Overall, the array of exposures and conditions experienced before and during pregnancy creates a complex landscape for maternal cardiometabolic health. The exposome framework conceptualizes the totality of environmental influences, including chemical, physical, social, and built-environment factors, that accumulate across the life course and shape disease risk [<a href="#bib0013">13</a>]. In maternal health, exposome-oriented studies have linked features of the public health exposome, such as county-level life expectancy, poverty indicators, ambient temperature, and food access, to pregnancy-related mortality, and have shown that mixtures of environmental chemicals can modify metabolic and cardiometabolic pathways during gestation [<a href="#bib0014">[14]</a>, <a href="#bib0015">[15]</a>, <a href="#bib0016">[16]</a>]. Within this framework, Social and Environmental Determinants of Health (SEDH) represent the social, ennvironmental and structural components of the exposome, including neighborhood deprivation, socioeconomic opportunity, healthcare access, and the food environment, all of which influence cardiometabolic risk before and during pregnancy [<a href="#bib0016">[16]</a>, <a href="#bib0017">[17]</a>, <a href="#bib0018">[18]</a>, <a href="#bib0019">[19]</a>]. County-level analyses suggest that jointly considering these multidomain factors may improve understanding of maternal health outcomes, although further large-scale research remains needed [<a href="#bib0020">20</a>,<a href="#bib0021">21</a>]. This need was further reinforced by the recent statement of the American Heart Association (AHA), that proposed a life course and intergenerational framework to measure, modify, and monitor prepregnancy cardiovascular health [<a href="#bib0019">19</a>]. This way, evaluating the intersection of pre-pregnancy/gestational conditions within a holistic SEDH framework is greatly needed to allow for urgent targeted, tailored interventions, especially as maternal morbidity-related costs rise for disproportionately affected mothers and children [<a href="#bib0022">22</a>]</p>
+<p id="para0009">However, there remains substantial uncertainty surrounding the impact of SEDH on specific clinical outcomes, primarily due to limited research and the limitations of traditional regression methods [<a href="#bib0018">18</a>,<a href="#bib0023">23</a>]. Unlike traditional analyses, machine learning algorithms can detect complex patterns and nonlinear relationships in large, multidimensional datasets. They also allow the integration of diverse data sources, including factors beyond conventional metrics like race, offering a more comprehensive view of the socio-environmental exposome and its effects on maternal cardiometabolic health [<a href="#bib0018">18</a>,<a href="#bib0023">[23]</a>, <a href="#bib0024">[24]</a>, <a href="#bib0025">[25]</a>, <a href="#bib0026">[26]</a>]. Therefore, this study explores the relationship between SEDH variables and maternal risk factors using a machine learning model.</p>
+</div>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<p id="para0010">We conducted a cross-sectional study using a machine learning model to evaluate the association between SEDH and maternal cardiometabolic conditions (pre-pregnancy and gestational) in the US at the county level.</p>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h3 class="section-title">Social and environmental determinants of health (exposures)</h3>
+<p id="para0011">We obtained 48 county-level SEDH variables from various sources that were previously analyzed in other studies [<a href="#bib0024">24</a>,<a href="#bib0025">25</a>,<a href="#bib0027">27</a>,<a href="#bib0028">28</a>]. <a href="#tbl0001">Table 1</a> provides the definition, source, and reference year for each individual variable. In brief, we obtained the environmental indicators from the Environmental Protection Agency's Environmental Justice Screening Tool (EPA-EJSCREEN) 2020 version. These indicators were aggregated from the census block group level into county-level exposures using the methodology outlined in the technical documentation guide of EJSCREEN [<a href="#bib0029">29</a>]. From the Area Health Resources Files (AHRF) and County Health Rankings &amp; Roadmaps (CHR&amp;R) databases, we extracted the sociodemographic variables [<a href="#bib0030">30</a>,<a href="#bib0031">31</a>]. These SEDH span various domains, covering access to healthcare, behavioral risk factors, population characteristics, and additional health-related variables [<a href="#bib0028">28</a>]. For each outcome, we included counties with both complete SEDH data and nonsuppressed outcome data in CDC-WONDER; counties with missing SEDH variables or suppressed maternal cardiometabolic data were excluded from model training, and no imputation was performed.</p><div class="table-wrap panel">
+<a id="tbl0001"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id27">Definition and source of variables included in this study.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id28"><!-- named anchor --></a><thead>
+<a id="id29"><!-- named anchor --></a><tr>
+<a id="id30"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id31"><!-- named anchor --></a>Variable</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id32"><!-- named anchor --></a>Description</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id33"><!-- named anchor --></a>Year</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id34"><!-- named anchor --></a>Original Source</th>
+</tr>
+</thead>
+<tbody>
+<a id="id35"><!-- named anchor --></a><tr>
+<a id="id36"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id37"><!-- named anchor --></a><b>Race/Ethnicity and Population Structure</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id38"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id39"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id40"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id41"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id42"><!-- named anchor --></a>Hispanic Population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id43"><!-- named anchor --></a>Percentage of population identifying as Hispanics</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id44"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id45"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id46"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id47"><!-- named anchor --></a>Non-Hispanic White</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id48"><!-- named anchor --></a>Percentage of Non-Hispanic White population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id49"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id50"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id51"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id52"><!-- named anchor --></a>Non-Hispanic Black</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id53"><!-- named anchor --></a>Percentage of Non-Hispanic African American population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id54"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id55"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id56"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id57"><!-- named anchor --></a>Asian and Pacific Islander</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id58"><!-- named anchor --></a>Percentage of Asian and Pacific Islander population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id59"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id60"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id61"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id62"><!-- named anchor --></a>Rural Population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id63"><!-- named anchor --></a>Percentage of people living in rural areas</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id64"><!-- named anchor --></a>2010</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id65"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id66"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id67"><!-- named anchor --></a>Population above 65 years</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id68"><!-- named anchor --></a>Percentage of population age 65 years or older</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id69"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id70"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id71"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a>Population under 18 years</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>Percentage of population age 18 years or younger</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id74"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id75"><!-- named anchor --></a>Census -PE</td>
+</tr>
+<tr>
+<a id="id76"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id77"><!-- named anchor --></a>Racial and Ethnic Minorities</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id78"><!-- named anchor --></a>Percentage of county residents that did not self-report as White</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id79"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id80"><!-- named anchor --></a>Census- PE</td>
+</tr>
+<tr>
+<a id="id81"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id82"><!-- named anchor --></a><b>Environmental exposure</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id83"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id84"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id85"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id86"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id87"><!-- named anchor --></a>Particulate Matter 2.5 Level in Air</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id88"><!-- named anchor --></a>PM<sub>2.5</sub> levels in air, µg/m3 (annual average)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id89"><!-- named anchor --></a>2018</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id90"><!-- named anchor --></a>EPA - EJSCREEN</td>
+</tr>
+<tr>
+<a id="id91"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id92"><!-- named anchor --></a>Diesel Particulate Matter Level in Air</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id93"><!-- named anchor --></a>Diesel particulate matter level in air, µg/m3</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id94"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id95"><!-- named anchor --></a>EPA- EJSCREEN</td>
+</tr>
+<tr>
+<a id="id96"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>Ozone Level in Air</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>Ozone summer seasonal average of daily maximum 8 h concentration in air in parts per billion</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id99"><!-- named anchor --></a>2018</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>EPA- EJSCREEN</td>
+</tr>
+<tr>
+<a id="id101"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id102"><!-- named anchor --></a>Proximity to NPL Sites</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>Count of proposed or listed NPL—also known as superfund—sites within 5 km (or nearest one beyond 5 km), each divided by distance in km</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id104"><!-- named anchor --></a>2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id105"><!-- named anchor --></a>EPA - EJSCREEN</td>
+</tr>
+<tr>
+<a id="id106"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id107"><!-- named anchor --></a>Proximity to RMP Sites</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id108"><!-- named anchor --></a>Count of RMP (potential chemical accident management plan) facilities within 5 km (or nearest one beyond 5 km), each divided by distance in km</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id109"><!-- named anchor --></a>2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id110"><!-- named anchor --></a>EPA - EJSCREEN</td>
+</tr>
+<tr>
+<a id="id111"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id112"><!-- named anchor --></a>Proximity to Hazard Waste Facilities</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id113"><!-- named anchor --></a>Count of hazardous waste facilities within 5 km (or nearest beyond 5 km), each divided by distance in km</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id114"><!-- named anchor --></a>2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id115"><!-- named anchor --></a>EPA - EJSCREEN</td>
+</tr>
+<tr>
+<a id="id116"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id117"><!-- named anchor --></a>Traffic Proximity and Volume</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id118"><!-- named anchor --></a>Average annual daily count of vehicles at major roads within 500 m, divided by distance in meters</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id119"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id120"><!-- named anchor --></a>EPA - EJSCREEN</td>
+</tr>
+<tr>
+<a id="id121"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a><b>Health behaviors and conditions</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id123"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id124"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id125"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id126"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a>Adult Smoking</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id128"><!-- named anchor --></a>Percentage of adults who are current smokers (age-adjusted)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id129"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id130"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id131"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id132"><!-- named anchor --></a>Excessive Drinking</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id133"><!-- named anchor --></a>Percentage of adults reporting binge or heavy drinking (age-adjusted)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id134"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id135"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id136"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id137"><!-- named anchor --></a>Access to Exercise Opportunities</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id138"><!-- named anchor --></a>Percentage of people with adequate access to locations for physical activity</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id139"><!-- named anchor --></a>2010, 2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id140"><!-- named anchor --></a>ESRI &amp; Census -TF</td>
+</tr>
+<tr>
+<a id="id141"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id142"><!-- named anchor --></a>Physically Inactive</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id143"><!-- named anchor --></a>Percentage of adults (age ≥ 18 y) reporting no leisure-time physical activity (age-adjusted)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id144"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id145"><!-- named anchor --></a>CDC- DSS</td>
+</tr>
+<tr>
+<a id="id146"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id147"><!-- named anchor --></a>Poor Mental Health Days</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a>Average number of mentally unhealthy days reported in past 30 days (age-adjusted).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id149"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id150"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id151"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id152"><!-- named anchor --></a>Insufficient Sleep</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id153"><!-- named anchor --></a>Percentage of adults who report fewer than 7 hours of sleep on average (age-adjusted).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id154"><!-- named anchor --></a>2018</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id155"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id156"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id157"><!-- named anchor --></a>Poor Physical Health Days</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id158"><!-- named anchor --></a>Average number of physically unhealthy days reported in past 30 days (age-adjusted).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id159"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id160"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id161"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id162"><!-- named anchor --></a>Frequent Mental Distress</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id163"><!-- named anchor --></a>Percentage of adults reporting 14 or more days of poor mental health per month (age-adjusted).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id164"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id165"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id166"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id167"><!-- named anchor --></a>Frequent Physical Distress</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id168"><!-- named anchor --></a>Percentage of adults reporting 14 or more days of poor physical health per month (age-adjusted).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id169"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id170"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id171"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id172"><!-- named anchor --></a>Poor or Fair Health</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id173"><!-- named anchor --></a>Percentage of adults in a county who consider themselves to be in poor or fair health.</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id174"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id175"><!-- named anchor --></a>CDC - BRFSS</td>
+</tr>
+<tr>
+<a id="id176"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id177"><!-- named anchor --></a><b>Socioeconomic factors</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id178"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id179"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id180"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id181"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id182"><!-- named anchor --></a>Median Household Income</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id183"><!-- named anchor --></a>The income (US dollar) where half of households in a county earn more and half of households earn less</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id184"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id185"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id186"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id187"><!-- named anchor --></a>Unemployment</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id188"><!-- named anchor --></a>Percentage of people (aged≥16 year) unemployed but seeking work</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id189"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id190"><!-- named anchor --></a>BLS</td>
+</tr>
+<tr>
+<a id="id191"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id192"><!-- named anchor --></a>Income Inequality</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id193"><!-- named anchor --></a>Ratio of household income at the 80th percentile to income at the 20th percentile</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id194"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id195"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id196"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id197"><!-- named anchor --></a>Poverty</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id198"><!-- named anchor --></a>Percentage of people whose income under the federal poverty level</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id199"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id200"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id201"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id202"><!-- named anchor --></a>Under 200% Poverty (18-64 years)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id203"><!-- named anchor --></a>Percentage of people (aged 18–64 year) whose income is under 200% of the federal poverty level</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id204"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id205"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id206"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id207"><!-- named anchor --></a>Children in Poverty</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id208"><!-- named anchor --></a>Percentage of people under age 18 in poverty.</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id209"><!-- named anchor --></a>2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id210"><!-- named anchor --></a>Census - SAIPE</td>
+</tr>
+<tr>
+<a id="id211"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id212"><!-- named anchor --></a>High School Completion</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id213"><!-- named anchor --></a>Percentage of people aged ≥ 25 years with a high school diploma or equivalent</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id214"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id215"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id216"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id217"><!-- named anchor --></a>Some College Degree</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id218"><!-- named anchor --></a>Percentage of people (aged 25–44 year) with some post-secondary education</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id219"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id220"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id221"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id222"><!-- named anchor --></a>Severe Housing Problems</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id223"><!-- named anchor --></a>Percentage of households with at least 1 of 4 housing problems: overcrowding, high housing costs, lack of kitchen facilities, or lack of plumbing facilities</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id224"><!-- named anchor --></a>2013-2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id225"><!-- named anchor --></a>CHAS</td>
+</tr>
+<tr>
+<a id="id226"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id227"><!-- named anchor --></a>Severe Housing Cost Burden</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id228"><!-- named anchor --></a>Percentage of households that spend 50% or more of their household income on housing</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id229"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id230"><!-- named anchor --></a>Census-ACS</td>
+</tr>
+<tr>
+<a id="id231"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id232"><!-- named anchor --></a>Homeownership</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id233"><!-- named anchor --></a>Percentage of owner-occupied housing units</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id234"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id235"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id236"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id237"><!-- named anchor --></a>Children in Single-Parent Household</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id238"><!-- named anchor --></a>Percentage of children that live in a household headed by a single parent.</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id239"><!-- named anchor --></a>2016-2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id240"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id241"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id242"><!-- named anchor --></a>Limited Access to Healthy Food</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id243"><!-- named anchor --></a>Percentage of people who are low-income and do not live close to a grocery store</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id244"><!-- named anchor --></a>2015</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id245"><!-- named anchor --></a>USDA -FEA</td>
+</tr>
+<tr>
+<a id="id246"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id247"><!-- named anchor --></a>Food Stamp Recipients</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id248"><!-- named anchor --></a>Percentage of people who were food stamp recipients</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id249"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id250"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id251"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id252"><!-- named anchor --></a>Food Insecurity</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id253"><!-- named anchor --></a>Percentage of people who lack adequate access to food</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id254"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id255"><!-- named anchor --></a>MMG</td>
+</tr>
+<tr>
+<a id="id256"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id257"><!-- named anchor --></a>Food Environment Index</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id258"><!-- named anchor --></a>Index of factors that contribute to a healthy food environment, from 0 (worst) to 10 (best).</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id259"><!-- named anchor --></a>2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id260"><!-- named anchor --></a>USDA - FEA</td>
+</tr>
+<tr>
+<a id="id261"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id262"><!-- named anchor --></a>Social Association</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id263"><!-- named anchor --></a>Number of membership associations per 10,000 population</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id264"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id265"><!-- named anchor --></a>CBP</td>
+</tr>
+<tr>
+<a id="id266"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id267"><!-- named anchor --></a>Injury Deaths</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id268"><!-- named anchor --></a>Number of deaths due to injury per 100,000 population.</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id269"><!-- named anchor --></a>2016-2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id270"><!-- named anchor --></a>NVSS</td>
+</tr>
+<tr>
+<a id="id271"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id272"><!-- named anchor --></a>Uninsured Rate</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id273"><!-- named anchor --></a>Percentage of people (aged 18–64 year) without health insurance</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id274"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id275"><!-- named anchor --></a>Census - ACS</td>
+</tr>
+<tr>
+<a id="id276"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id277"><!-- named anchor --></a>Driving Alone</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id278"><!-- named anchor --></a>Percentage of the workforce who usually drive alone to work.</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id279"><!-- named anchor --></a>2016-2020</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id280"><!-- named anchor --></a>Census -ACS</td>
+</tr>
+<tr>
+<a id="id281"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id282"><!-- named anchor --></a>Primary Care Physicians</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id283"><!-- named anchor --></a>Primary care physicians in patient care per 100,000 people</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id284"><!-- named anchor --></a>2017</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id285"><!-- named anchor --></a>HRSA -AHRF</td>
+</tr>
+<tr>
+<a id="id286"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id287"><!-- named anchor --></a>Broadband Access</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id288"><!-- named anchor --></a>Percentage of households with broadband internet connection</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id289"><!-- named anchor --></a>2015-2019</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id290"><!-- named anchor --></a>Census -ACS</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="id291"><!-- named anchor --></a><p id="id292"><span class="generated">[i]</span> Abbreviations: AHRF: Area Health Resources Files; BLS: Bureau of Labor Statistics; BRFSS: Behavioral Risk Factor Surveillance System; CBP: County Business Patterns; CDC: Centers for Disease Control and Prevention; CHAS: Comprehensive Housing Affordability Strategy; CHF: County Health Rankings &amp; Roadmaps; CMS: Centers for Medicare &amp; Medicaid Services; DSS: US Diabetes Surveillance System; EJSCREEN: Environmental Justice Screening tool; EPA: Environmental Protection Agency; FEA: Food Environment Atlas; HRSA: Health Resources and Services Administration; MMD: Mapping Medicare Disparities (MMD) Tool; MMG: Map the Meal Gap; NCHHSTP: National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention; NCHS: National Center for Health Statistics; NLP: National Priorities List; PE: Population Estimates; PM: Fine particulate matter; RMP: Risk Management Plan; USDA: US Department of Agriculture.</p>
+</div></div>
+</div>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h3 class="section-title">Study endpoints</h3>
+<p id="para0012">We analyzed US county-level first live birth data from mothers between 20 and 34 years of age from the years 2016 to 2022. We adopted this age range to avoid the confounding effect of early and advanced maternal age [<a href="#bib0032">32</a>,<a href="#bib0033">33</a>]. We sourced this birth data from the natality dataset provided by the US Department of Health and Human Services and National Center for Health Statistics that is available through the Centers for Disease Control (CDC) Wide-ranging Online Data for Epidemiologic Research (WONDER) database [<a href="#bib0034">34</a>]. The natality dataset reports statistics for live births occurring within the US and provides the opportunity to personalize queries to filter data according to certain risk factors and conditions. It defines live births as every product of conception that gives a sign of life after birth, regardless of the length of the pregnancy [<a href="#bib0035">35</a>]. The 2013 revision of the US Standard Certificate of Live Birth optimized data collection and transmission by introducing the “Mother’s Worksheet” and the “Facility Worksheet".<sup>35</sup> While the first is completed with data directly from the mother, the “Facility Worksheet” data is completed with data obtained directly from the mother's medical records and has detailed instructions and standardized definitions for the items being collected, which include the date of the first prenatal care visit, pregnancy risk factors, and method of delivery [<a href="#bib0035">35</a>]</p>
+<p id="para0013">We aimed to investigated the six distinct cardiometabolic outcomes that were available at the CDC-WONDER natality database, they represented three pre-pregnancy and three gestational conditions. Pre-pregnancy conditions included first births from mothers with pre-pregnancy obesity, pre-pregnancy diabetes, and pre-pregnancy hypertension. Pregnancy conditions encompassed births from mothers with gestational diabetes, gestational hypertension, and eclampsia. Our reported outcome was the percentage of total first births from mothers with each specific condition. Individually, we obtained the total count of first births with reported data for each analyzed outcome, excluding data that was unknown, not stated, or not reported, and then calculated the percentage accordingly. The data was obtained according to the mother’s county of residency; CDC-WONDER suppresses data for counties with a population of less than 100,000. In the CDC-WONDER system, with the exception of pre-pregnancy obesity, which was considered present when a mother's pre-pregnancy body mass index was above 30 kg/m2, all the other outcomes were dichotomic (yes/no). The original definition, sourced from the “Facility Worksheet", considers hypertension as the elevation of blood pressure above normal for age, sex and physiological condition [<a href="#bib0035">35</a>]. Hypertension diagnosed before pregnancy was classified as pre-pregnancy hypertension, while a diagnosis during pregnancy was categorized as gestational hypertension [<a href="#bib0035">35</a>]. According to the Facility Worksheet classification, gestational hypertension included both pre-eclampsia and pregnancy induced hypertension [<a href="#bib0035">35</a>]. Eclampsia was defined as hypertension with proteinuria and generalized seizures or coma [<a href="#bib0035">35</a>]. Diabetes, defined as glucose intolerance requiring treatment, was classified as pre-pregnancy diabetes if diagnosed before pregnancy and as gestational diabetes if diagnosed during pregnancy [<a href="#bib0035">35</a>]</p>
+</div>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h3 class="section-title">Statistical analysis</h3>
+<p id="para0014">In our analysis, we used the random forest algorithm, an ensemble learning method suitable for both classification and regression tasks [<a href="#bib0026">26</a>]. In our study, we employed it as a regression function due to the numerical nature of our outcomes. The random forest algorithm starts by drawing a specified number of bootstrap samples (number of trees) and then constructs an unpruned regression tree for each sample [<a href="#bib0026">26</a>]. To build the tree, the algorithm splits the data at nodes using the best split from a random subset of predictors. The number of predictors in this random subset (mtry) is determined by the user, with the default selection for regression being one third of the total number of independent variables [<a href="#bib0026">26</a>]. Finally, the random forest algorithm generates predictions by averaging the outputs from these multiple trees [<a href="#bib0026">26</a>]. Random forest algorithm offers several advantages for our study. First, it can handle large datasets with high dimensionality, making it suitable for our analysis involving numerous SEDH exposures [<a href="#bib0026">26</a>]. Second, it is robust to overfitting, especially when the number of trees is sufficiently large [<a href="#bib0026">26</a>]. Third, random forest can model complex interactions between variables [<a href="#bib0026">26</a>] which is essential for uncovering the intricate relationships between SEDH and maternal outcomes. Additionally, it provides measures of variable importance, allowing us to identify and rank the most influential factors. These advantages make random forest a powerful tool for predictive modeling in epidemiological research.</p>
+<p id="para0015">In our study, we defined our basic model parameters as follows: we used 1000 trees, set mtry to 16, imposed a maximum of four tree splits, and required a minimum of 50 counties in each cluster or terminal node. A separate random forest model was used to assess each outcome using the same training (60%) and testing (40%) data splits. In the training data, we evaluated the models' performance using the percent variance explained ("out of bag R<sup>2</sup>") and the root mean squared error (RMSE). For the testing data, we reported the RMSE and calculated the R<sup>2</sup>. We further compared the observed and predicted values obtained by the random forest models applied to the testing dataset (unseen, 40% of the data) for each individual outcome using a boxplot. We also assessed the relative importance of SEDH in predicting each individual outcome based on the mean decrease in node impurity metric. This metric quantifies how much each variable contributes to reducing uncertainty or disorder in the prediction process. This score was then standardized to a scale of 0 to 100, where 100 represents the highest importance. This approach allows us to identify which variables are most influential in predicting the outcomes, providing insights into the relative contributions of different SEDH factors.</p>
+<p id="para0016">Counties were included in the primary analysis only when complete data were available for all 48 SEDH exposures and for each maternal outcome. Outcome data were excluded when the CDC-WONDER system suppressed reporting for counties with populations under 100,000, and counties with missing SEDH exposure values in the source datasets were also excluded. No imputation procedures were applied. The trained random forest models were then used to generate predictions for counties that had complete SEDH exposure data but missing maternal outcome data, whereas counties lacking exposure data were not predicted.</p>
+<p id="para0017">We used R 4.3.0 (R Foundation for Statistical Computing, Vienna, Austria) for all statistical analyses. Packages used include dplyr, ggthemes, ggprism, cowplot, randomForest, tigris, and party. Statistical significance was determined using a 2-sided p&lt;0.05. Institutional Review Board approval was not required since individual-level data was not used in the analysis. We conducted and reported the study according to STROBE guidelines.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h3 class="section-title">Prevalence of maternal cardiometabolic conditions</h3>
+<p id="para0018">In our primary analysis of 574 out of the U.S 3143 U.S. counties, we found the median percentage of first births from mothers with pre-pregnancy hypertension was 1.88% (IQR: 1.36, 2.47), pre-pregnancy diabetes was 0.78% (IQR: 0.63, 0.95), and pre-pregnancy obesity was 26.64% (IQR: 22.86, 30.02). Additionally, the median percentage of births from mothers with gestational hypertension was 10.39% (IQR: 8.27, 12.53), gestational diabetes was 5.96% (IQR: 4.93, 6.95), and eclampsia was 0.11% (IQR: 0.00, 0.41).</p>
+</div>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h3 class="section-title">Models performance</h3>
+<p id="para0019"><a href="#tbl0002">Table 2</a> describes the performance of the random forest model for each individual outcome in both the training (n = 348) and testing datasets (n = 225). Overall, the SEDH random forest model could explain a substantial amount of the variability in pre-pregnancy obesity, with an OOB R<sup>2</sup> of 76.56% in the training data and a R<sup>2</sup> of 73.00% in the testing data The model performance for pre-pregnancy hypertension (Training OOB R<sup>2</sup>: 33.25% and Testing R<sup>2</sup>: 30.92%) and gestational hypertension (Training OOB R<sup>2</sup>: 26.35% and Testing R<sup>2</sup>: 23.66%) was moderate, whereas it is not strong for pre-pregnancy diabetes, gestational diabetes and eclampsia.</p><div class="table-wrap panel">
+<a id="tbl0002"><!-- named anchor --></a><h5 class="label">Table 2</h5>
+<div class="caption"><p class="first" id="id293">Comparison of the metrics of the random forest models in the training and testing data. OOB = Out of Bag.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id294"><!-- named anchor --></a><thead>
+<a id="id295"><!-- named anchor --></a><tr>
+<a id="id296"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id297"><!-- named anchor --></a></th>
+<th colspan="2" align="left" valign="top" rowspan="1">
+<a id="id298"><!-- named anchor --></a><b>Training data</b><hr class="hr">
+</th>
+<th colspan="2" align="left" valign="top" rowspan="1">
+<a id="id299"><!-- named anchor --></a><b>Testing data</b><hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="id300"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id301"><!-- named anchor --></a></th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id302"><!-- named anchor --></a>OOB R<sup>2</sup> (%)</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id303"><!-- named anchor --></a>Root mean squared error</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id304"><!-- named anchor --></a>R[<a href="#bib0002">2</a>]. (%)</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id305"><!-- named anchor --></a>Root mean squared error</th>
+</tr>
+</thead>
+<tbody>
+<a id="id306"><!-- named anchor --></a><tr>
+<a id="id307"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id308"><!-- named anchor --></a><b>Pre-pregnancy obesity</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id309"><!-- named anchor --></a>76.56%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id310"><!-- named anchor --></a>2.712</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id311"><!-- named anchor --></a>73.00%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id312"><!-- named anchor --></a>2.534</td>
+</tr>
+<tr>
+<a id="id313"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id314"><!-- named anchor --></a><b>Pre-pregnancy hypertension</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id315"><!-- named anchor --></a>33.25%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id316"><!-- named anchor --></a>0.7678</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id317"><!-- named anchor --></a>30.92%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id318"><!-- named anchor --></a>0.7031</td>
+</tr>
+<tr>
+<a id="id319"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id320"><!-- named anchor --></a><b>Pre-pregnancy diabetes</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id321"><!-- named anchor --></a>10.22%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id322"><!-- named anchor --></a>0.2991</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id323"><!-- named anchor --></a>6.00%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id324"><!-- named anchor --></a>0.3106</td>
+</tr>
+<tr>
+<a id="id325"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id326"><!-- named anchor --></a><b>Gestational diabetes</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id327"><!-- named anchor --></a>22.69%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id328"><!-- named anchor --></a>1.472</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id329"><!-- named anchor --></a>5.50%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id330"><!-- named anchor --></a>1.637</td>
+</tr>
+<tr>
+<a id="id331"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id332"><!-- named anchor --></a><b>Gestational hypertension</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id333"><!-- named anchor --></a>26.35%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id334"><!-- named anchor --></a>2.722</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id335"><!-- named anchor --></a>23.66%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id336"><!-- named anchor --></a>2.578</td>
+</tr>
+<tr>
+<a id="id337"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id338"><!-- named anchor --></a><b>Eclampsia</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id339"><!-- named anchor --></a>1.4%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id340"><!-- named anchor --></a>0.3641</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id341"><!-- named anchor --></a>-6.23%</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id342"><!-- named anchor --></a>0.4896</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p id="para0020">The boxplot of the observed and predicted values obtained by the random forest models applied to the testing dataset (unseen, 40% of the data) for each individual outcome is shown in <a href="#fig0001">Fig. 1</a>.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Fig. 1</h5>
+<div class="caption"><p class="first" id="id343">Boxplot of the observed and predicted values obtained by the random forest models applied to the testing dataset (unseen, 40% of the data) for each individual outcome. P values calculated via the Wilcoxon rank sum test. Abbreviations:.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/gr1.jpg">
+</div>
+</div>
+<div class="section">
+<a id="sec0009"><!-- named anchor --></a><h3 class="section-title">Variable importance across outcomes</h3>
+<p id="para0021">The relative variable importance across the different outcomes is presented in <a href="#fig0002">Fig. 2</a>, <a href="#fig0003">Fig. 3</a>. Among the variables representing Race/Ethnicity and Population Structure, the percentage of Hispanic population was relatively important throughout all outcomes. It was the most important variable for pre-pregnancy hypertension and the second most important for gestational hypertension. Additionally, the percentage of racial and ethnic minorities’ population was also relatively important in gestational diabetes (3<sup>rd</sup> most important variable), and gestational hypertension (6<sup>th</sup> most important variable).</p><div class="fig panel">
+<a id="fig0002"><!-- named anchor --></a><h5 class="label">Fig. 2</h5>
+<div class="caption"><p class="first" id="id344">Relative importance of social and environmental determinants of health (SEDH) according to random forest for each individual outcome in the three best performing models grouped by category (Race/Ethnicity and Population Structure, Environmental Exposure, Health Behaviors and Conditions, and Socioeconomic Factors). Abbreviations: PM 2.5 = Fine particulate matter air pollution.</p></div>
+<img alt="gr2.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/gr2.jpg">
+</div><div class="fig panel">
+<a id="fig0003"><!-- named anchor --></a><h5 class="label">Fig. 3</h5>
+<div class="caption"><p class="first" id="id345">Relative importance of social and environmental determinants of health (SEDH) according to random forest for each individual outcome in the three worst performing models grouped by category (Race/Ethnicity and Population Structure, Environmental Exposure, Health Behaviors and Conditions, and Socioeconomic Factors). Abbreviations: PM 2.5 = Fine particulate matter air pollution.</p></div>
+<img alt="gr3.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/gr3.jpg">
+</div>
+<p id="para0022">Among Health Behaviors and Conditions variables, two appeared as the most important variables: the percentage of physical inactivity for pre-pregnancy diabetes, and insufficient sleep for eclampsia. Several other Health Behaviors and Conditions variables were important, particularly the percentage of smokers, which was the second most important variable for pre-pregnancy hypertension and the fourth for pre-pregnancy diabetes. Lastly, socioeconomic factors were the most important variables in gestational hypertension (severe housing problems), gestational diabetes (uninsured rate), and pre-pregnancy obesity (per capita income). Additionally, per capita income was also the third most important variable for gestational hypertension. Environmental exposures did not appear among the top 10 most important relative variables in any outcome.</p>
+</div>
+<div class="section">
+<a id="sec0010"><!-- named anchor --></a><h3 class="section-title">Model predictions and geographic distribution</h3>
+<p id="para0023">We used the training models (60% of the data), to predict the values for the complete dataset (training + testing) (Supplemental Fig. 1 and <a href="#fig0002">Fig. 2</a>).</p>
+<p id="para0024">After applying the trained random forest model to counties that were originally excluded, we obtained and mapped the predicted maternal cardiometabolic outcomes across the U.S. The top three models (pre-pregnancy obesity, pre-pregnancy hypertension, and gestational hypertension) are displayed in <a href="#fig0003">Fig. 3</a>, while the three worst performing models are available in the Supplemental Fig. 3.The maps show clustering of risk factors in the southeastern region, similar to other risk factors observed in the general population. (<a href="#fig0004">Fig. 4</a>)</p><div class="fig panel">
+<a id="fig0004"><!-- named anchor --></a><h5 class="label">Fig. 4</h5>
+<div class="caption"><p class="first" id="id346">Maps of the predicted prevalence of pre-pregnancy obesity, pre-pregnancy hypertension, and gestational hypertension in the United States. The three best performing models.</p></div>
+<img alt="gr4.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/gr4.jpg">
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0011"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<p id="para0025">With the goal of raising awareness about the paucity of research on persistent disparities in women’s health and healthcare, in addition to promoting research to address this gap, in 1990, the Office of Research on Women’s Health developed the Understudied, Underrepresented, and Underreported framework [<a href="#bib0017">17</a>]. Within this framework, addressing disparities in SEDH among this population is paramount. Our study used random forest, a machine learning technique, to uncover the complex relationships between 6 key maternal conditions and 48 county-level SEDH exposures (Central Illustration). Importantly, we found that these SEDH could explain up to 73.00% of the variation in births from mothers with pre-pregnancy obesity, with more modest performance for pre-pregnancy hypertension, and gestational hypertension. The model showed weak performance for gestational diabetes, pre-pregnancy diabetes, and eclampsia.</p>
+<p id="para0026">We previously employed a combination of classification and regression tree and random forest models to examine obesity prevalence at the county level and identified 11 different clusters with a 60.8% relative increase in obesity prevalence across the spectrum, underscoring the impact of SEDH factors on geographical disparities seen across the United States [<a href="#bib0024">24</a>]. Likewise, this study found variations in births from mothers with pre-pregnancy obesity to be considerably related to SEDH factors, highlighting the importance of this relationship in both a maternal and non-maternal setting. Our results from random forest models suggested that, per capita income is the most important variable for births from mothers with pre-pregnancy obesity. Despite equal medical care within the publicly funded English National Health Service, a significant proportion of births with complications were linked to socioeconomic disparities. This suggests that factors beyond healthcare access and quality, such as demographic and economic circumstances, play a critical role in pregnancy outcomes [<a href="#bib0036">36</a>]. Global obesity rates are also on the rise, being strongly linked with the emergence of various comorbidities such as hypertension and diabetes mellitus [<a href="#bib0037">37</a>]. It is becoming increasingly important to monitor population-level trends and their relationship to SEDH factors, considering that mothers may enter pregnancy with such comorbidities that can have drastic repercussions for both the mother and child.</p>
+<p id="para0027">Global rates of pre-pregnancy diabetes and gestational diabetes are also rising [<a href="#bib0038">38</a>,<a href="#bib0039">39</a>]. We observed a low prevalence of births from mothers with pre-pregnancy diabetes, in agreement with current data, due to our selection criteria encompassing young females aged 20 to 34 [<a href="#bib0039">39</a>]. Recent studies have identified diabetes in a pre-pregnancy setting as influenced by SEDH such as nutrition and sedentary lifestyle characteristics – supported by our finding that physical inactivity (1<sup>st</sup>) and rurality (2<sup>nd</sup>) are the most important variables identified by the random forest model [<a href="#bib0040">40</a>,<a href="#bib0041">41</a>]. A meta-analysis showed that physical activity-based lifestyle interventions were linked to reduced gestational weight gain and lower risk of other adverse maternal and neonatal outcomes, including diabetes [<a href="#bib0042">42</a>]. Furthermore, physically active women pre-pregnancy had a 29% lower risk of developing gestational diabetes [<a href="#bib0043">43</a>]. Therefore, there is a significant need for interventions that promote physical activity among reproductive-age females. These could include individually-tailored health behavior programs implemented by local, regional, and national public health organizations, designed to match the participants' readiness for change and personal interests, enabling them to integrate moderate-intensity physical activity into their daily lives [<a href="#bib0044">44</a>]</p>
+<p id="para0028">We found that the rate of uninsured patients in the population to be the most important variable in gestational diabetes, followed by unemployment and the percentage of the population that is part of a racial/ethnic minority. Previous study found that mothers with gestational diabetes, social and environmental characteristics were responsible for substantial disparities in the development of post-partum type 2 diabetes [<a href="#bib0045">45</a>]. Recognizing SEDH factors such as socioeconomic and racial variables is extremely important for minority groups [<a href="#bib0045">45</a>]. Because of the existing trend towards increased rates of prediabetes and diabetes, it is important for these conditions to be identified and managed to avoid potential downstream effects on maternal and fetal health.</p>
+<p id="para0029">Hypertensive and cardiovascular diseases are among the most regular causes of pregnancy-associated complications and are responsible for almost one-third of pregnancy-associated deaths [<a href="#bib0046">46</a>,<a href="#bib0047">47</a>]. Our findings identify a Hispanic background and a the percentage of adult smokers as the first and second most important variables of pre-pregnancy hypertension, respectively. Compared to Non-Hispanic White and Black, Hispanic women have lower rates of pre-pregnancy hypertension [<a href="#bib0048">48</a>]. However,positive associations between increased rates of hypertensive disorders in Hispanic women, obesity, and a diet characterized by higher intake of solid fats and refined grains were recently found [<a href="#bib0049">49</a>]. Therefore, one potential objective intervention aimed at further decreasing hypertensive disorders in Hispanic women may be to provide targeted dietary counseling both pre-pregnancy and during pregnancy to reduce saturated fat intake and monosaccharides. Regarding smoking, current research portrays conflicting results, with a smoking paradox evident in some studies (inverse relationship between smoking and cardiovascular disease in pregnancy), while there are no effects of smoking in other studies, even between racial groups [<a href="#bib0050">[50]</a>, <a href="#bib0051">[51]</a>, <a href="#bib0052">[52]</a>]. These studies cite the importance of considering possible confounders related to smoking, such as specific habits, environments, and moods, which are often not consistently identified or addressed in large datasets, demonstrating one potential application of a machine learning model. Additionally, specific physiological definitions of hypertensive conditions play a role in our understanding. Pre-eclampsia is shown to be linked with hypertension after pregnancies; studies using more specific diagnosis criteria find stronger evidence for a positive relationship between the severity of pregestational/gestational hypertension and risk of chronic hypertension [<a href="#bib0052">52</a>]</p>
+<p id="para0030">We identified housing problems, the percentage of Hispanic population, and individual income as primary factors of gestational hypertension. Overall, several studies suggest Hispanic mother’s were more likely than Non-Hispanic White women to remain normotensive during pregnancy [<a href="#bib0053">53</a>]. However, Ford et. al report the highest levels of pregnancy-related hypertensive conditions among racial minorities and among mothers in the bottom quartile of household income [<a href="#bib0047">47</a>]. Mothers affected by homelessness and housing issues are more susceptible to complications, needing emergency health services at a higher rate and falling susceptible to post-partum hospitalization along with their newborns; another study demonstrates that mothers with housing problems were more likely to belong to a racial/ethnic minority [<a href="#bib0054">54</a>]</p>
+<p id="para0031">Our study provides valuable insights, demonstrating the use of comprehensive SEDH fingerprints to predict maternal cardiometabolic risk factors across the US, thus providing unique national data that can guide local interventions and resource allocation. Despite the strengths of our study, several limitations must be noted. We used a cross-sectional design due to limited data availability, which allows only for the identification of associations between SEDH variables and maternal cardiometabolic outcomes rather than directional or causal inference. Because the analysis is conducted at the county level, the associations we observe reflect population-level patterns and may not align directly with individual-level risk, an inherent limitation of ecological data. Machine learning techniques such as random forest offer useful flexibility but can be difficult to interpret, and variable importance metrics do not reflect the direction or magnitude of associations. Our reliance on the CDC-WONDER Natality database, which suppresses outcome reporting for counties with populations under 100,000, may introduce selection bias and reduce geographic coverage. Variations in the accuracy and completeness of maternal health data across counties may also affect the reliability of our findings, and the lack of granularity in certain outcomes limits the specificity of our analyses. While the model performed well for predicting pre-pregnancy obesity and moderately for hypertension, it struggled with diabetes and eclampsia, likely due to low prevalence, restricted variability, and data imbalance. In this context, differences in predictor rankings across related outcomes may reflect characteristics of the data rather than an absence of biological relevance. Lower-prevalence conditions provide less detectable signal for the model, and inconsistencies in outcome reporting can attenuate apparent associations. These factors may cause theoretically relevant SEDH exposures to appear less influential in the variable-importance output. This does not diminish the utility of the modeling framework; instead, it underscores the heterogeneity in maternal cardiometabolic conditions and highlights the value of evaluating multidomain SEDH exposures jointly to identify structural patterns that may not be visible in traditional single-exposure analyses. Lastly, the study’s focus on the United States limits generalizability to other regions, underscoring the need for future work, particularly longitudinal studies, to assess the clinical relevance and global applicability of these findings.</p>
+</div>
+<div class="section">
+<a id="sec0012"><!-- named anchor --></a><h2 class="main-title">Conclusion</h2>
+<p id="para0032">We found significant associations between SEDH variables and pre-pregnancy and gestational conditions at the county level in the United States. Particularly, we observed that SEDH variables could explain a substantial portion of the variation in births from mothers with pre-pregnancy obesity. Thus, our study highlights the need for a holistic approach to maternal health that acknowledges and addresses the various influences of SEDH factors, and it advances our understanding of the complex dynamics influencing maternal health outcomes while calling for more studies to further investigate this pressing theme.</p>
+</div>
+<div class="section">
+<a id="sec0013"><!-- named anchor --></a><h2 class="main-title">Clinical perspectives</h2>
+<div class="section">
+<a id="sec0014"><!-- named anchor --></a><h3 class="section-title">Clinical competencies</h3>
+<p id="para0033">This study explores the association between Social and Environmental Determinants of Health (SEDH) and maternal cardiometabolic conditions using a machine learning approach. Our findings underscore the relevance of SEDH in influencing maternal cardiometabolic health, emphasizing the need for clinicians to consider socioeconomic and environmental factors when assessing and managing pre-pregnancy and gestational cardio-obstetric conditions.</p>
+</div>
+<div class="section">
+<a id="sec0015"><!-- named anchor --></a><h3 class="section-title">Translational outlook</h3>
+<p id="para0034">Our study employed Random Forest models within a cross-sectional design to analyze the impact of Social and Environmental Determinants of Health (SEDH) on cardio-obstetric conditions. Future research utilizing interpretable AI methods in a longitudinal framework could significantly enhance our understanding of these impacts over time. Additionally, integrating comprehensive SEDH data into electronic health records (EHRs) is crucial for personalized patient care, though it presents considerable challenges. Implementing effective interventions to address socio-environmental factors will require substantial resources and collaboration among healthcare providers, community organizations, and policy-makers.</p>
+<p id="para0035">Glossary of Abbreviations:</p><div class="table-wrap panel">
+<a id="utbl0001"><!-- named anchor --></a><table frame="hsides" rules="groups">
+<a id="id347"><!-- named anchor --></a><thead>
+<a id="id348"><!-- named anchor --></a><tr>
+<a id="id349"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id350"><!-- named anchor --></a>Term</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id351"><!-- named anchor --></a>Abbreviation</th>
+</tr>
+</thead>
+<tbody>
+<a id="id352"><!-- named anchor --></a><tr>
+<a id="id353"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id354"><!-- named anchor --></a>Social and Environmental Determinants of Health</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id355"><!-- named anchor --></a>SEDH</td>
+</tr>
+<tr>
+<a id="id356"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id357"><!-- named anchor --></a>American Heart Association</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id358"><!-- named anchor --></a>AHA</td>
+</tr>
+<tr>
+<a id="id359"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id360"><!-- named anchor --></a>Environmental Protection Agency Environmental Justice Screening Tool</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id361"><!-- named anchor --></a>EPA-EJSCREEN</td>
+</tr>
+<tr>
+<a id="id362"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id363"><!-- named anchor --></a>Area Health Resources Files</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id364"><!-- named anchor --></a>AHRF</td>
+</tr>
+<tr>
+<a id="id365"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id366"><!-- named anchor --></a>County Health Rankings &amp; Roadmaps</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id367"><!-- named anchor --></a>CHR&amp;R</td>
+</tr>
+<tr>
+<a id="id368"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id369"><!-- named anchor --></a>Centers for Disease Control Wide-ranging Online Data for Epidemiologic Research</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id370"><!-- named anchor --></a>CDC WONDER</td>
+</tr>
+<tr>
+<a id="id371"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id372"><!-- named anchor --></a>Root mean squared error</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id373"><!-- named anchor --></a>RMSE</td>
+</tr>
+<tr>
+<a id="id374"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id375"><!-- named anchor --></a>Out of Bag</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id376"><!-- named anchor --></a>OOB</td>
+</tr>
+</tbody>
+</table>
+</div><div class="fig panel">
+<a id="fig0005"><!-- named anchor --></a><img alt="gr5.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/gr5.jpg">
+</div>
+<p id="para0036">Central Illustration: The Socio-Environmental Exposome and Maternal Cardiometabolic Health in the US: A Machine Learning Approach. This figure summarizes the main components of the methodology and the results of the article. SEDH = Social and Environmental Determinants of Health.</p>
+<p id="para0037">Significance</p>
+<p id="para0038">What is already known on this subject?</p>
+<p id="para0039">Research has increasingly recognized the influence of social and environmental determinants of health (SEDH) on maternal cardiometabolic outcomes. Previous studies have linked SEDH to various pregnancy-related conditions, yet the comprehensive impact of these factors on maternal health through machine learning analysis remains underexplored.</p>
+<p id="para0040">What this study adds?</p>
+<p id="para0041">This study utilizes a robust machine learning framework to analyze the complex relationships between 48 SEDH and six key maternal cardiometabolic outcomes across the U.S. Our findings provide novel insights into how specific socio-environmental factors such as per capita income, racial composition, and housing stability significantly impact maternal health. These results underscore the potential of targeted public health interventions to mitigate the risk factors contributing to maternal cardiometabolic diseases.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0016"><!-- named anchor --></a><h2 class="main-title">Funding</h2>
+<p id="para0043">No funding</p>
+</div>
+<div class="section">
+<a id="sec0017"><!-- named anchor --></a><h2 class="main-title">Ethics approval</h2>
+<p id="para0044">Due to the sole use of publicly available aggregated data, no institutional revier board approval was required.</p>
+</div>
+<div class="section">
+<a id="sec0018"><!-- named anchor --></a><h2 class="main-title">Consent to participate</h2>
+<p id="para0045">Not applicable.</p>
+</div>
+<div class="section">
+<a id="sec0019"><!-- named anchor --></a><h2 class="main-title">Consent for publication</h2>
+<p id="para0046">Not applicable.</p>
+</div>
+<div class="section">
+<a id="sec0020"><!-- named anchor --></a><h2 class="main-title">Availability of data and material</h2>
+<p id="para0047">Data can be made available within reasonable request to the authors.</p>
+</div>
+<div class="section">
+<a id="sec0021"><!-- named anchor --></a><h2 class="main-title">Code availability</h2>
+<p id="para0048">Code can be made available within reasonable request to the authors.</p>
+</div>
+<div class="section">
+<a id="sec0022"><!-- named anchor --></a><h2 class="main-title">Author disclosures</h2>
+<p id="para0050">Dr. Rodriguez Lozano is an iTHRIV Scholar. The iTHRIV Scholars Program is supported in part by the National Center for Advancing Translational Sciences of the National Institutes of Health under Award Numbers UL1TR003015 and KL2TR003016.</p>
+</div>
+<div class="section">
+<a id="sec0022a"><!-- named anchor --></a><h2 class="main-title">CRediT authorship contribution statement</h2>
+<p id="para0050a"><b>Pedro Rafael Vieira de Oliveira Salerno:</b> Writing – review &amp; editing, Writing – original draft, Visualization, Methodology, Formal analysis, Data curation, Conceptualization. <b>Zhuo Chen:</b> Writing – original draft, Methodology, Conceptualization. <b>Ian Swain:</b> Writing – original draft, Conceptualization. <b>Garima Sharma:</b> Writing – review &amp; editing, Conceptualization. <b>Patricia F. Rodriguez Lozano:</b> Writing – review &amp; editing. <b>Chantal Elamm:</b> Writing – review &amp; editing. <b>Weichuan Dong:</b> Writing – review &amp; editing, Methodology. <b>Khurram Nasir:</b> Writing – review &amp; editing, Conceptualization. <b>Zulqarnain Javed:</b> Writing – review &amp; editing. <b>Salil V Deo:</b> Writing – review &amp; editing. <b>Sanjay Rajagopalan:</b> Writing – review &amp; editing. <b>Sadeer Al-Kindi:</b> Writing – review &amp; editing, Writing – original draft, Methodology, Formal analysis, Conceptualization.</p>
+</div>
+<div class="section">
+<a id="coi0001"><!-- named anchor --></a><h2 class="main-title">Declaration of competing interest</h2>
+<p id="para0051">The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>J.R. Wilmoth N. Mizoguchi M.Z. Oestergaard  A New method for deriving global estimates of maternal mortalityStat Polit Policy32201210.1515/2151-7509.1038PMC388663924416714</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>Centers for Disease Control and Prevention. the impact of the pregnancy checkbox and misclassification on maternal mortality trends in the United States, 1999–2017. Published online 2020. <a target="_blank" href="https://www.cdc.gov/nchs/data/series/sr_03/sr03_044-508.pdf" id="interref0002" rel="noopener noreferrer">https://www.cdc.gov/nchs/data/series/sr_03/sr03_044-508.pdf</a>.32510309</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>M.Z. Gunja E.D. Gumas RDI.U.S. Williams Health care from a global perspective, 2022: accelerating spending, worsening outcomes. the commonwealth fundCommonwealth Fund2023<a target="_blank" href="https://www.commonwealthfund.org/publications/issue-briefs/2023/jan/us-health-care-global-perspective-2022" id="interref0003" rel="noopener noreferrer">https://www.commonwealthfund.org/publications/issue-briefs/2023/jan/us-health-care-global-perspective-2022</a></p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>EA. Howell Reducing disparities in severe maternal morbidity and mortalityClin Obstet Gynecol612201838739910.1097/GRF.000000000000034929346121PMC5915910</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>S. Triunfo A. Lanzone Impact of overweight and obesity on obstetric outcomesJ Endocrinol Invest374201432332910.1007/s40618-014-0058-924515300</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>A. Perry A. Stephanou MP. Rayman Dietary factors that affect the risk of pre-eclampsiaBMJ Nutr Prev Health51202211813310.1136/bmjnph-2021-000399PMC923789835814725</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>W. Camelo Castillo K. Boggess T. Stürmer M.A. Brookhart D.K. Benjamin M. Jonsson Funk Association of Adverse pregnancy outcomes with glyburide vs insulin in women with gestational diabetesJAMA Pediatr1695201545210.1001/jamapediatrics.2015.7425822253</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib0008"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0008"><!-- named anchor --></a>S.S. Albrecht E.V. Kuklina P. Bansil  Diabetes trends among delivery hospitalizations in the U.S., 1994–2004Diabetes Care334201076877310.2337/dc09-180120067968PMC2845025</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib0009"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0009"><!-- named anchor --></a>B.H. Bardenheier G. Imperatore H.M. Devlin S.Y. Kim P. Cho LS. Geiss Trends in pre-pregnancy diabetes among deliveries in 19 U.S. States, 2000−2010Am J Prev Med482201515416110.1016/j.amepre.2014.08.03125326417PMC4486010</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib0010"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0010"><!-- named anchor --></a>J.M. Lawrence R. Contreras W. Chen D.A. Sacks Trends in the Prevalence of Preexisting Diabetes and Gestational Diabetes Mellitus Among a Racially/Ethnically Diverse Population of Pregnant Women, 1999–2005Diabetes Care315200889990410.2337/dc07-234518223030</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib0011"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0011"><!-- named anchor --></a>N.S. Shah M.C. Wang P.M. Freaney  Trends in gestational diabetes at first live birth by race and ethnicity in the US, 2011-2019JAMA3267202166010.1001/jama.2021.721734402831PMC8371572</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib0012"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0012"><!-- named anchor --></a>A.M. Bruno A.A. Allshouse T.D. Metz LH. Theilen Trends in hypertensive disorders of pregnancy in the united states from 1989 to 2020Obstet Gynecol14012022838610.1097/AOG.000000000000482435849460PMC10472797</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib0013"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0013"><!-- named anchor --></a>I. Motairek M.H.E. Makhlouf S. Rajagopalan S. Al-Kindi The Exposome and Cardiovascular Health Can J Cardiol39920231191120310.1016/j.cjca.2023.05.02037290538PMC10526979</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib0014"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0014"><!-- named anchor --></a>E.W. Harville S.K. Grady M. Langston P.J. Juarez D. Vilda ME. Wallace The public health exposome and pregnancy-related mortality in the United States: a high-dimensional computational analysisBMC Public Health2212022209710.1186/s12889-022-14397-x36384521PMC9670647</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib0015"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0015"><!-- named anchor --></a>A. Gonçalves Soares S. Santos E. Seyve  Prenatal urban environment and blood pressure trajectories from childhood to early adulthoodJACC Adv322024<span class="object-id">100808</span>10.1016/j.jacadv.2023.100808PMC1119827938939392</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib0016"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0016"><!-- named anchor --></a>J.K. Cleal K.R. Poore RM. Lewis The placental exposome, placental epigenetic adaptations and lifelong cardio-metabolic healthMol Aspects Med872022<span class="object-id">101095</span>10.1016/j.mam.2022.10109535450725</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib0017"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0017"><!-- named anchor --></a>G. Girardi M. Longo AA. Bremer Social determinants of health in pregnant individuals from underrepresented, understudied, and underreported populations in the United StatesInt J Equity Health22202318610.1186/s12939-023-01963-x37674167PMC10483713</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">18</span> <a id="bib0018"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0018"><!-- named anchor --></a>R.K. Dagher DE. Linares A Critical Review on the Complex Interplay between Social Determinants of Health and Maternal and Infant MortalityChildren93202239410.3390/children903039435327766PMC8947729</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">19</span> <a id="bib0019"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0019"><!-- named anchor --></a>S.S. Khan L.C. Brewer M.M. Canobbio  Optimizing prepregnancy cardiovascular health to improve outcomes in pregnant and postpartum individuals and offspring: a scientific statement from the american heart associationCirculation14772023e76e9110.1161/CIR.000000000000112436780391PMC10080475</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">20</span> <a id="bib0020"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0020"><!-- named anchor --></a>S.L. Ruyak B. Boursaw L. Cacari Stone The social determinants of perinatal maternal distressJ Rural Ment Health464202227728410.1037/rmh0000212PMC988101436713057</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">21</span> <a id="bib0021"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0021"><!-- named anchor --></a>J.A. Hutchinson-Colas A. Balica F.A. Chervenak  New Jersey maternal mortality dashboard: an interactive social-determinants-of-health toolJ Perinat Med512202318819610.1515/jpm-2021-067335224952</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">22</span> <a id="bib0022"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0022"><!-- named anchor --></a>S. O’Neil I. Platt D. Vohra  The High Costs of Maternal Morbidity Show Why We Need Greater Investment in Maternal Health2021The Commonwealth Fund<a target="_blank" href="https://www.commonwealthfund.org/publications/issue-briefs/2021/nov/high-costs-maternal-morbidity-need-investment-maternal-health" id="interref0004" rel="noopener noreferrer">https://www.commonwealthfund.org/publications/issue-briefs/2021/nov/high-costs-maternal-morbidity-need-investment-maternal-health</a></p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">23</span> <a id="bib0023"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0023"><!-- named anchor --></a>J. Min H. Goodale H. Xue R. Brey Y. Wang Racial-ethnic disparities in obesity and biological, behavioral, and sociocultural influences in the united states: a systematic reviewAdv Nutr12420211137114810.1093/advances/nmaa16233427291PMC8433490</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">24</span> <a id="bib0024"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0024"><!-- named anchor --></a>PRVO Salerno A. Qian W. Dong  County-level socio-environmental factors and obesity prevalence in the United StatesDiabetes Obes Metab.202410.1111/dom.15488Published online February 14dom.15488PMC1144768038356053</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">25</span> <a id="bib0025"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0025"><!-- named anchor --></a>W. Dong W.P. Bensken U. Kim J. Rose N.A. Berger SM. Koroukian Phenotype discovery and geographic disparities of late-stage breast cancer diagnosis across u.s. counties: a machine learning approachCancer Epidemiol Biomarkers Prev3112022667610.1158/1055-9965.EPI-21-083834697059PMC8755627</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">26</span> <a id="bib0026"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0026"><!-- named anchor --></a>L. Breiman Random ForestsMach Learn451200153210.1023/A:1010933404324</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">27</span> <a id="bib0027"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0027"><!-- named anchor --></a>W. Dong W.P. Bensken U. Kim  Variation in and Factors associated with us county-level cancer mortality, 2008-2019JAMA Netw Open592022<span class="object-id">e2230925</span>10.1001/jamanetworkopen.2022.30925PMC946361236083583</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">28</span> <a id="bib0028"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0028"><!-- named anchor --></a>P.R. Salerno W. Dong I. Motairek  Alzheimer`s disease mortality in the United States: cross-sectional analysis of county-level socio-environmental factorsArch Gerontol Geriatr1152023<span class="object-id">105121</span>10.1016/j.archger.2023.10512137437363</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">29</span> <a id="bib0029"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0029"><!-- named anchor --></a>US EPA O. EJScreen: environmental justice screening and mapping tool. September 3, 2014. Accessed April 5, 2023. <a target="_blank" href="https://www.epa.gov/ejscreen" id="interref0005" rel="noopener noreferrer">https://www.epa.gov/ejscreen</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">30</span> <a id="bib0030"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0030"><!-- named anchor --></a>Area Health Resources Files. Accessed March 29, 2024. <a target="_blank" href="https://data.hrsa.gov/topics/health-workforce/ahrf" id="interref0006" rel="noopener noreferrer">https://data.hrsa.gov/topics/health-workforce/ahrf</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">31</span> <a id="bib0031"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0031"><!-- named anchor --></a>County Health Rankings &amp; Roadmaps. Accessed March 29, 2024. <a target="_blank" href="https://www.countyhealthrankings.org/" id="interref0007" rel="noopener noreferrer">https://www.countyhealthrankings.org/</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">32</span> <a id="bib0032"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0032"><!-- named anchor --></a>H. Li Fan C Nawsherwan S. Mubarik G. Nabi Y.X. Ping The trend in delayed childbearing and its potential consequences on pregnancy outcomes: a single center 9-years retrospective cohort study in Hubei, ChinaBMC Pregnancy Childbirth221202251410.1186/s12884-022-04807-835751047PMC9233367</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">33</span> <a id="bib0033"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0033"><!-- named anchor --></a>G.M. Kassa A.O. Arowojolu A.A. Odukogbe AW. Yalew Prevalence and determinants of adolescent pregnancy in Africa: a systematic review and Meta-analysisReprod Health151201819510.1186/s12978-018-0640-230497509PMC6267053</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">34</span> <a id="bib0034"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0034"><!-- named anchor --></a>Natality, 2016-2022 expanded About. Accessed March 29, 2024. <a target="_blank" href="https://wonder.cdc.gov/controller/datarequest/D149;jsessionid=F9B78A0D9C63DD76EA1743C3913B" id="interref0008" rel="noopener noreferrer">https://wonder.cdc.gov/controller/datarequest/D149;jsessionid=F9B78A0D9C63DD76EA1743C3913B</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">35</span> <a id="bib0035"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0035"><!-- named anchor --></a>Centers for disease control and prevention national center for health statistics. user guide to the 2022 Natality Public Use File. Published online 2022.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">36</span> <a id="bib0036"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0036"><!-- named anchor --></a>J. Jardine K. Walker I. Gurol-Urganci  Adverse pregnancy outcomes attributable to socioeconomic and ethnic inequalities in England: a national cohort studyThe Lancet3981031420211905191210.1016/S0140-6736(21)01595-634735797</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">37</span> <a id="bib0037"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0037"><!-- named anchor --></a>M. Ng T. Fleming M. Robinson  Global, regional, and national prevalence of overweight and obesity in children and adults during 1980–2013: a systematic analysis for the Global Burden of Disease Study 2013The Lancet3849945201476678110.1016/S0140-6736(14)60460-8PMC462426424880830</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">38</span> <a id="bib0038"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0038"><!-- named anchor --></a>D.R. McCance M. Maresh D.A. Sacks A Practical Manual of Diabetes in Pregnancy1st ed.2017Wiley10.1002/9781119043805</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">39</span> <a id="bib0039"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0039"><!-- named anchor --></a>ACOG Practice Bulletin No. 201 Pregestational Diabetes MellitusObstet Gynecol13262018e228e24810.1097/AOG.000000000000296030461693</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">40</span> <a id="bib0040"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0040"><!-- named anchor --></a>C. Field W.A. Grobman L.M. Yee  Community-level social determinants of health and pregestational and gestational diabetesAm J Obstet Gynecol MFM622024<span class="object-id">101249</span>10.1016/j.ajogmf.2023.101249PMC1118451238070680</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">41</span> <a id="bib0041"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0041"><!-- named anchor --></a>B.N. Hart J.H. Shubrook T. Mason Pregestational diabetes and family planningClin Diabetes393202132332810.2337/cd20-006234421210PMC8329020</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">42</span> <a id="bib0042"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0042"><!-- named anchor --></a>H.J. Teede C. Bailey L.J. Moran  Association of antenatal diet and physical activity–based interventions with gestational weight gain and pregnancy outcomes: a systematic review and meta-analysisJAMA Intern Med1822202210610.1001/jamainternmed.2021.637334928300PMC8689430</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">43</span> <a id="bib0043"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0043"><!-- named anchor --></a>S. Sampathkumar D. Parkhi Y. Ghebremichael-Weldeselassie N. Sukumar P. Saravanan Effectiveness of pre-pregnancy lifestyle in preventing gestational diabetes mellitus—a systematic review and meta-analysis of 257,876 pregnanciesNutr Diabetes13120232210.1038/s41387-023-00251-537973902PMC10654718</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">44</span> <a id="bib0044"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0044"><!-- named anchor --></a>P. Tuso Behavior Medicine SpecialistPerm J1842014525710.7812/TPP/14-03525662527PMC4206172</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">45</span> <a id="bib0045"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0045"><!-- named anchor --></a>T. Janevic K. McCarthy S.H. Liu  Racial and ethnic inequities in development of type 2 diabetes after gestational diabetes mellitusObstet Gynecol1424202390191010.1097/AOG.000000000000532437678923PMC10510784</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">46</span> <a id="bib0046"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0046"><!-- named anchor --></a>J.A. Hutcheon S. Lisonkova KS. Joseph Epidemiology of pre-eclampsia and the other hypertensive disorders of pregnancyBest Pract Res Clin Obstet Gynaecol254201139140310.1016/j.bpobgyn.2011.01.00621333604</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">47</span> <a id="bib0047"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0047"><!-- named anchor --></a>N.D. Ford S. Cox J.Y. Ko  Hypertensive disorders in pregnancy and mortality at delivery hospitalization - United States, 2017–2019MMWR Morb Mortal Wkly Rep7117202258559110.15585/mmwr.mm7117a135482575PMC9098235</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">48</span> <a id="bib0048"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0048"><!-- named anchor --></a>N.A. Cameron R. Molsberry J.B. Pierce  Pre-Pregnancy hypertension among women in rural and urban areas of the United StatesJ Am Coll Cardiol762220202611261910.1016/j.jacc.2020.09.60133183896PMC7704760</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">49</span> <a id="bib0049"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0049"><!-- named anchor --></a>L.E. Maldonado T.M. Bastain C.M. Toledo-Corral  Maternal dietary patterns during pregnancy are linked to hypertensive disorders of pregnancy among a predominantly low-income us hispanic/latina pregnancy cohortJ Am Heart Assoc1352024<span class="object-id">e029848</span>10.1161/JAHA.123.029848PMC1094404338410940</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">50</span> <a id="bib0050"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0050"><!-- named anchor --></a>J. Wei C.X. Liu T.T. Gong Q.J. Wu L. Wu Cigarette smoking during pregnancy and preeclampsia risk: a systematic review and meta-analysis of prospective studiesOncotarget6412015436674367810.18632/oncotarget.619026498356PMC4791258</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">51</span> <a id="bib0051"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0051"><!-- named anchor --></a>H.M. Garrison-Desany C. Ladd-Acosta X. Hong  Addressing the smoking-hypertension paradox in pregnancy: insight from a multiethnic US birth cohortPrecis Nutr222023<span class="object-id">e00035</span>10.1097/PN9.0000000000000035PMC1031211537745029</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">52</span> <a id="bib0052"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0052"><!-- named anchor --></a>C.W. Chen I.Z. Jaffe SA. Karumanchi Pre-eclampsia and cardiovascular diseaseCardiovasc Res1014201457958610.1093/cvr/cvu01824532051PMC3941598</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">53</span> <a id="bib0053"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0053"><!-- named anchor --></a>G. Ghosh J. Grewal T. Männistö  Racial/ethnic differences in pregnancy-related hypertensive disease in nulliparous womenEthn Dis243201428328925065068PMC4171100</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">54</span> <a id="bib0054"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0054"><!-- named anchor --></a>J.M. Green S.P. Fabricant C.J. Duval  Trends, characteristics, and maternal morbidity associated with unhoused status in pregnancyJAMA Netw Open672023<span class="object-id">e2326352</span>10.1001/jamanetworkopen.2023.26352PMC1039130337523185</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0024"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0042a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id377" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13084102.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="id378"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="sec0023"><!-- named anchor --></a><p id="para0007a"><span class="generated">[2]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2026.101455" id="interref0001" rel="noopener noreferrer">doi:10.1016/j.ajpc.2026.101455</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Original Research Contribution</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Social determinants of health</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Cardio-obstetrics</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Artificial intelligence</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Machine learning</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

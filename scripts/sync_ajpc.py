@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synchronize eligible CC BY AJPC articles from PMC into the static website."""
+"""Synchronize eligible licensed AJPC articles from PMC into the static website."""
 
 from __future__ import annotations
 
@@ -14,11 +14,14 @@ import tempfile
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timezone
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from import_pmc import fetch_xml, normalize_pmcid, parse_article, write_article, download_assets, enrich_reference_authors, LicenseRejected  # noqa: E402
+from import_pmc import fetch_xml, normalize_pmcid, parse_article, write_article, download_assets, cloud_assets, enrich_reference_authors, LicenseRejected  # noqa: E402
+from content_policy import requires_source_document  # noqa: E402
+from source_document import preserve_source_document, transform  # noqa: E402
 from ncbi_http import request_bytes  # noqa: E402
 from briefing_content import fingerprint  # noqa: E402
 from site_metadata import write_sitemap  # noqa: E402
@@ -132,6 +135,7 @@ def index_entry(article: dict[str, Any]) -> dict[str, Any]:
         "articleType": article.get("articleType", "Article"),
         "theme": classify_theme(article),
         "license": article.get("license", "CC BY"),
+        "fullTextFormat": article.get('fullTextFormat', 'html'),
         "abstractText": article_abstract(article),
         "summary": article_summary(article),
     }
@@ -166,6 +170,13 @@ def write_index(entries: list[dict[str, Any]], project_root: Path, as_of: date |
     return destination
 
 
+def prepare_source_article(article, xml_bytes, assets, stage):
+    preserve_source_document(article, xml_bytes, assets, stage)
+    article['contentHash'] = fingerprint(article)
+    write_article(article, stage)
+    return article
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project-root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -182,7 +193,7 @@ def main() -> int:
     if args.limit is not None and args.limit <= 0:
         parser.error('--limit must be positive')
     report: dict[str, Any] = {'startedAt': datetime.now(timezone.utc).isoformat(), 'status': 'failed',
-                              'found': 0, 'imported': 0, 'skipped': 0, 'failures': [], 'warnings': [],
+                              'found': 0, 'imported': 0, 'skipped': 0, 'failures': [], 'warnings': [], 'exclusions': [], 'licenseCounts': {},
                               'scope': 'selected' if args.pmcid or args.limit else 'full'}
     try:
         pmcids = list(dict.fromkeys(normalize_pmcid(value) for value in args.pmcid)) if args.pmcid else fetch_pmcids(args.email, args.api_key, args.limit)
@@ -195,8 +206,11 @@ def main() -> int:
         entries = {entry['pmcid']: entry for entry in existing}
         report['retainedOutsideSearch'] = sorted(set(entries) - set(pmcids))
         # Publish only after the complete batch passes. A failed batch never replaces data or media.
-        with tempfile.TemporaryDirectory(prefix='ajpc-sync-') as directory:
+        with tempfile.TemporaryDirectory(prefix='ajpc-sync-') as directory, ThreadPoolExecutor(max_workers=4) as source_workers:
             stage = Path(directory)
+            pending_sources = {}
+            # Compile NLM's shared read-only stylesheet on the main thread.
+            transform()
             for relative in ('data', 'assets/pmc'):
                 source = args.project_root / relative
                 if source.exists():
@@ -204,13 +218,20 @@ def main() -> int:
             for position, pmcid in enumerate(pmcids, start=1):
                 print(f'[{position}/{len(pmcids)}] {pmcid}', flush=True)
                 try:
-                    article = parse_article(fetch_xml(pmcid, args.email, args.api_key), pmcid)
+                    xml_bytes = fetch_xml(pmcid, args.email, args.api_key)
+                    article = parse_article(xml_bytes, pmcid)
                     if article['pmcid'] != pmcid or article['journal'] != 'American Journal of Preventive Cardiology':
                         raise ValueError('PMC returned an unexpected article identity or journal')
-                    if not article.get('title') or not any(section.get('blocks') for section in article.get('sections', [])):
+                    source_document_required = requires_source_document(article)
+                    if not article.get('title') or (not source_document_required and not any(section.get('blocks') for section in article.get('sections', []))):
                         raise ValueError('PMC returned an article without readable body content')
-                    enrich_reference_authors(article, args.email, args.api_key)
-                    if args.download_assets:
+                    if source_document_required:
+                        future = source_workers.submit(prepare_source_article, article, xml_bytes, cloud_assets(article, args.email), stage)
+                        pending_sources[future] = pmcid
+                        continue
+                    else:
+                        enrich_reference_authors(article, args.email, args.api_key)
+                    if args.download_assets and not source_document_required:
                         # Reuse version/ETag metadata only for matching figure filenames.
                         old_path = stage / 'data' / 'articles' / f'{pmcid}.json'
                         if old_path.exists():
@@ -229,16 +250,31 @@ def main() -> int:
                     write_article(article, stage)
                     entries[pmcid] = index_entry(article)
                     report['imported'] += 1
+                    name = article.get('license', 'Unknown')
+                    report['licenseCounts'][name] = report['licenseCounts'].get(name, 0) + 1
                 except LicenseRejected as exc:
                     print(f'  skipped: {exc}', flush=True)
                     entries.pop(pmcid, None)
                     (stage / 'data' / 'articles' / f'{pmcid}.json').unlink(missing_ok=True)
                     report['skipped'] += 1
+                    report['exclusions'].append({'pmcid': pmcid, 'reason': str(exc)})
                 except Exception as exc:
                     report['failures'].append({'pmcid': pmcid, 'message': str(exc)})
                     print(f'  error: {exc}', file=sys.stderr, flush=True)
                     if not args.keep_going:
                         break
+            for future in as_completed(pending_sources):
+                pmcid = pending_sources[future]
+                try:
+                    article = future.result()
+                    entries[pmcid] = index_entry(article)
+                    report['imported'] += 1
+                    name = article['license']
+                    report['licenseCounts'][name] = report['licenseCounts'].get(name, 0) + 1
+                    print(f'  {pmcid}: preserved original XML and complete source HTML', flush=True)
+                except Exception as exc:
+                    report['failures'].append({'pmcid': pmcid, 'message': str(exc)})
+                    print(f'  {pmcid} source error: {exc}', file=sys.stderr, flush=True)
             if report['failures']:
                 raise RuntimeError(f'{len(report["failures"])} article imports failed; existing library preserved')
             if not report['imported'] or not entries:
@@ -254,7 +290,7 @@ def main() -> int:
                     (args.project_root / 'data' / 'articles' / f'{entry["pmcid"]}.json').unlink(missing_ok=True)
             write_sitemap(list(entries.values()), args.project_root)
             report.update(status='success', indexed=len(entries))
-            print(f'Published {len(entries)} CC BY articles', flush=True)
+            print(f'Published {len(entries)} licensed articles', flush=True)
         return 0
     except Exception as exc:
         report['error'] = str(exc)

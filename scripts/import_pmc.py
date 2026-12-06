@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Import one CC BY article from PMC EFetch into the AJPC static reader.
+"""Import one licensed article from PMC EFetch into the AJPC static reader.
 
-Uses only Python's standard library. The generated JSON is consumed by article.html.
+Source HTML rendering also uses lxml and NLM’s JATS stylesheet. The generated JSON is consumed by article.html.
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -23,6 +24,7 @@ from typing import Any, Iterable
 
 from ncbi_http import request_bytes
 from briefing_content import fingerprint
+from content_policy import license_code, site_is_noncommercial, requires_source_document
 
 XLINK = "{http://www.w3.org/1999/xlink}href"
 EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
@@ -172,40 +174,24 @@ def extract_license(article: ET.Element) -> dict[str, str]:
     # instead of exposing it through an xlink:href attribute.
     urls.extend(
         re.findall(
-            r"https?://creativecommons\.org/licenses/[a-z-]+/\d+(?:\.\d+)?/?",
+            r"https?://(?:www\.)?creativecommons\.org/licenses/[a-z-]+/\d+(?:\.\d+)?/?",
             text,
             flags=re.I,
         )
     )
     urls = list(dict.fromkeys(urls))
     normalized_urls = [url.lower().rstrip("/") + "/" for url in urls]
-    strict_cc_by = next(
-        (
-            url
-            for url in normalized_urls
-            if urllib.parse.urlparse(url).scheme in {'http', 'https'}
-            and urllib.parse.urlparse(url).hostname in {'creativecommons.org', 'www.creativecommons.org'}
-            and re.fullmatch(r'/licenses/by/\d+(?:\.\d+)?/', urllib.parse.urlparse(url).path)
-        ),
-        "",
-    )
-    text_lower = text.lower()
-    policy_words = re.sub(r'[^a-z]', '', text_lower)
-    text_cc_by = (
-        "creative commons attribution" in text_lower
-        and 'noncommercial' not in policy_words
-        and 'noderivatives' not in policy_words
-        and 'sharealike' not in policy_words
-    )
-    if not strict_cc_by and not text_cc_by:
+    allowed = {'by', 'by-nc', 'by-nc-nd'} if site_is_noncommercial() else {'by'}
+    accepted = [(url, license_code(url)) for url in normalized_urls]
+    accepted = [(url, parsed) for url, parsed in accepted if parsed and parsed[0] in allowed]
+    if not accepted:
         raise LicenseRejected(
-            "This importer is configured for strict CC BY articles. "
+            "No verified article-level license permitted by this site's reuse policy. "
             f"Detected license text: {text[:220] or 'not found'}"
         )
-    license_url = strict_cc_by or next((url for url in urls if "creativecommons.org/licenses/by/" in url.lower()), "https://creativecommons.org/licenses/by/4.0/")
-    version_match = re.search(r"licenses/by/(\d+(?:\.\d+)?)", license_url, re.I)
-    version = version_match.group(1) if version_match else "4.0"
-    return {"name": f"CC BY {version}", "url": license_url, "text": text}
+    # Prefer an unrestricted grant if the source supplies multiple licenses.
+    _, (code, version) = min(accepted, key=lambda item: ('by', 'by-nc', 'by-nc-nd').index(item[1][0]))
+    return {"name": f"CC {code.upper()} {version}", "url": f'https://creativecommons.org/licenses/{code}/{version}/', "text": text}
 
 
 def extract_authors(article: ET.Element) -> list[dict[str, str]]:
@@ -407,9 +393,16 @@ def parse_sections(article: ET.Element, pmcid: str) -> list[dict[str, Any]]:
 
 
 def extract_abstract(article: ET.Element) -> list[dict[str, str]]:
-    abstract = article.find(".//{*}article-meta/{*}abstract")
-    if abstract is None:
-        abstract = first(article, "abstract")
+    abstracts = article.findall('./{*}front/{*}article-meta/{*}abstract')
+    if not abstracts:
+        abstracts = article.findall('.//{*}article-meta/{*}abstract')
+    if not abstracts:
+        abstracts = all_nodes(article, 'abstract')
+    # Elsevier often puts author highlights before the actual study abstract.
+    alternate = {'author-highlights', 'highlights', 'graphical', 'graphical-abstract', 'toc', 'teaser'}
+    abstract = next((node for node in abstracts if node.get('abstract-type', '').lower() not in alternate
+                     and plain_text(node.find('./{*}title')).lower() not in {'highlights', 'graphical abstract'}),
+                    abstracts[0] if abstracts else None)
     if abstract is None:
         return []
     items: list[dict[str, str]] = []
@@ -629,6 +622,7 @@ def parse_article(xml_bytes: bytes, requested_pmcid: str) -> dict[str, Any]:
         "licenseUrl": license_info["url"],
         "licenseText": license_info["text"],
         "copyright": extract_copyright(article),
+        "permissionNotices": plain_text(article.find('./{*}front/{*}article-meta/{*}permissions')),
         "authors": extract_authors(article),
         "affiliations": extract_affiliations(article),
         "keywords": extract_keywords(article),
@@ -743,6 +737,13 @@ def download_assets(article: dict[str, Any], project_root: Path, email: str,
 
 
 def write_article(article: dict[str, Any], project_root: Path) -> Path:
+    if requires_source_document(article):
+        if article.get('fullTextFormat') != 'source-html':
+            raise ValueError('Noncommercial full text requires its preserved source document')
+        for kind in ('sourceXml', 'sourceHtml'):
+            source = project_root / article[kind]
+            if hashlib.sha256(source.read_bytes()).hexdigest() != article.get(kind + 'Sha256'):
+                raise ValueError('The preserved source document failed its checksum')
     destination = project_root / "data" / "articles" / f"{article['pmcid']}.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix('.json.tmp')
@@ -767,8 +768,13 @@ def main() -> int:
     pmcid = normalize_pmcid(args.pmcid)
     xml_bytes = args.xml_file.read_bytes() if args.xml_file else fetch_xml(pmcid, args.email, args.api_key)
     article = parse_article(xml_bytes, pmcid)
-    enrich_reference_authors(article, args.email, args.api_key)
-    if args.download_assets:
+    if requires_source_document(article):
+        from source_document import preserve_source_document
+        preserve_source_document(article, xml_bytes, cloud_assets(article, args.email), args.project_root)
+        article['contentHash'] = fingerprint(article)
+    else:
+        enrich_reference_authors(article, args.email, args.api_key)
+    if args.download_assets and not requires_source_document(article):
         count = download_assets(article, args.project_root, args.email)
         print(f"Downloaded {count} figure assets")
     destination = write_article(article, args.project_root)

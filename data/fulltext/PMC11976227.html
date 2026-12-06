@@ -1,0 +1,807 @@
+<!doctype html>
+<html>
+<head>
+<title>Chen, Dazard, Salerno, Sirasapalli, Makhlouf, Rajagopalan, and Al-Kindi: Composite socio-environmental risk score for cardiovascular assessment: An explainable machine learning approach</title>
+<link rel="stylesheet" type="text/css" href="../../assets/vendor/jats-preview.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"><style>body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}</style></head>
+<body>
+<div id="article-front" class="front">
+<details class="source-record"><summary>Publication details and original source notices</summary><div class="metadata two-column table"><div class="row">
+<div class="cell">
+<h4 class="generated">Journal Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-ta</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">iso-abbrev</span>): </span>Am J Prev Cardiol</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain-id</span>): </span>4069</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">pmc-domain</span>): </span>ajpc</p>
+<p class="metadata-entry"><span class="generated">Journal ID (<span class="data">nlm-id</span>): </span>101769122</p>
+<p class="metadata-entry"><span class="generated">Title: </span>American Journal of Preventive Cardiology</p>
+<p class="metadata-entry"><span class="generated">ISSN (<span class="data">electronic</span>): </span>2666-6677</p>
+<p class="metadata-entry"><span class="generated">Publisher: </span>Elsevier</p>
+</div>
+</div>
+<div class="cell">
+<h4 class="generated">Article Information</h4>
+<div class="metadata-group">
+<p class="metadata-entry"><span class="generated">Self URI: </span><a>main.pdf</a></p>
+<p class="metadata-entry"><span class="generated">Copyright statement: </span>© 2025 The Authors. Published by Elsevier B.V.</p>
+<p class="metadata-entry"><span class="generated">Copyright: </span>2025, </p>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">License: </span></p>
+<div class="metadata-chunk">https://creativecommons.org/licenses/by-nc-nd/4.0/<p id="id1">This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).</p>
+</div>
+</div>
+<p class="metadata-entry"><span class="generated">Date received: </span>1 October 2024</p>
+<p class="metadata-entry"><span class="generated">Date revision received: </span>9 March 2025</p>
+<p class="metadata-entry"><span class="generated">Date accepted: </span>15 March 2025</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">collection</span>): </span>June 2025</p>
+<p class="metadata-entry"><span class="generated">Publication date (<span class="data">electronic</span>): </span>17 March 2025</p>
+<p class="metadata-entry"><span class="generated">Volume: </span>22</p>
+<p class="metadata-entry"><span class="generated">Issue: </span><span class="generated"> (<span class="data">pmc-issue-id</span> ID: </span>485244<span class="generated">)</span></p>
+<p class="metadata-entry"><span class="generated">Electronic Location
+      Identifier: </span>100964</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid</span>): </span>PMC11976227</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcid-ver</span>): </span>PMC11976227.1</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaid</span>): </span>11976227</p>
+<p class="metadata-entry"><span class="generated">Article Id (<span class="data">pmcaiid</span>): </span>11976227</p>
+<p class="metadata-entry"><span class="generated">PubMed ID: </span>40200918</p>
+<p class="metadata-entry"><span class="generated">DOI: </span>10.1016/j.ajpc.2025.100964</p>
+<p class="metadata-entry"><span class="generated">Publisher Item ID: </span>S2666-6677(25)00036-4</p>
+<p class="metadata-entry"><span class="generated">Publisher ID: </span>100964</p>
+</div>
+</div>
+</div></div>
+</details><hr class="part-rule">
+<div class="metadata centered"><h1 class="document-title">Composite socio-environmental risk score for cardiovascular assessment: An explainable machine learning approach</h1></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id2"><!-- named anchor --></a>Zhuo Chen<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id3"><!-- named anchor --></a>Jean-Eudes Dazard<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id4"><!-- named anchor --></a>Pedro Rafael Vieira de Oliveira Salerno<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id5"><!-- named anchor --></a>Santosh Kumar Sirasapalli<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id6"><!-- named anchor --></a>Mohamed HE Makhlouf<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id7"><!-- named anchor --></a>Sanjay Rajagopalan<span class="generated">[</span><a href="#aff0001">a</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:sanjay.rajagopalan@uhhospitals.org" target="_blank" rel="noopener noreferrer">sanjay.rajagopalan@uhhospitals.org</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><a id="id8"><!-- named anchor --></a>Sadeer Al-Kindi<span class="generated">[</span><a href="#aff0002">b</a><span class="generated">]</span><span class="generated">[</span><a href="#fn1">1</a><span class="generated">]</span><span class="generated">[</span><a href="#cor0001">⁎</a><span class="generated">]</span></p></div></div>
+<div class="cell"><div class="metadata-group"><p class="metadata-entry"><span class="generated">Email: </span><a href="mailto:sal-kindi@houstonmethodist.org" target="_blank" rel="noopener noreferrer">sal-kindi@houstonmethodist.org</a></p></div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell"> </div>
+<div class="cell"><div class="metadata-group">
+<p class="metadata-entry"><a id="aff0001"><!-- named anchor --></a><span class="generated">[</span>a<span class="generated">] </span>Herman K Hellerstein Professor of Cardiovascular Research, Director, Cardiovascular Research Institute, Harrington Heart and Vascular Institute, University Hospitals, and School of Medicine, Case Western Reserve University, 11100 Euclid Ave, Cleveland, OH 44106, United States</p>
+<p class="metadata-entry"><a id="aff0002"><!-- named anchor --></a><span class="generated">[</span>b<span class="generated">] </span>Associate Professor of Cardiology, Associate Director, Cardiovascular Prevention &amp; Wellness, Center for CV Computational &amp; Precision Health, Jerold B Katz Investigator, Academy of Translational Research, Houston Methodist DeBakey Heart &amp; Vascular Center, Medical Director, Center for Health and Nature and Department of Cardiology, Houston Methodist, Houston, TX, United States</p>
+</div></div>
+</div></div>
+<div class="metadata two-column table"><div class="row">
+<div class="cell empty"></div>
+<div class="cell"><div class="metadata-group"><div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Author notes: </span></p>
+<div class="metadata-chunk">
+<a id="id9"><!-- named anchor --></a><p class="metadata-entry"><span class="generated"><a id="cor0001"><!-- named anchor --></a>Correspondence to: </span><span class="generated">[</span>⁎<span class="generated">] </span>Corresponding authors. <a href="mailto:sanjay.rajagopalan@uhhospitals.org" target="_blank" rel="noopener noreferrer">sanjay.rajagopalan@uhhospitals.org</a><a href="mailto:sal-kindi@houstonmethodist.org" target="_blank" rel="noopener noreferrer">sal-kindi@houstonmethodist.org</a></p>
+<p class="metadata-entry"><a id="fn1"><!-- named anchor --></a></p><p id="notep0001">1 Authors contributed equally as co-senior authors.</p>
+</div>
+</div></div></div>
+</div></div>
+<hr class="section-rule">
+<div class="metadata two-column table"><div class="row">
+<div class="cell"><h4 class="callout-title"><span class="generated">Abstract</span></h4></div>
+<div class="cell">
+<div class="section">
+<a id="id10"><!-- named anchor --></a><h3 class="section-title">Background</h3>
+<p id="id11">Cardiovascular disease (CVD) is the leading global cause of death, with socio-environmental factors significantly influencing morbidity and mortality. Understanding these factors is essential for improving risk assessments and interventions.</p>
+</div>
+<div class="section">
+<a id="id12"><!-- named anchor --></a><h3 class="section-title">Objective</h3>
+<p id="id13">To develop and evaluate the predictive power of a composite socio-environmental (SE) cardiovascular risk score in forecasting major adverse cardiovascular events (MACE) among patients, considering both traditional and novel socio-environmental risk factors.</p>
+</div>
+<div class="section">
+<a id="id14"><!-- named anchor --></a><h3 class="section-title">Methods</h3>
+<p id="id15">A Survival Random Forest (RSF) model was used to create a composite socio-environmental (SE) cardiovascular risk score using 22 census-tract level variables from 62,438 patients in the CLARIFY registry undergoing coronary artery calcium (CAC) scoring. A Cox Proportional Hazard (CPH) model was then applied to assess the association between the SE-MACE risk score and MACE in a hold-out test set. SHapley Additive exPlanations (SHAP) values were used to identify variable importance.</p>
+</div>
+<div class="section">
+<a id="id16"><!-- named anchor --></a><h3 class="section-title">Results</h3>
+<p id="id17">The study included 62,438 individuals (mean age 59.6 years, 53.2 % female, 87.7 % White). Hypertension (55.4 %), diabetes (15.7 %), and dyslipidemia (72.3 %) were common, with a median CAC score of 168. The RSF model showed a concordance index of 0.58, with significant factors including smoking prevalence, insurance status, and median household income impacting cardiovascular risk. The SE-MACE risk score was robustly associated with MACE (HR, 1.21 [95 % CI, 1.11-1.32]), independent of clinical variables and the CAC score. Kaplan-Meier analysis highlighted clear risk stratification across SE-MACE score quartiles.</p>
+</div>
+<div class="section">
+<a id="id18"><!-- named anchor --></a><h3 class="section-title">Conclusion</h3>
+<p id="id19">The SE-MACE risk score effectively incorporates socio-environmental factors into cardiovascular risk assessment, identifying individuals at higher risk for MACE and supporting the need for holistic assessment frameworks. Further validation in diverse settings is recommended to confirm these findings.</p>
+</div>
+</div>
+</div></div>
+<hr class="part-rule">
+</div>
+<div id="article-body" class="body">
+<div class="section">
+<a id="sec0001"><!-- named anchor --></a><h2 class="main-title">Introduction</h2>
+<h5 class="label">1</h5>
+<p id="para0007">Social Determinants of Health (SDOH), encompassing economic, social, environmental, and psychosocial factors, are now recognized as critical drivers of cardiovascular disease (CVD) risk, morbidity, and mortality [<a href="#bib0001">1</a>,<a href="#bib0002">2</a>]. These conditions in which individuals are born, grow, live, work, and age, significantly impact cardiovascular health, often acting as 'upstream factors' that influence both health behaviors and traditional CVD risk factors [<a href="#bib0003">3</a>]. Recent reviews and studies have consistently demonstrated the significant role of SDOH in CVD [<a href="#bib0004">4</a>,<a href="#bib0005">5</a>]. For instance, an umbrella review of 70 systematic reviews highlighted that factors related to economic circumstances and early childhood development are consistently associated with increased CVD risk and mortality [<a href="#bib0004">4</a>]. This review also found evidence linking social/community context and neighborhood/built environment themes to CVD. These findings underscore the urgent need to address SDOH to reduce the global burden of CVD and achieve health equity.</p>
+<p id="para0008">While epidemiologic and mechanistic investigation have provided compelling links between environmental factors and SDOH and cardiovascular risk, most studies have incorporated small number of environmental risk factors often exclusively [<a href="#bib0006">6</a>,<a href="#bib0007">7</a>]. We and others have shown significant intersection and interaction between social, natural and built environmental factors and health risk [<a href="#bib0008">[8]</a>, <a href="#bib0009">[9]</a>, <a href="#bib0010">[10]</a>]. For example, at the county level, social deprivation increases the risk of air pollution cardiovascular mortality [<a href="#bib0009">9</a>]. Similarly, multiple aspects in the built environment exaggerate exposure to pollutants, the health risks of which are disproportionately felt by marginalized communities [<a href="#bib0011">11</a>]. There remains a significant gap in our understanding of the complex interactions of various risk factors at the neighborhood level within the broader context of how socio-environmental risk factors exert their effects. As such, there is a compelling need for detailed understanding of the socio-environmental exposome (a comprehensive measure of all the socio-environmental exposures of an individual in a lifetime) and its effects on cardiovascular events, particularly in at-risk individuals. Coronary calcium score (CAC) is widely believed to be one of the best predictors of future cardiovascular events [<a href="#bib0012">12</a>]. The presence of CAC helps stratify asymptomatic individuals into groups at higher risk for major adverse cardiovascular events. There have been very few studies that have examined the impact of baseline CAC and the impact of additional social and environmental factors on adverse cardiovascular events.</p>
+<p id="para0009">We, therefore, sought to investigate the neighborhood's impact on cardiovascular risks, and develop a composite socio-environmental cardiovascular risk score from diverse variables, and evaluated its association with major adverse cardiovascular events.</p>
+</div>
+<div class="section">
+<a id="sec0002"><!-- named anchor --></a><h2 class="main-title">Methods</h2>
+<h5 class="label">2</h5>
+<p id="para0010">We employed a Survival Random Forest (RSF) model to build a composite socio-environmental (SE) cardiovascular risk score using 22 census-tract level environmental and socioeconomic features (obtained from various sources) with 62,438 patients undergoing coronary artery calcium scoring in CLARIFY registry (clinicaltrials.gov identifier <a target="xrefwindow" id="id20">NCT04075162</a>) [<a href="#bib0013">13</a>]. Subsequently, we used a Cox Proportional Hazard (CPH) model to identify the association between the risk score and MACE in a hold-out test set.</p>
+<p id="para0011"><i>Cohort Description:</i> The study cohort was drawn from University Hospitals Health System (UHHS) in northeast Ohio, one of the region's largest healthcare networks, including 18 large hospitals and over 31 Health Centers. Recognizing the lack of Medicare reimbursement for CAC testing in Ohio, UHHS initiated a low-cost CAC screening program in 2014, reducing the test's cost to $99 [<a href="#bib0006">6</a>,<a href="#bib0013">13</a>]. The no-cost phase of this program was fully implemented in January 2017 after a successful pilot phase. In this program, CAC screening is offered to men aged 45 or older and women 55 or older, without a history of cardiovascular disease but with one or more heart disease risk factors, such as dyslipidemia, hypertension, smoking, diabetes, and family history of coronary artery disease. It was also available to men and women over 40 with chronic inflammatory conditions. The CAC testing was conducted at 21 locations across northeast Ohio. For our study, we included all patients who participated in the UHHS CAC program from January 2014 to November 2022. Data were extracted from electronic medical records and maintained in the CLARIFY registry (ClinicalTrials.gov <a target="xrefwindow" id="id21">NCT04075162</a>). Outcomes, including cardiovascular events, were identified via ICD-10 codes and linkage with the Ohio death index. Patients lost to follow-up were censored at their last recorded visit. Patient consent waived for registry inclusion by the UHHS institutional review board.</p>
+<p id="para0012">CAC scores were determined using Multi-Detector CT (MDCT) scanners, adhering to standardized protocols recommended by the Society for Cardiovascular Computed Tomography (SCCT) [<a href="#bib0014">14</a>]. Scans from various locations were centralized for quantification using specialized software (Heartbeat-CS, EBW, Philips Medical Systems, Cleveland, OH). The CAC results were shared with patients and referring providers through electronic medical records and an online patient portal.</p>
+<p id="para0013"><i>Outcomes</i>: The primary outcomes of this study encompassed a composite of major adverse cardiovascular events (MACE), defined as the first occurrence of myocardial infarction, stroke, coronary revascularizations, heart failure admissions, and all-cause mortality following CAC screening. These events were identified using international classification of diseases codes and data linkage with the Ohio death index [<a href="#bib0015">15</a>]. Additional data on cardiovascular comorbidities and self-reported race/ethnicity were extracted from the electronic medical records. Patients lost to follow-up were censored at their last recorded hospital encounter date in the system.</p>
+<p id="para0014"><i>Social and Environmental Factors Data:</i> A total 22 social and environmental exposures at the census tract level were compiled from a variety of sources (Supplemental Table 1 and Supplemental Fig. 1). From the CDC's PLACES Dataset [<a href="#bib0016">16</a>] we retrieved four variables: the proportion of individuals without health insurance, smoking prevalence, binge drinking prevalence, and the proportion lacking sufficient sleep. The Environmental Protection Agency's Smart Location Database (SLD) contributed eight variables, [<a href="#bib0017">17</a>] including the percentage of working-age population, percentage of households without a car, and various ranks and indices related to employment, walkability, and transit access. Food access was assessed using two metrics from the U.S. Department of Agriculture's Food Access Research Atlas Data [<a href="#bib0018">18</a>] the percentage of low-income individuals living more than half a mile from a supermarket and the percentage of households without a vehicle in similar conditions. Additionally, three socio-economic and demographic factors were sourced from the American Community Survey 5-year estimates (2019): [<a href="#bib0019">19</a>] median household income, the percentage of individuals with less than a high school education, and unemployment rates. The Social Vulnerability Index from the CDC/ATSDR [<a href="#bib0020">20</a>], which assesses community resilience to disasters, was also included. Finally, we incorporated four types of raster environmental data (detailed in Supplemental Table 1), including satellite-derived PM<sub>2.5</sub> levels, [<a href="#bib0021">21</a>] night light pollution, [<a href="#bib0022">22</a>] noise exposure, [<a href="#bib0023">23</a>] and the Normalized Difference Vegetation Index (NDVI), for greenness [<a href="#bib0024">24</a>]. These data were integrated with census tract boundaries from the Census Bureau, and exposures were estimated for each tract using zonal statistics in QGIS V 3.16.</p>
+<div class="section">
+<a id="sec0003"><!-- named anchor --></a><h3 class="section-title">Analytic approach</h3>
+<h5 class="label">2.1</h5>
+<p id="para0015">Our analytical approach comprises two main steps (<a href="#fig0004">Central Illustration</a>):</p><div class="list">
+<a id="celist0001"><!-- named anchor --></a><ul>
+<li><p id="para0016"><span class="label">(1)</span> Generation of the SE-MACE Risk Score: We employ a Random Survival Forest (RSF) algorithm [<a href="#bib0025">25</a>] to understand the relationship between socio-environmental features and MACE outcomes. Initially, the data is split into an 80 % training set and a 20 % test set. To optimize the RSF model parameters, we use a 5-fold cross-validation method with a grid search approach, targeting the lowest prediction error, which is measured by 1 minus Harrell's concordance index [<a href="#bib0026">26</a>] (C-index). The C-index, ranging from 0 to 1, evaluates the model's ability to correctly rank pairs of individuals in terms of survival, accounting for censoring. The chosen model is then applied to the unseen test data to generate the SE-MACE risk scores, which are standardized z-scores with a mean of 0 and a standard deviation of 1. For interpretability, we augmented the RSF model with SHapley Additive exPlanations (SHAP), [<a href="#bib0027">27</a>] which provide both local and global interpretations of the model's predictions.</p></li>
+<li><p id="para0017"><span class="label">(2)</span> Assessment of the SE-MACE Risk Score Effectiveness: We evaluate the hazard ratio of the SE-MACE risk scores using a CPH model. This assessment is performed on the test dataset to avoid biases from the training data. We compare three models: (a) one using only the SE-MACE risk score, (b) another adding individual clinical variables (age, sex, race/ethnicity, hypertension, diabetes, and dyslipidemia), and (c) a third incorporating all aforementioned variables plus the Coronary Artery Calcium (CAC) score. Two-sided <i>p &lt;</i> 0.05 was considered statistically significant. Additionally, we divided the SE-MACE risk scores into quartiles to categorize patients into four distinct groups. To visualize the differences in MACE risks over time among these groups, we plotted cumulative MACE risks for each quartile. The significance of the differences in MACE risks between these groups was assessed using the log-rank test.</p></li>
+</ul>
+</div>
+<p id="para0018">For these analyses, R version 4.2.3 is used for the CPH model, and Python 3.10.3 for the RSF model and SHAP analysis.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0004"><!-- named anchor --></a><h2 class="main-title">Results</h2>
+<h5 class="label">3</h5>
+<p id="para0019">A total of 62,438 individuals were identified and geocoded. Detailed baseline characteristics of the cohort are presented in <a href="#tbl0001">Table 1</a>. During the median follow-up period of 26.86 months, there were 2604 incidents of MACE (4.2 % of the cohort). The participants had an average age of 59.6 years, and the majority (87.7 %) identified as White. Females represented 53.2 % of the cohort. Additionally, 55.4 % of patients were diagnosed with hypertension, 15.7 % with diabetes, and 72.3 % had dyslipidemia. Mean value of CAC score was 168 (0-4,993).</p><div class="table-wrap panel">
+<a id="tbl0001"><!-- named anchor --></a><h5 class="label">Table 1</h5>
+<div class="caption"><p class="first" id="id22">Descriptive statistics of the patients from the CLARIFY cohort.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id23"><!-- named anchor --></a><thead>
+<a id="id24"><!-- named anchor --></a><tr>
+<a id="id25"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id26"><!-- named anchor --></a>Characteristic</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id27"><!-- named anchor --></a>No. (%) (<i>N</i> = 62,438)</th>
+</tr>
+</thead>
+<tbody>
+<a id="id28"><!-- named anchor --></a><tr>
+<a id="id29"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id30"><!-- named anchor --></a><b>Age, mean (SD), y</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id31"><!-- named anchor --></a>59.62 (9.71)</td>
+</tr>
+<tr>
+<a id="id32"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id33"><!-- named anchor --></a><b>Gender</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id34"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id35"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id36"><!-- named anchor --></a> Female</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id37"><!-- named anchor --></a>33226 (53.2)</td>
+</tr>
+<tr>
+<a id="id38"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id39"><!-- named anchor --></a> Male</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id40"><!-- named anchor --></a>29205 (46.8)</td>
+</tr>
+<tr>
+<a id="id41"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id42"><!-- named anchor --></a> Unknown</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id43"><!-- named anchor --></a>7 (0.0)</td>
+</tr>
+<tr>
+<a id="id44"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id45"><!-- named anchor --></a><b>Race/ethnicity</b>
+</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id46"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id47"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id48"><!-- named anchor --></a> White</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id49"><!-- named anchor --></a>54777 (87.7)</td>
+</tr>
+<tr>
+<a id="id50"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id51"><!-- named anchor --></a> Black</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id52"><!-- named anchor --></a>5450 (8.7)</td>
+</tr>
+<tr>
+<a id="id53"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id54"><!-- named anchor --></a> Other/Unknown</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id55"><!-- named anchor --></a>2211 (3.5)</td>
+</tr>
+<tr>
+<a id="id56"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id57"><!-- named anchor --></a><b>CAC Score (SD)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id58"><!-- named anchor --></a>168 (420)</td>
+</tr>
+<tr>
+<a id="id59"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id60"><!-- named anchor --></a><b>Hypertension</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id61"><!-- named anchor --></a>34578 (55.4)</td>
+</tr>
+<tr>
+<a id="id62"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id63"><!-- named anchor --></a><b>Diabetes</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id64"><!-- named anchor --></a>9814 (15.7)</td>
+</tr>
+<tr>
+<a id="id65"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id66"><!-- named anchor --></a><b>Dyslipidemia</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id67"><!-- named anchor --></a>45146 (72.3)</td>
+</tr>
+<tr>
+<a id="id68"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id69"><!-- named anchor --></a><b>MACE_DAYS (SD)</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id70"><!-- named anchor --></a>949 (689)</td>
+</tr>
+<tr>
+<a id="id71"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id72"><!-- named anchor --></a><b>MACE</b>
+</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id73"><!-- named anchor --></a>2604 (4.2)</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="id74"><!-- named anchor --></a><p id="id75"><span class="generated">[i]</span> *Characteristic with SD is a continuous variable, and reported as median (standard deviation)</p>
+</div></div>
+</div>
+<div class="section">
+<a id="sec0005"><!-- named anchor --></a><h3 class="section-title">Feature importance from SHAP</h3>
+<h5 class="label">3.1</h5>
+<p id="para0020">The RSF model, cross-validated on the training set and incorporating 22 socio-environmental variables, attained a concordance index (C-index) of 0.58. This model configuration was optimized with a forest of 1000 trees, using approximately the square root of the number of variables (∼5) for potential splits at each node, and a minimum terminal node size of 760. We ranked the 22 SE variables in predicting the MACE in test set, using mean absolute SHAP values. <a href="#fig0001">Fig. 1</a> provides an analysis of the impact of SE features on the SE-MACE risk score, using mean absolute SHAP values within the RSF model. Correlation analysis (Pearson's r) between the SHAP values and corresponding feature values are performed to examine the directionality of the features [<a href="#bib0028">28</a>]. Red bars indicate a positive correlation with the SE-MACE risk score, signifying that as these features increase, so does the MACE risk score. In contrast, blue bars represent a negative correlation, indicating an inverse relationship with the risk score. The intensity of the color saturation along with the bar length allows for the visualization of both the direction and magnitude of each SE feature's impact on the risk score, providing insights into the diverse factors that contribute to cardiovascular risk in the population studied.</p><div class="fig panel">
+<a id="fig0001"><!-- named anchor --></a><h5 class="label">Fig. 1</h5>
+<div class="caption"><p class="first" id="id76">Relative importance of the 22 features from the Random Survival Forest (RSF) model using SHAP values, illustrating: (i) the direction of correlation between each feature and its SHAP values, indicated by color (red for positive, blue for negative); (ii) the intensity of this correlation, denoted by the depth of color saturation; and (iii) the average absolute impact of each feature, represented by bar length.</p></div>
+<img alt="gr1.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/gr1.jpg">
+</div>
+<p id="para0021">Among the features, 'Percentage of Smokers' shows the most considerable positive correlation with the risk score, depicted by the length and red color of its bar. This is followed by 'Percentage of No Insurance', which also positively correlates with an increase in the risk score. 'Median Household Income' displays a significant negative correlation, as evidenced by its blue bar, suggesting that higher income levels are associated with a lower SE-MACE risk score. Other notable features include 'Percentage of Sleep Less Than 7 h' and 'Percentage Less than High School Education', both positively correlated with increased risk, alongside 'Social Vulnerability Index' (SVI), particulate matter (PM2.5) and 'Light Pollution', although to a lesser degree than smoking prevalence and insurance status. Negative correlations are also observed with built environmental factors such as 'National Walkability Index', Employment Mix' and ‘Proximity to Transit Stops’, all of which are indicated by blue bars, suggesting these factors are associated with a decrease in the SE-MACE risk score. Interestingly, while the 'Percentage of Binge Drinking' is associated with lower risk scores, its feature importance was low as indicated by its low mean absolute SHAP value. Additionally, certain variables, including 'NDVI', 'Low Income and One-Half Mile from Supermarket', and 'Noise', were found to have no significant association with the risk score.</p>
+</div>
+<div class="section">
+<a id="sec0006"><!-- named anchor --></a><h3 class="section-title">Association between SE-MACE risk score and outcomes</h3>
+<h5 class="label">3.2</h5>
+<p id="para0022"><a href="#tbl0002">Table 2</a> details the outcomes of the CPH models assessing the composite SE-MACE risk score's impact on MACE. In Model 1 (unadjusted), the SE-MACE risk score was associated with a hazard ratio (HR) of 1.28 (95 % CI 1.19-1.39, <i>p &lt;</i> 0.001). Upon adjustment for age, race, sex, hypertension, diabetes, and dyslipidemia in Model 2, the risk score maintained significantly associated with MACE (HR 1.22, 95 % CI 1.12-1.33, <i>p &lt;</i> 0.001). Further adjustment in Model 3, which included the CAC score, yielded continued strong association (HR 1.21, 95 % CI 1.11-1.32, <i>p &lt;</i> 0.001). Notably, in both Model 2 and Model 3, race did not exhibit a significant effect on MACE outcomes (Model 3: HR for Black 0.86, 95 % CI 0.50-1.50, <i>p</i> = 0.59). Additionally, the significance of sex as a variable diminished in Model 3 after including the CAC score, transitioning from a significant factor in Model 2 (HR for male 1.46, 95 % CI 1.23-1.75, <i>p &lt;</i> 0.001) to a non-significant one in Model 3 (HR for male 1.15, 95 % CI 0.96-1.39, <i>p</i> = 0.13).</p><div class="table-wrap panel">
+<a id="tbl0002"><!-- named anchor --></a><h5 class="label">Table 2</h5>
+<div class="caption"><p class="first" id="id77">Cox proportional hazards models with composite SE-MACE risk score.</p></div>
+<table frame="hsides" rules="groups">
+<a id="id78"><!-- named anchor --></a><thead>
+<a id="id79"><!-- named anchor --></a><tr>
+<a id="id80"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1"><a id="id81"><!-- named anchor --></a></th>
+<th colspan="2" align="center" valign="top" rowspan="1">
+<a id="id82"><!-- named anchor --></a>Model 1<a href="#tb2fn1">a</a><hr class="hr">
+</th>
+<th colspan="2" align="center" valign="top" rowspan="1">
+<a id="id83"><!-- named anchor --></a>Model 2<a href="#tb2fn2">b</a><hr class="hr">
+</th>
+<th colspan="2" align="center" valign="top" rowspan="1">
+<a id="id84"><!-- named anchor --></a>Model 3<a href="#tb2fn3">c</a><hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="id85"><!-- named anchor --></a><th valign="top" colspan="1" rowspan="1">
+<a id="id86"><!-- named anchor --></a>Variable</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id87"><!-- named anchor --></a>HR (95 CI)</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id88"><!-- named anchor --></a>p value</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id89"><!-- named anchor --></a>HR (95 CI)</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id90"><!-- named anchor --></a>p value</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id91"><!-- named anchor --></a>HR (95 CI)</th>
+<th valign="top" colspan="1" rowspan="1">
+<a id="id92"><!-- named anchor --></a>p value</th>
+</tr>
+</thead>
+<tbody>
+<a id="id93"><!-- named anchor --></a><tr>
+<a id="id94"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id95"><!-- named anchor --></a>SE-MACE Risk Score</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id96"><!-- named anchor --></a>1.28 (1.19, 1.39)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id97"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id98"><!-- named anchor --></a>1.22 (1.12, 1.33)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id99"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id100"><!-- named anchor --></a>1.21 (1.11, 1.32)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id101"><!-- named anchor --></a>&lt;0.001</td>
+</tr>
+<tr>
+<a id="id102"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id103"><!-- named anchor --></a>Age</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id104"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id105"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id106"><!-- named anchor --></a>1.04 (1.03, 1.05)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id107"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id108"><!-- named anchor --></a>1.03 (1.01, 1.04)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id109"><!-- named anchor --></a>&lt;0.001</td>
+</tr>
+<tr>
+<a id="id110"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id111"><!-- named anchor --></a>Sex</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id112"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id113"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id114"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id115"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id116"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id117"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id118"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id119"><!-- named anchor --></a>  Female (ref)</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id120"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id121"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id122"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id123"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id124"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id125"><!-- named anchor --></a>–</td>
+</tr>
+<tr>
+<a id="id126"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id127"><!-- named anchor --></a>  Male</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id128"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id129"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id130"><!-- named anchor --></a>1.46 (1.23, 1.75)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id131"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id132"><!-- named anchor --></a>1.15 (0.96, 1.39)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id133"><!-- named anchor --></a>0.13</td>
+</tr>
+<tr>
+<a id="id134"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id135"><!-- named anchor --></a>Race</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id136"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id137"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id138"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id139"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id140"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id141"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="id142"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id143"><!-- named anchor --></a> White (ref)</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id144"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id145"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id146"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id147"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id148"><!-- named anchor --></a>–</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id149"><!-- named anchor --></a>–</td>
+</tr>
+<tr>
+<a id="id150"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id151"><!-- named anchor --></a> Black</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id152"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id153"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id154"><!-- named anchor --></a>0.83 (0.62, 1.11)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id155"><!-- named anchor --></a>0.22</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id156"><!-- named anchor --></a>0.94 (0.70, 1.26)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id157"><!-- named anchor --></a>0.66</td>
+</tr>
+<tr>
+<a id="id158"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id159"><!-- named anchor --></a> Other/Unknown</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id160"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id161"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id162"><!-- named anchor --></a>0.82 (0.47, 1.43)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id163"><!-- named anchor --></a>0.48</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id164"><!-- named anchor --></a>0.86 (0.50, 1.50)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id165"><!-- named anchor --></a>0.59</td>
+</tr>
+<tr>
+<a id="id166"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id167"><!-- named anchor --></a>Hypertension</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id168"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id169"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id170"><!-- named anchor --></a>3.97 (2.96, 5.32)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id171"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id172"><!-- named anchor --></a>3.63 (2.70, 4.87)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id173"><!-- named anchor --></a>&lt;0.001</td>
+</tr>
+<tr>
+<a id="id174"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id175"><!-- named anchor --></a>Diabetes</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id176"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id177"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id178"><!-- named anchor --></a>1.92 (1.60, 2.32)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id179"><!-- named anchor --></a>&lt;0.001</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id180"><!-- named anchor --></a>1.75 (1.45, 2.11)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id181"><!-- named anchor --></a>&lt;0.001</td>
+</tr>
+<tr>
+<a id="id182"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id183"><!-- named anchor --></a>Dyslipidemia</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id184"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id185"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id186"><!-- named anchor --></a>1.37 (1.03, 1.83)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id187"><!-- named anchor --></a>0.03</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id188"><!-- named anchor --></a>1.23 (0.92, 1.65)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id189"><!-- named anchor --></a>0.16</td>
+</tr>
+<tr>
+<a id="id190"><!-- named anchor --></a><td valign="top" colspan="1" rowspan="1">
+<a id="id191"><!-- named anchor --></a>Log2(CAC)</td>
+<td valign="top" colspan="1" rowspan="1"><a id="id192"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id193"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id194"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1"><a id="id195"><!-- named anchor --></a></td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id196"><!-- named anchor --></a>1.12 (1.09, 1.15)</td>
+<td valign="top" colspan="1" rowspan="1">
+<a id="id197"><!-- named anchor --></a>&lt;0.001</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="tb2fn1"><!-- named anchor --></a><p id="notep0003">a Model 1: unadjusted.</p>
+</div></div>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="tb2fn2"><!-- named anchor --></a><p id="notep0004">b Model 2: adjusted for age, race, sex, hypertension, diabetes, and dyslipidemia.</p>
+</div></div>
+<div class="table-wrap-foot"><div class="footnote">
+<a id="tb2fn3"><!-- named anchor --></a><p id="notep0005">c Model 3: adjusted for age, race, sex, hypertension, diabetes, dyslipidemia, and CAC score.</p>
+<p id="notep0006">All the models were evaluated in the hold-out test set.</p>
+<p id="notep0007">HR, hazard ratio; CI, confidence interval; SE, social environmental; MACE, major adverse cardiovascular events; CAC, coronary artery calcium.</p>
+</div></div>
+</div>
+<p id="para0023">The Kaplan-Meier curves displayed in the <a href="#fig0002">Fig. 2</a>, illustrates the cumulative risk of MACE over a 2500-day period among individuals within four quartiles of the SE-MACE risk score in the hold-out test set. The curves clearly stratify risk, with the highest quartile (Q4) showing a more rapid increase in cumulative risk, distinctly separating from the lowest risk quartile (Q1). Notably, the dashed lines highlight the time at which each quartile reaches a 5 % cumulative risk of MACE, demonstrating a significant separation between quartiles. At the 1500-day follow-up mark, the incidence of MACE in the highest risk quartile (Q4) was nearly twice that observed in the lowest quartile (Q1), with 160 events compared to 82 events. The statistical significance of the differences in MACE risk across the quartiles is confirmed by a log rank test with a p-value of less than 0.001.</p><div class="fig panel">
+<a id="fig0002"><!-- named anchor --></a><h5 class="label">Fig. 2</h5>
+<div class="caption"><p class="first" id="id198">Cumulative risk of MACE for individuals in the holdout test set within four SE-MACE risk score quartiles. The shading straddling each line represents the confidence interval. Dashed lines indicate the days for each group to reach 5 % cumulative risk. <i>p</i> value was calculated in a log rank test.</p></div>
+<img alt="gr2.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/gr2.jpg"><p class="attrib">Abbreviations: <i>MACE</i> major adverse cardiovascular events; SE socio-environmental.</p>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0007"><!-- named anchor --></a><h2 class="main-title">Discussion</h2>
+<h5 class="label">4</h5>
+<p id="para0024">The main finding of this study is the derivation of a novel socio-environmental (SE) composite risk score from 22 census-tract level variables which exhibits a consistent and significant association with major adverse cardiovascular events (MACE) after adjusting for individual level baseline calcium score. The SE-MACE risk score generated using a machine learning approach was found to be significantly associated with MACE risk, after adjusting for common clinical variables and CAC score in our hold-out test data with the ability to further delineate and stratify risk across quartiles of the SE-MACE score. A particularly compelling finding was the nearly twofold increase in MACE incidence in the highest risk quartile (Q4) compared to the lowest (Q1) over the follow-up period, providing a robust ability of SE risk to identify at-risk individuals. The lack of significant association between race and MACE outcomes in the adjusted models, and the diminishing significance of sex after including CAC scores, are intriguing findings that highlight the fact that socio-environmental disparities and racism, rather than race, are the drivers of MACE risk. Our data thus raise the possibility that underlying socio-environmental factors may mediate MACE risk above and beyond those of traditional risk factors and surrogates of MACE and indicate the potential utility of the SE-MACE risk score in clinical and public health settings for risk stratification and community wide identification of vulnerable populations respectively.</p>
+<p id="para0025">Prior research has established links between socio-environmental factors and cardiovascular risk [<a href="#bib0001">1</a>,<a href="#bib0003">3</a>]. However, many studies have examined these factors in isolation or as limited indices [<a href="#bib0006">6</a>,<a href="#bib0029">29</a>], For instance, while the impact of individual factors like economic hardship [<a href="#bib0030">30</a>], or air pollution [<a href="#bib0029">29</a>] on CVD is recognized, fewer studies have comprehensively assessed the combined influence of diverse socio-environmental variables on individual cardiovascular risk [<a href="#bib0031">31</a>,<a href="#bib0032">32</a>] Our work builds upon neighborhood-level analyses, including our own prior mapping of socio-environmental factors to geographic CHD prevalence [<a href="#bib0033">33</a>]. This study advances the field by integrating a broad spectrum of 22 socio-environmental factors to evaluate individual cardiovascular risk. To our knowledge, this is a novel effort to synthesize such diverse variables into a unified, individual-level risk assessment model.</p>
+<p id="para0026">In this study, we strategically utilized the RSF model followed by the CPH model to capitalize on their distinct strengths. The RSF model's ability to handle complex, high-dimensional data without prior assumptions made it ideal for developing a comprehensive SE risk score. With to its non-parametric nature, RSF allowing for the capture of complex, non-linear relationships and interactions between the numerous SE variables without the need for a priori assumptions about the data. This approach effectively manages the multi-collinearity and interaction effects inherent in multiple SE variables. The explainability of ML models becomes progressively crucial in studying the impact of a range of factors. In this work, the use of SHAP features provides additional context in terms of directionality of predicted features. Transitioning to the CPH model with the composite SE risk score allowed for a more streamlined and interpretable analysis. The CPH model's strength lies in its clear quantification of hazard ratios and the facility to control for additional covariates. This two-pronged approach combines the robust feature selection capability of machine learning with the interpretability of traditional survival analysis, offering a more nuanced understanding of SE factors on cardiovascular risk.</p>
+<p id="para0027">The absence of a significant association for race in the CPH model suggests that race may not be a valid covariate in widely used risk predictors, likely due to its erroneous treatment as a biological construct. We hypothesize that previous association typically attributed to race is perhaps captured by variation in socio-environmental exposures, as indicated by the moderate correlation between race and our SE-MACE risk score (<a href="#fig0003">Fig. 3</a>). This perspective aligns with the American Heart Association's (AHA) recent shift in their risk prediction model, where race has been replaced by social determinants of health (SDOH) to provide a more accurate and equitable assessment of cardiovascular risk [<a href="#bib0034">34</a>,<a href="#bib0035">35</a>]. Our study aligns with the PREVENT model's use of a place-based Social Determinants Index (SDI), which prioritizes place-based social determinants over race in CVD risk assessment. However, our approach extends this framework by using census-tract-level data and an unbiased, data-driven model that incorporates a broader set of socio-environmental and behavioral risk factors, allowing for a more detailed assessment of cardiovascular risk.</p><div class="fig panel">
+<a id="fig0003"><!-- named anchor --></a><h5 class="label">Fig. 3</h5>
+<div class="caption"><p class="first" id="id199">Correlation matrix of the variables used in the CPH model. Numbers represent the Pearson correlation coefficients at the 0.01 significance level. Blank square indicates the pair is not significantly correlated.</p></div>
+<img alt="gr3.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/gr3.jpg">
+</div><div class="fig panel">
+<a id="fig0004"><!-- named anchor --></a><h5 class="label">Central illustration</h5>
+<div class="caption"><p class="first" id="id200">The development of a composite cardiovascular risk score using socio-environmental data from over 62,000 individuals, processed through a Random Survival Forest with SHAP analysis to predict MACE.</p></div>
+<img alt="gr4.jpg" src="https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/gr4.jpg"><p class="attrib">Abbreviations: MACE major adverse cardiovascular events, C-index: the concordance index.</p>
+</div>
+<p id="para0028">Our study's SHAP analysis, identifying key socio-environmental variables, largely reinforces existing literature while also highlighting the composite impact of these factors. Consistent with established research [<a href="#bib0036">36</a>,<a href="#bib0037">37</a>] smoking prevalence showed a strong positive correlation with CVD risk. Similarly, the importance of insurance status and the negative correlation of median household income align with the recognized roles of healthcare access and socioeconomic factors in cardiovascular health [<a href="#bib0001">1</a>,<a href="#bib0038">38</a>,<a href="#bib0039">39</a>]. Our findings also extend to environmental factors like PM2.5 and walkability, supporting the growing evidence base on living conditions and health [<a href="#bib0040">40</a>], as well as the relevance of social vulnerability [<a href="#bib0041">41</a>,<a href="#bib0042">42</a>]. While our SE-MACE score incorporates 22 variables for optimal prediction, these top predictors – smoking, insurance, income, sleep, and education – suggest potential for a simplified, yet effective, risk assessment tool for future applications.</p>
+<div class="section">
+<a id="sec0008"><!-- named anchor --></a><h3 class="section-title">Limitations</h3>
+<h5 class="label">4.1</h5>
+<p id="para0029">Our study's limitations include the potential limited generalizability of findings from the CLARIFY registry, which may not represent diverse healthcare systems and socio-environmental contexts. The observational nature of the study restricts causal inference and acknowledges the possibility of unmeasured confounders. Additionally, selection bias might arise from the criteria for CAC screening and voluntary participation, potentially affecting cohort representativeness. A temporal mismatch between socio-environmental data collection and health outcomes recording could impact the accuracy of associations. Finally, the lack of external validation also leaves questions about the model's wider applicability. Despite these constraints, our study underscores the significant impact of socio-environmental factors on cardiovascular disorders, supported by data from a large, racially diverse cohort.</p>
+</div>
+</div>
+<div class="section">
+<a id="sec0009"><!-- named anchor --></a><h2 class="main-title">Conclusion</h2>
+<h5 class="label">5</h5>
+<p id="para0030">In summary, our study provides a comprehensive analysis of the impact of socio-environmental factors on major adverse cardiovascular events (MACE) through the development and validation of a composite SE-MACE risk score. The SE-MACE score was found to has robust association with MACE, after adjusting for common clinical risk factors. We have identified key socio-environmental determinants such as smoking prevalence, insurance status, median household income, lack of sleep, education and PM<sub>2.5</sub> that significantly influence cardiovascular risk. The implications of our findings are substantial for public health and clinical practice. They highlight the necessity of integrating socio-environmental factors into cardiovascular risk assessment, suggesting that a more holistic approach could lead to improved prevention and management strategies for cardiovascular diseases. This research contributes to a deeper understanding of MACE risk and underscores the importance of addressing socio-environmental determinants to effectively tackle the challenges of cardiovascular health in diverse populations.</p>
+</div>
+<div class="section">
+<a id="sec0010"><!-- named anchor --></a><h2 class="main-title">Disclosures</h2>
+<p id="para0031">None of the authors have conflicts of interest relevant to the contents of this manuscript.</p>
+</div>
+<div class="section">
+<a id="sec0011"><!-- named anchor --></a><h2 class="main-title">Funding</h2>
+<p id="para0032">This work was funded by the <span class="funding-source">10.13039/100006545National Institute on Minority Health and Health Disparities</span> Award <a href="#gs0001"># P50MD017351</a> and <a href="#gs0001">1R35ES031702-01</a> awarded to Dr. Rajagopalan.</p>
+</div>
+<div class="section">
+<a id="sec0012"><!-- named anchor --></a><h2 class="main-title">Ethical review statement</h2>
+<p id="para0033">Data were collected from the CLARIFY registry (<a target="xrefwindow" id="id201">NCT04075162</a>), with patient consent for inclusion waived by the University Hospitals Health System (UHHS) Institutional Review Board.</p>
+</div>
+<div class="section">
+<a id="sec0012a"><!-- named anchor --></a><h2 class="main-title">CRediT authorship contribution statement</h2>
+<p id="para0033a"><b>Zhuo Chen:</b> Writing – review &amp; editing, Writing – original draft, Visualization, Validation, Supervision, Software, Resources, Project administration, Methodology, Investigation, Formal analysis, Data curation, Conceptualization. <b>Jean-Eudes Dazard:</b> Writing – review &amp; editing, Visualization, Methodology, Investigation. <b>Pedro Rafael Vieira de Oliveira Salerno:</b> Writing – review &amp; editing, Methodology, Investigation. <b>Santosh Kumar Sirasapalli:</b> Software, Investigation, Data curation. <b>Mohamed HE Makhlouf:</b> Software, Data curation. <b>Sanjay Rajagopalan:</b> Writing – review &amp; editing, Validation, Supervision, Resources, Project administration, Investigation, Funding acquisition, Conceptualization. <b>Sadeer Al-Kindi:</b> Writing – review &amp; editing, Visualization, Validation, Supervision, Resources, Project administration, Methodology, Investigation, Conceptualization.</p>
+</div>
+<div class="section">
+<a id="coi0001"><!-- named anchor --></a><h2 class="main-title">Declaration of competing interest</h2>
+<p id="para0035">The authors declare the following financial interests/personal relationships which may be considered as potential competing interests:</p>
+<p id="para0036">Sanjay Rajagopalan reports financial support was provided by National Institute on Minority Health and Health Disparities. If there are other authors, they declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+</div>
+</div>
+<div id="article-back" class="back">
+<div class="back-section">
+<a id="cebibl1"><!-- named anchor --></a><div class="section ref-list">
+<a id="cebibl1"><!-- named anchor --></a><h2 class="main-title">References</h2>
+<div class="ref-list table">
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">1</span> <a id="bib0001"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0001"><!-- named anchor --></a>E.P. Havranek M.S. Mujahid D.A. Barr  Social determinants of risk and outcomes for cardiovascular diseaseCirculation1329201587389810.1161/CIR.000000000000022826240271</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">2</span> <a id="bib0002"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0002"><!-- named anchor --></a>T.M. Powell-Wiley Y. Baumer F.O. Baah  Social determinants of cardiovascular diseaseCirc Res1305202278279910.1161/CIRCRESAHA.121.31981135239404PMC8893132</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">3</span> <a id="bib0003"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0003"><!-- named anchor --></a>E.J. Brandt K. Tobb J.C. Cambron  Assessing and addressing social determinants of cardiovascular healthJACC811420231368138510.1016/j.jacc.2023.01.04237019584PMC11103489</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">4</span> <a id="bib0004"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0004"><!-- named anchor --></a>A.B. Teshale H.L. Htun A. Owen  The role of social determinants of health in cardiovascular diseases: an umbrella reviewJ Am Heart Assoc12132023<span class="object-id">e029765</span>10.1161/JAHA.123.029765PMC1035609437345825</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">5</span> <a id="bib0005"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0005"><!-- named anchor --></a>E. McNeill Z. Lindenfeld L. Mostafa  Uses of social determinants of health data to address cardiovascular disease and health equity: a scoping reviewJ Am Heart Assoc12212023<span class="object-id">e030571</span>10.1161/JAHA.123.030571PMC1072740437929716</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">6</span> <a id="bib0006"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0006"><!-- named anchor --></a>S. Rajagopalan S.G. Al-Kindi RD. Brook Air pollution and cardiovascular disease: JACC state-of-the-art reviewJ Am Coll Cardiol72172018205420703033683010.1016/j.jacc.2018.07.099</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">7</span> <a id="bib0007"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0007"><!-- named anchor --></a>T. Münzel M. Sørensen J. Lelieveld  Heart healthy cities: genetics loads the gun but the environment pulls the triggerEur Heart J422520212422243810.1093/eurheartj/ehab23534005032PMC8248996</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">8</span> <a id="bib0008"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0008"><!-- named anchor --></a>G.H. Bevan S.G. Al-Kindi R.D. Brook T. Münzel S. Rajagopalan Ambient air pollution and atherosclerosis: insights into dose, time, and mechanismsArterioscler Thromb Vasc Biol41220216286373332774510.1161/ATVBAHA.120.315219</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">9</span> <a id="bib0009"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0009"><!-- named anchor --></a>G.H. Bevan D.A. Freedman E.K. Lee S. Rajagopalan S.G. Al-Kindi Association between ambient air pollution and county-level cardiovascular mortality in the United States by social deprivation indexAm Heart J23520211251313359216710.1016/j.ahj.2021.02.005</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">10</span> <a id="bib0010"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0010"><!-- named anchor --></a>I. Motairek J. Sharara M.H. Makhlouf  Association between particulate matter pollution and CKD mortality by social deprivationAm J Kidney Dis2022Published online10.1053/j.ajkd.2022.09.015PMC1031147136396086</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">11</span> <a id="bib0011"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0011"><!-- named anchor --></a>S. Rajagopalan A. Vergara-Martel J. Zhong  The urban environment and cardiometabolic healthCirculation1491620241298131410.1161/CIRCULATIONAHA.123.06746138620080PMC11093754</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">12</span> <a id="bib0012"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0012"><!-- named anchor --></a>P. Greenland M.J. Blaha M.J. Budoff R. Erbel KE. Watson Coronary calcium score and cardiovascular riskJ Am Coll Cardiol724201843444710.1016/j.jacc.2018.05.02730025580PMC6056023</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">13</span> <a id="bib0013"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0013"><!-- named anchor --></a>S. Al-Kindi N. Tashtish I. Rashid  Effect of no-charge coronary artery calcium scoring on cardiovascular preventionAm J Cardiol1742022404710.1016/j.amjcard.2022.03.01935487777</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">14</span> <a id="bib0014"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0014"><!-- named anchor --></a>A. Gupta E. Lau R. Varshney  The identification of calcified coronary plaque is associated with initiation and continuation of pharmacological and lifestyle preventive therapiesJACC Cardiovasc Imaging108201783384210.1016/j.jcmg.2017.01.03028797402PMC5761651</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">15</span> <a id="bib0015"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0015"><!-- named anchor --></a>B.G. Choi S.W. Rha S.G. Yoon C.U. Choi M.W. Lee SW. Kim Association of major adverse cardiac events up to 5 years in patients with chest pain without significant coronary artery disease in the Korean populationJ Am Heart Assoc8122019<span class="object-id">e010541</span>10.1161/JAHA.118.010541PMC664562831185781</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">16</span> <a id="bib0016"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0016"><!-- named anchor --></a>CDC. PLACES: Local Data for Better Health. Centers for disease control and prevention. April 12, 2023. Accessed June 20, 2023. <a target="_blank" href="https://www.cdc.gov/places" id="interref0002" rel="noopener noreferrer">https://www.cdc.gov/places</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">17</span> <a id="bib0017"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="tboref0001"><!-- named anchor --></a>Chapman J, Fox EH, Bachman W, Frank LD, Thomas J, Rourk Reyes A. <i>Smart Location Database Technical Documentation and User Guide Version 3.0</i>.; 2021. Accessed December 11, 2023. <a target="_blank" href="https://www.epa.gov/system/files/documents/2023-10/epa_sld_3.0_technicaldocumentationuserguide_may2021_0.pdf" id="interref0004a" rel="noopener noreferrer">https://www.epa.gov/system/files/documents/2023-10/epa_sld_3.0_technicaldocumentationuserguide_may2021_0.pdf</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">18</span> <a id="bib0018"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0018"><!-- named anchor --></a>Economic Research Service (ERS), U.S. Department of Agriculture (USDA). Food Access Research Atlas. Accessed December 11, 2023. <a target="_blank" href="https://www.ers.usda.gov/data-products/food-access-research-atlas/" id="interref0003" rel="noopener noreferrer">https://www.ers.usda.gov/data-products/food-access-research-atlas/</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">19</span> <a id="bib0019"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0019"><!-- named anchor --></a>United States Census Bureau. American Community Survey 5-Year Data (2009-2022). Census.gov. Accessed December 11, 2023. <a target="_blank" href="https://www.census.gov/data/developers/data-sets/acs-5year.html" id="interref0004" rel="noopener noreferrer">https://www.census.gov/data/developers/data-sets/acs-5year.html</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">20</span> <a id="bib0020"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0020"><!-- named anchor --></a>B.E. Flanagan E.W. Gregory E.J. Hallisey J.L. Heitgerd B. Lewis A social vulnerability index for disaster managementJ Homel Secur Emerg Manag812011</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">21</span> <a id="bib0021"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0021"><!-- named anchor --></a>A. van Donkelaar M.S. Hammer L. Bindle  Monthly global estimates of fine particulate matter and their uncertaintyEnviron Sci Technol55222021152871530010.1021/acs.est.1c0530934724610</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">22</span> <a id="bib0022"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0022"><!-- named anchor --></a>F. Falchi P. Cinzano D. Duriscoe  The new world atlas of artificial night sky brightnessSci Adv262016<span class="object-id">e1600377</span>10.1126/sciadv.1600377PMC492894527386582</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">23</span> <a id="bib0023"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0023"><!-- named anchor --></a>Bureau of Transportation StatisticsNational Transportation Noise Map . Accessed December 11, 2023. <a target="_blank" href="https://www.bts.gov/geospatial/national-transportation-noise-map" id="interref0005" rel="noopener noreferrer">https://www.bts.gov/geospatial/national-transportation-noise-map</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">24</span> <a id="bib0024"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0024"><!-- named anchor --></a>U.S. Geological Survey (USGS) Earth resources observation and science (EROS) center. eVIIRS Global NDVI. U.S. Geological Survey; 2012. <a target="_blank" href="http://10.5066/P9QOEFNP" id="interref0006" rel="noopener noreferrer">doi:10.5066/P9QOEFNP</a>.</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">25</span> <a id="bib0025"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0025"><!-- named anchor --></a>H. Ishwaran U.B. Kogalur E.H. Blackstone MS. Lauer Random survival forestsAnn Appl Stat23200884186010.1214/08-AOAS169</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">26</span> <a id="bib0026"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0026"><!-- named anchor --></a>F.E. Harrell Jr C. RM D.B. Pryor K.L. Lee R.A. Rosati Evaluating the yield of medical testsJAMA2471819822543254610.1001/jama.1982.033204300470307069920</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">27</span> <a id="bib0027"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0027"><!-- named anchor --></a>S.M. Lundberg S.I. Lee A unified approach to interpreting model predictionsAdv Neural Inf Process Syst302017Accessed December 11, 2023<a target="_blank" href="https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html" id="interref0007" rel="noopener noreferrer">https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html</a></p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">28</span> <a id="bib0028"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0028"><!-- named anchor --></a>A.D. Taye L.G. Borga S. Greiff C. Vögele C. D'Ambrosio A machine learning approach to predict self-protecting behaviors during the early wave of the COVID-19 pandemicSci Rep1312023612110.1038/s41598-023-33033-137059871PMC10103659</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">29</span> <a id="bib0029"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0029"><!-- named anchor --></a>S.G. Al-Kindi R.D. Brook S. Biswal S. Rajagopalan Environmental determinants of cardiovascular disease: lessons learned from air pollutionNat Rev Cardiol171020206566723238214910.1038/s41569-020-0371-2PMC7492399</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">30</span> <a id="bib0030"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0030"><!-- named anchor --></a>G.H. Bevan R. Josephson S.G. Al-Kindi Socioeconomic deprivation and heart failure mortality in the United StatesJ Card Fail26122020110611073275562710.1016/j.cardfail.2020.07.014</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">31</span> <a id="bib0031"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0031"><!-- named anchor --></a>S. Khadke A. Kumar S. Al-Kindi  Association of environmental injustice and cardiovascular diseases and risk factors in the United StatesJ Am Heart Assoc1372024<span class="object-id">e033428</span>10.1161/JAHA.123.033428PMC1117979138533798</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">32</span> <a id="bib0032"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0032"><!-- named anchor --></a>P.R. Salerno I. Motairek W. Dong  County-level socio-environmental factors associated with stroke mortality in the United States: a cross-sectional studyAngiology2024Published online0003319724124481410.1177/00033197241244814PMC1144714338569060</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">33</span> <a id="bib0033"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0033"><!-- named anchor --></a>S. Al-Kindi G. Bevan A. Madabhushi  Socioeconomic and environmental exposures (Socio-enviromics) and cardiometabolic health in the United StatesCirculation144Suppl_12021A13960-A13960</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">34</span> <a id="bib0034"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0034"><!-- named anchor --></a>A.K. Ghosh S. Venkatraman M.G. Nanna  Risk prediction for atherosclerotic cardiovascular disease with and without race stratificationJAMA Cardiol202310.1001/jamacardio.2023.4520Published online December 6PMC1070166338055247</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">35</span> <a id="bib0035"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0035"><!-- named anchor --></a>S.S. Khan J. Coresh M.J. Pencina  Novel prediction equations for absolute risk assessment of total cardiovascular disease incorporating cardiovascular-kidney-metabolic health: a scientific statement from the American Heart AssociationCirculation00202510.1161/CIR.000000000000119137947094</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">36</span> <a id="bib0036"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0036"><!-- named anchor --></a>J.A. Ambrose RS. Barua The pathophysiology of cigarette smoking and cardiovascular diseaseJ Am Coll Cardiol431020041731173710.1016/j.jacc.2003.12.04715145091</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">37</span> <a id="bib0037"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0037"><!-- named anchor --></a>M.S. Duncan M.S. Freiberg R.A. Greevy Jr S. Kundu R.S. Vasan H.A. Tindle Association of smoking cessation with subsequent risk of cardiovascular diseaseJAMA3227201964265010.1001/jama.2019.1029831429895PMC6704757</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">38</span> <a id="bib0038"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0038"><!-- named anchor --></a>M.A. McClurkin L.R. Yingling C. Ayers  Health insurance status as a barrier to ideal cardiovascular health for U.S. adults: data from the national health and nutrition examination survey (NHANES)PLoS One10112015<span class="object-id">e0141534</span>10.1371/journal.pone.0141534PMC463320226535890</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">39</span> <a id="bib0039"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0039"><!-- named anchor --></a>R.A. Azap T.S. Nolan D.M. Gray  Association of socioeconomic status with ideal cardiovascular health in black menJ Am Heart Assoc10232021<span class="object-id">e020184</span>10.1161/JAHA.120.020184PMC907541034816728</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">40</span> <a id="bib0040"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0040"><!-- named anchor --></a>S. Rajagopalan PJ. Landrigan Pollution and the heartN Engl J Med3852020211881189210.1056/NEJMra203028134758254</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">41</span> <a id="bib0041"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0041"><!-- named anchor --></a>S.U. Khan Z. Javed A.N. Lone  Social vulnerability and premature cardiovascular mortality among US counties, 2014 to 2018Circulation1441620211272127910.1161/CIRCULATIONAHA.121.05451634662161</p></div>
+</div>
+<div class="row">
+<div class="ref-label cell"><p class="ref-label"><span class="label">42</span> <a id="bib0042"><!-- named anchor --></a></p></div>
+<div class="ref-content cell"><p class="citation"><a id="sbref0042"><!-- named anchor --></a>G. Bevan A. Pandey S. Griggs  Neighborhood-level social vulnerability and prevalence of cardiovascular risk factors and coronary heart diseaseCurr Probl Cardiol2022<span class="object-id">101182</span>10.1016/j.cpcardiol.2022.101182Published online March 27PMC987580135354074</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<a id="sec0014"><!-- named anchor --></a><h2 class="main-title">Supplementary materials</h2>
+<h5 class="label">Appendix</h5>
+<p id="para0034a">
+</p><div class="panel">
+<a id="ecom0001"><!-- named anchor --></a><a id="id202" href="https://pmc-oa-opendata.s3.amazonaws.com/PMC11976227.1/mmc1.docx" target="_blank" rel="noopener noreferrer"></a>
+</div>
+
+</div>
+<div class="back-section">
+<a id="id203"><!-- named anchor --></a><h2 class="main-title">Notes</h2>
+<div class="footnote">
+<a id="sec0013"><!-- named anchor --></a><p id="para0007a"><span class="generated">[5]<span class="generated"> Supplementary material</span></span> Supplementary material associated with this article can be found, in the online version, at <a target="_blank" href="https://doi.org/10.1016/j.ajpc.2025.100964" id="interref0001" rel="noopener noreferrer">doi:10.1016/j.ajpc.2025.100964</a>.</p>
+</div>
+</div>
+</div>
+<details class="source-record"><summary>Publication details and original source notices</summary><div id="article-footer" class="footer">
+<hr class="part-rule">
+<div class="metadata">
+<h4 class="generated">Article Information (continued)</h4>
+<div class="metadata-group">
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Categories: </span></p>
+<div class="metadata-chunk"><p class="metadata-entry"><span class="generated">Subject: </span>Original Research</p></div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Keywords: </span></p>
+<div class="metadata-chunk">
+<h4 class="block-title">Keywords</h4>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Socio-environmental risk factors</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Major adverse cardiovascular events</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Machine learning</p>
+<p class="metadata-entry"><span class="generated">Keyword: </span>Exposome</p>
+</div>
+</div>
+<div class="metadata-area">
+<p class="metadata-entry"><span class="generated">Custom metadata: </span></p>
+<div class="metadata-chunk">
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-qastatus</span>: </span>0</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-live</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-embargo</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-status-released</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-open-access</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-olf</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-manuscript</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-legally-suppressed</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-pdf</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-has-supplement</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-pdf-only</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-suppress-copyright</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-real-version</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-is-scanned-article</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-preprint</span>: </span>no</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-prop-in-epmc</span>: </span>yes</p>
+<p class="metadata-entry"><span class="generated"><span class="data">pmc-license-ref</span>: </span>CC BY-NC-ND</p>
+</div>
+</div>
+</div>
+</div>
+<hr class="part-rule">
+<div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>
+</div>
+</details></body>
+</html>

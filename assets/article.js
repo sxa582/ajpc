@@ -11,7 +11,7 @@
     })[character]);
   }
 
-  const { sanitizeHTML, citationRIS } = window.AJPCArticleUtils;
+  const { sanitizeHTML, citationRIS, licenseMessage, allowsAutomatedBriefing } = window.AJPCArticleUtils;
 
   const slugify = (value, index) => {
     const slug = String(value || `section-${index + 1}`).toLowerCase()
@@ -53,16 +53,19 @@
   }
 
   function render(article, podcast, briefings) {
+    if (!allowsAutomatedBriefing(article)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
-    const briefing = article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
+    const briefing = allowsAutomatedBriefing(article) && article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
     document.title = `${article.title} | AJPC`;
     const sections = Array.isArray(article.sections) ? article.sections : [];
+    const sourceDocument = article.fullTextFormat === 'source-html' && /^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '') ? article.sourceHtml : null;
     const toc = [
-      ...(article.abstract?.length ? [{ title: 'Abstract', id: 'abstract' }] : []),
+      ...(!sourceDocument && article.abstract?.length ? [{ title: 'Abstract', id: 'abstract' }] : []),
+      ...(sourceDocument ? [{ title: 'Full article', id: 'full-article' }] : []),
       ...sections.map((section, index) => ({ title: section.title || `Section ${index + 1}`, id: slugify(section.title, index), level: section.level || 1 })),
       ...(article.references?.length ? [{ title: 'References', id: 'references' }] : [])
     ];
-    const abstract = (article.abstract || []).map(item => `<p>${sanitizeHTML(item.html || item.text || item)}</p>`).join('');
+    const abstract = (sourceDocument ? [] : (article.abstract || [])).map(item => `<p>${sanitizeHTML(item.html || item.text || item)}</p>`).join('');
     const references = (article.references || []).length ? `<section class="article-section" id="references"><h2>References</h2><ol class="reference-list">${article.references.map(ref => `<li>${sanitizeHTML(ref.html || ref.text || ref)}</li>`).join('')}</ol></section>` : '';
     const notice = article.notice ? `<div class="article-license" style="border-left-color:var(--accent);background:#fff1f4;color:#6f2232"><strong>Prototype note:</strong> ${escapeHTML(article.notice)}</div>` : '';
     const licenseURL = article.licenseUrl || 'https://creativecommons.org/licenses/by/4.0/';
@@ -88,7 +91,8 @@
             <span>${article.volume ? `Volume ${escapeHTML(article.volume)}` : ''}${article.articleNumber ? ` · ${escapeHTML(article.articleNumber)}` : ''}</span>
             <span>${escapeHTML(article.pmcid || '')}</span>
           </div>
-          <div class="article-license"><strong>${escapeHTML(article.license || 'CC BY 4.0')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. This article may be shared and adapted with appropriate attribution. <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. The article has been reformatted for display on the AJPC website; scientific content is not intentionally altered.</div>
+          <div class="article-license"><strong>${escapeHTML(article.license || 'Source license')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. ${escapeHTML(licenseMessage(article))} <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. ${sourceDocument ? 'The original PMC/JATS source is displayed using technical HTML formatting, without editorial rewriting. The unchanged source XML is available below.' : 'The article has been reformatted for display; source content is retained.'}
+          ${article.permissionNotices || article.licenseText ? `<details><summary>Original rights notices</summary><p>${escapeHTML(article.permissionNotices || article.licenseText)}</p></details>` : ''}</div>
           ${notice}
         </div>
       </section>
@@ -100,6 +104,7 @@
         <article class="article-body" id="articleBody">
           ${briefing ? `<aside class="abstract-box"><div class="kicker">AI-generated article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Automatically generated from this article and checked against its source text. It may contain errors; the full paper below remains authoritative.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
+          ${sourceDocument ? `<section class="article-section" id="full-article"><h2>Full article</h2><div class="intro-actions"><a class="btn btn-accent" href="${escapeHTML(sourceDocument)}" target="_blank" rel="noopener noreferrer">Open full article</a><a class="btn btn-outline" href="${escapeHTML(article.sourceXml)}" download>Download source XML</a>${article.originalPdfUrl ? `<a class="btn btn-outline" href="${escapeHTML(article.originalPdfUrl)}" target="_blank" rel="noopener noreferrer">Original PDF</a>` : ''}</div><p class="source-note">Full text formatted from the original source using NLM’s JATS stylesheet. Figures load from the official PMC archive. <a href="${escapeHTML(article.pmcUrl)}" target="_blank" rel="noopener noreferrer">View the PMC record</a>.</p><iframe class="article-source-document" src="${escapeHTML(sourceDocument)}" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Full text of ${escapeHTML(article.title)}"></iframe></section>` : ''}
           ${sections.map(sectionHTML).join('')}
           ${references}
         </article>
@@ -110,6 +115,11 @@
           <div class="aside-card"><h2>Original source</h2><p>This reading page is generated from the article’s structured PMC/JATS record. Use the source links for provenance and version checking.</p><p><a id="pmcSource" class="text-link" href="${escapeHTML(article.pmcUrl || '#')}" target="_blank" rel="noopener noreferrer">View PMC record →</a></p></div>
         </aside>
       </div>`;
+
+    const sourceFrame = document.querySelector('.article-source-document');
+    sourceFrame?.addEventListener('load', () => {
+      try { sourceFrame.style.height = `${Math.min(16000, Math.max(800, sourceFrame.contentDocument.documentElement.scrollHeight + 30))}px`; } catch {}
+    });
 
     const doiURL = article.doi ? `https://doi.org/${article.doi}` : '#';
     document.getElementById('doiLink').href = doiURL;
