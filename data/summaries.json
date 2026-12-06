@@ -433,5 +433,121 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632131": {
+    "sourceHash": "f61eece2437aa690ac25ca973e00c39941a05f3a30961ffe9d9a89f40b2129ff",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:28:35.100427+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:28:35.100443+00:00",
+    "transcript": "data/transcripts/PMC13632131-f61eece2437aa690-91bb63dd.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective cohort of 2,064 adults with rheumatoid arthritis, the base PREVENT heart failure score reasonably distinguished patients who developed heart failure from those who did not, but its absolute risk estimates were less reliable. Within 10 years of rheumatoid arthritis diagnosis, 125 patients (6.1%) developed heart failure. The area under the curve was 0.78 (95% CI, 0.74–0.82). The score underestimated risk in the low, borderline, and intermediate categories and overestimated it in the high category. Among patients with C-reactive protein of at least 3 mg/L, observed events were 1.6 and 1.7 times expected in the low and intermediate categories, respectively. Exploratory imaging linked higher scores to lower myocardial flow reserve and, in a small follow-up sample, greater total and non-calcified coronary plaque volume, but not calcified plaque volume. The study did not establish that imaging improves prediction.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s brief report is titled “Performance of the PREVENT heart failure risk score and correlation with microvascular dysfunction and coronary plaque burden in patients with rheumatoid arthritis,” by Ilana M. Usiskin and colleagues.\n\nCan a score developed for the general population estimate heart failure risk in people with rheumatoid arthritis? And does the predicted risk track with blood flow through the heart’s small vessels or with coronary plaque?\n\nThe main analysis was a retrospective study of electronic health records from one healthcare system. It included two thousand sixty-four adults aged thirty to seventy-nine, without prior heart failure, heart attack, or stroke. The researchers calculated the base PREVENT heart failure score at rheumatoid arthritis diagnosis. Within ten years, one hundred twenty-five people, or six point one percent, developed heart failure.\n\nThe score did a reasonable job ranking patients by risk. The area under the curve was zero point seven eight, with a ninety-five percent confidence interval from zero point seven four to zero point eight two. But ranking patients is different from getting their absolute risk right. The score underestimated risk in the low, borderline, and intermediate categories and overestimated it in the high category. Among patients with C-reactive protein of at least three milligrams per liter, the observed number of cases was one point six times the expected number in the low-risk group and one point seven times the expected number in the intermediate-risk group.\n\nIn an exploratory imaging study of seventy-three patients, higher scores were associated with lower myocardial flow reserve, a measure of how much blood flow to the heart can increase. The baseline rank correlation was negative zero point three one. In eighteen patients with follow-up imaging more than two years later, higher baseline scores were associated with lower flow reserve and more total and non-calcified coronary plaque, but not with calcified plaque volume.\n\nHeart failure diagnosed outside the healthcare system may have been missed. Inflammation measurements were unavailable for about a third of the cohort, and standardized disease activity measures were unavailable in the main analysis. Optional score inputs were often missing, so their added value could not be tested. The imaging group had moderate to high disease activity and was starting biologic treatment, and the follow-up sample was small.\n\nThe takeaway is that a score can rank risk reasonably well and still underestimate it for some people with rheumatoid arthritis, particularly when predicted risk is low and inflammation is elevated. The imaging findings do not establish a cause or show that imaging improves prediction. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The retrospective main analysis used records from a single healthcare system and may have missed heart failure diagnosed elsewhere. Inflammatory markers were unavailable for about one-third of participants, and standardized rheumatoid arthritis disease activity measures were unavailable in the main cohort. Hemoglobin A1c and urine albumin-to-creatinine ratio were missing in 79% and 94%, respectively, so the study could not assess their added value over the base model. Natriuretic peptide and cardiac troponin data were unavailable. Scores were calculated at diagnosis, leaving performance in longer-standing rheumatoid arthritis uncertain. The imaging cohort was selected for patients initiating a tumor necrosis factor inhibitor and had moderate to high disease activity; the follow-up sample included only 18 people. The imaging analyses neither establish causation nor show that adding imaging improves prediction.",
+    "claims": [
+      {
+        "claim": "The main cohort included adults aged 30 to 79 and excluded patients with prior heart failure, myocardial infarction, or stroke.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We studied patients aged 30 to 79 years with EHR encounters ≥1 year prior to and 90 days after the index date. Subjects with prevalent HF, myocardial infarction, or stroke were excluded."
+      },
+      {
+        "claim": "Of 2,064 patients with rheumatoid arthritis, 125 (6.1%) developed heart failure within 10 years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "We studied 2064 RA subjects, mean age 55, 75% female, 46% seropositive, with a median 10-year PREVENT-HF score of 2.4%; 125 (6.1%) developed HF within 10 years (Panel A)."
+      },
+      {
+        "claim": "The score had an area under the curve of 0.78 but underestimated risk in the low, borderline, and intermediate categories and overestimated it in the high category.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The AUC of the PREVENT-HF score was 0.78 (95% CI 0.74–0.82). Based on the calibration plot and O/E ratios, the PREVENT-HF score underestimated HF risk among RA patients in the low, borderline and intermediate risk categories and overestimated risk in the high risk category (Panel B)."
+      },
+      {
+        "claim": "With C-reactive protein of at least 3 mg/L, observed-to-expected heart failure ratios were 1.6 in the low-risk category and 1.7 in the intermediate-risk category.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "When stratified by CRP levels, the underestimation of risk was driven by RA patients with low or intermediate predicted HF risk and CRP ≥3mg/L (O/E: 1.6 low, 1.7 intermediate)."
+      },
+      {
+        "claim": "Higher PREVENT-HF scores correlated with lower baseline myocardial flow reserve.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "At baseline, higher PREVENT-HF scores were cross-sectionally correlated with lower MFR, indicating a higher degree of CMD (r s −0.31 (95% CI −0.49, −0.10), p = 0.008) (Panel C)."
+      },
+      {
+        "claim": "In 18 patients with follow-up imaging, higher baseline scores correlated with lower myocardial flow reserve and greater total and non-calcified plaque volumes, but not with calcified plaque volume.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In the extension study (>2 years after baseline cardiac PET, n = 18), a higher baseline PREVENT-HF score was correlated with lower (worse) MFR, higher total plaque volume and higher non-calcified plaque volume, but not with total calcified plaque (Panel C)."
+      }
+    ],
+    "pmcid": "PMC13632131",
+    "doi": "10.1016/j.ajpc.2026.101734",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13632030": {
+    "sourceHash": "05464ace73f7f63f6bf8438ac1762b10f3a46fefe65cb6215bf9920ac62b4536",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:30:43.558273+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:30:43.558289+00:00",
+    "transcript": "data/transcripts/PMC13632030-05464ace73f7f63f-20a65470.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This systematic review and meta-analysis pooled eight randomized trials involving 1,898 people with established coronary artery disease. Compared with statins alone, adding alirocumab or evolocumab increased coronary plaque fibrous cap thickness by an average of 26.48 micrometers and reduced the maximum lipid arc by 16.97 degrees. Intravascular ultrasound showed reductions in percent atheroma volume of 0.86 percentage points and in total atheroma volume of 8.95 cubic millimeters. Minimal lumen area did not differ significantly. LDL cholesterol fell by an additional 44.72 milligrams per deciliter. The imaging findings suggest plaque regression and changes consistent with greater stability, but estimates varied considerably across trials for some outcomes. The review did not establish whether the observed plaque changes translate into fewer heart attacks or deaths.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s paper is titled “Effects of P C S K nine inhibitors on coronary atheroma morphology in patients with coronary artery disease treated with statins: a meta-analysis and systematic review,” by Priyesh Thakurathi and colleagues.\n\nThe question was whether adding one of these cholesterol lowering drugs to a statin changes the size or makeup of plaque in the coronary arteries more than a statin alone.\n\nThe authors pooled eight randomized controlled trials involving one thousand eight hundred ninety-eight people with established coronary artery disease. The trials compared alirocumab or evolocumab plus statins with statins alone. Participants included people with acute coronary syndromes and people with stable disease. The average follow-up was about fifty-nine weeks.\n\nThe main outcomes came from imaging inside the coronary arteries. With optical coherence tomography, the fibrous cap, the layer covering the plaque, thickened by about twenty-six micrometers more with the added drug. The maximum lipid arc, a measure of how far lipid extends around the artery wall, decreased by about seventeen degrees more. There was no statistically significant difference in the smallest cross-sectional area of the artery opening.\n\nWith intravascular ultrasound, the share of the vessel occupied by plaque fell by about zero point nine percentage points more with the added drug. Total plaque volume fell by about nine cubic millimeters more. The results for the share occupied by plaque were fairly consistent across trials. By contrast, the size of the effect on total plaque volume and on cap thickness varied considerably across trials.\n\nThe review also looked at blood lipids. Across seven trials reporting lipid data, low-density lipoprotein cholesterol, often called L D L cholesterol, fell by about forty-five milligrams per deciliter more with the added drug.\n\nThere are a few reasons for caution. Follow-up ranged from twelve to seventy-eight weeks, and some trials drew participants from fairly similar populations in specific regions. Because the studies enrolled people with established disease already receiving statin therapy, the results may not apply to people without established disease or to those who have never taken a statin.\n\nThe clinical takeaway is that adding these drugs was linked to smaller plaques and to imaging changes consistent with more stable plaque. But those measurements are indirect markers. This review did not show whether the specific plaque changes it measured led to fewer heart attacks or deaths over the long term.\n\nFor the individual trial results and a closer look at how much the estimates varied, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Follow-up ranged from 12 to 78 weeks, and several trials enrolled geographically concentrated, relatively homogeneous populations. Between-trial heterogeneity was considerable for fibrous cap thickness (I² = 93%) and total atheroma volume (I² = 80%). Four trials were open-label, and missing follow-up outcomes ranged from 5% to 20%. The review lacked individual participant data and did not formally assess publication bias because fewer than 10 trials were included. Generalizability to people without established coronary artery disease or to statin-naïve patients is limited. Imaging and lipid measures were surrogate endpoints; the review does not establish whether the observed plaque changes lead to fewer myocardial infarctions or deaths.",
+    "claims": [
+      {
+        "claim": "The review included eight randomized trials with 1,898 participants with established coronary artery disease receiving statin therapy.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After duplicate removal and screening, eight randomized controlled trials involving 1,898 participants met inclusion criteria ( Fig. 1 ). Fig. 1 PRISMA flow diagram showing the selection process of the included studies. Across the included trials, eligibility criteria required patients with established coronary artery disease undergoing intracoronary imaging with IVUS and/or OCT while receiving guideline-directed statin therapy."
+      },
+      {
+        "claim": "Adding a PCSK9 inhibitor increased fibrous cap thickness by 26.48 micrometers on average, with considerable variation across trials.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Pooled analysis of OCT imaging outcomes demonstrated that PCSK9i use was associated with a significant increase in FCT compared with statins alone (MD: 26.48 µm, 95% CI 14.00 to 38.96, p < 0.0001), with considerable heterogeneity across studies (I² = 93%)."
+      },
+      {
+        "claim": "Maximum lipid arc decreased by 16.97 degrees more with a PCSK9 inhibitor, but minimal lumen area did not differ significantly.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Likewise, there was a significant reduction in MLArc favoring PCSK9i (MD: −16.97°, 95% CI −30.90 to −3.04, P = 0.03), with moderate heterogeneity (I² = 67%). However, no significant difference was observed in the minimal lumen area."
+      },
+      {
+        "claim": "Intravascular ultrasound showed an additional reduction of 0.86 percentage points in percent atheroma volume and 8.95 cubic millimeters in total atheroma volume. Heterogeneity was lower for percent than for total atheroma volume.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In the IVUS outcomes, PCSK9i use was associated with significant reductions in PAV (MD: −0.86%, 95% CI −1.16 to −0.55, P < 0.00001) and TAV (MD: −8.95 mm³, 95% CI −15.81 to −2.10, P = 0.01). These findings were consistent across multiple RCTs, with low to considerable heterogeneity respectively (I² = 17% for PAV, I² = 80% for TAV)."
+      },
+      {
+        "claim": "In the lipid analysis, LDL cholesterol fell by an additional 44.72 milligrams per deciliter with a PCSK9 inhibitor.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Across seven RCTs, the addition of PCSK9i to statins significantly improved lipid parameters compared with statins alone. PCSK9i therapy led to larger reductions in total cholesterol (MD −53.11 mg/dL, 95% CI −61.69 to −44.53, p < 0.00001), LDL-C (MD −44.72 mg/dL, 95% CI −56.42 to −33.02, p < 0.00001), non-HDL-C (MD −58.46 mg/dL, 95% CI −64.84 to −52.09, p < 0.00001) and triglycerides (MD −17.51 mg/dL, 95% CI −25.11 to −9.91, p < 0.00001)."
+      },
+      {
+        "claim": "Follow-up ranged from 12 to 78 weeks, and six of the eight trials were limited to geographically specific, relatively homogeneous cohorts.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "First, the included studies varied in clinical and imaging follow-up duration (12–78 weeks) and sample sizes; and while they spanned three continents, when considering each study six of the eight studies were limited to specific geographic and homogenous population cohorts."
+      },
+      {
+        "claim": "Follow-up averaged 59.4 weeks, and the trials evaluated alirocumab or evolocumab.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The imaging follow-up period across studies ranged from 12 to 78 weeks, with a weighted mean follow-up duration of 59.4 ± 21.4 weeks (13.7± 4.9 months). IVUS was used in five trials, OCT in five, and adjunctive near-infrared spectroscopy (NIRS) in two, with PACMAN-AMI, HUYGENS and FITTER integrating multimodality imaging. Four studies evaluated alirocumab use and the other four studies evaluated evolocumab use."
+      },
+      {
+        "claim": "The review focused on surrogate endpoints and did not establish whether the observed plaque changes lead to fewer heart attacks or deaths.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "Finally, while PCSK9i use showed significant improvement in atheroma parameters with statistical significance, long-term effects of plaque changes on objective clinical outcomes (e.g., myocardial infarction, mortality) remain to be fully studied, as the included trials focused on surrogate endpoints of atheroma parameters and lipid values."
+      }
+    ],
+    "pmcid": "PMC13632030",
+    "doi": "10.1016/j.ajpc.2026.101717",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
