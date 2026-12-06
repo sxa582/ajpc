@@ -169,6 +169,21 @@ class GenerationBudgetTests(unittest.TestCase):
             self.assertEqual(generation.prepare(self.root, self.config, self.batch)['items'], [])
             self.assertEqual(len(generation.prepare(self.root, self.config, self.batch, 'PMC1')['items']), 1)
 
+    def test_explicit_batch_selects_only_requested_papers_within_existing_limits(self):
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            batch = generation.prepare(self.root, self.config, self.batch, 'PMC2,PMC4')
+        self.assertEqual([item['pmcid'] for item in batch['items']], ['PMC2','PMC4'])
+
+    def test_version_specific_owner_instruction_allows_requested_backfill(self):
+        path = self.root/'data/articles/PMC1.json'
+        article = json.loads(path.read_text())
+        article['licenseUrl'] = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
+        path.write_text(json.dumps(article))
+        (self.root/'config').mkdir()
+        (self.root/'config/briefing-permissions.json').write_text(json.dumps({'articles':{'PMC1':{'sourceHash':content.fingerprint(article),'basis':'owner-instruction'}}}))
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            self.assertEqual(len(generation.prepare(self.root,self.config,self.batch,'PMC1')['items']),1)
+
     def run_mock_generation(self, fail_metadata=False, changed_license=False):
         self.config['maxEpisodesPerRun'] = 1
         with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):

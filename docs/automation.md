@@ -24,9 +24,13 @@ The preview shows its last checked date and disappears after three days without 
 
 ## Automatic summaries and podcasts
 
-The owner-provided briefing pipeline is integrated with the daily PMC workflow. OpenAI writes and independently checks each script; Kokoro creates the voice locally on the GitHub Actions CPU runner. The approved monthly OpenAI allowance is **$5**, with at most 20 attempts per month and two episodes per run.
+The owner-provided briefing pipeline is integrated with the daily PMC workflow. OpenAI writes and independently checks each script; Kokoro creates the voice locally on the GitHub Actions CPU runner. The approved monthly OpenAI allowance remains **$5**, with at most 50 attempts per month and two episodes per reservation batch.
 
-Only newly indexed CC BY papers without a supplied podcast are automatically selected. Existing papers are baselined; manually uploaded recordings are preserved, including when a backfill is requested. CC BY-NC and CC BY-NC-ND sources remain ineligible for automated adaptation. A selected existing CC BY paper without a supplied recording can be requested through manual dispatch.
+Newly indexed CC BY papers without a supplied podcast are automatically selected. Existing papers are baselined; manually uploaded recordings are preserved, including when a backfill is requested. Other licenses remain excluded by default. On December 6, 2026, the owner instructed us to assume all papers in the current-issue batch were cleared for podcast generation. `config/briefing-permissions.json` records that instruction for the 26 missing volume-30 research articles and brief reports, tied to each exact source fingerprint. This records the owner's requested assumption; it does not grant rights or change source licenses, and does not enable adaptations for unrelated papers or later source versions.
+
+Manual dispatch with **current_issue** enabled fills missing recordings for the current volume's Research Article and Brief Report records, retaining existing recordings. It installs narration dependencies once, reserves and commits at most two episodes at a time, and validates/publishes each batch before continuing. Failed papers are recorded and skipped while other papers continue. The full $5 budget guard still applies across all batches. The monthly attempt ceiling was raised from 20 to 50 to accommodate this backfill and known-cost retries. A selected existing paper can also be requested through the PMCID input (comma-separated identifiers supported).
+
+For source-preserved papers, generation reads the complete original abstract and body, including tables and captions, from checksum-verified JATS XML. It does not rewrite stored source documents or alter article fingerprints. The library baseline covers existing papers so this change does not trigger a historical bulk backfill.
 
 ### Credentials and activation
 

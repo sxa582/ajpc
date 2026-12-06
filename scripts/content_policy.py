@@ -24,6 +24,20 @@ def requires_source_document(article):
     return bool(parsed and parsed[0] in {'by-nc', 'by-nc-nd'})
 
 
-def allows_automated_briefing(article):
+def allows_automated_briefing(article, root=None):
     parsed = license_code(article.get('licenseUrl'))
-    return bool(parsed and parsed[0] == 'by')
+    if parsed and parsed[0] == 'by':
+        return True
+    return bool(briefing_permission(article, root))
+
+
+def briefing_permission(article, root=None):
+    """Owner instructions apply only to the explicitly listed source versions."""
+    from briefing_content import fingerprint
+    root = Path(root) if root else SITE_CONFIG.parent.parent
+    path = root / 'config/briefing-permissions.json'
+    permissions = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    entry = permissions.get('articles', {}).get(article.get('pmcid'), {})
+    if entry.get('sourceHash') == fingerprint(article) and entry.get('basis') == 'owner-instruction':
+        return entry
+    return None
