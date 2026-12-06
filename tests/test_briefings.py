@@ -130,6 +130,16 @@ class GenerationBudgetTests(unittest.TestCase):
             (self.root/generation.STATE_PATH).write_text(json.dumps(state))
             self.assertFalse(generation.prepare(self.root,self.config,self.batch)['items'])
 
+    def test_only_explicit_known_cost_failures_can_be_retried(self):
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            generation.prepare(self.root,self.config,self.batch,'PMC1')
+            state=json.loads((self.root/generation.STATE_PATH).read_text())
+            state['reservations'][0].update(status='failed',usageSettled=True,usageUsd=.01)
+            (self.root/generation.STATE_PATH).write_text(json.dumps(state))
+            self.assertEqual(len(generation.prepare(self.root,self.config,self.batch,'PMC1')['items']),1)
+            self.assertEqual(len(json.loads((self.root/generation.STATE_PATH).read_text())['reservations']),2)
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
+
     def test_supplied_podcast_is_never_replaced_by_a_manual_backfill(self):
         (self.root/'data/podcasts.json').write_text(json.dumps({'PMC1':{'audio':'supplied.mp3'}}))
         with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
