@@ -1059,7 +1059,28 @@ main [id] { scroll-margin-top: 90px; }
 .reader-status { min-height: 1.5em; color: var(--accent); font-size: .8rem; }
 .article-table-wrap:focus-visible { outline-offset: 0; }
 .source-note { color: var(--muted); font-size: .82rem; line-height: 1.6; }
-.article-source-document { display: block; width: 100%; height: 80vh; min-height: 480px; margin-top: 24px; border: 1px solid var(--line); }
+.native-source { font: 400 .98rem/1.55 var(--serif); color: #303236; overflow-wrap: anywhere; }
+.native-source p { margin: 0 0 9px; }
+.native-source .source-main > p + p { margin-top: 9px; }
+.native-source .source-main > .article-section + .article-section { margin-top: 24px; }
+.native-source .article-section .article-section { margin-top: 18px; }
+.native-source .source-label { font-weight: 700; }
+.native-source .source-section-number { margin-right: .25em; color: var(--muted); font-size: .8em; }
+.native-source li:has(> p > .source-label) { list-style: none; }
+.native-source img { max-width: 100%; height: auto; vertical-align: middle; }
+.native-source .source-fig { margin: 28px 0; padding: 18px 0; border-top: 1px solid var(--line-dark); border-bottom: 1px solid var(--line-dark); }
+.native-source .source-fig > img { display: block; width: 100%; margin-top: 12px; }
+.native-source .source-caption, .native-source .source-caption p { font-size: .76rem; line-height: 1.55; color: var(--muted); }
+.native-source .source-ref-list .source-row { display: grid; grid-template-columns: 2em minmax(0, 1fr); gap: 8px; margin: 0 0 14px; }
+.native-source .source-ref-label p, .native-source .source-ref-content p { margin: 0; font-size: .86rem; }
+.native-source .source-publication-details { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); }
+.native-source details > summary { cursor: pointer; color: var(--accent); font: 700 .85rem/1.5 var(--sans); }
+.native-source details[open] > summary { margin-bottom: 18px; }
+.native-source .source-front h2, .native-source .source-footer h2 { margin: 16px 0 8px; font: 700 1.15rem/1.3 var(--serif); }
+.native-source .source-metadata-entry { font-size: .8rem; }
+.native-source .source-record { margin: 16px 0; }
+.native-source math[display="block"] { display: block; max-width: 100%; overflow-x: auto; margin: 16px 0; }
+@media (min-width: 761px) { .reader-toc { max-height: calc(100vh - 90px); overflow-y: auto; } }
 .article-license details { margin-top: 10px; }
 .article-license summary { cursor: pointer; }
 .article-section .btn { text-decoration: none; }

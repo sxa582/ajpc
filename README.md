@@ -59,6 +59,10 @@ Each batch is staged. Empty searches, incomplete pagination, failed article impo
 
 The current issue is the latest collection/print date that has arrived, using UTC dates. Forthcoming volumes remain searchable in the library. Online publication dates are stored separately and still determine article ordering.
 
+Preserved articles render directly in the native AJPC reader with its typography, continuous page scrolling, and section navigation. The browser adopts an allowlisted copy of the archived HTML, scopes source IDs and classes, and resolves references and original media URLs. Source document styles and active content are not adopted. Publication metadata and notices remain available in a disclosure, and the sidebar links to unchanged XML, the original PDF, and standalone source HTML. Archived article files and their checksums are unchanged by reader presentation.
+
+For browser coverage checks, serve this repository locally and open `tests/source-reader.browser.html`. It checks source isolation, internal links, media, MathML, tables, notices, and all preserved articles for missing source passages and navigation targets.
+
 To repair corrupt local figures and backfill issue dates from PMC Cloud, on a working branch:
 
 ```bash

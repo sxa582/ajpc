@@ -52,7 +52,7 @@
     return `${authors}. ${article.title}. ${journalBits}. doi:${article.doi || ''}`.replace(/\s+/g, ' ').trim();
   }
 
-  function render(article, podcast, briefings) {
+  function render(article, podcast, briefings, sourceView) {
     if (!allowsAutomatedBriefing(article)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
     const briefing = allowsAutomatedBriefing(article) && article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
@@ -61,7 +61,7 @@
     const sourceDocument = article.fullTextFormat === 'source-html' && /^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '') ? article.sourceHtml : null;
     const toc = [
       ...(!sourceDocument && article.abstract?.length ? [{ title: 'Abstract', id: 'abstract' }] : []),
-      ...(sourceDocument ? [{ title: 'Full article', id: 'full-article' }] : []),
+      ...(sourceView ? sourceView.toc : []),
       ...sections.map((section, index) => ({ title: section.title || `Section ${index + 1}`, id: slugify(section.title, index), level: section.level || 1 })),
       ...(article.references?.length ? [{ title: 'References', id: 'references' }] : [])
     ];
@@ -91,7 +91,7 @@
             <span>${article.volume ? `Volume ${escapeHTML(article.volume)}` : ''}${article.articleNumber ? ` · ${escapeHTML(article.articleNumber)}` : ''}</span>
             <span>${escapeHTML(article.pmcid || '')}</span>
           </div>
-          <div class="article-license"><strong>${escapeHTML(article.license || 'Source license')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. ${escapeHTML(licenseMessage(article))} <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. ${sourceDocument ? 'The original PMC/JATS source is displayed using technical HTML formatting, without editorial rewriting. The unchanged source XML is available below.' : 'The article has been reformatted for display; source content is retained.'}
+          <div class="article-license"><strong>${escapeHTML(article.license || 'Source license')}.</strong> © ${escapeHTML(article.copyright || 'The Authors')}. ${escapeHTML(licenseMessage(article))} <a href="${escapeHTML(licenseURL)}" target="_blank" rel="noopener noreferrer"><u>View license</u></a>. ${sourceDocument ? 'Full text is formatted for this reader; the unchanged source XML is available under Original source.' : 'The article has been reformatted for display; source content is retained.'}
           ${article.permissionNotices || article.licenseText ? `<details><summary>Original rights notices</summary><p>${escapeHTML(article.permissionNotices || article.licenseText)}</p></details>` : ''}</div>
           ${notice}
         </div>
@@ -104,7 +104,7 @@
         <article class="article-body" id="articleBody">
           ${briefing ? `<aside class="abstract-box"><div class="kicker">AI-generated article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Automatically generated from this article and checked against its source text. It may contain errors; the full paper below remains authoritative.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
-          ${sourceDocument ? `<section class="article-section" id="full-article"><h2>Full article</h2><div class="intro-actions"><a class="btn btn-accent" href="${escapeHTML(sourceDocument)}" target="_blank" rel="noopener noreferrer">Open full article</a><a class="btn btn-outline" href="${escapeHTML(article.sourceXml)}" download>Download source XML</a>${article.originalPdfUrl ? `<a class="btn btn-outline" href="${escapeHTML(article.originalPdfUrl)}" target="_blank" rel="noopener noreferrer">Original PDF</a>` : ''}</div><p class="source-note">Full text formatted from the original source using NLM’s JATS stylesheet. Figures load from the official PMC archive. <a href="${escapeHTML(article.pmcUrl)}" target="_blank" rel="noopener noreferrer">View the PMC record</a>.</p><iframe class="article-source-document" src="${escapeHTML(sourceDocument)}" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Full text of ${escapeHTML(article.title)}"></iframe></section>` : ''}
+          ${sourceView ? sourceView.html : ''}
           ${sections.map(sectionHTML).join('')}
           ${references}
         </article>
@@ -112,14 +112,40 @@
           <div class="aside-card"><h2>Article information</h2><p><strong>DOI</strong><br>${escapeHTML(article.doi || 'Not supplied')}</p><p><strong>PMCID</strong><br>${escapeHTML(article.pmcid || 'Not supplied')}</p><p><strong>License</strong><br>${escapeHTML(article.license || 'Open access')}</p></div>
           ${podcastCard}
           <div class="aside-card"><h2>Keywords</h2><p>${(article.keywords || []).map(escapeHTML).join(' · ') || 'Not supplied'}</p></div>
-          <div class="aside-card"><h2>Original source</h2><p>This reading page is generated from the article’s structured PMC/JATS record. Use the source links for provenance and version checking.</p><p><a id="pmcSource" class="text-link" href="${escapeHTML(article.pmcUrl || '#')}" target="_blank" rel="noopener noreferrer">View PMC record →</a></p></div>
+          <div class="aside-card"><h2>Original source</h2><p>Source files and publication records for this article.</p><p><a id="pmcSource" class="text-link" href="${escapeHTML(article.pmcUrl || '#')}" target="_blank" rel="noopener noreferrer">View PMC record →</a></p>${sourceDocument ? `<p><a class="text-link" href="${escapeHTML(article.sourceXml)}" download>Download source XML</a></p>${article.originalPdfUrl ? `<p><a class="text-link" href="${escapeHTML(article.originalPdfUrl)}" target="_blank" rel="noopener noreferrer">Original PDF →</a></p>` : ''}<p><a class="text-link" href="${escapeHTML(sourceDocument)}" target="_blank" rel="noopener noreferrer">Standalone full text →</a></p>` : ''}</div>
         </aside>
       </div>`;
 
-    const sourceFrame = document.querySelector('.article-source-document');
-    sourceFrame?.addEventListener('load', () => {
-      try { sourceFrame.style.height = `${Math.min(16000, Math.max(800, sourceFrame.contentDocument.documentElement.scrollHeight + 30))}px`; } catch {}
+    function revealSourceTarget(hash, scroll = false) {
+      if (!hash.startsWith('#jats-')) return;
+      const target = document.getElementById(hash.slice(1));
+      if (!target) return;
+      let parent = target;
+      while (parent && parent !== root) {
+        if (parent.tagName === 'DETAILS') parent.open = true;
+        parent = parent.parentElement;
+      }
+      if (scroll) target.scrollIntoView();
+    }
+    root.addEventListener('click', event => {
+      const anchor = event.target.closest('a[href^="#jats-"]');
+      if (anchor) revealSourceTarget(anchor.getAttribute('href'));
     });
+    window.addEventListener('hashchange', () => revealSourceTarget(window.location.hash));
+    revealSourceTarget(window.location.hash, true);
+    if (sourceView) {
+      let printDetails = null;
+      window.addEventListener('beforeprint', () => {
+        if (printDetails) return;
+        printDetails = [...root.querySelectorAll('.native-source details:not([open])')];
+        printDetails.forEach(details => { details.open = true; });
+        root.querySelectorAll('.native-source img').forEach(image => { image.loading = 'eager'; });
+      });
+      window.addEventListener('afterprint', () => {
+        printDetails?.forEach(details => { details.open = false; });
+        printDetails = null;
+      });
+    }
 
     const doiURL = article.doi ? `https://doi.org/${article.doi}` : '#';
     document.getElementById('doiLink').href = doiURL;
@@ -172,7 +198,7 @@
     if (ogType) ogType.content = 'article';
 
     const links = [...document.querySelectorAll('.reader-toc a')];
-    const observed = [...document.querySelectorAll('.article-section')];
+    const observed = sourceView ? sourceView.toc.map(item => document.getElementById(item.id)).filter(Boolean) : [...document.querySelectorAll('.article-section')];
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver(entries => {
         const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
@@ -196,7 +222,16 @@
     fetch('data/podcasts.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
     fetch('data/summaries.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))
   ])
-    .then(([article, podcasts, briefings]) => render(article, podcasts[pmcid], briefings))
+    .then(async ([article, podcasts, briefings]) => {
+      let sourceView = null;
+      if (article.fullTextFormat === 'source-html') {
+        if (!/^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '')) throw new Error('Invalid article source path');
+        const response = await fetch(article.sourceHtml);
+        if (!response.ok) throw new Error(`Article source returned ${response.status}`);
+        sourceView = window.AJPCSourceReader.prepareSourceDocument(await response.text(), article.sourceHtml);
+      }
+      render(article, podcasts[pmcid], briefings, sourceView);
+    })
     .catch(error => {
       console.error(error);
       root.innerHTML = `<div class="container loading-reader"><div class="error-reader"><strong>This article is unavailable in the local reader.</strong><p>Search the <a href="index.html#library"><u>AJPC library</u></a> or <a href="https://pmc.ncbi.nlm.nih.gov/articles/${encodeURIComponent(pmcid)}/" target="_blank" rel="noopener noreferrer"><u>open its PMC record</u></a>.</p></div></div>`;
