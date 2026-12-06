@@ -307,5 +307,131 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13633920": {
+    "sourceHash": "6cd39fdea6c4475f6a5c7562d91c911a4fa34b99d052b1ff0c7e8208f47cc79d",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:24:16.214456+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:24:16.214472+00:00",
+    "transcript": "data/transcripts/PMC13633920-6cd39fdea6c4475f-2dda4c77.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This prospective implementation study asked whether an integrated health system could turn electronic health record screening for suspected familial hypercholesterolemia into coordinated, ongoing care. The program paired nurse practitioner-led lipid management with pharmacist support, medication adjustments, genetic testing, education, and lab monitoring. Of 200 adults enrolled, 95% were classified as having probable or definite familial hypercholesterolemia. Genetic testing was completed by 160 participants; 36 had pathogenic variants. Among the 133 participants with follow-up lab results, median LDL cholesterol fell from 197 to 113 mg/dL, a reported median reduction of 43%. In that group, 58 participants (44%) reached an LDL cholesterol level below 100 mg/dL. The early results show how one health system linked screening to treatment and follow-up, but the uncontrolled design and incomplete lab follow-up limit conclusions about the program’s effect.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s brief report is “Implementation of an EHR-supported multidisciplinary lipid management program for suspected familial hypercholesterolemia: Early clinical and implementation outcomes,” by Robert D. Fishberg and colleagues.\n\nAn electronic health record can flag someone who may have familial hypercholesterolemia, an inherited condition associated with high cholesterol. But a flag does not ensure that a patient gets evaluated, starts or changes treatment, or comes back for follow-up. This study asked whether one health system could connect those steps in routine care, and what happened to cholesterol levels among participants who completed follow-up testing.\n\nThis was a prospective implementation study in outpatient primary care and specialty practices, with no comparison group. The program enrolled two hundred adults with suspected familial hypercholesterolemia. Ninety-five percent were classified as having probable or definite disease. Nurse practitioners led lipid management, while pharmacists helped with medication access and adjustments. The program also offered education, genetic testing, and ongoing lab monitoring.\n\nThe primary outcome was the change in low-density lipoprotein cholesterol, or LDL cholesterol, among participants who completed follow-up lab testing. One hundred thirty-three participants, about two-thirds of those enrolled, had follow-up results. In that group, median LDL cholesterol fell from one hundred ninety-seven to one hundred thirteen milligrams per deciliter. The reported median reduction was forty-three percent. Fifty-eight participants, or forty-four percent of those tested at follow-up, reached a level below one hundred milligrams per deciliter.\n\nSeparate from the main cholesterol outcome, the study tracked genetic testing and medication changes. Eighty percent of participants completed genetic testing. Among those tested, twenty-three percent had a variant identified as disease-causing. Medication changes often took more than one step, with adjustments shaped by treatment response, how well patients tolerated medicines, and insurance approval.\n\nThe follow-up gap matters. Forty-five participants were due for lab testing but had not completed it, and twenty-two had not yet reached six months of follow-up. Compared with those who were due but had not completed testing, participants with follow-up results showed no statistically significant differences in age, race, ethnicity, or diagnostic classification, but were more likely to have been assigned female at birth. Other unmeasured differences could still matter. With one health system and no comparison group, the study cannot establish how much of the decline was due to the program or whether other settings would see similar results. It also does not establish whether the reductions lasted or whether cardiovascular outcomes improved.\n\nThe practical takeaway is that this health system went beyond electronic flags by assigning a team to manage treatment and follow-up. For details on how the pathway worked and what the team measured, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was an early, uncontrolled implementation study in one integrated health system. The before-and-after comparison cannot establish causation or show whether the results would generalize. Only 133 of 200 participants had follow-up lab results at analysis: 45 were due for testing but had not completed it, and 22 had not yet reached six months of follow-up. Participants who completed testing were more likely to have been assigned female at birth, and unmeasured differences in healthcare engagement or medication adherence may have influenced who completed testing. Long-term LDL cholesterol durability, cardiovascular outcomes, and cascade screening were not established.",
+    "claims": [
+      {
+        "claim": "A prospective outpatient implementation study evaluated a nurse practitioner-led program with pharmacist support, education, genetic testing, and lab monitoring in one integrated health system.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The multidisciplinary program integrated nurse practitioner-led lipid management, accountable care organization pharmacist support for medication access and optimization, lifestyle and nutrition education, genetic testing through commercial laboratories when covered by insurance, and longitudinal laboratory monitoring."
+      },
+      {
+        "claim": "The program enrolled 200 participants, 95% of whom were classified as having probable or definite familial hypercholesterolemia.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Between program initiation and the time of analysis, 200 participants were enrolled. Based on Simon Broome criteria, 57 (29%) met criteria for definite FH and 133 (67%) for probable FH, resulting in an FH-enriched cohort in which 95% of participants were classified as probable or definite FH."
+      },
+      {
+        "claim": "At analysis, 133 participants had completed follow-up lab testing, 45 were due but had not completed it, and 22 had not reached six months of follow-up.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "At the time of analysis, 133 participants (66.5%) had completed protocol-defined follow-up laboratory testing. Among the remaining participants, 45 (22.5%) had reached the follow-up interval but had not yet completed laboratory testing, whereas 22 (11%) had not yet reached six months of follow-up."
+      },
+      {
+        "claim": "In participants with follow-up labs, median LDL cholesterol fell from 197 to 113 mg/dL, a reported median reduction of 43%; 58 participants (44%) reached a level below 100 mg/dL.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among participants completing follow-up laboratory testing, median LDL-C decreased from 197 mg/dL (IQR 177–225) to 113 mg/dL (IQR 81–161) ( p < 0.001), representing a median LDL-C reduction of 43%. Overall, 58 participants (44%) achieved LDL-C < 100 mg/dL."
+      },
+      {
+        "claim": "Genetic testing was completed by 160 participants (80%), of whom 36 (23%) had pathogenic variants.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Genetic testing was completed in 160 participants (80%). Insurance coverage, out-of-pocket costs, and participant preference were the most common barriers to testing completion. Pathogenic variants were identified in 36 (23%), increased-risk alleles in 7 (4%), variants of uncertain significance in 31 (19%), and negative results in 86 (54%)."
+      },
+      {
+        "claim": "Medication optimization often required sequential adjustments based on treatment response, tolerance, and insurance approval.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Medication optimization frequently required sequential therapy adjustments based on treatment response, medication tolerance, and insurance approval."
+      },
+      {
+        "claim": "Compared with participants who were due for testing but had not completed it, those with follow-up labs did not differ significantly in age, race, ethnicity, or diagnostic classification, but were more likely to have been assigned female at birth.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Participants completing follow-up laboratory testing did not differ significantly from participants eligible for follow-up but without completed laboratory testing with respect to age, race, ethnicity, or Simon Broome FH classification. Participants completing follow-up were more likely to be assigned female at birth (71%vs. 47%, p = 0.003)."
+      },
+      {
+        "claim": "Unmeasured factors may have influenced who completed testing, and the study did not establish long-term LDL cholesterol durability, cardiovascular outcomes, or cascade screening.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Differences in healthcare engagement, medication adherence, or other unmeasured clinical factors may nevertheless have influenced completion of follow-up laboratory testing. Longer-term LDL-C durability, cardiovascular outcomes, and cascade screening remain areas for future investigation."
+      }
+    ],
+    "pmcid": "PMC13633920",
+    "doi": "10.1016/j.ajpc.2026.101741",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13632069": {
+    "sourceHash": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:26:25.742407+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:26:25.742423+00:00",
+    "transcript": "data/transcripts/PMC13632069-bc9e29bcec1f6d3f-a71129e6.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective study of 298,276 California primary care patients aged 40–79, including 26,761 multiracial patients, researchers compared two tools for estimating 10-year atherosclerotic cardiovascular disease (ASCVD) risk: AHA PREVENT and the Pooled Cohort Equations (PCE). Over roughly eight years of follow-up, ASCVD occurred in 3.9% of multiracial patients and 4.4% of single-race patients. PREVENT’s ability to rank patients by risk was similar in the two groups overall, but varied across multiracial subgroups. PREVENT was generally well calibrated, whereas PCE generally overestimated risk. At the different cutoffs used for the two tools, PREVENT generally performed better on the three fairness measures relative to non-Hispanic White patients, but the advantage was not consistent across subgroups. Average odds differences were similar for many multiracial groups. The results show why evaluating multiracial patients as a single group can obscure differences in model performance.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice. Today’s article is titled “Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations,” by Adrian Matias Bacong and colleagues.\n\nThe researchers asked how well the American Heart Association’s PREVENT equation estimates the risk of atherosclerotic cardiovascular disease, and how fairly it classifies patients compared with the older Pooled Cohort Equations. They looked at specific multiracial groups rather than treating all multiracial patients as a single population.\n\nThis was a retrospective study of electronic health records from a large California health system. It included nearly three hundred thousand primary care patients aged forty to seventy-nine who were eligible for both tools. Nine percent identified as multiracial under the study’s definition, which included people who reported Hispanic ethnicity alongside a racial identity. The main outcome was a first recorded diagnosis of atherosclerotic cardiovascular disease, identified using diagnosis codes. Over about eight years of follow-up, the disease was recorded in three point nine percent of multiracial patients and four point four percent of single-race patients.\n\nPREVENT was about as good at ranking risk among multiracial patients overall as among single-race patients. The area under the curve, a measure of how well the model separates patients who develop disease from those who do not, was about zero point seven five in both groups. But among multiracial subgroups it ranged from about zero point six nine for multiracial Black patients to zero point seven nine for multiracial Pacific Islander patients. PREVENT’s estimates generally tracked observed risk, while the older equations generally overestimated it.\n\nThe researchers also compared which patients the tools flagged, using a five percent risk cutoff for PREVENT and a seven point five percent cutoff for the older equations. They compared each group with non-Hispanic White patients. PREVENT generally came closer to parity across the three measures, but not in every subgroup. For example, when researchers considered differences in both true and false positives, the tools performed similarly for many multiracial groups.\n\nThe study reflects one health system, excluded patients missing required data, and included some small subgroups. It could not account for differences by race and ethnicity in who entered the study, what treatment they received, or how follow-up ended. And because the fairness comparisons used different cutoffs, they reflect both the equations and the thresholds chosen.\n\nThe takeaway is that similar performance overall can hide differences between subgroups. This study compared predictions, not whether using either tool improves preventive care or patient outcomes. For the full subgroup findings, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective analysis used records from one California health system and excluded patients with missing predictors or missing race data, limiting generalizability. Some subgroups were small or combined into broader categories, limiting precision and detail. Outcomes were identified from diagnosis codes, and the study could not account for potential differences in selection, treatment, or censoring by race and ethnicity. Fairness results were relative to a non-Hispanic White reference group and used different risk thresholds for the two equations, so they do not isolate differences between the models themselves. The study did not test whether either equation improves care or patient outcomes.",
+    "claims": [
+      {
+        "claim": "The cohort included 298,276 adults aged 40–79, of whom 26,761 identified as multiracial, with about eight years of follow-up.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "A total of 298,276 patients aged 40-79 years were included, with an average follow-up time of 8 years (SD=3), of which 9% (N=26,761) self-identified as multiracial."
+      },
+      {
+        "claim": "Recorded ASCVD occurred in 3.9% of multiracial patients and 4.4% of single-race patients.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "In aggregate, 3.9% of multiracial patients developed ASCVD, ranging from 2.9% (Multiple Asian) to 5.4% (Multiracial American Indian/Alaska Native), compared to 4.4% of all single-race patients."
+      },
+      {
+        "claim": "PREVENT’s discrimination was similar for multiracial and single-race patients overall, but varied across multiracial subgroups.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Discriminatory performance of the AHA PREVENT ASCVD Equation was good for aggregated multiracial groups (AUC=0.747), ranging from 0.692 (Multiracial Black) to 0.793 (Multiracial Pacific Islander), and was comparable to single-race groups (AUC=0.753)."
+      },
+      {
+        "claim": "PREVENT was generally well calibrated across groups, while PCE generally overestimated ASCVD risk.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "However, when disaggregated by race, the AHA PREVENT ASCVD Equation notably had good calibration among most of the single-race and multiracial groups ( Table 2 and Fig. 2A ). Single-race Asian and Unspecified Single-Race individuals experienced overestimation in ASCVD using AHA PREVENT, while the PCE generally significantly overestimated the risk of ASCVD among the full sample and by disaggregated race group"
+      },
+      {
+        "claim": "The fairness comparisons used non-Hispanic White patients as the reference and thresholds of 7.5% for PCE and 5% for PREVENT.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Non-Hispanic White people were chosen as reference category in calculation of all fairness metrics. A Disparate Impact (DI) ratio close to “1” is indicative of greater fairness. For PCE, a predicted risk of ≥ 7.5% indicates predicted presence of an event. For PREVENT, a predicted risk of ≥ 5.0% indicates predicted presence of an event."
+      },
+      {
+        "claim": "Disparate impact was closer to parity with PREVENT for most single-race and multiracial groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Overall, DI values for AHA PREVENT were slightly better than (i.e., closer to 1.0) those from PCE model for most single-race and multiracial groups."
+      },
+      {
+        "claim": "Average odds differences favored PREVENT among single-race groups but were similar between models for many multiracial groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "AOD values showed significantly greater fairness for AHA PREVENT for all of the single-race groups because AOD values were closer to zero and there were no overlapping 95%CIs between AHA PREVENT and PCE. However, AODs showed similar fairness between AHA PREVENT and PCE among many multiracial groups except for multiracial American Indian/Alaska Native and Hispanic+White, where AHA PREVENT was slightly better."
+      },
+      {
+        "claim": "Equal opportunity differences generally favored PREVENT for most single-race and some multiracial groups, with exceptions.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Similar results were seen for EOD, such that AHA PREVENT was generally fairer (i.e., closer to zero or no difference from zero) compared to PCE for most single-race and some multiracial groups except for multiracial American Indian/Alaska Native, Asian + White and multiracial Hispanic patients (eTable 4)."
+      }
+    ],
+    "pmcid": "PMC13632069",
+    "doi": "10.1016/j.ajpc.2026.101736",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
