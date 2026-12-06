@@ -112,7 +112,7 @@ For a production journal site, run `sync_ajpc.py` on a schedule, commit or publi
 
 ## Official technical references
 
-See [Website automations](docs/automation.md) for the ASPC job preview, podcast setup, budget limits, automatic publishing checks, and remaining activation requirements. Audio generation is disabled until a key and budget are configured. Set the site's canonical base URL in `config/site.json` before moving to a different domain.
+See [Website automations](docs/automation.md) for the ASPC job preview, podcast setup, budget limits, automatic publishing checks, and remaining activation requirements. Automated briefings use OpenAI writing and local Kokoro narration within the configured monthly allowance; eligible new papers publish only after source, factual, and audio checks pass. Set the site's canonical base URL in `config/site.json` before moving to a different domain.
 
 - PMC developer services: https://pmc.ncbi.nlm.nih.gov/tools/developers/
 - NCBI EFetch documentation: https://www.ncbi.nlm.nih.gov/books/NBK25499/
