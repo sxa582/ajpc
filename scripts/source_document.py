@@ -1,4 +1,5 @@
 """Preserve original JATS bytes and render them with NLM's JATS stylesheet."""
+import base64
 import hashlib
 import io
 import json
@@ -40,6 +41,29 @@ def source_article(raw):
 
 def render_source(raw, assets):
     original = source_article(raw)
+    embedded_glyphs = {}
+    # JATS can encode a private character as escaped SVG rather than an image
+    # file. Display those exact source bytes as an inert image, not a placeholder.
+    for index, private in enumerate(original.xpath('.//private-char[glyph-data]')):
+        glyph = private.find('glyph-data')
+        if glyph.get('format', '').upper() != 'SVG':
+            raise ValueError('An unsupported private-character image requires review')
+        data = ''.join(glyph.itertext()).encode('utf-8')
+        svg = etree.fromstring(data, etree.XMLParser(resolve_entities=False, load_dtd=False, no_network=True))
+        if etree.QName(svg).localname != 'svg':
+            raise ValueError('Invalid private-character SVG')
+        for node in svg.iter():
+            if not isinstance(node.tag, str) or etree.QName(node).localname not in {'svg', 'g', 'path', 'metadata', 'title', 'desc'}:
+                raise ValueError('Unsupported private-character SVG content')
+            for name, value in node.attrib.items():
+                if name not in {'version', 'width', 'height', 'viewBox', 'preserveAspectRatio', 'transform', 'fill', 'stroke', 'd'} or 'url(' in value.lower():
+                    raise ValueError('Unsafe private-character SVG attribute')
+        filename = f'__source-glyph-{index}.svg'
+        embedded_glyphs[filename] = 'data:image/svg+xml;base64,' + base64.b64encode(data).decode('ascii')
+        graphic = etree.Element('inline-graphic', attrib={'{http://www.w3.org/1999/xlink}href': filename})
+        etree.SubElement(graphic, 'alt-text').text = private.get('description') or private.get('name') or 'Original source character'
+        graphic.tail = private.tail
+        private.getparent().replace(private, graphic)
     # Structured citation fields need separators for readable technical display.
     # Only whitespace is added to the rendering tree; archived bytes stay exact.
     for citation in original.xpath('.//element-citation'):
@@ -81,6 +105,9 @@ def render_source(raw, assets):
                 continue
             parsed = urlparse(value)
             filename = Path(parsed.path).name
+            if tag == 'img' and attribute == 'src' and filename in embedded_glyphs:
+                node.set(attribute, embedded_glyphs[filename])
+                continue
             asset = assets.get(filename)
             if asset is None and tag == 'img':
                 for extension in ('.webp', '.png', '.jpg', '.gif'):
@@ -103,7 +130,7 @@ def render_source(raw, assets):
     head = document.find('head')
     etree.SubElement(head, 'meta', charset='utf-8')
     etree.SubElement(head, 'meta', name='viewport', content='width=device-width, initial-scale=1')
-    etree.SubElement(head, 'meta', attrib={'http-equiv': 'Content-Security-Policy', 'content': "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"})
+    etree.SubElement(head, 'meta', attrib={'http-equiv': 'Content-Security-Policy', 'content': "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pmc-oa-opendata.s3.amazonaws.com; script-src 'none'; base-uri 'none'; form-action 'none'"})
     style = etree.SubElement(head, 'style')
     style.text = 'body{margin:0 auto;padding:20px;max-width:1000px;background:white;color:#20252b;font-size:17px;line-height:1.65}img{max-width:100%;height:auto}table{max-width:100%;display:block;overflow-x:auto}a{color:#9d1d35}pre{white-space:pre-wrap}h1,h2,h3,h4,p,td,th{overflow-wrap:anywhere}'
     normalized = lambda value: re.sub(r'[\W_]+', '', unicodedata.normalize('NFKC', value).casefold())

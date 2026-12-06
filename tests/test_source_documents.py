@@ -1,3 +1,4 @@
+import base64
 import hashlib
 import io
 import importlib
@@ -61,6 +62,19 @@ class SourceDocumentTests(unittest.TestCase):
     def test_noncommercial_article_without_preserved_source_cannot_be_written(self):
         with tempfile.TemporaryDirectory() as directory, self.assertRaises(ValueError):
             pmc.write_article(self.article(), Path(directory))
+
+    def test_original_private_character_svg_bytes_render_as_inert_images(self):
+        svg = b'<svg xmlns="http://www.w3.org/2000/svg" width="20pt" height="16pt"><path d="M0 0L10 10"/></svg>'
+        from lxml import etree
+        private = etree.Element('private-char', name='E00C', description='bond, double bond')
+        etree.SubElement(private, 'glyph-data', format='SVG').text = svg.decode()
+        raw = self.xml.replace(b'The complete source finding.', b'The complete source finding.' + etree.tostring(private))
+        rendered = source.render_source(raw, self.assets)
+        self.assertIn(b'data:image/svg+xml;base64,' + base64.b64encode(svg), rendered)
+        self.assertIn(b'alt="bond, double bond"', rendered)
+        self.assertNotIn(b'[Private character', rendered)
+        with self.assertRaises(ValueError):
+            source.render_source(raw.replace(b'&lt;path ', b'&lt;script '), self.assets)
 
     def test_missing_equation_graphic_is_preserved_from_original_mirror_and_cached(self):
         raw = self.xml.replace(b'gr1.jpg', b'fx1.gif')
