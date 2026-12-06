@@ -660,5 +660,131 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632078": {
+    "sourceHash": "1bc1bf290c688a8b4786e3b33f6c6661457b7fd0d5f699faf58bba112427c891",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:38:50.973947+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:38:50.973962+00:00",
+    "transcript": "data/transcripts/PMC13632078-1bc1bf290c688a8b-2d3f7124.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Rana F Chehab and colleagues examined whether neighborhood deprivation around conception was associated with hypertensive disorders in 281,621 Kaiser Permanente Northern California patients without chronic hypertension who delivered from 2011 through 2020. Before accounting for pre-pregnancy body mass index, the most versus least deprived neighborhoods had higher adjusted risks of gestational hypertension, gestational preeclampsia or eclampsia, postpartum preeclampsia or eclampsia, and hypertension within one year after delivery. The strongest association was for postpartum hypertension: the adjusted relative risk declined from 1.67 to 1.30 (95% confidence interval, 1.11–1.54) after accounting for body mass index. In the fully adjusted results, the gestational hypertension association reversed direction, and the most-versus-least-deprived comparisons for both preeclampsia or eclampsia outcomes were inconclusive. The study highlights neighborhood conditions as a potential factor in postpartum cardiovascular risk but does not establish causation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s paper is titled “Periconceptional neighborhood deprivation and risk of gestational and postpartum hypertensive disorders in a population-based cohort,” by Rana F Chehab and colleagues. The authors asked whether living in a more socioeconomically disadvantaged neighborhood around the time of conception was linked to a greater risk of high blood pressure disorders during or after pregnancy.\n\nThis observational study used health records from two hundred eighty-one thousand six hundred twenty-one individuals without chronic hypertension who delivered at Kaiser Permanente Northern California from twenty eleven through twenty twenty. Researchers linked each participant’s longest-held address in the two years before pregnancy through twenty weeks of gestation to a census-based index of neighborhood deprivation. The index combined measures of income, education, occupation, and housing conditions.\n\nThe study examined four outcomes: gestational hypertension and preeclampsia or eclampsia from twenty weeks of pregnancy through delivery, postpartum preeclampsia or eclampsia through six weeks after delivery, and postpartum hypertension through one year after delivery.\n\nIn models that accounted for factors such as age, education, and insurance, but not pre-pregnancy body mass index, risks rose across levels of neighborhood deprivation. Compared with the least deprived group, the most deprived group had a twelve percent higher risk of gestational hypertension, an eighteen percent higher risk of gestational preeclampsia or eclampsia, a thirty percent higher risk of postpartum preeclampsia or eclampsia, and a sixty-seven percent higher risk of postpartum hypertension. These are relative differences, not percentage point changes.\n\nAfter accounting for pre-pregnancy body mass index, the most deprived group still had a thirty percent higher risk of postpartum hypertension. The ninety-five percent confidence interval ranged from eleven to fifty-four percent higher. For both preeclampsia or eclampsia outcomes, the most-versus-least-deprived estimates were compatible with no difference. The gestational hypertension association reversed, with a six percent lower estimated risk in the most deprived group. In subgroup analyses, the association with postpartum hypertension did not show clear evidence of differing by body mass index category.\n\nThe study used one address to represent neighborhood exposure and did not account for moves during pregnancy. It also could not establish the timing of neighborhood exposure relative to pre-pregnancy body mass index. That means the weaker associations after adjustment do not tell us whether body mass index explains them.\n\nThe clearest finding was the link with hypertension over the first year after delivery. It suggests that neighborhood conditions are worth studying alongside individual risk factors, but does not show that changing those conditions would reduce hypertension. For the full results and methods, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This observational cohort cannot establish causation, and residual confounding is possible. The longest-held address represented neighborhood exposure, so moves during pregnancy were not accounted for. The timing of neighborhood deprivation relative to pre-pregnancy body mass index could not be disentangled, so attenuation after adjustment does not establish a causal pathway. Body mass index did not directly measure adiposity. The postpartum hypertension analysis excluded 19,422 participants with missing outcome data, and results from one Northern California health system may not generalize to all populations.",
+    "claims": [
+      {
+        "claim": "The cohort included 281,621 Kaiser Permanente Northern California patients without chronic hypertension who delivered from 2011 through 2020.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "We examined the association of periconceptional neighborhood deprivation with the risk of gestational and postpartum hypertensive disorders in a population-based cohort of 281,621 pregnant individuals aged 15–44 years without chronic hypertension who delivered at Kaiser Permanente Northern California from 2011 to 2020."
+      },
+      {
+        "claim": "A census-based index combined socioeconomic measures and was assigned using the longest-held residence in the periconceptional window.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Neighborhood deprivation was assessed using the Neighborhood Deprivation Index (NDI), a census-based indicator of neighborhood-level socioeconomic status derived via factor analysis from 13 variables related to income, education, occupation, and housing conditions (Supplementary Table 1) [ 18 , 19 ]. These variables were obtained from the U.S. Census Bureau’s 5-year American Community Survey. The NDI has been previously linked to a range of health outcomes in both general and pregnant populations [ 9 , 20 ]. Following prior methodology [ 21 , 22 ]. NDI scores ranging from –3.6 to +2.8 with higher values indicating greater deprivation, were categorized into quartiles (Q1–Q4) based on the distribution of the full KPNC population, with Q1 representing the least deprived and Q4 the most deprived neighborhoods. Residential addresses were extracted from the EHR for the periconceptional period, including the two years before the last menstrual period (LMP) and early pregnancy up to 20 gestational weeks. The longest residence within this period was geocoded using ArcGIS Pro 3.4 and linked to census tracts to assign NDI values."
+      },
+      {
+        "claim": "The study assessed four hypertensive outcomes with distinct pregnancy and postpartum time windows.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Gestational hypertension and preeclampsia/eclampsia were identified from 20 gestational weeks through delivery, postpartum preeclampsia/eclampsia through six weeks postpartum, and postpartum hypertension through one year postpartum."
+      },
+      {
+        "claim": "Before adjustment for pre-pregnancy body mass index, greater deprivation was associated with higher risk across all four outcomes, most strongly for postpartum hypertension.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Compared with the least deprived neighborhoods (Q1), the risk in partially adjusted models increased across NDI quartiles for gestational hypertension (Q2: aRR, 1.03 [95% CI, 0.99–1.07]; Q3: 1.10 [1.06–1.14]; and Q4: 1.12 [1.07–1.17]; P-for-trend < 0.001), gestational preeclampsia/eclampsia (Q2: 1.05 [1.00–1.10], Q3: 1.12 [1.07–1.18], Q4: 1.18 [1.12–1.24]; P-for-trend < 0.001), postpartum preeclampsia/eclampsia (Q2: 1.06 [0.84–1.34], Q3: 1.19 [0.94–1.51], Q4: 1.30 [1.02–1.66]; P-for-trend = 0.02), and postpartum hypertension (Q2: 1.36 [1.16–1.59], Q3: 1.47 [1.26–1.72], Q4: 1.67 [1.42–1.97]; P-for-trend < 0.001)."
+      },
+      {
+        "claim": "After adjustment for pre-pregnancy body mass index, the most-versus-least-deprived comparison remained positive for postpartum hypertension, reversed for gestational hypertension, and was inconclusive for both preeclampsia or eclampsia outcomes.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After further adjustment for pre-pregnancy BMI in fully adjusted models, associations attenuated, with the direction reversed for gestational hypertension. Compared with the least deprived neighborhoods (Q1), the risk of gestational hypertension was lower in more deprived neighborhoods (Q2: 0.97 [0.93–1.00], Q3: 0.98 [0.94–1.02], Q4: 0.94 [0.90–0.98]; P-for-trend = 0.01), although confidence intervals were narrow and overlapped across quartiles. For postpartum hypertension, the positive trend persisted (Q2: 1.24 [1.06–1.45], Q3: 1.25 [1.07–1.46], Q4: 1.30 [1.11–1.54]; P-for-trend = 0.01). In sensitivity analyses applying the 2017 American College of Cardiology/American Heart Association lower blood pressure thresholds, associations remained significant for both stage 1 and stage 2 postpartum hypertension, with stronger associations observed for stage 2 hypertension (Supplementary Table 3). Associations for gestational preeclampsia/eclampsia (P-for-trend = 0.04) and postpartum preeclampsia/eclampsia (P-for-trend = 0.25) remained positive in direction, but confidence intervals included the null."
+      },
+      {
+        "claim": "Subgroup analyses found no statistically significant interaction between neighborhood deprivation and pre-pregnancy body mass index for postpartum hypertension.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Associations of periconceptional neighborhood deprivation with hypertensive disorders varied by pre-pregnancy BMI, with significant interactions for gestational hypertension (P-for-interaction = 0.004) and gestational preeclampsia/eclampsia (0.002), a borderline interaction for postpartum preeclampsia/eclampsia (0.14), and no significant interaction for postpartum hypertension (0.96) ( Fig. 3 )."
+      },
+      {
+        "claim": "The study did not account for residential mobility during pregnancy or establish the sequence of neighborhood deprivation and pre-pregnancy body mass index.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "We did not account for residential mobility during pregnancy; however, prior studies have reported low rates of mobility and short moving distances during this period, suggesting that most individuals likely remained within the same NDI quartile [ 45 ]. Additionally, we could not disentangle the temporal sequence of periconceptional NDI and pre-pregnancy BMI and thus could not evaluate causal pathways linking NDI, BMI, and hypertensive disorders; however, we assessed BMI both as a covariate and potential effect modifier to account for its potential confounding and interaction effects."
+      },
+      {
+        "claim": "The postpartum hypertension analysis excluded 19,422 participants with missing outcome data.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "For analyses of postpartum hypertension, we further excluded individuals with missing data on postpartum hypertension (n = 19,422; 6.9%)."
+      }
+    ],
+    "pmcid": "PMC13632078",
+    "doi": "10.1016/j.ajpc.2026.101702",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13632018": {
+    "sourceHash": "4762449ea60dccdbe525fe2f6fb5f390c728f06ee52f8aeb6baa4682358d2bdc",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-06T20:40:53.179329+00:00",
+    "publicationStatusCheckedAt": "2026-12-06T20:40:53.179345+00:00",
+    "transcript": "data/transcripts/PMC13632018-4762449ea60dccdb-d4b2c5b8.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "A single-center retrospective chart review examined incretin prescribing and weight outcomes in a multidisciplinary program embedded in a cardiology practice. The clinic sent 142 prescriptions; 73 patients obtained insurance approval, and 69 with at least one documented follow-up visit entered the analysis. Among patients with available measurements, median weight loss was 6.98% at six months, 9.11% at 12 months, and 13.7% beyond two years. Only seven patients contributed data beyond two years. Five patients stopped therapy altogether: two because of cost, two because of gastrointestinal side effects, and one to pursue bariatric surgery. No individual comorbidity examined was significantly associated with weight loss after adjustment. Blood sugar and lipid findings were exploratory. The report describes how one cardiology practice delivered this care, but it cannot establish whether the program itself improved weight loss or treatment persistence.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s brief report is titled “Incretin therapy prescription in a high cardiovascular risk population: Insights from a cardiology-based cardiometabolic program,” by Arpan Patel and colleagues. The authors asked what happened when a cardiology practice offered incretin therapy through a dedicated team. They focused on changes in weight and body mass index, and also looked at whether patients stayed on treatment.\n\nThis was a review of existing medical records from one clinic in Austin, Texas, not a randomized trial. The program took referrals for patients with a body mass index above thirty who also had type two diabetes, coronary artery disease, atrial fibrillation, or heart failure. The team combined prescribing with coaching and follow-up. Some patients were already taking an incretin medication when they entered the program. The clinic sent one hundred forty-two prescriptions. Seventy-three patients obtained insurance approval, and sixty-nine with at least one documented follow-up visit were included in the analysis.\n\nAmong patients with measurements available, median weight loss was about seven percent at six months and nine percent at twelve months. It was nearly twelve percent beyond one year and nearly fourteen percent beyond two years. At twelve months, median body mass index had fallen by three point six kilograms per square meter. But the later numbers came from fewer patients. Forty had data at six months, and only seven had data beyond two years. The later median does not tell us what happened to everyone who started.\n\nFive patients stopped treatment altogether. Two stopped because of cost, two because of digestive side effects, and one to pursue bariatric surgery. After accounting for follow-up time and other health conditions, none of the individual conditions examined was significantly associated with the amount of weight lost. In secondary analyses, the authors reported lower blood sugar and lipid measures beyond one year. They observed no change in the number of oral diabetes medications. The lab findings were exploratory because results were available for only a subset of patients and changes in other medications were not fully accounted for.\n\nThe practical takeaway is that one cardiology clinic was able to combine incretin prescribing with structured follow-up, while insurance approval remained a hurdle. Without a comparison group, the study cannot tell us whether the program itself improved weight loss or helped patients stay on therapy. The small number with longer follow-up also makes it hard to generalize those results. For details on how the clinic was organized and how outcomes were measured, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was a retrospective, single-center chart review without a concurrent control group, so it cannot establish that the care model caused the observed outcomes or improved treatment persistence. The analysis included patients with insurance approval and documented follow-up; it does not describe outcomes for everyone prescribed treatment. Some patients were already taking an incretin drug when they transferred into the clinic. Follow-up declined to seven patients beyond two years, limiting the reliability and generalizability of the later estimates. Laboratory data were available only for a subset, and changes in other cardiometabolic medications were not fully accounted for, so biomarker findings are exploratory.",
+    "claims": [
+      {
+        "claim": "The study was a retrospective chart review, and 19 patients transferred into the clinic already taking a GLP-1 agonist.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We conducted a retrospective chart review of patients who were prescribed a Glucagon like peptide −1 Receptor agonist (GLP-1 RA) or a Glucagon like peptide −1 Receptor agonist/ Glucose-dependent insulinotropic polypeptide (GLP-1/GIP) co-agonist in our clinic from September 2023 through July 2025. Nineteen patients transferred from other providers within the practice when the clinic started, and were already on a GLP-1 agonist."
+      },
+      {
+        "claim": "The clinic sent 142 prescriptions, 73 patients obtained insurance approval, and 69 with documented follow-up were analyzed.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "One hundred and forty-two prescriptions for incretin therapy were sent during this time period. Seventy-three patients received approval from their insurance company. Of these, 69 patients had documented at least 1 follow-up visit and were included in the present analysis."
+      },
+      {
+        "claim": "Forty patients had data at six months, 22 beyond one year, and seven beyond two years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Forty patients (57.9%) had data available at 6 months from their initial visit, 22 (31.9%) at >1 year, and 7 (10%) patients had data at > 2 years."
+      },
+      {
+        "claim": "Median weight loss was 6.98% at six months, 9.11% at 12 months, 11.7% beyond one year, and 13.7% beyond two years. Median BMI declined by 3.6 kilograms per square meter at 12 months.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Median percent weight loss increased from 6.98 ± 3.2 % by 6 months to 9.11 ± 7.3 % by 12 months, to 11.7 ± 6.5% at >1 year and 13.7% ± 7.8 at > 2 years. Median BMI decreased by 2.8 ± 2.2 Kg/m 2 by 6 months, 3.6 ± 3 kg/m 2 by 12 months, 4.7 ± 2.6 kg/m 2 s at > 1 year and 5.4 ± 3.3 Kg/m 2 at > 2 years."
+      },
+      {
+        "claim": "Five patients stopped therapy completely: two because of cost, two because of gastrointestinal side effects, and one to pursue bariatric surgery.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Thirteen patients (18.8% of all patients in the database) transitioned to a different medication, 49 patients (71.0%) were continued on the same medication, 2 (2.9%) had therapy paused with a plan to resume within weeks, and 5 (7.25%) stopped therapy completely. Two were stopped due to cost, 2 were due to GI side effects and 1 due to pursuing bariatric surgery."
+      },
+      {
+        "claim": "No individual comorbidity examined was significantly associated with percent weight loss after adjustment.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After adjustment for timepoint and other comorbidities, none of the individual comorbidities examined, including CAD, AFib, HTN, CHF, DM, or OSA, were significantly associated with percent weight loss."
+      },
+      {
+        "claim": "Hemoglobin A1c, LDL cholesterol, and triglycerides were lower at follow-up beyond one year; the number of oral diabetes medications did not change.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The median hemoglobin A1c at baseline was 5.8% (IQR 5.6–6.3%), which decreased to 5.4% (IQR 5.3–5.8%) at >1 year follow-up. LDL -C decreased from 90 (IQR 65–110) mg/dl to 71 (IQR 66–75) mg/dl. Serum triglycerides decreased from a median 112 (IQR 81–146) mg/dl to 68 (IQR 62–130) mg/dl. Patients in the cohort did not change the number of oral medications for diabetes, but there was a median reduction of one antihypertensive medication at the > 1 year follow up."
+      },
+      {
+        "claim": "The study design precludes causal conclusions; attrition limits longer-term estimates, and incomplete laboratory data and medication accounting make biomarker results exploratory.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "First, the retrospective, single-center design without a concurrent control group precludes causality regarding observed outcomes. Secondly, data attrition limits the statistical reliability and generalizability of data at > 2-year period. Third, laboratory outcome data were available only for the subset of patients. Changes in background cardiometabolic medications (statins, antihypertensives, oral anti diabetes agents and cardiac medications) during the study period were not fully accounted for. The observed changes in biomarkers should be considered exploratory."
+      }
+    ],
+    "pmcid": "PMC13632018",
+    "doi": "10.1016/j.ajpc.2026.101699",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
