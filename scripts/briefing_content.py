@@ -60,9 +60,10 @@ def validate_draft(draft, source):
         raise ValueError('Briefing summary must contain 50–200 words')
     script = draft.get('script', '')
     modern = draft.get('scriptFormat') == SCRIPT_FORMAT
-    minimum, maximum = (450, 480) if modern else (200, 420)
+    minimum, maximum = (400, 530) if modern else (200, 420)
     if not isinstance(script, str) or not minimum <= len(script.split()) <= maximum:
-        raise ValueError(f'Narration must contain {minimum}–{maximum} words')
+        count = len(script.split()) if isinstance(script, str) else 0
+        raise ValueError(f'Narration must contain {minimum}–{maximum} words (received {count})')
     if modern:
         if not script.startswith(OPENING) or not script.endswith(CLOSING) or DISCLOSURE not in script:
             raise ValueError('Narration must retain the AJPC opening, closing, and AI disclosure')

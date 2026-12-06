@@ -103,3 +103,11 @@ jobs:
           git add assets/podcasts
           git diff --cached --quiet || git commit -m 'Publish checked AJPC briefings and transcripts'
           git push
+      - name: Save unpublished writing diagnostics
+        if: always() && steps.reserve.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: briefing-writing-diagnostics
+          path: ${{ runner.temp }}/ajpc-draft-*.json
+          if-no-files-found: ignore
+          retention-days: 7
