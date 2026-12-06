@@ -17,8 +17,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import date
 from pathlib import Path
 from typing import Any, Iterable
+
+from ncbi_http import request_bytes
 
 XLINK = "{http://www.w3.org/1999/xlink}href"
 EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
@@ -31,6 +34,10 @@ ALLOWED_INLINE = {
     "underline": "span",
     "monospace": "span",
 }
+
+
+class LicenseRejected(PermissionError):
+    """The article does not satisfy the site's reuse policy."""
 
 
 def local_name(tag: str) -> str:
@@ -117,8 +124,7 @@ def fetch_xml(pmcid: str, email: str, api_key: str | None = None, timeout: int =
         },
     )
     try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            return response.read()
+        return request_bytes(request, api_key, timeout)
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"PMC EFetch returned HTTP {exc.code} for {pmcid}") from exc
     except urllib.error.URLError as exc:
@@ -185,7 +191,7 @@ def extract_license(article: ET.Element) -> dict[str, str]:
         and "sharealike" not in text_lower
     )
     if not strict_cc_by and not text_cc_by:
-        raise PermissionError(
+        raise LicenseRejected(
             "This importer is configured for strict CC BY articles. "
             f"Detected license text: {text[:220] or 'not found'}"
         )
@@ -238,6 +244,23 @@ def extract_date(article: ET.Element) -> str:
             except ValueError:
                 return year
     return ""
+
+
+def extract_issue_date(article: ET.Element) -> str:
+    """Collection/print dates describe an issue; epub dates describe a paper."""
+    candidates = article.findall('.//{*}article-meta/{*}pub-date')
+    for kind in ('collection', 'ppub', 'print'):
+        for node in candidates:
+            if kind not in {node.get('pub-type'), node.get('date-type'), node.get('publication-format')}:
+                continue
+            year = plain_text(node.find('./{*}year'))
+            month = plain_text(node.find('./{*}month')) or '1'
+            day = plain_text(node.find('./{*}day')) or '1'
+            try:
+                return date(int(year), int(month), int(day)).isoformat()
+            except ValueError:
+                continue
+    return ''
 
 
 def parse_list(node: ET.Element) -> dict[str, Any]:
@@ -501,10 +524,10 @@ def enrich_reference_authors(article: dict[str, Any], email: str, api_key: str |
         headers={"User-Agent": f"AJPCNativeReader/1.0 ({email})", "Accept": "application/xml,text/xml"},
     )
     try:
-        with urllib.request.urlopen(request, timeout=45) as response:
-            root = ET.fromstring(response.read())
-    except (urllib.error.URLError, urllib.error.HTTPError, ET.ParseError) as exc:
+        root = ET.fromstring(request_bytes(request, api_key))
+    except Exception as exc:
         print(f"Warning: could not enrich reference authors for {article.get('pmcid', '')}: {exc}", file=sys.stderr)
+        article.setdefault('importWarnings', []).append('Reference author enrichment unavailable')
         return
 
     pubmed_records: dict[str, dict[str, Any]] = {}
@@ -589,6 +612,8 @@ def parse_article(xml_bytes: bytes, requested_pmcid: str) -> dict[str, Any]:
         "title": plain_text(title_node),
         "articleType": article_type,
         "published": published,
+        "issueDate": extract_issue_date(article),
+        "pmcidVersion": ids.get('pmcid_ver', ''),
         "year": published[:4] if published else "",
         "volume": volume,
         "issue": issue,
@@ -622,51 +647,98 @@ def extract_pmc_image_urls(page_html: str) -> dict[str, str]:
     return urls
 
 
-def download_assets(article: dict[str, Any], project_root: Path, email: str) -> int:
-    target_dir = project_root / "assets" / "pmc" / article["pmcid"]
-    target_dir.mkdir(parents=True, exist_ok=True)
-    downloaded = 0
-    figures = [
-        block
-        for section in article.get("sections", [])
-        for block in section.get("blocks", [])
-        if block.get("type") == "figure" and block.get("src", "").startswith("https://")
-    ]
+PMC_CLOUD_URL = 'https://pmc-oa-opendata.s3.amazonaws.com/'
+
+
+def valid_image(data: bytes) -> bool:
+    """Reject HTML challenge/error pages even when the server returns HTTP 200."""
+    return (
+        (data.startswith(b'\xff\xd8\xff') and b'\xff\xd9' in data[-32:])
+        or (data.startswith(b'\x89PNG\r\n\x1a\n') and b'IEND' in data[-16:])
+        or (data[:6] in {b'GIF87a', b'GIF89a'} and data.endswith(b';'))
+        or (len(data) >= 20 and data[:4] == b'RIFF' and data[8:12] == b'WEBP'
+            and int.from_bytes(data[4:8], 'little') + 8 == len(data))
+        or data.startswith((b'II*\x00', b'MM\x00*'))
+    )
+
+
+def cloud_assets(article: dict[str, Any], email: str) -> dict[str, dict[str, str]]:
+    """Resolve media in PMC's public, versioned Article Dataset (no page scraping)."""
+    pmcid = normalize_pmcid(article['pmcid'])
+    version = article.get('pmcidVersion') or ''
+    if version and not re.fullmatch(re.escape(pmcid) + r'\.\d+', version):
+        raise ValueError('Invalid PMC article version')
+    prefix = f'{version}/' if version else f'{pmcid}.'
+    params = {'list-type': '2', 'prefix': prefix}
+    objects: list[tuple[str, str]] = []
+    while True:
+        request = urllib.request.Request(PMC_CLOUD_URL + '?' + urllib.parse.urlencode(params),
+                                         headers={'User-Agent': f'AJPCNativeReader/1.0 ({email})'})
+        root = ET.fromstring(request_bytes(request))
+        for node in root.findall('./{*}Contents'):
+            key = plain_text(node.find('./{*}Key'))
+            etag = plain_text(node.find('./{*}ETag'))
+            if re.match(re.escape(pmcid) + r'\.\d+/', key):
+                objects.append((key, etag))
+        if plain_text(root.find('./{*}IsTruncated')) != 'true':
+            break
+        token = plain_text(root.find('./{*}NextContinuationToken'))
+        if not token or token == params.get('continuation-token'):
+            raise RuntimeError('Incomplete PMC Cloud listing')
+        params['continuation-token'] = token
+    if not objects:
+        raise RuntimeError(f'No PMC Cloud files found for {version or pmcid}')
+    if not version:
+        version = max({key.split('/')[0] for key, _ in objects}, key=lambda value: int(value.rsplit('.', 1)[1]))
+    return {Path(key).name: {'url': PMC_CLOUD_URL + urllib.parse.quote(key, safe='/'), 'etag': etag}
+            for key, etag in objects if key.startswith(version + '/')}
+
+
+def download_assets(article: dict[str, Any], project_root: Path, email: str,
+                    repair_only: bool = False) -> int:
+    target_dir = project_root / 'assets' / 'pmc' / normalize_pmcid(article['pmcid'])
+    figures = [block for section in article.get('sections', [])
+               for block in section.get('blocks', []) if block.get('type') == 'figure' and block.get('src')]
     if not figures:
         return 0
-
-    image_urls: dict[str, str] = {}
-    page_request = urllib.request.Request(
-        article["pmcUrl"],
-        headers={"User-Agent": f"AJPCNativeReader/1.0 ({email})"},
-    )
-    try:
-        with urllib.request.urlopen(page_request, timeout=45) as response:
-            image_urls = extract_pmc_image_urls(response.read().decode("utf-8", errors="replace"))
-    except (urllib.error.URLError, urllib.error.HTTPError) as exc:
-        print(f"Warning: could not resolve PMC image URLs for {article['pmcid']}: {exc}", file=sys.stderr)
-
+    pending = []
     for block in figures:
-        original_source = block["src"]
-        filename = Path(urllib.parse.urlparse(original_source).path).name or f"figure-{downloaded + 1}.jpg"
-        filename = re.sub(r"[^A-Za-z0-9._-]", "_", filename)
-        source = image_urls.get(filename, original_source)
+        filename = Path(urllib.parse.urlparse(block['src']).path).name
+        if not filename or not re.fullmatch(r'[A-Za-z0-9._-]+', filename) or filename in {'.', '..'}:
+            raise ValueError('Invalid figure filename')
         destination = target_dir / filename
-        request = urllib.request.Request(source, headers={"User-Agent": f"AJPCNativeReader/1.0 ({email})"})
-        try:
-            with urllib.request.urlopen(request, timeout=45) as response:
-                destination.write_bytes(response.read())
-            block["src"] = f"assets/pmc/{article['pmcid']}/{filename}"
+        good_local = destination.is_file() and valid_image(destination.read_bytes())
+        if repair_only and good_local:
+            continue
+        pending.append((block, filename, destination, good_local))
+    if not pending:
+        return 0
+    assets = cloud_assets(article, email)
+    downloaded = 0
+    for block, filename, destination, good_local in pending:
+        asset = assets.get(filename)
+        if not asset:
+            raise RuntimeError(f'PMC Cloud is missing figure {article["pmcid"]}/{filename}')
+        if not (good_local and block.get('assetETag') == asset['etag'] and block.get('sourceUrl') == asset['url']):
+            request = urllib.request.Request(asset['url'], headers={'User-Agent': f'AJPCNativeReader/1.0 ({email})'})
+            data = request_bytes(request)
+            if not valid_image(data):
+                raise ValueError(f'Invalid image response for {article["pmcid"]}/{filename}; existing file preserved')
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            temporary = destination.with_suffix(destination.suffix + '.tmp')
+            temporary.write_bytes(data)
+            temporary.replace(destination)
             downloaded += 1
-        except (urllib.error.URLError, urllib.error.HTTPError) as exc:
-            print(f"Warning: could not download {source}: {exc}", file=sys.stderr)
+        block.update(src=f'assets/pmc/{article["pmcid"]}/{filename}', sourceUrl=asset['url'], assetETag=asset['etag'])
     return downloaded
 
 
 def write_article(article: dict[str, Any], project_root: Path) -> Path:
     destination = project_root / "data" / "articles" / f"{article['pmcid']}.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(json.dumps(article, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary = destination.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(article, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(destination)
     return destination
 
 

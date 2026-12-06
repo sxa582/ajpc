@@ -76,10 +76,15 @@
     const volumeLabel = document.getElementById('volumeLabel');
     if (!container || !Array.isArray(data.articles)) return;
     if (data.currentVolume) {
-      if (label) label.textContent = `Volume ${data.currentVolume}`;
+      if (label) {
+        const issueDate = data.currentIssueDate ? new Date(`${data.currentIssueDate}T00:00:00Z`) : null;
+        const issueLabel = issueDate && !Number.isNaN(issueDate.valueOf())
+          ? ` · ${new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(issueDate)}` : '';
+        label.textContent = `Volume ${data.currentVolume}${issueLabel}`;
+      }
       if (volumeLabel) volumeLabel.textContent = `Volume ${data.currentVolume}`;
     }
-    const issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : data.articles;
+    const issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : [];
     const themes = data.themeOrder?.length ? data.themeOrder : [...new Set(issueArticles.map(a => a.theme).filter(Boolean))];
     const visibleThemes = themes.length ? themes : ['Current issue papers'];
     container.innerHTML = visibleThemes.map(theme => {
@@ -181,9 +186,20 @@
 
   document.getElementById('librarySearch')?.addEventListener('input', renderLibrary);
   document.getElementById('topicFilter')?.addEventListener('change', renderLibrary);
+  function openLibrary() {
+    const disclosure = document.querySelector('.library-disclosure');
+    if (disclosure) disclosure.open = true;
+  }
+  document.querySelectorAll('a[href="#library"]').forEach(link => link.addEventListener('click', openLibrary));
+  if (window.location.hash === '#library') openLibrary();
+  window.addEventListener('hashchange', () => {
+    if (window.location.hash === '#library') openLibrary();
+  });
   document.querySelectorAll('[data-topic]').forEach(link => link.addEventListener('click', () => {
     const select = document.getElementById('topicFilter');
     if (select) select.value = link.dataset.topic || '';
+    const search = document.getElementById('librarySearch');
+    if (search) search.value = '';
     renderLibrary();
   }));
 
@@ -192,6 +208,9 @@
     const value = document.getElementById('globalSearchInput')?.value || '';
     const librarySearch = document.getElementById('librarySearch');
     if (librarySearch) librarySearch.value = value;
+    const topic = document.getElementById('topicFilter');
+    if (topic) topic.value = '';
+    openLibrary();
     renderLibrary();
     document.getElementById('library')?.scrollIntoView({ behavior: 'smooth' });
   });
@@ -210,6 +229,14 @@
       renderCurrentIssue(data);
       populateTopics();
       renderLibrary();
+      const status = document.getElementById('libraryStatus');
+      if (status) {
+        const updated = data.generatedAt ? new Date(data.generatedAt) : null;
+        const label = updated && !Number.isNaN(updated.valueOf())
+          ? ` Updated ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(updated)}.` : '';
+        const forthcoming = data.forthcomingVolumes?.length ? ` Includes forthcoming volume ${data.forthcomingVolumes.join(', ')} papers.` : '';
+        status.textContent = `${articleIndex.length} CC BY articles available from PubMed Central.${label}${forthcoming} The library includes eligible articles available in PMC; see Articles in Press for publisher releases.`;
+      }
     })
     .catch(error => {
       console.error(error);

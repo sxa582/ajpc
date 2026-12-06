@@ -1,0 +1,82 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+
+async function page(hash = '') {
+  const element = () => ({ value: '', textContent: '', innerHTML: '', open: false, listeners: {},
+    addEventListener(event, handler) {
+      const previous = this.listeners[event];
+      this.listeners[event] = previous ? (...args) => { previous(...args); handler(...args); } : handler;
+    },
+    appendChild() {}, scrollIntoView() {} });
+  const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
+    'librarySearch', 'topicFilter', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus'].map(id => [id, element()]));
+  const disclosure = element();
+  const nav = element();
+  const topic = element();
+  topic.dataset = { topic: 'Lipids & Atherosclerosis' };
+  const document = {
+    getElementById: id => ids[id] || null,
+    querySelector: selector => selector === '.library-disclosure' ? disclosure : null,
+    querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : [],
+    addEventListener() {}, createElement: element,
+  };
+  const window = { location: { hash }, addEventListener() {} };
+  const articles = [
+    { pmcid: 'PMC1', title: 'Current lipid research', volume: '30', theme: 'Lipids & Atherosclerosis' },
+    { pmcid: 'PMC2', title: 'Future diabetes research', volume: '31', theme: 'Obesity & Metabolism' },
+  ];
+  const data = { articles, currentVolume: '30', currentIssueDate: '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/site.js'), 'utf8'), {
+    document, window, Intl, Date, console,
+    fetch: async url => ({ ok: true, json: async () => url.includes('podcasts') ? {} : data }),
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  return { ids, disclosure, nav, topic };
+}
+
+test('global search opens the library and reveals matching articles', async () => {
+  const { ids, disclosure } = await page();
+  ids.globalSearchInput.value = 'diabetes';
+  ids.globalSearch.listeners.submit({ preventDefault() {} });
+  assert.equal(disclosure.open, true);
+  assert.match(ids.libraryGrid.innerHTML, /Future diabetes research/);
+  assert.doesNotMatch(ids.libraryGrid.innerHTML, /Current lipid research/);
+});
+
+test('topic and library navigation open the disclosure', async () => {
+  const { ids, disclosure, nav, topic } = await page();
+  nav.listeners.click();
+  assert.equal(disclosure.open, true);
+  disclosure.open = false;
+  topic.listeners.click();
+  assert.equal(disclosure.open, true);
+  assert.equal(ids.topicFilter.value, 'Lipids & Atherosclerosis');
+  assert.match(ids.libraryGrid.innerHTML, /Current lipid research/);
+  assert.doesNotMatch(ids.libraryGrid.innerHTML, /Future diabetes research/);
+});
+
+test('library deep links open the disclosure on load', async () => {
+  assert.equal((await page('#library')).disclosure.open, true);
+});
+
+test('current issue excludes forthcoming articles and labels its collection date', async () => {
+  const { ids } = await page();
+  assert.match(ids.currentIssueThemes.innerHTML, /Current lipid research/);
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML, /Future diabetes research/);
+  assert.equal(ids.currentIssueLabel.textContent, 'Volume 30 · December 2026');
+  assert.match(ids.libraryStatus.textContent, /forthcoming volume 31/);
+});
+
+test('global search clears topic filters and topic navigation clears old searches', async () => {
+  const { ids, topic } = await page();
+  ids.librarySearch.value = 'diabetes';
+  topic.listeners.click();
+  assert.equal(ids.librarySearch.value, '');
+  ids.globalSearchInput.value = 'diabetes';
+  ids.globalSearch.listeners.submit({ preventDefault() {} });
+  assert.equal(ids.topicFilter.value, '');
+  assert.match(ids.libraryGrid.innerHTML, /Future diabetes research/);
+});

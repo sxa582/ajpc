@@ -1,10 +1,12 @@
 import importlib.util
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
 MODULE_PATH = Path(__file__).resolve().parents[1] / "scripts" / "import_pmc.py"
+sys.path.insert(0, str(MODULE_PATH.parent))
 SPEC = importlib.util.spec_from_file_location("import_pmc", MODULE_PATH)
 import_pmc = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None

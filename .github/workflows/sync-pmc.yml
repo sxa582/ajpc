@@ -8,19 +8,49 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ajpc-pmc-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Test importer safeguards
+        run: python -m unittest discover -s tests -v
       - name: Import CC BY articles
         env:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
-        run: python scripts/sync_ajpc.py --download-assets --keep-going
+        run: python scripts/sync_ajpc.py --download-assets --keep-going --report sync-report.json
+      - name: Save sync report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pmc-sync-report
+          path: sync-report.json
+          retention-days: 14
+      - name: Summarize sync result
+        if: always() && hashFiles('sync-report.json') != ''
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = json.loads(Path('sync-report.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## PMC synchronization\n\n')
+              for key in ('status', 'found', 'imported', 'skipped', 'indexed'):
+                  summary.write(f'- {key}: {report.get(key, "—")}\n')
+              summary.write(f'- failed: {len(report["failures"])}\n')
+              summary.write(f'- warnings: {len(report["warnings"])}\n')
+              if report.get('error'):
+                  summary.write(f'\n{report["error"]}\n')
+          PY
       - name: Commit updates
         run: |
           git config user.name "AJPC PMC Sync"
