@@ -24,3 +24,12 @@ test('unsafe URLs are rejected while article and email links remain usable', () 
   assert.equal(safeURL('mailto:editor@example.org', 'https://example.org/', true), 'mailto:editor@example.org');
   assert.equal(safeURL('/article.html?pmcid=PMC1', 'https://example.org/'), 'https://example.org/article.html?pmcid=PMC1');
 });
+
+test('owner instruction applies only to a generated briefing for this source version', () => {
+  const article = {license:'CC BY-NC-ND 4.0',contentHash:'current'};
+  const briefing = {aiGenerated:true,permissionBasis:'owner-instruction',sourceHash:'current'};
+  assert.equal(allowsAutomatedBriefing(article,briefing),true);
+  assert.equal(allowsAutomatedBriefing(article,{...briefing,sourceHash:'old'}),false);
+  assert.equal(allowsAutomatedBriefing(article,{...briefing,aiGenerated:false}),false);
+  assert.equal(allowsAutomatedBriefing(article,{...briefing,permissionBasis:undefined}),false);
+});

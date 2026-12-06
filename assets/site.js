@@ -32,8 +32,8 @@
   let renderedCount = 0;
   const normalized = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const podcastFor = article => {
-    if (article.license && !/^CC BY (3|4)\.0$/.test(article.license)) return null;
     const podcast = podcastIndex[article.pmcid];
+    if (article.license && !/^CC BY (3|4)\.0$/.test(article.license) && !(podcast?.aiGenerated && podcast.permissionBasis === 'owner-instruction' && article.contentHash && podcast.sourceHash === article.contentHash)) return null;
     return podcast && (!podcast.sourceHash || podcast.sourceHash === article.contentHash) ? podcast : null;
   };
 

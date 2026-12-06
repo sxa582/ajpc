@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import tempfile
 import uuid
@@ -17,7 +18,7 @@ from pathlib import Path
 
 from briefing_content import DISCLOSURE, SCRIPT_FORMAT, OPENING, CLOSING, generation_source, fingerprint, validate_draft, validate_narration
 from publication_status import verify_publication
-from content_policy import allows_automated_briefing
+from content_policy import allows_automated_briefing, briefing_permission
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = 'data/podcast-state.json'
@@ -76,6 +77,9 @@ def validate_config(config):
 
 
 def prepare(root, config, batch_path, selected=None):
+    selected_ids = set(selected.split(',')) if selected else set()
+    if any(not re.fullmatch(r'PMC\d+', value) for value in selected_ids):
+        raise ValueError('Select comma-separated PMC identifiers')
     state = read_json(root / STATE_PATH, {'seen': {}, 'reservations': []})
     index = read_json(root / 'data/articles.json', {'articles': []})
     podcasts = read_json(root / 'data/podcasts.json', {})
@@ -95,25 +99,25 @@ def prepare(root, config, batch_path, selected=None):
     for entry in index['articles']:
         pmcid = entry['pmcid']
         article = read_json(root / f'data/articles/{pmcid}.json', {})
-        if not allows_automated_briefing(article):
-            if selected == pmcid:
-                print(f'{pmcid}: automated briefings currently require CC BY; not reserved', flush=True)
+        if not allows_automated_briefing(article, root):
+            if pmcid in selected_ids:
+                print(f'{pmcid}: source reuse permission is not configured; not reserved', flush=True)
             continue
         source_hash = fingerprint(article)
         previous = podcasts.get(pmcid, {})
         if previous and not previous.get('aiGenerated'):
-            if selected == pmcid:
+            if pmcid in selected_ids:
                 print(f'{pmcid}: supplied podcast retained; not reserved', flush=True)
             continue
         newly_seen = pmcid not in state['seen']
         needs_update = previous.get('aiGenerated') and previous.get('sourceHash') != source_hash
-        candidate = (selected == pmcid) if selected else (newly_seen or needs_update)
-        if not candidate or (previous and not needs_update and selected != pmcid):
+        candidate = (pmcid in selected_ids) if selected_ids else (newly_seen or needs_update)
+        if not candidate or (previous and not needs_update and pmcid not in selected_ids):
             continue
         attempts = [item for item in state['reservations'] if item['pmcid'] == pmcid and item['sourceHash'] == source_hash]
-        if attempts and not (selected == pmcid and all(item['status'] == 'failed' and item.get('usageSettled') for item in attempts)):
+        if attempts and not (pmcid in selected_ids and all(item['status'] == 'failed' and item.get('usageSettled') for item in attempts)):
             continue
-        source = generation_source(article)
+        source = generation_source(article, root)
         if not source['authors'] or len(' '.join(section['text'] for section in source['sections'] if section['id'] != 'abstract')) < 500:
             print(f'{pmcid}: complete article text and author attribution are required; not reserved', flush=True)
             continue
@@ -256,7 +260,7 @@ def generate(root, config, batch):
                 raise ValueError('A supplied podcast is already present and will be retained')
             if item['month'] != datetime.now(timezone.utc).strftime('%Y-%m'):
                 raise ValueError('The generation reservation belongs to a previous month')
-            if not allows_automated_briefing(article):
+            if not allows_automated_briefing(article, root):
                 raise ValueError('The source license is not eligible for automated briefings')
             if fingerprint(article) != item['sourceHash']:
                 raise ValueError('The source changed after generation was reserved')
@@ -277,6 +281,8 @@ def generate(root, config, batch):
             written_files.append(root / transcript_path)
             duration = round(duration_seconds)
             common = {'sourceHash': item['sourceHash'], 'aiGenerated': True, 'generatedAt': datetime.now(timezone.utc).isoformat(), 'publicationStatusCheckedAt': datetime.now(timezone.utc).isoformat(), 'transcript': transcript_path, 'scriptFormat': SCRIPT_FORMAT, 'narrationProvider': 'kokoro'}
+            if briefing_permission(article, root):
+                common['permissionBasis'] = 'owner-instruction'
             podcasts[pmcid] = {**common, 'title': 'AJPC Briefing', 'duration': f'{duration // 60}:{duration % 60:02d}', 'audio': relative_audio, 'durationSeconds': round(duration_seconds, 3), 'audioSha256': hashlib.sha256(mp3).hexdigest(),
                               'description': 'An AI-generated briefing grounded in the source article, with a text transcript.'}
             summaries[pmcid] = {**common, **draft, 'pmcid': pmcid, 'doi': article.get('doi'), 'checks': ['exact-source-evidence', 'independent-source-check', 'complete-script-coverage', 'validated-mp3']}

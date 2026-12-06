@@ -52,6 +52,6 @@
     if (/^CC BY (3|4)\.0$/.test(license)) return 'Sharing and adaptation with attribution are permitted.';
     return 'See the original source license for reuse conditions.';
   };
-  target.allowsAutomatedBriefing = article => /^CC BY (3|4)\.0$/.test(article.license || '');
+  target.allowsAutomatedBriefing = (article, briefing) => /^CC BY (3|4)\.0$/.test(article.license || '') || Boolean(briefing?.aiGenerated && briefing.permissionBasis === 'owner-instruction' && article.contentHash && briefing.sourceHash === article.contentHash);
   target.sanitizeHTML = sanitizeHTML;
 })(typeof module === 'object' && module.exports ? module.exports : (window.AJPCArticleUtils = {}));

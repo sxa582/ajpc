@@ -4,6 +4,8 @@ import html
 import json
 import re
 import unicodedata
+from pathlib import Path
+import xml.etree.ElementTree as ET
 
 DISCLOSURE = 'This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.'
 SCRIPT_FORMAT = 'ajpc-kokoro-v1'
@@ -41,9 +43,40 @@ def fingerprint(article):
     return hashlib.sha256(json.dumps(article_source(article), ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
-def generation_source(article):
+def generation_source(article, root=None):
     # Add attribution to the writing input without changing published source hashes.
     source = article_source(article)
+    if article.get('fullTextFormat') == 'source-html':
+        # Read the complete preserved source without changing article data or its hash.
+        root = Path(root) if root else Path(__file__).resolve().parents[1]
+        expected = f'data/sources/{article["pmcid"]}.xml'
+        if not re.fullmatch(r'data/sources/PMC\d+\.xml', expected) or article.get('sourceXml') != expected:
+            raise ValueError('Invalid preserved source path')
+        raw = (root / expected).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != article.get('sourceXmlSha256'):
+            raise ValueError('Preserved source checksum differs from article metadata')
+        if b'<!ENTITY' in raw.upper():
+            raise ValueError('Source entity declarations are not supported')
+        document = ET.fromstring(raw)
+        nodes = [document] if document.tag == 'article' else document.findall('./article')
+        if len(nodes) != 1:
+            raise ValueError('The preserved source must contain one article')
+        node = nodes[0]
+        identifier = node.findtext('./front/article-meta/article-id[@pub-id-type="pmcid"]', '') or node.findtext('./front/article-meta/article-id[@pub-id-type="pmc"]', '')
+        if identifier.removeprefix('PMC') != article['pmcid'].removeprefix('PMC'):
+            raise ValueError('The preserved source belongs to another article')
+        source['sections'] = []
+        def text_of(element):
+            return re.sub(r'\s+', ' ', ' '.join(element.itertext())).strip()
+        abstracts = node.findall('./front/article-meta/abstract')
+        if abstracts:
+            source['sections'].append({'id':'abstract', 'title':'Abstract', 'text':' '.join(text_of(item) for item in abstracts)})
+        body = node.find('./body')
+        if body is not None:
+            for index, section in enumerate(body, 1):
+                value = text_of(section)
+                if value:
+                    source['sections'].append({'id':f'source-body-{index}', 'title':section.findtext('./title', 'Article body'), 'text':value})
     source['authors'] = [author.get('display') or ' '.join(filter(None, (author.get('given'), author.get('surname'))))
                          for author in article.get('authors', [])]
     source['authors'] = [name for name in source['authors'] if name.strip()]

@@ -53,9 +53,10 @@
   }
 
   function render(article, podcast, briefings, sourceView) {
-    if (!allowsAutomatedBriefing(article)) podcast = null;
+    if (!allowsAutomatedBriefing(article, podcast)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
-    const briefing = allowsAutomatedBriefing(article) && article.contentHash && briefings?.[article.pmcid]?.sourceHash === article.contentHash ? briefings[article.pmcid] : null;
+    const candidate = briefings?.[article.pmcid];
+    const briefing = allowsAutomatedBriefing(article, candidate) && article.contentHash && candidate?.sourceHash === article.contentHash ? candidate : null;
     document.title = `${article.title} | AJPC`;
     const sections = Array.isArray(article.sections) ? article.sections : [];
     const sourceDocument = article.fullTextFormat === 'source-html' && /^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '') ? article.sourceHtml : null;
