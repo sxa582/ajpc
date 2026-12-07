@@ -164,7 +164,7 @@ def object_schema(fields):
     return {'type': 'object', 'properties': fields, 'required': list(fields), 'additionalProperties': False}
 
 
-def create_draft(client, article, config, meter):
+def create_draft(client, article, config, meter, feedback=''):
     source = generation_source(article)
     if len(json.dumps(source, ensure_ascii=False).encode()) > config['maxSourceBytes']:
         raise ValueError('The full source exceeds the reviewed input bound')
@@ -182,11 +182,17 @@ def create_draft(client, article, config, meter):
         'Prioritize primary endpoints and distinguish secondary or exploratory analyses. State null outcomes. '
         'For a protocol, distinguish planned outcomes from observed baseline findings. Direct listeners to the original paper. '
         'Each material finding requires one of 3–8 claims with an exact evidence quote and its section id. '
+        'Copy each evidence quote verbatim from one continuous passage in the named section; do not combine table cells or silently change punctuation. '
+        'Include enough comparison context to avoid misleading relative effects, denominators, or conclusions; describe units and reference groups. '
+        'Do not add definitions, caveats, funding claims, guideline implications, or explanations unless the supplied article supports them. '
         f'The script must begin exactly: {OPENING} Include exactly this disclosure after the welcome: {DISCLOSURE} '
         f'The script must end exactly: {CLOSING} '
         'In the spoken script, write all numbers, percentages, comparisons, and units in words; no digits or mathematical symbols. '
+        'This also applies inside the title and biomarker names: say PCSK nine, GLP one, and race and ethnicity rather than retaining digits or slash characters. '
+        'A spoken rendering of the full title is expected, not a character-for-character title containing unspoken notation. '
         'Keep the script suitable for verbatim narration; no stage directions, headings, URLs, or invented host dialogue.')
-    draft = response_json(client, config['textModel'], instructions, source, schema, meter)
+    payload = {**source, 'previousValidationFeedback':str(feedback)[:4000]} if feedback else source
+    draft = response_json(client, config['textModel'], instructions, payload, schema, meter)
     draft['scriptFormat'] = SCRIPT_FORMAT
     if os.environ.get('RUNNER_TEMP'):
         write_json(Path(os.environ['RUNNER_TEMP']) / f'ajpc-draft-{article["pmcid"]}.json', {'status':'unpublished candidate; validation required', 'draft':draft})
@@ -199,8 +205,10 @@ def create_draft(client, article, config, meter):
         'Reject unsupported findings, wrong numbers, missing material caveats, causal overstatements, misidentified study designs, '
         'or advice beyond the paper. Approve only if the entire text is supported, limitations are explicit, and it is appropriate for automatic publication.',
         {'source': source, 'draft': draft}, verdict_schema, meter, max_output_tokens=3500)
+    if os.environ.get('RUNNER_TEMP'):
+        write_json(Path(os.environ['RUNNER_TEMP']) / f'ajpc-draft-{article["pmcid"]}.json', {'status':'unpublished candidate; validation required', 'draft':draft, 'verdict':verdict})
     if not verdict['approved'] or verdict['issues']:
-        raise ValueError('Independent source check did not approve the briefing')
+        raise ValueError('Independent source check did not approve the briefing: ' + '; '.join(verdict['issues']))
     return draft
 
 
@@ -265,7 +273,9 @@ def generate(root, config, batch):
             if fingerprint(article) != item['sourceHash']:
                 raise ValueError('The source changed after generation was reserved')
             verify_publication(article)
-            draft = create_draft(client, article, config, meter)
+            feedback = '\n'.join(value.get('failureDetail', '') for value in state['reservations']
+                                 if value['pmcid'] == pmcid and value['sourceHash'] == item['sourceHash'] and value['status'] == 'failed')[-4000:]
+            draft = create_draft(client, article, config, meter, feedback=feedback)
             mp3, transcript, duration_seconds = narrate(draft['script'], config)
             if len(mp3) < 1000 or not (mp3.startswith(b'ID3') or mp3[0] == 255):
                 raise ValueError('Narration did not produce valid MP3 audio')
@@ -310,6 +320,7 @@ def generate(root, config, batch):
             reservation['error'] = type(exc).__name__
             failures += 1
             detail = str(exc) if isinstance(exc, ValueError) else type(exc).__name__
+            reservation['failureDetail'] = detail[:4000]
             print(f'{pmcid}: generation failed ({detail}); not published', flush=True)
         finally:
             reservation.update(usageSettled=not meter.pending, usageUsd=float(meter.usd), inputTokens=meter.input_tokens, outputTokens=meter.output_tokens)
