@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=briefings-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=explainers-1" />
   <meta property="og:title" content="Video Explainers | AJPC" />
   <meta property="og:description" content="AJPC Video Explainers translate selected preventive cardiology articles into concise visual summaries." />
   <meta property="og:type" content="website" />
@@ -66,21 +66,10 @@
     </div></section>
 
     <section class="video-library" aria-labelledby="videoLibraryTitle"><div class="container">
-      <div class="section-heading"><div><div class="kicker">Featured explainer</div><h2 id="videoLibraryTitle">Watch and read</h2></div><span class="native-pill">Volume 29</span></div>
-      <article class="video-explainer-card" id="featured-explainer">
-        <div class="video-frame"><video controls poster="assets/videos/plaque-paradox-poster.jpg" preload="metadata" playsinline aria-label="The Plaque Paradox video explainer" aria-describedby="videoDescription">
-          <source src="assets/videos/the-plaque-paradox.mp4" type="video/mp4" />
-          Your browser does not support embedded video. <a href="assets/videos/the-plaque-paradox.mp4">Download the MP4</a>.
-        </video></div>
-        <div class="video-explainer-copy">
-          <div class="kicker">Coronary imaging · Women’s cardiovascular health</div>
-          <h2>The Plaque Paradox</h2>
-          <h3>Rethinking risk: The prognostic power of coronary plaque in young women</h3>
-          <p class="video-authors">Bede N. Nriagu, Todd C. Villines, and Garima Sharma</p>
-          <p id="videoDescription">This explainer examines why a lower absolute plaque burden in younger women may still carry important prognostic meaning and why sex-specific interpretation matters.</p>
-          <div class="video-actions"><a class="btn btn-accent" href="article.html?pmcid=PMC13329393">Read the full article</a><a class="btn btn-outline" href="assets/videos/the-plaque-paradox.mp4" download>Download video</a></div>
-        </div>
-      </article>
+      <div class="section-heading"><div><div class="kicker">AJPC visual learning</div><h2 id="videoLibraryTitle">Watch and read</h2></div><span class="native-pill" id="videoCount">Loading explainers…</span></div>
+      <p class="source-note">Videos supplement the source paper and are for education, not personal medical advice.</p>
+      <div id="videoList"><p>Loading video explainers…</p></div>
+      <noscript><p><a href="https://github.com/sxa582/ajpc/releases/tag/ajpc-explainers">Download the published video explainers</a>.</p></noscript>
     </div></section>
   </main>
 
@@ -89,6 +78,8 @@
     <div><h4>Journal</h4><ul><li><a href="index.html#current-issue">Current issue</a></li><li><a href="index.html#library">All articles</a></li><li><a href="briefings.html">Audio briefings</a></li><li><a href="editorial-board.html">Editorial board</a></li></ul></div>
     <div><h4>Multimedia</h4><ul><li><a href="videos.html">Video explainers</a></li><li><a href="index.html#interviews">Author interviews</a></li><li><a href="academy.html">AJPC Academy</a></li></ul></div>
   </div></div><div class="container footer-bottom"><a href="about.html">Content sources &amp; accessibility</a></div></footer>
+  <script src="assets/article-utils.js?v=explainers-1" defer></script>
+  <script src="assets/videos.js?v=explainers-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
 </body>
 </html>

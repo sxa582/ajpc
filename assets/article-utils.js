@@ -67,4 +67,14 @@
     && (target.allowsAutomatedBriefing(article, recording) || (recording.ownerProvided && recording.permissionBasis === 'owner-instruction'
       && article.contentHash && recording.sourceHash === article.contentHash)));
   target.sanitizeHTML = sanitizeHTML;
+  target.videoURL = value => {
+    if (typeof value !== 'string') return null;
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && url.host === 'github.com' && !url.username && !url.password && !url.search && !url.hash
+        && /^\/sxa582\/ajpc\/releases\/download\/ajpc-explainers\/PMC\d+[-A-Za-z0-9_.]*\.mp4$/.test(url.pathname) ? url.href : null;
+    } catch { return null; }
+  };
+  target.allowsVideo = (article,video) => Boolean(article && video && video.available !== false && target.videoURL(video.video)
+    && article.contentHash && video.sourceHash === article.contentHash);
 })(typeof module === 'object' && module.exports ? module.exports : (window.AJPCArticleUtils = {}));

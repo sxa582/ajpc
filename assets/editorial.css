@@ -405,6 +405,10 @@
   .journal-site *, .journal-site *::before, .journal-site *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 /* Audio library: native players paired with their source papers. */
+.video-explainer-card + .video-explainer-card { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line-dark); }
+.video-explainer-card { scroll-margin-top: 80px; }
+.video-load-error { background: var(--paper); color: var(--muted); padding: 12px; font-size: .84rem; }
+.article-video-card img { width: 100%; height: auto; margin: 14px 0; border-radius: 3px; }
 .journal-site .briefings-hero { background: #f8f6f5 url('prevention-waves.svg') no-repeat right bottom / min(740px, 70%) 140px; padding: 42px 0 !important; border-bottom: 1px solid var(--line); }
 .briefings-hero h1 { font: 650 clamp(2.1rem, 4vw, 3.5rem)/1.15 var(--serif); letter-spacing: -.035em; margin: 12px 0; }
 .briefings-hero p { max-width: 720px; font-size: 1.05rem; line-height: 1.6; }

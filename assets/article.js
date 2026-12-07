@@ -52,7 +52,7 @@
     return `${authors}. ${article.title}. ${journalBits}. doi:${article.doi || ''}`.replace(/\s+/g, ' ').trim();
   }
 
-  function render(article, podcast, briefings, sourceView) {
+  function render(article, podcast, briefings, sourceView, video) {
     if (!window.AJPCArticleUtils.allowsRecording(article, podcast)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
     const candidate = briefings?.[article.pmcid];
@@ -112,6 +112,7 @@
         <aside class="reader-aside">
           <div class="aside-card"><h2>Article information</h2><p><strong>DOI</strong><br>${escapeHTML(article.doi || 'Not supplied')}</p><p><strong>PMCID</strong><br>${escapeHTML(article.pmcid || 'Not supplied')}</p><p><strong>License</strong><br>${escapeHTML(article.license || 'Open access')}</p></div>
           ${podcastCard}
+          ${video ? `<div class="aside-card article-video-card"><h2>Video explainer</h2><a href="videos.html?pmcid=${encodeURIComponent(article.pmcid)}"><img src="${escapeHTML(video.poster)}" alt="${escapeHTML(video.title)}" loading="lazy" /><strong>${escapeHTML(video.title)}</strong></a><p>${escapeHTML(video.duration)} · A visual companion to this paper.</p><a class="text-link" href="videos.html?pmcid=${encodeURIComponent(article.pmcid)}">Watch explainer →</a></div>` : ''}
           <div class="aside-card"><h2>Keywords</h2><p>${(article.keywords || []).map(escapeHTML).join(' · ') || 'Not supplied'}</p></div>
           <div class="aside-card"><h2>Original source</h2><p>Source files and publication records for this article.</p><p><a id="pmcSource" class="text-link" href="${escapeHTML(article.pmcUrl || '#')}" target="_blank" rel="noopener noreferrer">View PMC record →</a></p>${sourceDocument ? `<p><a class="text-link" href="${escapeHTML(article.sourceXml)}" download>Download source XML</a></p>${article.originalPdfUrl ? `<p><a class="text-link" href="${escapeHTML(article.originalPdfUrl)}" target="_blank" rel="noopener noreferrer">Original PDF →</a></p>` : ''}<p><a class="text-link" href="${escapeHTML(sourceDocument)}" target="_blank" rel="noopener noreferrer">Standalone full text →</a></p>` : ''}</div>
         </aside>
@@ -221,9 +222,10 @@
       return response.json();
     }),
     fetch('data/podcasts.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
-    fetch('data/summaries.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))
+    fetch('data/summaries.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
+    fetch('data/videos.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {videos:[]}).catch(() => ({videos:[]}))
   ])
-    .then(async ([article, podcasts, briefings]) => {
+    .then(async ([article, podcasts, briefings, videos]) => {
       let sourceView = null;
       if (article.fullTextFormat === 'source-html') {
         if (!/^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '')) throw new Error('Invalid article source path');
@@ -231,7 +233,8 @@
         if (!response.ok) throw new Error(`Article source returned ${response.status}`);
         sourceView = window.AJPCSourceReader.prepareSourceDocument(await response.text(), article.sourceHtml);
       }
-      render(article, podcasts[pmcid], briefings, sourceView);
+      const video = videos.videos?.find(v => v.pmcid === pmcid && window.AJPCArticleUtils.allowsVideo(article,v) && /^assets\/videos\/[A-Za-z0-9_-]+\.jpg$/.test(v.poster));
+      render(article, podcasts[pmcid], briefings, sourceView, video);
     })
     .catch(error => {
       console.error(error);

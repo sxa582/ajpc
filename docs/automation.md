@@ -85,3 +85,9 @@ The sync reads every release-asset page, checks the uploaded state and SHA-256, 
 Local batch upload is also supported: `python scripts/manage_briefing_media.py upload-folder --folder "PATH" --git-credential`. It reads the source files without changing them and confirms GitHub's uploaded checksum. GitHub authentication stays in memory. The scheduled workflow uses its built-in `GITHUB_TOKEN`; no additional secret or OpenAI spending is needed for uploading existing recordings.
 
 Automatic podcast generation uses the same release after its existing source, factual, budget, and narration checks pass. It strips the GitHub token from the narration subprocess. Unregistered `-auto-` uploads are never automatically published by the owner-upload scanner. Browsers use native audio playback for release URLs; cross-origin `fetch(HEAD)` is not used as a media availability check.
+
+## Release-hosted video explainers
+
+The original **The Plaque Paradox** and three owner-provided MP4s are hosted in the [AJPC Video Explainers release](https://github.com/sxa582/ajpc/releases/tag/ajpc-explainers). The [video library](https://sxa582.github.io/ajpc/videos.html) reads `data/videos.json`; source article pages link to their matching video. The website stores only the thumbnails. Each record includes its PMCID, source fingerprint, release asset ID, SHA-256, size, duration, and actual video dimensions. Originals were checked in Chrome for playback and seeking before upload; GitHub's asset digests match the originals.
+
+Future MP4s can be [uploaded to this release](https://github.com/sxa582/ajpc/releases/edit/ajpc-explainers). Use a PMCID filename with a distinct suffix for replacements, then add its verified metadata and thumbnail to `data/videos.json`. Video indexing is curated; the hourly audio scanner handles MP3s only. Video companions with a stale source fingerprint are hidden until reviewed. No video is generated or re-encoded as part of this upload process.
