@@ -1507,7 +1507,13 @@
       "sourceHash": "28708a200e1d517dad039aa85556d3120e66a727709a8184db6b638b2d384f6d",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The narration says cardiovascular health and carotid wall thickness were measured at the same baseline visit. The source establishes that both were measured at baseline, but not that they were measured at the same visit. Replace “at the same baseline visit” with “at baseline” and retain the caveat about temporal order and causality.",
+      "usageSettled": true,
+      "usageUsd": 0.069654,
+      "inputTokens": 22067,
+      "outputTokens": 2552
     },
     {
       "id": "d055c2098f424ef3afe4c961221c5642",
@@ -1515,7 +1521,13 @@
       "sourceHash": "933f0421bd61630256ea7dd9f5fffe505683a860cfd798299ffafe5c406ce127",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "A claim has no exact supporting quote in its cited source section",
+      "usageSettled": true,
+      "usageUsd": 0.045908,
+      "inputTokens": 13174,
+      "outputTokens": 1956
     }
   ]
 }
