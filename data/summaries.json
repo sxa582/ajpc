@@ -1154,5 +1154,131 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13633888": {
+    "sourceHash": "222c5c9dd8f4d9f24d8cb93b377ee95f08be52c22a38aead00b5a99b16e4bcab",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:52:12.025016+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:52:12.025029+00:00",
+    "transcript": "data/transcripts/PMC13633888-222c5c9dd8f4d9f2-fcf08851.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a secondary analysis of a cross-sectional online survey of 602 US and 665 Japanese adults, the median absolute benefit respondents required to consider a statin worthwhile exceeded the benefit typically expected in all three hypothetical 10-year cardiovascular risk scenarios (2%, 10%, and 20%). In the 10% scenario, median thresholds among respondents who understood the statin benefit information fell from 7.5 to 2.5 percentage points in the US and from 10 to 5 in Japan when comparing low with high self-perceived risk. Current statin use and a history of high cholesterol were also associated with lower thresholds. In an exploratory analysis of the 20% scenario, prior cholesterol education was associated with lower adjusted odds of selecting a higher threshold versus no prior education (US odds ratio 0.62; Japan 0.53). The survey measured hypothetical preferences, not actual treatment decisions. Online recruitment and comprehension-based subgroup selection limit generalizability, and unmeasured confounding means the education finding does not establish causation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s paper is Factors associated with patient preferences for statin therapy in primary prevention, by Yan Luo and colleagues. The authors asked how much benefit people would need to consider a statin worthwhile, and why that answer might differ from person to person.\n\nThis was a secondary analysis of an online survey, not a treatment trial. It included six hundred and two adults in the United States and six hundred and sixty-five in Japan. Everyone considered three hypothetical scenarios, with ten-year risks of atherosclerotic cardiovascular disease of two percent, ten percent, and twenty percent. The survey did not estimate anyone’s personal risk.\n\nThe main measure was the smallest worthwhile difference. That’s the minimum absolute reduction in risk someone would accept in exchange for taking a statin, after weighing possible side effects, costs, and inconvenience. Across all three scenarios, the median threshold exceeded the benefit typically expected from statins.\n\nThe prespecified subgroup comparisons included only people who answered the question about statin benefits correctly. In the ten percent risk scenario, the median required benefit fell from seven and a half to two and a half percentage points in the United States when comparing people who saw themselves at low risk with those who saw themselves at high risk. In Japan, it fell from ten to five percentage points. Current statin users and people with a history of high cholesterol also tended to require less benefit.\n\nIn a separate exploratory analysis of the twenty percent risk scenario, people who reported receiving cholesterol education from a medical professional had lower odds of choosing a higher benefit threshold than those who reported no such education. After adjustment for potential confounders, those odds were thirty-eight percent lower in the United States and forty-seven percent lower in Japan. Correct answers about statin side effects showed no clear association with the threshold. Age, sex, and any single background factor also had limited ability to predict an individual’s threshold.\n\nThe online samples may not represent either country, and responses to hypothetical choices may differ from actual treatment decisions. The cholesterol education analysis was not planned in advance, and factors the survey did not capture could explain the association. It does not show that education changed anyone’s preference.\n\nFor shared decision-making, the study highlights the difference between the benefit a statin is expected to offer and the benefit a person would consider worthwhile. It also raises a question for future research: whether explaining those benefits more clearly changes how people weigh the trade-off. Read the original paper in the American Journal of Preventive Cardiology for the full results and methods. Thank you for listening to AJPC Briefing.",
+    "limitations": "This exploratory secondary analysis used cross-sectional online samples, so representativeness and response quality are uncertain. The scenarios were hypothetical, without individualized risk estimates or observed treatment decisions. Prespecified subgroup analyses excluded respondents who did not pass the statin-benefits comprehension check, retaining 98.5% of the US sample and 79.2% of the Japanese sample. The adjusted education analysis was post hoc and remains susceptible to unmeasured confounding. The proportional odds assumption was not formally tested, and most models had limited predictive performance. The benchmark for typical benefit assumed a 1 mmol/L reduction in LDL cholesterol and may underestimate benefit when more intensive therapy achieves a larger reduction.",
+    "claims": [
+      {
+        "claim": "The online survey included 602 US and 665 Japanese participants.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A total of 602 US and 665 Japanese participants completed the survey."
+      },
+      {
+        "claim": "The median benefit required to consider a statin worthwhile exceeded typical statin benefits across all three hypothetical scenarios.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "The median SWD exceeded the benefits typically provided by statins across all scenarios."
+      },
+      {
+        "claim": "In the 10% risk scenario, median required absolute risk reductions were lower among respondents with high rather than low self-perceived risk: 2.5 versus 7.5 percentage points in the US and 5 versus 10 in Japan.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the median SWD reduced from 7.5 to 2.5 in the US and from 10 to 5 in Japan as self-perceived risk increased from low to high"
+      },
+      {
+        "claim": "Current statin use and a history of high cholesterol were associated with requiring a smaller absolute benefit in both countries.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In both the US and Japan, presence of comorbidities, ASCVD history, hypercholesterolemia, prior education on blood cholesterol, current statin use, and moderate to high self-perceived risk were associated with a lower SWD"
+      },
+      {
+        "claim": "In the exploratory high-risk analysis, prior cholesterol education was associated with lower adjusted odds of selecting a higher benefit threshold compared with no prior education: US odds ratio 0.62 (95% CI 0.42–0.90) and Japan odds ratio 0.53 (95% CI 0.31–0.90).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "prior cholesterol education was associated with a lower SWD with OR=0.62 (95%CI, 0.42 to 0.90, p = 0.01) in the US and OR=0.53 (95%CI, 0.31 to 0.90, p = 0.02) in Japan."
+      },
+      {
+        "claim": "Understanding statin side effects showed no clear association with the benefit threshold.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "adverse-effect considerations were not strongly associated with SWD variation."
+      },
+      {
+        "claim": "Models combining age, sex, and one background characteristic had limited ability to predict benefit thresholds.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "age, sex, and any single background variable together had limited ability to discriminate and predict different SWD levels."
+      },
+      {
+        "claim": "The exploratory analysis of prior cholesterol education does not establish that education changed preferences.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "This analysis was hypothesis-generating and should not be interpreted as establishing causality."
+      }
+    ],
+    "pmcid": "PMC13633888",
+    "doi": "10.1016/j.ajpc.2026.101776",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13632133": {
+    "sourceHash": "47bcef59709b7abec48f78cde2ef376e4b1b6d119f298e58a76fe1770dcf79c1",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:54:58.545269+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:54:58.545284+00:00",
+    "transcript": "data/transcripts/PMC13632133-47bcef59709b7abe-29b2a51f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This cross-sectional analysis of U.S. national survey data included 7,208 nonpregnant women aged 20–44, including 625 who were 6–24 months postpartum. Adjusted overall cardiovascular health scores were not significantly different (70.4 versus 71.5 out of 100), but postpartum women scored lower on physical activity (48.7 versus 54.3) and body mass index (57.3 versus 63.3) than women who were not recently postpartum. Neither component differed significantly when the analysis was restricted to women more than one year postpartum, but the smaller subgroup limited precision. A positive depression screen was associated with lower overall cardiovascular health. Sleep was the only measure for which that association differed by postpartum status, and the difference was not detected when depressive symptoms were analyzed on a continuous scale. The study excluded the first six months postpartum, could not determine when depression began, and cannot establish cause and effect.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday we’re discussing “Cardiovascular health and depression among postpartum women in the United States,” by Megan M. McLaughlin and colleagues. The researchers asked whether cardiovascular health differs after childbirth and whether being postpartum changes the association between depression and cardiovascular health.\n\nThey analyzed National Health and Nutrition Examination Survey data collected from two thousand seven through March two thousand twenty. The sample included seven thousand two hundred eight nonpregnant women ages twenty to forty-four. Of these, six hundred twenty-five were six to twenty-four months postpartum. The study used the American Heart Association’s Life’s Essential Eight, which scores blood pressure, blood sugar, blood lipids, body mass index, diet, physical activity, nicotine exposure, and sleep on a scale from zero to one hundred. Depression was measured with a nine-item questionnaire. The proportion screening positive did not differ significantly between groups.\n\nAfter adjustment for demographic and social factors, the average overall score was seventy point four among postpartum women and seventy-one point five among women who were not recently postpartum. That difference was not statistically significant. But postpartum women scored lower on physical activity, at forty-eight point seven versus fifty-four point three, and on body mass index, at fifty-seven point three versus sixty-three point three. In a follow-up analysis limited to women more than one year postpartum, neither score differed significantly from the comparison group. The smaller subgroup made those estimates less precise, so this does not show that the gaps disappear after a year.\n\nAcross the full sample, women who screened positive for depression had lower overall cardiovascular health scores. Sleep was the only measure for which the association differed significantly by postpartum status. A positive depression screen was associated with a sleep score fourteen points lower among women who were not recently postpartum. Among postpartum women, the estimated difference was one and a half points lower and was not statistically significant. The difference between groups was not detected when researchers analyzed the full range of depression scores instead of using a cutoff.\n\nBecause the survey captured a snapshot, it cannot show what came first or establish cause and effect. It excluded the first six months after childbirth, could not determine when depression began, and lacked information on some pregnancy complications that might affect the results.\n\nThe findings give researchers a reason to test whether programs that address both depression and health behaviors can improve cardiovascular health. This study did not test such a program. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The cross-sectional design cannot establish temporal order or causality. The postpartum group was small, and restricting it to women more than one year after childbirth further limited precision. The analysis excluded the first six months postpartum and could identify postpartum status only through 24 months. Depression was measured with a PHQ-9 screening threshold, and the study could not determine symptom onset or account for depression treatment history. Residual confounding is possible, including from adverse pregnancy outcomes not captured in the survey. The sleep interaction was not detected when PHQ-9 scores were modeled continuously.",
+    "claims": [
+      {
+        "claim": "The study used cross-sectional U.S. survey data from nonpregnant women aged 20–44.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "We analyzed cross-sectional data from non-pregnant women aged 20–44 years in the National Health and Nutrition Examination Survey (NHANES) 2007–2020."
+      },
+      {
+        "claim": "Depression screening results did not differ significantly by postpartum status.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "There was no significant difference in depression or PHQ-9 score between postpartum women and non-postpartum women."
+      },
+      {
+        "claim": "Adjusted overall cardiovascular health scores did not differ significantly between groups.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Overall CVH scores did not vary significantly between postpartum women and those who were not postpartum, adjusting for sociodemographics ( Fig. 2 )."
+      },
+      {
+        "claim": "Postpartum women had lower physical activity and BMI component scores than women who were not recently postpartum.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Compared to women who were not postpartum, postpartum women had significantly lower CVH scores for physical activity (48.7 vs. 54.3, p-value 0.017) and BMI (57.3 vs. 63.3, p-value 0.014)."
+      },
+      {
+        "claim": "Physical activity and BMI scores did not differ significantly in the sensitivity analysis restricted to women more than one year postpartum.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In a sensitivity analysis excluding postpartum individuals who were within 1 year postpartum, there was no significant difference in physical activity and BMI LE8 scores between postpartum women beyond 1 year postpartum and non-postpartum individuals (Supplementary Table 5)."
+      },
+      {
+        "claim": "Depression was associated with lower overall cardiovascular health and lower scores on several components.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In the whole study population, depression was associated with worse overall CVH and worse CVH scores for lipids, BMI, diet, physical activity, nicotine exposure, and sleep, adjusting for age and other sociodemographic factors (Supplementary Table 2)."
+      },
+      {
+        "claim": "Sleep was the only metric with a significant interaction: depression was associated with lower sleep scores in women who were not postpartum, but the association was not significant in postpartum women.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Postpartum status modified the association between depression and CVH for sleep only (p-value for interaction term 0.005) ( Fig. 3 ). In stratified analyses, depression was associated with lower CVH scores for sleep among women who were not postpartum (beta −14.00, 95% CI −17.65, −10.35) (Supplementary Table 3). However, among postpartum women, depression was not significantly associated with CVH scores for sleep (beta −1.50, 95% CI −9.24, 6.23)."
+      },
+      {
+        "claim": "No interaction with postpartum status was detected when depressive symptoms were modeled as continuous PHQ-9 scores.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In the sensitivity analyses, postpartum status did not modify the association between PHQ-9 and any of the CVH metrics."
+      }
+    ],
+    "pmcid": "PMC13632133",
+    "doi": "10.1016/j.ajpc.2026.101756",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
