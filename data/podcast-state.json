@@ -1481,7 +1481,13 @@
       "sourceHash": "8ea79166dca9a234e485ca591e372ba94866453c4246ad7c4b2441e88ddd8d3f",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "A claim has no exact supporting quote in its cited source section",
+      "usageSettled": true,
+      "usageUsd": 0.060304,
+      "inputTokens": 17612,
+      "outputTokens": 2508
     },
     {
       "id": "a2ac67348b474e5e97667829f546059d",
@@ -1489,7 +1495,11 @@
       "sourceHash": "d105bed31bf44ed0d697047efe5acb093dc3990482f5cd63a98062ae28fd9d61",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.049124,
+      "inputTokens": 9622,
+      "outputTokens": 2988
     }
   ]
 }

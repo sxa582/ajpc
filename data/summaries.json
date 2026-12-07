@@ -1028,5 +1028,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632150": {
+    "sourceHash": "d105bed31bf44ed0d697047efe5acb093dc3990482f5cd63a98062ae28fd9d61",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:39:03.057626+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:39:03.057643+00:00",
+    "transcript": "data/transcripts/PMC13632150-d105bed31bf44ed0-a2ac6734.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Sara King and colleagues used electronic health records from 1,178,551 adults aged 18 to 49 in a Northern California health system to examine whether social drivers of health were associated with new diagnoses of myocardial infarction, stroke, or heart failure. The study identified 7,613 events. Age-adjusted incidence was 2.13 per 1,000 person-years in the lowest Healthy Places Index quartile versus 0.85 in the highest, with intermediate rates in the middle quartiles. Lower neighborhood income and employment rankings showed similar gradients. Incidence was also higher among adults with Medicaid than among those with commercial insurance. Differences by overall Healthy Places Index and insurance type persisted after adjustment for age, sex, and measured medical risk factors. The findings may help identify communities with higher incidence, but they do not establish causation or support using a neighborhood index to estimate an individual’s risk.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice. Today’s paper is titled “Association of social drivers of health with differential incidence of cardiovascular disease in young adults,” by Sara King and colleagues.\n\nThe researchers asked whether new cardiovascular diagnoses were more common among young adults with indicators of social disadvantage. They looked back at electronic health records from Sutter Health in Northern California, from twenty ten through twenty twenty-four. The study included nearly one point two million adults ages eighteen to forty-nine who had at least two primary care visits. The researchers required two years without a recorded cardiovascular diagnosis or history before counting a first recorded heart attack, stroke, or heart failure diagnosis as a new event.\n\nThey identified seven thousand six hundred thirteen events. The Results section reports an overall age-adjusted incidence of one point one seven events per thousand person-years. The clearest neighborhood comparison came from the Healthy Places Index, which the researchers linked to patients’ residential ZIP codes. The lowest quarter of the index had two point one three events per thousand person-years, compared with zero point eight five in the highest quarter. Rates fell step by step across the four groups. The neighborhood income and employment measures showed similar patterns.\n\nInsurance and education comparisons also showed differences. The age-adjusted rate was two point four two events per thousand person-years for Medicaid, compared with zero point nine eight for commercial insurance. The highest rate, six point two six, was among adults with Medicare. The authors noted that this may reflect medical disability rather than social factors alone. The rate was higher among people with a high school education than among those with a graduate degree.\n\nThe adjusted model examined the overall neighborhood index and insurance type. Differences for both remained after accounting for age, sex, and measured risk factors such as high blood pressure, diabetes, and tobacco use. That does not mean the study can show that neighborhood conditions or insurance coverage caused these events.\n\nSome diagnoses counted as new may actually have occurred before patients joined the health system, and diagnosis codes may have misclassified some events. Education was often unknown or listed as other. The cohort also had fewer cardiometabolic risk factors than national averages for this age group, and many participants had commercial insurance, so the findings may not generalize to other populations.\n\nThe takeaway is that a neighborhood measure available through health records may help identify communities with higher rates of early cardiovascular disease. The authors caution that it is not appropriate for estimating an individual’s risk. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective observational study cannot establish causation. Despite a two-year washout, some cases may have been pre-existing, especially among patients whose prior records were unavailable. The diagnosis codes had not been validated in this health system, and using primary and other discharge diagnoses may have misclassified events. The study required two primary care visits in one health system; the cohort had lower cardiometabolic risk-factor rates than national averages for this age group and a large proportion of commercially insured participants, limiting generalizability. Many education records were classified as unknown or other. The neighborhood index is not a measure of individual risk, and the authors note that the high Medicare rate may reflect medical disability. The article gives inconsistent overall age-adjusted rates: 1.17 per 1,000 person-years in Results and 1.14 in Discussion. The script uses the Results value.",
+    "claims": [
+      {
+        "claim": "This retrospective Sutter Health cohort used 2010–2024 records for adults aged 18–49, required two primary care visits and a two-year washout, and defined cardiovascular disease as coded myocardial infarction, stroke, or heart failure.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "This was a retrospective cohort study performed using EHR data from January 1, 2010 to December 31, 2024 to estimate CVD incidence in adults 18 to 49 years old at Sutter Health, a large integrated healthcare system in Northern California that serves nearly four million patients annually. We required participants to have two primary care visits to filter for patients likely to be sufficiently engaged with the Sutter Health system to contribute representative longitudinal data. CVD was defined as ICD-9 or 10 diagnosis codes for myocardial infarction, stroke, or heart failure (Supplemental Table 1) from any inpatient, emergency (ER), or outpatient encounter that included them as primary or other discharge diagnoses. Care Everywhere data was also included to capture services received outside of Sutter but shared via EPIC®. A patient’s index date was defined as their first ambulatory visit at a Sutter Health outpatient facility. To minimize prevalence cases, we required a two-year washout period from the index date in which patients had no evidence of a CVD diagnosis or history of these diagnoses."
+      },
+      {
+        "claim": "Among 1,178,551 adults, there were 7,613 incident cases. The Results section reports an age-adjusted incidence of 1.17 per 1,000 person-years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The final study population was 1,178,551. Baseline demographic characteristics of the population are presented in Fig. 1 A (counts of social drivers of health in Supplemental Table 2). There were 7,613 (0.6%) incident CVD cases among adults less than 50 years old during the follow-up period, with an age-adjusted incidence of 1.17 (95% CI 1.13 – 1.19) per 1,000 person-years."
+      },
+      {
+        "claim": "Age-adjusted incidence declined across the overall Healthy Places Index quartiles from 2.13 to 0.85 per 1,000 person-years. Neighborhood income and employment quartiles showed similar gradients.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In adults less than 50 years old, among overall HPI quartiles, the lowest quartile (0-25) had the highest age-adjusted CVD incidence at 2.13 per 1,000 person-years, followed by quartile 26-50 (1.64 per 1,000 person-years), quartile 51-75 (1.31 per 1,000 person-years), and quartile 76-100 (0.85 per 1,000 person-years). Similarly, among HPI income and employment quartiles, the lowest income and employment quartiles (0-25) had the highest CVD incidences at 2.05 and 1.80 per 1,000 person-years respectively, followed by quartiles 26-50 (income 1.56 per 1,000 person-years, employment 1.47 per 1,000 person-years), quartiles 51-75 (income 1.24 per 1,000 person-years, employment 1.15 per 1,000 person-years), and quartile 76-100 (income 0.80 per 1,000 person-years, employment 0.88 per 1,000 person-years) ( Figure 1 B; 95% CIs included in Supplemental Table 3)."
+      },
+      {
+        "claim": "Medicare had the highest age-adjusted incidence; Medicaid had higher incidence than commercial insurance. Incidence was higher for high school education than for a graduate degree.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among insurance types, those with Medicare had the highest age-adjusted CVD incidence (6.26 per 1,000 person years), followed by Medicaid (2.42 per 1,000 person-years), self-insured (1.40 per 1,000 person-years), and commercial (0.98 per 1,000 person-years). Among education level, those with high school education had the highest CVD incidence (1.72 per 1,000 person-years), while those with a graduate degree had the lowest CVD incidence (0.79 per 1,000 person-years)"
+      },
+      {
+        "claim": "The authors note that the high Medicare rate may reflect medical disability. Differences by overall Healthy Places Index and insurance type persisted after adjustment for medical risk factors.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The highest CVD incidence among the cohort was among those with Medicare (6.26 per 1,000 person-years), however this likely reflects medical disability with elevated risk for CVD and not purely social factors. The differences in CVD incidence among overall HPI quartiles and insurance type persisted in a multivariate model controlling for medical risk factors, indicative of independent association with CVD."
+      },
+      {
+        "claim": "Residential ZIP codes were used to link patients to the index. The model examined overall index quartiles and insurance type and adjusted for age, sex, cardiometabolic risk factors, and substance use including tobacco.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Patient-level zip code information was used to link patient residence to the California Healthy Places index (HPI), a model that combines over twenty indicators for social drivers at the census-tract level to estimate community health [ 5 ]. Incidence was analyzed by overall HPI quartiles, HPI income quartiles, and HPI employment quartiles. Incidence was also analyzed by patient insurance type (commercial, Medicaid, Medical, self, unknown) and by patient education level (less than high school, high school, 2-year/some college, 4-year degree, graduate degree, other/unknown). Multivariable cox proportional hazards regression was performed, including adjustments for age, sex, and major cardiometabolic risk factors for CVD (hypertension, hyperlipidemia, obesity, diabetes), and substance use (including tobacco use) based on prior studies and given its impact on heart failure (ICD codes Supplemental Table 1, obesity defined as BMI ≥ 30 kg/m 2 ). HPI quartiles and insurance type were the two social drivers included in the modeling, as socioeconomic status, employment, and education are factors included within HPI."
+      },
+      {
+        "claim": "The authors suggest using the index to identify communities with higher incidence, not to estimate individual risk.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "We also evaluated association of EHR-available area-level indices such as HPI quartiles, which while not appropriate for individual-level risk, may help define neighborhoods and communities at risk."
+      },
+      {
+        "claim": "Possible inclusion of pre-existing disease, diagnosis-code misclassification, incomplete education data, and cohort differences limit interpretation.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Limitations include possible inclusion of prevalent cases, in particular among patients with prior CVD transferring their care to Sutter Health with no Care Everywhere data, as well as misclassification given inclusion of all discharge diagnoses and lack of prior validation of ICD codes in the Sutter Health system. Regarding the cohort, rates of cardiometabolic risk factors were lower than the national averages for this age group, indicative of a generally healthier cohort. There was a high number of unknown/other values in the education category, perhaps suggesting associations not representative of the true underlying population. There was also a large proportion of participants with commercial insurance, and while consistent with the population enrolled in the Sutter Health system, may not extrapolate to other populations where Medicaid proportions are much higher."
+      }
+    ],
+    "pmcid": "PMC13632150",
+    "doi": "10.1016/j.ajpc.2026.101533",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
