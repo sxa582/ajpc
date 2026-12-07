@@ -10,9 +10,9 @@ async function page(hash = '', options = {}) {
       const previous = this.listeners[event];
       this.listeners[event] = previous ? (...args) => { previous(...args); handler(...args); } : handler;
     },
-    appendChild() {}, scrollIntoView() {}, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
+    appendChild() {}, scrollIntoView(options) { this.scrollOptions = options; }, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus'].map(id => [id, element()]));
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
   const disclosure = element();
   const nav = element();
   const topic = element();
@@ -23,14 +23,14 @@ async function page(hash = '', options = {}) {
     querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : [],
     addEventListener() {}, createElement: element,
   };
-  const window = { location: { hash }, addEventListener() {} };
+  const window = { location: { hash, search: options.query || '' }, matchMedia:()=>({matches:!!options.reducedMotion}), addEventListener() {} };
   const articles = options.articles || [
     { pmcid: 'PMC1', title: 'Current lipid research', volume: '30', theme: 'Lipids & Atherosclerosis' },
     { pmcid: 'PMC2', title: 'Future diabetes research', volume: '31', theme: 'Obesity & Metabolism' },
   ];
   const data = { articles, currentVolume: '30', currentIssueDate: '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/site.js'), 'utf8'), {
-    document, window, Intl, Date, console: { ...console, error() {} },
+    document, window, Intl, Date, URLSearchParams, console: { ...console, error() {} },
     fetch: async url => ({ ok: !options.failIndex || url.includes('podcasts'), status: 503, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
   });
   await new Promise(resolve => setImmediate(resolve));
@@ -112,4 +112,44 @@ test('search finds full author names and DOI URLs, and audio filter excludes sta
   ids.mediaFilter.value = 'audio';
   ids.mediaFilter.listeners.change({});
   assert.equal(ids.libraryCount.textContent, '0 articles');
+});
+
+
+test('issue type counts are derived from the current volume and combine with topic selection', async () => {
+  const articles = [
+    {pmcid:'PMC1',title:'A research paper',articleType:'Research Article',volume:'30',theme:'Lipids'},
+    {pmcid:'PMC2',title:'A review paper',articleType:'Review Article',volume:'30',theme:'Lipids'},
+    {pmcid:'PMC3',title:'Another research paper',articleType:'Research Article',volume:'30',theme:'Hypertension'},
+    {pmcid:'PMC4',title:'Forthcoming research',articleType:'Research Article',volume:'31',theme:'Lipids'}
+  ];
+  const {ids} = await page('',{articles});
+  assert.match(ids.issueTypeFilters.innerHTML,/All articles \(3\)/);
+  assert.match(ids.issueTypeFilters.innerHTML,/Research \(2\)/);
+  assert.match(ids.issueTypeFilters.innerHTML,/Reviews \(1\)/);
+  ids.issueTypeFilters.listeners.click({target:{closest:()=>({dataset:{issueType:'Research Article'}})}});
+  assert.match(ids.currentIssueThemes.innerHTML,/A research paper/);
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/A review paper|Forthcoming research/);
+  ids.issueTopicFilter.value='Hypertension';
+  ids.issueTopicFilter.listeners.change();
+  assert.match(ids.currentIssueThemes.innerHTML,/Another research paper/);
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/A research paper/);
+  assert.equal(ids.issueResultCount.textContent,'1 of 3 papers');
+});
+
+test('header search and audio deep links restore useful library filters', async () => {
+  const search = await page('#library',{query:'?q=diabetes'});
+  assert.equal(search.disclosure.open,true);
+  assert.match(search.ids.libraryGrid.innerHTML,/Future diabetes research/);
+  assert.doesNotMatch(search.ids.libraryGrid.innerHTML,/Current lipid research/);
+  const audio = await page('#library',{query:'?format=audio'});
+  assert.equal(audio.ids.mediaFilter.value,'audio');
+  assert.equal(audio.ids.libraryCount.textContent,'0 articles');
+});
+
+
+test('search respects reduced-motion preferences when revealing the library', async () => {
+  const {ids}=await page('',{reducedMotion:true});
+  ids.globalSearchInput.value='lipid';
+  ids.globalSearch.listeners.submit({preventDefault(){}});
+  assert.equal(ids.library.scrollOptions.behavior,'auto');
 });
