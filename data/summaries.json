@@ -1585,5 +1585,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632155": {
+    "sourceHash": "933f0421bd61630256ea7dd9f5fffe505683a860cfd798299ffafe5c406ce127",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T01:15:54.606808+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T01:15:54.606823+00:00",
+    "transcript": "data/transcripts/PMC13632155-933f0421bd616302-db053faa.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "The Hanoi Prospective Cohort Study followed 35,646 adults in northern Vietnam for a median of 11.01 years and recorded 344 cardiovascular deaths. Compared with never-smokers, people who had ever smoked a waterpipe, including those who also smoked cigarettes, had a 57% higher adjusted hazard of cardiovascular death (HR 1.57; 95% CI 1.16–2.13). For dual use, the detailed Results report HR 1.64 (95% CI 1.14–2.36), while the abstract reports HR 1.77 (95% CI 1.21–2.60). Neither exclusive-use estimate clearly differed from that for never-smokers. A secondary analysis found an association with cerebrovascular deaths, but not with other heart disease deaths. Table 2 does not list sex among its adjustments, even though more than 95% of each smoking group were men, compared with about 31% of never-smokers. Smoking was self-reported at enrollment only, and new cardiovascular diagnoses were not tracked. The findings support including waterpipe smoking in tobacco prevention efforts but do not establish causation or show that waterpipes are more harmful than cigarettes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s paper is Waterpipe smoking and risk of cardiovascular disease mortality: Findings from a Prospective Cohort Study, by Ngoan Tran Le and colleagues. The researchers asked whether people who had ever smoked tobacco through a waterpipe were more likely to die from cardiovascular disease than people who had never smoked tobacco.\n\nThe team analyzed data from thirty-five thousand six hundred forty-six adults in northern Vietnam who took part in the Hanoi Prospective Cohort Study. At enrollment, participants reported their history of waterpipe and cigarette smoking. The researchers used medical records to identify causes of death. Over a median follow-up of just over eleven years, they recorded three hundred forty-four cardiovascular deaths.\n\nIn the main analysis, people who had ever smoked a waterpipe had a fifty-seven percent higher adjusted hazard of cardiovascular death than people who had never smoked tobacco. The ninety-five percent confidence interval ranged from sixteen percent to one hundred thirteen percent higher. The waterpipe group included people who also smoked cigarettes, and the model accounted for a history of cigarette smoking. This was a relative comparison of death rates over follow-up, not a difference in the percentage of participants who died.\n\nFor people who had smoked both products, the detailed results report a sixty-four percent higher adjusted hazard than in never-smokers, while the abstract reports a seventy-seven percent higher hazard. The paper gives different estimates for that comparison. Neither exclusive-use group clearly differed from never-smokers, and the study did not establish that one product was more harmful than the other. In a secondary analysis, waterpipe smoking was associated with deaths from cerebrovascular disease, which affects blood vessels in the brain. No clear association was found for deaths from other heart diseases.\n\nOne important limitation is that the main results table does not list sex among the factors accounted for. More than ninety-five percent of participants in each smoking group were men, compared with about thirty-one percent of never-smokers. That imbalance could explain part of the association. Smoking histories depended on what participants remembered and reported at enrollment, and the researchers could not track changes in smoking afterward. They also did not capture new cardiovascular diagnoses, so the study speaks to deaths, not to how often people developed disease. This observational study cannot establish cause and effect.\n\nThe takeaway is that tobacco prevention efforts should pay attention to waterpipe smoking as well as cigarette smoking. For the full estimates and details of the comparisons, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The observational design cannot establish causation. Table 2 does not list sex among the model adjustments, despite the large difference in sex distribution between smoking groups and never-smokers. Smoking histories were self-reported at baseline, so recall errors and later changes in smoking could affect classification. New cardiovascular diagnoses were not ascertained; the analysis addresses mortality, not disease incidence. Estimates for exclusive use and at the highest reported exposures were imprecise, and the direct comparison did not clearly distinguish the two products. The northern Vietnamese cohort was almost entirely of Kinh ethnicity, which limits generalizability. The abstract and detailed Results report different numerical estimates for dual use and cerebrovascular mortality; both dual-use estimates are identified, and the cerebrovascular finding is described qualitatively.",
+    "claims": [
+      {
+        "claim": "The analysis included 35,646 participants.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The final sample size included 35,646 study participants for our analysis"
+      },
+      {
+        "claim": "The cohort recorded 344 cardiovascular deaths over a median follow-up of 11.01 years.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "After a median (range) follow-up of 11.01 (0.13–11.64) years, 344 CVD deaths (203 among men and 141 among women) were identified."
+      },
+      {
+        "claim": "Compared with never-smokers, people who had ever smoked a waterpipe had an adjusted cardiovascular mortality hazard ratio of 1.57 (95% CI 1.16–2.13).",
+        "sourceSection": "abstract",
+        "evidenceQuote": "compared with never-smokers, ever-WTP smokers were about 60% higher risk of CVD deaths (HR=1.57; 95% CI: 1.16–2.13)"
+      },
+      {
+        "claim": "The detailed Results report a dual-use hazard ratio of 1.64 (95% CI 1.14–2.36) versus never-smokers.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "dual ever-smokers of cigarette and WTP had a 64 % higher risk of CVD deaths (HR=1.64; 95 % CI, 1.14–2.36), compared with never-smokers."
+      },
+      {
+        "claim": "The abstract reports a different dual-use hazard ratio of 1.77 (95% CI 1.21–2.60).",
+        "sourceSection": "abstract",
+        "evidenceQuote": "the highest of CVD deaths was among dual ever-smokers of waterpipe and cigarette (HR=1.77, 95% CI: 1.21–2.60)."
+      },
+      {
+        "claim": "The secondary analysis found an association with cerebrovascular mortality but not with mortality from other heart diseases.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "overall smoking and waterpipe smoking were associated with cerebrovascular disease only but not with other heart diseases."
+      },
+      {
+        "claim": "Smoking was measured only at baseline, so changes during follow-up could not be evaluated.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "we were unable to evaluate the impact of changes in smoking habit over time because we only collected smoking information at baseline."
+      },
+      {
+        "claim": "The authors recommend addressing waterpipe smoking alongside cigarette smoking in tobacco prevention.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "waterpipe smoking should receive equal attention as cigarette smoking in tobacco control and prevention programs."
+      }
+    ],
+    "pmcid": "PMC13632155",
+    "doi": "10.1016/j.ajpc.2026.101516",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
