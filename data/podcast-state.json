@@ -1349,7 +1349,13 @@
       "sourceHash": "a83f71e067c3c1e5fe7c57fef14085bf05586d9c425b7c06b0e0a737f65356c5",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary omits a material caveat about one of its main findings: after additional adjustment for body mass index, the association between the High Fat and Processed Meat pattern and calcification progression weakened and was no longer statistically significant (OR 1.17, 95% CI 0.99–1.40). The narration and limitations already report this; add it to the summary as well.",
+      "usageSettled": true,
+      "usageUsd": 0.07977,
+      "inputTokens": 23310,
+      "outputTokens": 3315
     },
     {
       "id": "b110563382a84d54b87a107c2bf9d61c",
@@ -1357,7 +1363,11 @@
       "sourceHash": "0ffa7598a51ee16206bf3091ad73ed4a7553156784b877376c7dda21a99a37eb",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.054076,
+      "inputTokens": 14183,
+      "outputTokens": 2571
     }
   ]
 }

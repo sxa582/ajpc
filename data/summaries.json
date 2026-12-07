@@ -786,5 +786,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632014": {
+    "sourceHash": "0ffa7598a51ee16206bf3091ad73ed4a7553156784b877376c7dda21a99a37eb",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:26:54.919736+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:26:54.919752+00:00",
+    "transcript": "data/transcripts/PMC13632014-0ffa7598a51ee162-b1105633.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This observational study used the Hungarian Myocardial Infarction Registry to examine changes in age, risk factors, and comorbidities among 135,865 patients hospitalized with acute myocardial infarction from 2014 through 2024. Smoking, obesity, and diabetes became more common in both sexes and both infarction types. The unadjusted odds ratios per decade ranged from 1.43 to 2.08 for smoking, 1.37 to 1.62 for obesity, and 1.11 to 1.37 for diabetes. Hypertension remained the most common comorbidity, and hyperlipidemia increased significantly only in patients with ST-segment elevation. The share of patients with at least three risk factors grew across age groups, sexes, and infarction types. Only men with ST-segment elevation showed a significant decline in the youngest group’s share of cases. These findings describe changes among hospitalized patients, not changes in heart attack risk associated with each factor in the general population. Smoking status was missing for 43.4% of patients.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice. Today’s paper is “Prevalence and trends of risk factors and comorbidities among patients treated for acute myocardial infarction: Insights from the Hungarian Myocardial Infarction Registry, twenty fourteen through twenty twenty-four,” by András Jánosi and colleagues.\n\nThe researchers asked whether the age profile and common cardiovascular risk factors changed among people hospitalized with a heart attack in Hungary. This was an observational study of a national registry. It included one hundred thirty-five thousand eight hundred sixty-five patients. About forty percent were women, and about forty-seven percent had a heart attack with ST segment elevation. The researchers examined trends separately by sex and by whether the heart attack involved ST segment elevation. They modeled trends adjusted for age and separately estimated changes in odds over a decade without adjusting for age.\n\nSmoking, obesity, and diabetes all became more common in men and women and in both heart attack types. Across those groups, the estimated odds of recorded smoking were forty-three to one hundred eight percent higher after a decade. The odds were thirty-seven to sixty-two percent higher for obesity and eleven to thirty-seven percent higher for diabetes. These are changes in the odds of having each factor recorded among hospitalized patients, not changes in the odds of having a heart attack.\n\nHigh blood pressure remained the most common coexisting condition. Some changes were statistically significant, but the authors judged them too small to be clinically meaningful. High blood lipids increased significantly only in patients with ST segment elevation. The youngest patients’ share of cases declined significantly only among men with ST segment elevation. The oldest patients’ share declined significantly in every group except men without ST segment elevation.\n\nThe team also looked at how often risk factors occurred together. Across age groups, sexes, and heart attack types, the share with three or more risk factors rose, while the share with no more than one fell.\n\nOne important limitation is that smoking status was missing for more than four in ten patients, and missing values were left out of the analysis. The study also lacked reliable population data on these risk factors, so it could not tell whether heart attack rates changed among people with a given factor. The findings show that multiple risk factors became more common among patients treated for heart attacks, a pattern relevant to prevention planning, but they do not establish what caused the change. For the full results and methods, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Registry coverage was incomplete, especially in 2014 and 2015, and recording, diagnostic, or screening practices may have changed over time. Missing values were excluded without imputation; 43.4% of smoking records and 9% of hyperlipidemia records were missing. The reported decade odds ratios were not adjusted for age, although the authors also modeled age-adjusted trends. Population denominators were available for age-specific incidence analyses, but not for estimating incidence by risk factor or comorbidity. The observational design cannot establish causation, and factors such as socioeconomic status, lifestyle, and medication adherence were not fully captured.",
+    "claims": [
+      {
+        "claim": "The analysis included 135,865 hospitalized patients treated for acute myocardial infarction; 39.6% were women and 46.6% had ST-segment elevation myocardial infarction.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In this study, we analysed data on 135,865 hospitalised patients (39.6% women) treated for acute myocardial infarction (46.6% STEMI)."
+      },
+      {
+        "claim": "The researchers modeled age-adjusted prevalence trends separately from the unadjusted ten-year odds ratios, with analyses stratified by sex and infarction type.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "For age-adjusted estimates, we generated predictions based on the fixed age distribution from the last year. To investigate overall long-term change, we also fitted a regression with time as a linear covariate. This fit a straight line on the logit scale for the whole observation period, without age adjustment. In this instance, we report the odds ratio (OR) reflecting the change for a 10-year period, with a 95% confidence interval. All calculations were carried out stratified by sex and type of infarction."
+      },
+      {
+        "claim": "Hypertension was the most prevalent comorbidity. Smoking, obesity, and diabetes increased in both sexes and infarction types; the per-decade odds ratio ranges were 1.43–2.08, 1.37–1.62, and 1.11–1.37, respectively.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "The most prevalent comorbidity was hypertension. The prevalence of smoking, obesity and diabetes increased in both genders and both AMI types, with the odds ratios per 10 year ranging from 1.11 to 1.37 for diabetes (depending on gender and AMI type), from 1.43 to 2.08 for smoking and from 1.37 to 1.62 for obesity."
+      },
+      {
+        "claim": "Hyperlipidemia increased significantly only in patients with ST-segment elevation, and the authors judged the changes in hypertension prevalence clinically unimportant. The youngest group’s share declined significantly only in men with ST-segment elevation; the oldest group’s share declined significantly in every group except men without ST-segment elevation.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "In case of hyperlipidaemia, the increase was significant only among cases with STEMI. For hypertension, some changes were statistically significant, but were not clinically relevant. The prevalence of young (<40 years) patients changed significantly only among male patients with STEMI, where it decreased, while the prevalence of old (>80 years) patients decreased significantly in every group, except among male patients with NSTEMI."
+      },
+      {
+        "claim": "The share of patients with at least three risk factors increased, while the share with zero or one declined across age groups, sexes, and infarction types.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "During the study period, the proportion of patients with 0–1 risk factors declined, while the proportion with 3 or more risk factors increased across all age groups, AMI types, and both genders ( Fig. 3 )."
+      },
+      {
+        "claim": "Smoking status was missing for 43.4% of patients, and missing values were excluded without imputation.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Missing values were dropped without imputation (there were no missing values for the age and sex of the patient and the date of the infarction, for the remaining factors the proportion of missing values was less than or equal to 3%, with the exception of hyperlipidemia with 9%, and much more notably, smoking, where 43.4% had missing value)."
+      },
+      {
+        "claim": "The lack of population-level risk-factor prevalence data prevented calculation of heart attack incidence by risk factor, although the observed patterns are relevant to prevention planning.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Unfortunately, reliable prevalence estimates for the comorbidities and risk factors were not available for the whole population, precluding the calculation of the incidence of AMI according these factors (thereby limiting our ability to separate true change in risk from the change in the population’s composition), the prevalences nevertheless offer valuable insights into the shifting landscape of AMI, with important implications for both clinical management and public health strategies."
+      },
+      {
+        "claim": "The observational study cannot establish causation, and some potential confounders may not have been fully captured.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "The study is observational, which means causality between identified risk factors and outcomes cannot be established. Furthermore, certain confounding factors, such as socioeconomic status, lifestyle factors, or medication adherence, may not be fully captured in the registry, limiting the scope of analysis."
+      }
+    ],
+    "pmcid": "PMC13632014",
+    "doi": "10.1016/j.ajpc.2026.101789",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
