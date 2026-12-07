@@ -19,7 +19,10 @@ def original_papers(index):
 def checkpoint(root, message):
     # Validate the whole published library before pushing each completed batch.
     subprocess.run([sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_library.py', '-v'], cwd=root, check=True)
-    subprocess.run(['git', 'add', STATE_PATH, 'data/podcasts.json', 'data/summaries.json', 'data/transcripts', 'assets/podcasts'], cwd=root, check=True)
+    paths = [STATE_PATH, 'data/podcasts.json', 'data/summaries.json', 'data/transcripts']
+    if (root/'assets/podcasts').exists():
+        paths.append('assets/podcasts')
+    subprocess.run(['git', 'add', *paths], cwd=root, check=True)
     changed = subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=root)
     if changed.returncode == 1:
         subprocess.run(['git', 'commit', '-m', message], cwd=root, check=True)

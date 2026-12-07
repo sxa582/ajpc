@@ -49,6 +49,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Generate missing current-issue briefings in durable batches
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
@@ -133,6 +134,7 @@ jobs:
       - name: Generate and check summaries, narration, and transcripts
         if: steps.prepare.outputs.has_items == 'true'
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
@@ -144,7 +146,7 @@ jobs:
           python -m unittest discover -s tests -v
           git add data/podcast-state.json data/podcasts.json data/summaries.json
           if [ -d data/transcripts ]; then git add data/transcripts; fi
-          git add assets/podcasts
+          if [ -d assets/podcasts ]; then git add assets/podcasts; fi
           git diff --cached --quiet || git commit -m 'Publish checked AJPC briefings and transcripts'
           git push
       - name: Save unpublished writing diagnostics

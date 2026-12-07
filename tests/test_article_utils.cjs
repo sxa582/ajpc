@@ -1,6 +1,18 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { citationRIS, safeURL, licenseMessage, allowsAutomatedBriefing } = require('../assets/article-utils.js');
+const {audioURL, allowsRecording} = require('../assets/article-utils.js');
+
+test('supplied release audio is source-matched and confined to the audio release', () => {
+  const article = {license:'CC BY-NC-ND 4.0',contentHash:'current'};
+  const recording = {audio:'https://github.com/sxa582/ajpc/releases/download/ajpc-briefings/PMC1-supplied.mp3',ownerProvided:true,permissionBasis:'owner-instruction',sourceHash:'current'};
+  assert.equal(allowsRecording(article,recording),true);
+  assert.equal(allowsRecording(article,{...recording,sourceHash:'stale'}),false);
+  assert.equal(allowsRecording(article,{...recording,available:false}),false);
+  assert.equal(allowsAutomatedBriefing(article,recording),false);
+  assert.equal(audioURL(recording.audio.replace('github.com','evil.example')),null);
+  assert.equal(audioURL(recording.audio + '?redirect=1'),null);
+});
 
 test('RIS export preserves author names and bibliographic fields', () => {
   const result = citationRIS({ title: 'A study', journal: 'AJPC', published: '2026-12-01', volume: '30', articleNumber: '101790', doi: '10.1/example', authors: [{ given: 'Jane A.', surname: 'Smith' }] });

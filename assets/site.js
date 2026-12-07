@@ -33,8 +33,7 @@
   const normalized = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const podcastFor = article => {
     const podcast = podcastIndex[article.pmcid];
-    if (article.license && !/^CC BY (3|4)\.0$/.test(article.license) && !(podcast?.aiGenerated && podcast.permissionBasis === 'owner-instruction' && article.contentHash && podcast.sourceHash === article.contentHash)) return null;
-    return podcast && (!podcast.sourceHash || podcast.sourceHash === article.contentHash) ? podcast : null;
+    return window.AJPCArticleUtils.allowsRecording(article, podcast) ? podcast : null;
   };
 
   const podcastId = (article, context) => `${context}-podcast-${String(article.pmcid || article.doi || article.title).replace(/[^a-z0-9_-]/gi, '-')}`;
@@ -169,8 +168,23 @@
     for (const article of candidates) {
       const podcast = podcastFor(article);
       try {
-        const response = await fetch(podcast.audio, {method:'HEAD'});
-        if (!response.ok) continue;
+        // Media elements can play cross-origin release assets without CORS.
+        // A fetch(HEAD) cannot: github.com's redirect intentionally lacks CORS.
+        if (podcast.audio.startsWith('https://')) {
+          await new Promise((resolve,reject) => {
+            const probe = new Audio();
+            const timer = setTimeout(() => done(false), 10000);
+            const done = ok => {
+              clearTimeout(timer);probe.onloadedmetadata = probe.onerror = null;
+              probe.removeAttribute('src');probe.load();
+              ok ? resolve() : reject(new Error('Audio unavailable'));
+            };
+            probe.preload = 'metadata';probe.onloadedmetadata = () => done(true);probe.onerror = () => done(false);probe.src = podcast.audio;
+          });
+        } else {
+          const response = await fetch(podcast.audio, {method:'HEAD'});
+          if (!response.ok) continue;
+        }
         const bars = [4,8,6,12,19,31,40,28,44,33,25,18,27,15,10,6,8,11,17,29,38,26,19,11,15,18,13,8,6,5,9,15,20,34,28,18,24,13,9,5,11,20,13,7,4];
         const waveform = `<svg viewBox="0 0 350 50" fill="none" aria-hidden="true">${bars.map((height,index) => `<path d="M${index * 7.7 + 2} ${25-height/2}v${height}" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" opacity="${index < 22 ? 1 : .34}"/>`).join('')}</svg>`;
         root.innerHTML = `<div class="briefing-wave"><button class="briefing-play" id="featuredPlay" type="button" aria-label="Play briefing: ${escapeHTML(article.title)}" aria-pressed="false" aria-controls="featuredAudio">${playIcon}</button>${waveform}</div>

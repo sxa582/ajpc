@@ -19,6 +19,7 @@ from pathlib import Path
 from briefing_content import DISCLOSURE, SCRIPT_FORMAT, OPENING, CLOSING, generation_source, fingerprint, validate_draft, validate_narration
 from publication_status import verify_publication
 from content_policy import allows_automated_briefing, briefing_permission
+from release_media import publish_generated
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = 'data/podcast-state.json'
@@ -251,6 +252,8 @@ def narrate(script, config):
         source.write_text(script, encoding='utf-8')
         environment = os.environ.copy()
         environment.pop('OPENAI_API_KEY', None)
+        environment.pop('GITHUB_TOKEN', None)
+        environment.pop('GH_TOKEN', None)
         subprocess.run([sys.executable, str(ROOT / 'scripts/kokoro_narration.py'), '--script', str(source),
                         '--output', str(audio), '--receipt', str(receipt), '--voice', config['voice'],
                         '--speed', str(config['voiceSpeed']), '--max-seconds', str(config['maxAudioSeconds'])],
@@ -311,10 +314,12 @@ def generate(root, config, batch):
                 raise ValueError('Narration did not produce valid MP3 audio')
             version = f'{item["sourceHash"][:16]}-{item["id"][:8]}'
             relative_audio = f'assets/podcasts/{pmcid}-{version}-briefing.mp3'
-            destination = root / relative_audio
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_bytes(mp3)
-            written_files.append(destination)
+            hosted = publish_generated(root, pmcid, item['sourceHash'], mp3)
+            if hosted is None:
+                destination = root / relative_audio
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(mp3)
+                written_files.append(destination)
             transcript_path = f'data/transcripts/{pmcid}-{version}.txt'
             (root / transcript_path).parent.mkdir(parents=True, exist_ok=True)
             (root / transcript_path).write_text(transcript + '\n', encoding='utf-8')
@@ -325,6 +330,10 @@ def generate(root, config, batch):
                 common['permissionBasis'] = 'owner-instruction'
             podcasts[pmcid] = {**common, 'title': 'AJPC Briefing', 'duration': f'{duration // 60}:{duration % 60:02d}', 'audio': relative_audio, 'durationSeconds': round(duration_seconds, 3), 'audioSha256': hashlib.sha256(mp3).hexdigest(),
                               'description': 'An AI-generated briefing grounded in the source article, with a text transcript.'}
+            if hosted:
+                podcasts[pmcid].update(hosted)
+                podcasts[pmcid]['audioBytes'] = len(mp3)
+                podcasts[pmcid]['available'] = True
             summaries[pmcid] = {**common, **draft, 'pmcid': pmcid, 'doi': article.get('doi'), 'checks': ['exact-source-evidence', 'independent-source-check', 'complete-script-coverage', 'validated-mp3']}
             metadata_started = True
             write_json(root / 'data/podcasts.json', podcasts)
