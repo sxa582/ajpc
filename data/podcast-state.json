@@ -1455,7 +1455,11 @@
       "sourceHash": "075e3075ad53e5c8a836ac9ca783cacd563b773be90a8e4f995f857f2a760fe9",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.039384,
+      "inputTokens": 8777,
+      "outputTokens": 2183
     },
     {
       "id": "f1336b875dc84bc8897942d6f77f3a39",
@@ -1463,7 +1467,13 @@
       "sourceHash": "5f61825697499d9987c797a605bb8b8d8d41e39057a252a93bcb6bcd1c217e89",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary and narration report that 29.7% of adults eligible under the 2026 guideline were already taking lipid-lowering therapy, but omit that the study counted current users as eligible under both guidelines. State this so readers do not assume every treated adult independently met the risk and LDL cholesterol criteria.; The narration says younger adults qualified because their predicted 30-year risk was at least 10%, which can make that threshold sound sufficient on its own. Clarify in both the summary and narration that this was a PREVENT risk criterion for adults aged 30–59 that also required LDL cholesterol in the guideline-specified range.",
+      "usageSettled": true,
+      "usageUsd": 0.05349,
+      "inputTokens": 14475,
+      "outputTokens": 2454
     }
   ]
 }
