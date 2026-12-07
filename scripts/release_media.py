@@ -89,7 +89,7 @@ class ReleaseClient:
                 raise ValueError('GitHub authentication is required to create the audio release')
             value = self.request('/releases', 'POST', {'tag_name':config['releaseTag'], 'target_commitish':'main',
                 'name':config['releaseName'], 'draft':False, 'prerelease':False, 'make_latest':'false',
-                'body':'MP3 assets for AJPC article briefings. Upload individual files named PMC12345678.mp3 (or PMC12345678-description.mp3). The website matches the PMCID to the article. New owner uploads are indexed by the Sync briefing release workflow and become the preferred recording for that paper. Source articles retain their original copyright and license. Audio is educational and is not personal medical advice.'})
+                'body':config.get('description', 'MP3 assets for AJPC article briefings. Upload individual files named PMC12345678.mp3 (or PMC12345678-description.mp3). The website matches the PMCID to the article. New owner uploads are indexed by the Sync briefing release workflow and become the preferred recording for that paper. Source articles retain their original copyright and license. Audio is educational and is not personal medical advice.')})
         if value.get('draft') or value.get('tag_name') != config['releaseTag']:
             raise ValueError('Audio release must be published under the configured tag')
         return value
@@ -104,7 +104,9 @@ class ReleaseClient:
                 return values
             page += 1
 
-    def upload(self, release, name, raw):
+    def upload(self, release, name, raw, content_type='audio/mpeg'):
+        if content_type not in {'audio/mpeg', 'video/mp4'}:
+            raise ValueError('Unsupported release media type')
         if not self.token:
             raise ValueError('GitHub authentication is required to upload audio')
         expected = hashlib.sha256(raw).hexdigest()
@@ -122,7 +124,7 @@ class ReleaseClient:
         url = upload_url + '?' + urllib.parse.urlencode({'name':name})
         request = urllib.request.Request(url, data=raw, method='POST', headers={
             'Authorization':'Bearer ' + self.token, 'Accept':'application/vnd.github+json',
-            'Content-Type':'audio/mpeg', 'User-Agent':'AJPC-Briefings'})
+            'Content-Type':content_type, 'User-Agent':'AJPC-Briefings'})
         with self.opener.open(request, timeout=180) as response:
             asset = json.load(response)
         if asset.get('state') != 'uploaded' or asset.get('digest') != 'sha256:' + expected or asset['size'] != len(raw):

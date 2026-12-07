@@ -85,6 +85,21 @@ class LibraryIntegrityTests(unittest.TestCase):
                 else:
                     self.assertTrue((ROOT / podcast['audio']).is_file())
 
+    def test_video_companions_have_indexed_sources_and_verified_release_metadata(self):
+        videos = json.loads((ROOT/'data/videos.json').read_text(encoding='utf-8'))['videos']
+        self.assertEqual(len({video['pmcid'] for video in videos}),len(videos))
+        for video in videos:
+            with self.subTest(pmcid=video['pmcid']):
+                self.assertTrue((ROOT/f'data/articles/{video["pmcid"]}.json').is_file())
+                self.assertRegex(video['sourceHash'], r'^[a-f0-9]{64}$')
+                self.assertRegex(video['videoSha256'], r'^[a-f0-9]{64}$')
+                self.assertTrue(video['video'].startswith('https://github.com/sxa582/ajpc/releases/download/ajpc-explainers/' + video['pmcid'] + '-'))
+                self.assertTrue(video['video'].endswith('.mp4'))
+                self.assertGreater(video['releaseAssetId'],0)
+                self.assertGreater(video['videoBytes'],1000)
+                self.assertGreater(video['durationSeconds'],10)
+                self.assertTrue((ROOT/video['poster']).is_file())
+
     def test_all_release_recordings_have_an_indexed_source_and_verified_asset_metadata(self):
         podcasts = json.loads((ROOT/'data/podcasts.json').read_text(encoding='utf-8'))
         for pmcid, recording in podcasts.items():

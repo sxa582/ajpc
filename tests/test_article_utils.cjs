@@ -2,6 +2,18 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { citationRIS, safeURL, licenseMessage, allowsAutomatedBriefing } = require('../assets/article-utils.js');
 const {audioURL, allowsRecording} = require('../assets/article-utils.js');
+const {videoURL, allowsVideo} = require('../assets/article-utils.js');
+
+test('video companions use verified release URLs and hide stale source versions', () => {
+  const article = {contentHash:'source'};
+  const video = {sourceHash:'source',video:'https://github.com/sxa582/ajpc/releases/download/ajpc-explainers/PMC1-checksum.mp4'};
+  assert.equal(allowsVideo(article,video),true);
+  assert.equal(allowsVideo(article,{...video,sourceHash:'old'}),false);
+  assert.equal(allowsVideo(article,{...video,available:false}),false);
+  assert.equal(allowsVideo(undefined,video),false);
+  assert.equal(videoURL(video.video.replace('ajpc-explainers','other-release')),null);
+  assert.equal(videoURL(video.video.replace('https:','http:')),null);
+});
 
 test('supplied release audio is source-matched and confined to the audio release', () => {
   const article = {license:'CC BY-NC-ND 4.0',contentHash:'current'};

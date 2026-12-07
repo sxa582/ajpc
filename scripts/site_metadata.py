@@ -9,7 +9,7 @@ def write_sitemap(entries, project_root: Path):
     config_path = project_root / 'config/site.json'
     config = json.loads(config_path.read_text()) if config_path.exists() else {'baseUrl': 'https://sxa582.github.io/ajpc'}
     base = config['baseUrl'].rstrip('/')
-    pages = ['', 'academy.html', 'videos.html', 'editorial-board.html', 'about.html']
+    pages = ['', 'academy.html', 'briefings.html', 'videos.html', 'editorial-board.html', 'about.html']
     urls = [base + '/' + page for page in pages]
     urls.extend(base + '/article.html?' + urlencode({'pmcid': entry['pmcid']}) for entry in entries)
     content = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
