@@ -1427,7 +1427,13 @@
       "sourceHash": "47bcef59709b7abec48f78cde2ef376e4b1b6d119f298e58a76fe1770dcf79c1",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: Both the summary and narration omit a material caveat about the physical activity and BMI findings: when the analysis was restricted to women more than one year postpartum, neither score differed significantly from that of non-postpartum women. Report this sensitivity result without implying that the differences disappear after one year; the smaller subgroup limited precision.",
+      "usageSettled": true,
+      "usageUsd": 0.062554,
+      "inputTokens": 20277,
+      "outputTokens": 2200
     },
     {
       "id": "0c81eb487c054ec6a286d878415e5d50",
@@ -1435,7 +1441,13 @@
       "sourceHash": "5bc68c50d32d46ada5fde49765ed38ca9a15592ef845f328321d3e70e43a69ed",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary does not disclose that the drugs were evaluated using different persistence rules: gaps of up to 90 days were allowed for inclisiran versus 60 days for alirocumab and evolocumab. State this alongside the persistence rates so readers do not assume a common definition.; Neither the summary nor the narration makes clear that the primary coverage calculation added a 90-day allowance for inclisiran versus 7 days for either antibody. This difference is material to interpreting the headline coverage comparison, even though inclisiran still ranked highest when the allowances were removed.",
+      "usageSettled": true,
+      "usageUsd": 0.045108,
+      "inputTokens": 8669,
+      "outputTokens": 2777
     }
   ]
 }
