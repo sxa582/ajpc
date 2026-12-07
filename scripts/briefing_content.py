@@ -118,7 +118,8 @@ def validate_draft(draft, source):
         raise ValueError('Briefing requires 3–8 source-backed claims')
     sections = {section['id']: section['text'] for section in source['sections']}
     for claim in claims:
-        quote = plain(claim.get('evidenceQuote', ''))
+        # Evidence is plain source text: angle-bracket comparisons are not HTML.
+        quote = re.sub(r'\s+', ' ', str(claim.get('evidenceQuote', ''))).strip()
         section = sections.get(claim.get('sourceSection'), '')
         if not claim.get('claim') or len(quote) < 25 or quote not in section:
             raise ValueError('A claim has no exact supporting quote in its cited source section')

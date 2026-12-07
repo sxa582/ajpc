@@ -35,6 +35,15 @@ class ContentTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             content.validate_draft(draft, content.article_source(self.article()))
 
+    def test_exact_plaintext_evidence_keeps_angle_bracket_comparisons(self):
+        quote = 'Risk was lower at p<0.001 for scores > 0 compared with scores = 0.'
+        source = {'sections':[{'id':'results','text':quote}]}
+        draft = {'summary':'Summary ' * 60,'script':content.DISCLOSURE + ' Study ' * 210,'limitations':'Observational data.',
+                 'claims':[{'claim':'A comparison','sourceSection':'results','evidenceQuote':quote}] * 3}
+        content.validate_draft(draft,source)
+        with self.assertRaises(ValueError):
+            content.validate_draft({**draft,'claims':[{'claim':'Changed comparison','sourceSection':'results','evidenceQuote':quote.replace('> 0','< 0')}] * 3},source)
+
     def test_narration_cannot_change_negation_or_numbers(self):
         content.validate_narration('This did not reduce risk by 10%.', 'This did not reduce risk by 10 percent'.replace(' percent', '%'))
         for transcript in ('This did reduce risk by 10%.', 'This did not reduce risk by 20%.'):
