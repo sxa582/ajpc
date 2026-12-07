@@ -1638,7 +1638,13 @@
       "sourceHash": "933f0421bd61630256ea7dd9f5fffe505683a860cfd798299ffafe5c406ce127",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary and narration omit an important potential confounder: Table 2 does not list sex among the model adjustments, even though more than 95% of participants in each smoking group were men, compared with about 31% of never-smokers. The separate limitations field notes this, but the summary and narration should make it explicit rather than referring only to residual confounding in general.; The dual-use estimate is correctly attributed to the detailed Results (HR 1.64; 95% CI 1.14–2.36), but the abstract reports a different estimate (HR 1.77; 95% CI 1.21–2.60). Explicitly flag the discrepancy in the summary and narration where the estimate is presented.",
+      "usageSettled": true,
+      "usageUsd": 0.077778,
+      "inputTokens": 27599,
+      "outputTokens": 2258
     }
   ]
 }
