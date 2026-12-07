@@ -182,7 +182,8 @@ def create_draft(client, article, config, meter, feedback=''):
         'Prioritize primary endpoints and distinguish secondary or exploratory analyses. State null outcomes. '
         'For a protocol, distinguish planned outcomes from observed baseline findings. Direct listeners to the original paper. '
         'Each material finding requires one of 3–8 claims with an exact evidence quote and its section id. '
-        'Copy each evidence quote verbatim from one continuous passage in the named section; do not combine table cells or silently change punctuation. '
+        'Copy each evidence quote verbatim from one continuous prose passage in the named section, preferably 30–150 characters; do not quote flattened tables, combine cells, or silently change punctuation. '
+        'The short summary must stand on its own: include every material caveat needed to interpret its main findings, even if the same caveat appears in the narration or limitations field. '
         'Include enough comparison context to avoid misleading relative effects, denominators, or conclusions; describe units and reference groups. '
         'Do not add definitions, caveats, funding claims, guideline implications, or explanations unless the supplied article supports them. '
         f'The script must begin exactly: {OPENING} Include exactly this disclosure after the welcome: {DISCLOSURE} '
@@ -273,7 +274,7 @@ def generate(root, config, batch):
             if fingerprint(article) != item['sourceHash']:
                 raise ValueError('The source changed after generation was reserved')
             verify_publication(article)
-            feedback = '\n'.join(value.get('failureDetail', '') for value in state['reservations']
+            feedback = '\n'.join(value.get('revisionFeedback') or value.get('failureDetail', '') for value in state['reservations']
                                  if value['pmcid'] == pmcid and value['sourceHash'] == item['sourceHash'] and value['status'] == 'failed')[-4000:]
             draft = create_draft(client, article, config, meter, feedback=feedback)
             mp3, transcript, duration_seconds = narrate(draft['script'], config)
