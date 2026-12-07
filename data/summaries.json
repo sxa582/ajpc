@@ -1464,5 +1464,126 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632163": {
+    "sourceHash": "235a44e612c1800c618bdc9e47bc0d82d3064681be55ce4a2002c3689811fd77",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T01:10:52.380455+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T01:10:52.380470+00:00",
+    "transcript": "data/transcripts/PMC13632163-235a44e612c1800c-3f3024a9.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This retrospective U.S. study examined lipid-lowering treatment in 264 people with homozygous familial hypercholesterolemia (HoFH), a rare condition in which impaired LDL receptor function limits the effect of many standard drugs. In the main snapshot, 15.9% (42/264) had no treatment recorded under the study’s definition. That definition counted medication claims that began during the six-month baseline and extended beyond the index date, and assessed apheresis within 14 days before that date. In the snapshot, 42.8% received only receptor-dependent drugs, 38.3% received evinacumab or lomitapide, and 7.2% had recorded apheresis, including 11 people who also received either drug. A separate pathway analysis used three-month intervals and assigned anyone with recorded apheresis to that category, even if they also received either drug. The receptor-independent drug category accounted for 17.1% among participants with data available three years before the index date and 43.2% at the index date; the comparison does not necessarily track the same people. Claims may miss treatment paid for outside insurance, and selection through specialty-drug claims or the myRARE support program limits national representativeness. No LDL cholesterol measurements were reported, so goal attainment could not be assessed.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday’s article is “Treatment patterns in homozygous familial hypercholesterolemia: Undertreatment and delayed adoption of low-density lipoprotein receptor-independent therapies,” by Dana J. Murdock and colleagues.\n\nHomozygous familial hypercholesterolemia is a rare inherited condition that can cause extremely high levels of LDL cholesterol and early cardiovascular disease. Many standard cholesterol-lowering drugs rely on a receptor that does not work well in this condition. The researchers asked how often patients received treatments that work without that receptor and how treatment patterns changed over time.\n\nThis was a retrospective study, not a trial. The team identified patients through United States insurance claims for evinacumab or lomitapide, or through the myRARE patient support program, which required a confirmed diagnosis. The study included two hundred sixty-four people with at least six months of continuous medical and pharmacy coverage. The index date was the last day of each person’s most recent enrollment period.\n\nThe main snapshot counted medication claims that began during the six-month baseline and extended beyond the index date. It looked for apheresis within fourteen days before that date. Under this definition, forty-two people, or fifteen point nine percent, had no treatment recorded. Forty-two point eight percent had only drugs that depend on the receptor. Thirty-eight point three percent had claims for evinacumab or lomitapide, including eleven people who also had recorded apheresis. Overall, nineteen people, or seven point two percent, had apheresis recorded.\n\nThe separate pathway analysis used three-month intervals. Anyone with recorded apheresis was assigned to the apheresis category, even if they also had a claim for evinacumab or lomitapide. In that analysis, seventeen point one percent of participants with data available three years before the index date were in the receptor-independent drug category, compared with forty-three point two percent at the index date. The two percentages do not necessarily describe the same set of people.\n\nThe authors interpreted these patterns as evidence of undertreatment and slow adoption of drugs that work without the receptor. That matters because standard drugs alone may not lower cholesterol enough in this condition. But the study did not report LDL cholesterol measurements, so it could not show who reached cholesterol goals. Claims can miss prescriptions paid for outside insurance, and recruitment through specialty-drug claims or a support program limits how well the cohort represents everyone with the condition in the United States. Regeneron Pharmaceuticals funded the study and sponsored the support program. Five authors were Regeneron employees and shareholders.\n\nFor the full treatment breakdown and details on how the two analyses classified patients, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Administrative claims can contain coding errors or be incomplete. Prescriptions paid for outside insurance may be missed, potentially undercounting statin use. Cohort selection through evinacumab or lomitapide claims or the myRARE support program, plus the continuous-enrollment requirement, limits generalizability. Survival and care navigation bias may favor people with better access to specialty care, so undertreatment could be underestimated. The pediatric subgroup was small. The main snapshot and pathway analysis used different measurement windows and apheresis classifications, and the three-year comparison does not necessarily follow the same participants at both time points. Without LDL cholesterol measurements, the study could not assess goal attainment. The descriptive design cannot establish why treatment patterns differed or whether they affected cardiovascular outcomes. Regeneron Pharmaceuticals funded the study and sponsored myRARE; five authors were company employees and shareholders.",
+    "claims": [
+      {
+        "claim": "The cohort included 264 people with at least six months of continuous medical and pharmacy enrollment.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "264 had at least 6 months of continuous enrollment in medical and pharmacy plans and were included in the study population."
+      },
+      {
+        "claim": "Under the main snapshot’s definition, 42 people (15.9%) had no treatment recorded.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A total of 42 individuals (15.9%) did not have any claims for LLTs."
+      },
+      {
+        "claim": "In the main snapshot, 113 of 264 people (42.8%) received only LDL receptor–dependent drugs, without recorded apheresis.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "113/264 individuals (42.8%) were dispensed LDLR‑dependent LLTs only"
+      },
+      {
+        "claim": "In the main snapshot, 101 of 264 people (38.3%) received evinacumab or lomitapide.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Only 38.3% (101/264) of participants were dispensed LDLR‑independent pharmacotherapy (evinacumab/lomitapide)."
+      },
+      {
+        "claim": "Nineteen people (7.2%) had recorded apheresis within 14 days of the index date.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Nineteen (7.2%) individuals reported apheresis use within 14 days of the index date"
+      },
+      {
+        "claim": "In the pathway analysis, the LDL receptor–independent drug category accounted for 17.1% among those with data available three years before the index date and 43.2% at the index date.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "adoption of LDLR-independent pharmacotherapies gradually increased from 17.1% to 43.2% for the individuals with available data during the 3 years before the index date."
+      },
+      {
+        "claim": "The paper did not report LDL cholesterol measurements and therefore could not show whether patients reached LDL cholesterol goals.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "no LDL-C level data are presented in this paper, so it is unclear how treatment changes may relate to the achievement or lack of achievement of LDL-C goals."
+      },
+      {
+        "claim": "Regeneron funded the study, and five authors disclosed that they were company employees and shareholders.",
+        "sourceSection": "source-body-11",
+        "evidenceQuote": "This study was funded by Regeneron Pharmaceuticals, Inc. DJM, LW, JG, RJS, and RG are employees of and shareholders in Regeneron Pharmaceuticals, Inc."
+      }
+    ],
+    "pmcid": "PMC13632163",
+    "doi": "10.1016/j.ajpc.2026.101778",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13632017": {
+    "sourceHash": "8ea79166dca9a234e485ca591e372ba94866453c4246ad7c4b2441e88ddd8d3f",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T01:13:25.960160+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T01:13:25.960176+00:00",
+    "transcript": "data/transcripts/PMC13632017-8ea79166dca9a234-94758834.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Agatston-2.0 returned a nonzero AI-derived coronary artery calcium score in 862 of 3,965 participants (21.7%) whose conventional score was zero. In this pooled observational analysis of the Multi-Ethnic Study of Atherosclerosis (MESA) and the Framingham Heart Study, estimated 20-year coronary heart disease incidence was 7.7% with a positive AI score versus 3.8% with an AI score of zero. After adjustment for traditional risk factors and cohort, the hazard ratio was 1.71 (95% CI, 1.18–2.47). In a secondary analysis restricted to MESA participants with repeat scans, a positive AI score was also associated with later detection of calcium by conventional scoring. Follow-up was shorter in Framingham, so the longest-term estimates primarily reflect MESA. The findings suggest that a conventional zero score can mask differences in risk, but residual confounding is possible. The study used dedicated cardiac CT scans and did not establish that AI-guided care improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nToday's paper is Agatston two point oh: A next-generation AI-based coronary calcium quantification approach to improve risk stratification among individuals with zero Agatston scores, part one, by Morteza Naghavi and colleagues.\n\nA conventional coronary artery calcium score of zero is reassuring, but it does not mean the risk of coronary heart disease is zero. Small or low-density calcium deposits may fall below the cutoff used in standard scoring. The researchers asked whether a different way of reading the same heart scans could identify people at higher risk, even when their conventional score was zero.\n\nThe team pooled data from two prospective observational cohorts: the Multi-Ethnic Study of Atherosclerosis and the Framingham Heart Study. All three thousand nine hundred sixty-five participants had a conventional calcium score of zero at the start. The AI method automatically maps the coronary arteries and assigns a weight to each tiny volume within the mapped coronary arteries rather than applying a fixed density cutoff. It returned a positive calcium score in eight hundred sixty-two participants, or about one in five.\n\nThe main outcome was new coronary heart disease, including heart attack, coronary death, and certain cases of angina. At five years, estimated incidence was one point eight percent with a positive AI score versus zero point five percent with an AI score of zero. At the twenty-year horizon, the estimates were seven point seven percent versus three point eight percent. After accounting for traditional risk factors and cohort, the hazard of coronary heart disease remained higher with a positive AI score. The adjusted hazard ratio was one point seven one, with a ninety-five percent confidence interval from one point one eight to two point four seven.\n\nIn a secondary analysis limited to participants with repeat scans in the Multi-Ethnic Study of Atherosclerosis, a positive AI score was associated with a higher chance of later developing a positive conventional score. In subgroup analyses, coronary heart disease differences did not reach statistical significance among current smokers or among participants with diabetes.\n\nFramingham had substantially shorter follow-up, so the longest-term estimates mainly reflect the Multi-Ethnic Study of Atherosclerosis. The study used dedicated heart scans, and the results may not apply to routine chest scans, where heart motion can affect the images. This was an observational study, so it cannot rule out the influence of unmeasured risk factors.\n\nThe takeaway is that a conventional score of zero can include people with different levels of risk. What remains unknown is whether using the AI score to guide care would improve outcomes. Read the original paper in the American Journal of Preventive Cardiology for the full results and limitations. Thank you for listening to AJPC Briefing.",
+    "limitations": "This pooled observational analysis cannot establish causality or exclude residual confounding. AI-CAC was measured only at baseline, and median follow-up differed substantially between cohorts: 17.95 years in MESA versus 9.39 years in Framingham. Calcium progression was assessed only in MESA participants with follow-up CT. The study used dedicated cardiac CT scans; it did not test whether thinner slices improve prognostic performance or validate the method on non-gated chest CT. Image noise and artifacts can impair coronary segmentation. Independent validation and trials of AI-CAC–guided care are still needed. Several authors disclosed that they were inventors of the tool, and HeartLung.AI supported manuscript preparation.",
+    "claims": [
+      {
+        "claim": "Agatston-2.0 assigns continuous calcium weights to voxels within the segmented coronary arteries rather than using a fixed attenuation cutoff.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Within the segmented coronary artery tree, calcification was quantified using a voxel-wise probabilistic scoring approach adapted from previously described spatially weighted CAC scoring methods. Each voxel was assigned a continuous weight reflecting the probability of true CAC rather than applying a fixed HU threshold."
+      },
+      {
+        "claim": "Of 3,965 participants with a conventional calcium score of zero, 862 (21.7%) had a positive AI-derived score.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "An AI-CAC score>0 was detected in 862 participants (21.7%) in population with CAC=0."
+      },
+      {
+        "claim": "Estimated coronary heart disease incidence with a positive versus zero AI-derived score was 1.8% versus 0.5% at five years and 7.7% versus 3.8% at the 20-year horizon.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "For all CHD, the cumulative incidence at 5-year follow-up was 1.8% versus 0.5% (p=0.0003), at 10-year follow-up was 3.1% versus 1.4% (p=0.0008), and at 20-year follow-up was 7.7% versus 3.8% (p<0.0001) for AI-CAC > 0 versus AI-CAC = 0, respectively."
+      },
+      {
+        "claim": "At the 20-year horizon, the adjusted hazard ratio for coronary heart disease was 1.71 (95% CI, 1.18–2.47) for a positive AI score versus an AI score of zero.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "After adjustment for traditional risk factors, AI-CAC>0 remained independently associated with incident CHD (HR 1.71, 95% CI 1.18–2.47)."
+      },
+      {
+        "claim": "In the secondary analysis of MESA participants with follow-up CT, a positive AI score was associated with later development of a positive conventional calcium score.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The 10-year cumulative incidence of CAC score progression was significantly higher among those with AI-CAC > 0 compared to AI-CAC = 0"
+      },
+      {
+        "claim": "Differences in coronary heart disease incidence by AI score did not reach statistical significance among current smokers or among participants with diabetes.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Among current smokers and participants with diabetes, cumulative incidence rates were numerically higher with AI-CAC > 0, though these differences did not reach statistical significance."
+      },
+      {
+        "claim": "The study used dedicated cardiac CT; performance on non-gated chest CT requires further validation.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "because our findings derive from dedicated cardiac CT acquisitions, further technical validation is required before extrapolating Agatston-2.0 performance to non-gated chest CT protocols"
+      }
+    ],
+    "pmcid": "PMC13632017",
+    "doi": "10.1016/j.ajpc.2026.101698",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
