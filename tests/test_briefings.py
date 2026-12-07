@@ -263,5 +263,20 @@ class UsageTests(unittest.TestCase):
         self.assertTrue(meter.pending)
 
 
+class RevisionInputTests(unittest.TestCase):
+    def test_prior_candidate_is_bounded_and_tied_to_the_exact_source(self):
+        article = {'pmcid':'PMC1','title':'A study','sections':[]}
+        draft = {'summary':'A summary.','script':'A prior candidate.','limitations':'A limitation.'}
+        context = {'PMC1':{'sourceHash':content.fingerprint(article),'draft':draft}}
+        with patch.dict(os.environ, {'REVISION_CONTEXT_JSON':json.dumps(context)}):
+            self.assertEqual(generation.revision_draft(article),draft)
+            with self.assertRaisesRegex(ValueError,'source version'):
+                generation.revision_draft({**article,'title':'A changed study'})
+        context['PMC1']['draft']['script'] = 'x' * 11000
+        with patch.dict(os.environ, {'REVISION_CONTEXT_JSON':json.dumps(context)}):
+            with self.assertRaisesRegex(ValueError,'bound'):
+                generation.revision_draft(article)
+
+
 if __name__ == '__main__':
     unittest.main()

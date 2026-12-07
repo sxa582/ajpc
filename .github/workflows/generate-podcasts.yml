@@ -7,6 +7,10 @@ on:
         description: 'Backfill missing research articles and brief reports in the current issue'
         type: boolean
         default: false
+      revision_context:
+        description: 'Optional bounded prior candidates keyed by PMCID and exact source hash'
+        type: string
+        required: false
       pmcid:
         description: 'Optional PMCID to backfill (uses the same budget limits)'
         type: string
@@ -45,6 +49,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Generate missing current-issue briefings in durable batches
         env:
+          REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
@@ -97,6 +102,7 @@ jobs:
       - name: Plan a bounded batch (no paid calls)
         id: prepare
         env:
+          REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
@@ -127,6 +133,7 @@ jobs:
       - name: Generate and check summaries, narration, and transcripts
         if: steps.prepare.outputs.has_items == 'true'
         env:
+          REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
