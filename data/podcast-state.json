@@ -1375,7 +1375,11 @@
       "sourceHash": "aa5ad2be04d7d323ce85e47418c43c16f7fa134f792e7088e733f2abd338f18f",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.064072,
+      "inputTokens": 20851,
+      "outputTokens": 2237
     },
     {
       "id": "87065ef945224d979baffc4ed97a3a28",
@@ -1383,7 +1387,13 @@
       "sourceHash": "235a44e612c1800c618bdc9e47bc0d82d3064681be55ce4a2002c3689811fd77",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary notes the absence of LDL cholesterol measurements but omits two material caveats: claims can miss treatment paid for outside insurance, and recruitment through specialty-drug claims or the myRARE support program limits how well the cohort represents all U.S. patients with HoFH. Include these caveats in the summary itself.; In the narration, replace “counted apheresis separately” with an explicit explanation: in the pathway analysis, anyone with recorded apheresis was assigned to the apheresis category even if they also had a claim for evinacumab or lomitapide. By contrast, the main analysis's 38.3% includes 11 people who also had recorded apheresis.; Clarify in both the summary and narration that the 17.1% figure came from participants with data available three years before the index date. The comparison does not necessarily track the same set of participants at both time points.",
+      "usageSettled": true,
+      "usageUsd": 0.066612,
+      "inputTokens": 20116,
+      "outputTokens": 2638
     }
   ]
 }

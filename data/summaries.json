@@ -849,5 +849,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632132": {
+    "sourceHash": "aa5ad2be04d7d323ce85e47418c43c16f7fa134f792e7088e733f2abd338f18f",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:29:07.014605+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:29:07.014622+00:00",
+    "transcript": "data/transcripts/PMC13632132-aa5ad2be04d7d323-657fd94f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In the prospective Gusu cohort in Suzhou, China, researchers measured serum PCSK9 in 1,876 adults without cardiovascular disease at baseline. Over a median of 6.7 years, 93 participants experienced a first cardiovascular event. After adjustment for conventional risk factors, each one-unit increase in natural log-transformed PCSK9 was associated with a higher hazard in women (HR 1.38, 95% CI 1.03–1.84) and a lower hazard in men (HR 0.71, 95% CI 0.52–0.96; interaction P = 0.002). Women in the highest third of PCSK9 had a higher hazard than those in the lowest third (HR 2.78, 95% CI 1.33–5.82); the corresponding comparison in men was not statistically significant. Exploratory analyses found no significant mediation by hypertension, dyslipidemia, or diabetes. PCSK9 is a candidate risk marker in women, but the study does not establish causality or show that measuring PCSK9 can identify who benefits from treatment.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nThe article is titled “Circulating PCSK nine as a sex-stratified predictor in primary prevention of cardiovascular disease: Insights from a prospective cohort study in Chinese adults,” by Longhai Zhu and colleagues. PCSK nine is a protein that helps regulate cholesterol. The researchers asked whether its level in the blood was linked to a first cardiovascular event, and whether that link differed between women and men.\n\nThis was an observational study, not a treatment trial. It included one thousand eight hundred seventy-six community residents in Suzhou, China, who had no cardiovascular disease when their blood was collected in twenty fourteen. Their average age was fifty-seven years. The outcome was a first event: nonfatal coronary heart disease, nonfatal stroke, or death from cardiovascular disease. Over a median follow-up of six point seven years, ninety-three participants had an event.\n\nAfter accounting for conventional risk factors, the association went in opposite directions. For each one-unit increase on the natural logarithm scale for PCSK nine, the hazard ratio was one point three eight in women and zero point seven one in men. In other words, higher levels were associated with a higher hazard in women and a lower hazard in men in this analysis. The difference between the associations was statistically significant, with a P value of zero point zero zero two.\n\nThe researchers also compared the highest and lowest thirds of PCSK nine levels. In women, the estimated cumulative incidence was six point six nine percent in the highest third versus two point five eight percent in the lowest. The adjusted hazard ratio for that comparison was two point seven eight. In men, the adjusted comparison between the highest and lowest thirds was not statistically significant. In the cohort overall, cumulative incidence did not differ significantly across the thirds.\n\nExploratory analyses did not find statistically significant evidence that high blood pressure, abnormal blood lipids, or diabetes explained the association. That does not rule out a role for these factors.\n\nPCSK nine was measured only once. The study had relatively few events, especially in men, and lacked information on lipid-lowering medication and menopausal status. The findings may not apply to other populations, and the study cannot establish cause and effect. The result in women points to a candidate marker for first-event risk, but it needs validation. This study did not test whether measuring PCSK nine identifies women who would benefit more from drugs that inhibit it.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This observational study cannot establish causality. PCSK9 was measured only once, and lipid-lowering medication use, menopausal status, hormone therapy, and sex steroid measurements were unavailable. With only 93 events overall and relatively few in men, subgroup estimates were uncertain. Multiple analyses increased the possibility of chance findings. The cohort consisted of middle-aged and older adults from one district in China, limiting generalizability. The study did not test whether baseline PCSK9 levels modify the benefit of PCSK9 inhibition.",
+    "claims": [
+      {
+        "claim": "The prospective Gusu analysis included 1,876 community members without cardiovascular disease at baseline in 2014; their mean age was 57 years.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "In the Gusu cohort, 1876 community members (mean age 57 years, 38% males) who were free of CVD in 2014 were included."
+      },
+      {
+        "claim": "The cardiovascular endpoint included nonfatal coronary heart disease, nonfatal stroke, or cardiovascular death.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "In our study, CVD events included nonfatal coronary heart disease (CHD), nonfatal stroke, and death from any cause related to CVD."
+      },
+      {
+        "claim": "There were 93 first cardiovascular events over a median follow-up of 6.7 years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After a median of 6.7 years of follow-up, 93 participants developed new CVD events, 24 participants died from non-cardiovascular causes, and 116 participants were lost (follow-up rate of 93.82%)."
+      },
+      {
+        "claim": "Adjusted hazard ratios per one-unit increase in natural log-transformed PCSK9 were 0.71 in men and 1.38 in women, with evidence that the associations differed by sex.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "A higher level of serum PCSK9 at baseline was associated with a lower risk of CVD in males (HR=0.71, 95%CI: 0.52–0.96, P = 0.027 for log-PCSK9), but with a higher risk of CVD in females (HR=1.38, 95%CI: 1.03–1.84, P = 0.032 for log-PCSK9), independently of conventional risk factors. There was a significant heterogeneity between these two sex-specific associations ( P = 0.002)."
+      },
+      {
+        "claim": "The adjusted highest-versus-lowest third comparison showed higher cardiovascular hazard in women but was not statistically significant in men.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Compared with participants with the lowest level of serum PCSK9, those with the highest level had a similar risk of CVD in males (HR=0.57, 95% CI: 0.27–1.20, P = 0.138), but a significantly increased risk in females (HR=2.78, 95%CI: 1.33–5.82, P = 0.006)."
+      },
+      {
+        "claim": "Estimated cumulative cardiovascular incidence in women was 2.58% in the lowest third and 6.69% in the highest third; there was no significant difference across thirds in the cohort overall.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In total participants, the cumulative incidence was 4.98%, 4.02%, and 5.94% in individuals with increasing tertiles of serum PCSK9, respectively, but without a significant group difference ( P = 0.299). A similar phenomenon was found in males ( P = 0.105), but in contrast, there was a significant difference in the cumulative incidence of CVD across the tertiles of serum PCSK9 in females (2.58% vs . 4.64% vs. 6.69%, P = 0.024)."
+      },
+      {
+        "claim": "Exploratory analyses did not detect statistically significant mediation by hypertension, dyslipidemia, or diabetes.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Hypertension, dyslipidemia, and diabetes did not deliver a significant mediation effect on the association between serum PCSK9 and CVD (all P > 0.05, Supplementary Table S2 )."
+      },
+      {
+        "claim": "The findings warrant validation of the sex difference and any proposed risk threshold.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "Future research should aim to validate this sex difference and risk threshold in larger populations and to explore the underlying biological mechanisms in depth."
+      }
+    ],
+    "pmcid": "PMC13632132",
+    "doi": "10.1016/j.ajpc.2026.101785",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
