@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261206-5" />
+  <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=redesign-1" />
   <meta property="og:title" content="Video Explainers | AJPC" />
   <meta property="og:description" content="AJPC Video Explainers translate selected preventive cardiology articles into concise visual summaries." />
   <meta property="og:type" content="website" />
@@ -16,26 +17,46 @@
   <link rel="canonical" href="https://sxa582.github.io/ajpc/videos.html" />
   <meta property="og:url" content="https://sxa582.github.io/ajpc/videos.html" />
 </head>
-<body>
+<body class="journal-site" data-page="videos">
   <a class="skip-link" href="#main">Skip to video explainers</a>
-  <header class="brand-header"><div class="container brand-row">
-    <a class="header-society-logo" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology"><img src="assets/aspc-logo-small.png" alt="ASPC"  width="500" height="200" decoding="async" /></a>
-    <a class="site-brand" href="index.html" aria-label="AJPC home"><img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" /></a>
-    <div class="brand-actions"><a class="btn btn-accent" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit</a></div>
-  </div></header>
+  <header class="brand-header">
+    <div class="container brand-row">
+      <a class="society-brand" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology">
+        <img src="assets/aspc-logo-small.png" alt="ASPC" width="500" height="200" decoding="async" />
+        <span>American Society for<br />Preventive Cardiology</span>
+      </a>
+      <a class="site-brand" href="index.html" aria-label="American Journal of Preventive Cardiology home">
+        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" width="2000" height="388" decoding="async" />
+        <span class="journal-affiliation">Official journal of the American Society for Preventive Cardiology</span>
+      </a>
+      <div class="brand-actions">
+        <form class="header-search" id="globalSearch" action="index.html#library" method="get" role="search">
+          <label class="sr-only" for="globalSearchInput">Search articles, authors, topics, DOI or PMCID</label>
+          <input id="globalSearchInput" name="q" type="search" placeholder="Search articles, authors, topics…" />
+          <button type="submit" aria-label="Search AJPC"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg></button>
+        </form>
+        <a class="btn btn-accent submit-manuscript" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit manuscript</a>
+      </div>
+    </div>
+  </header>
 
-  <div class="nav-wrap"><nav class="container nav-inner reader-primary-nav" aria-label="Primary navigation">
-    <a href="index.html#current-issue">Current Issue</a>
-    <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
-    <a href="index.html#library">All Articles</a>
-    <a href="index.html#interviews">Author Interviews</a>
-    <a href="videos.html" aria-current="page">Video Explainers</a>
-    <a href="index.html#topics">Topics</a>
-    <a href="index.html#jobs">Jobs</a>
-    <a href="academy.html">AJPC Academy</a>
-    <a href="editorial-board.html">Editorial Board</a>
-    <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
-  </nav></div>
+  <div class="nav-wrap">
+    <nav class="container nav-inner" aria-label="Primary navigation">
+      <a href="index.html#current-issue" >Current Issue</a>
+      <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
+      <a href="index.html#library" >All Articles</a>
+      <a href="index.html#interviews" >Author Interviews</a>
+      <a href="videos.html" aria-current="page" >Video Explainers</a>
+      <details class="nav-dropdown"><summary>Topics <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="index.html#library" data-topic="Lipids &amp; Atherosclerosis">Lipids &amp; Atherosclerosis</a><a href="index.html#library" data-topic="General Prevention">General Prevention</a><a href="index.html#library" data-topic="Obesity &amp; Metabolism">Obesity &amp; Metabolism</a><a href="index.html#library" data-topic="Hypertension">Hypertension</a><a href="index.html#library" data-topic="Lifestyle &amp; Wellness">Lifestyle &amp; Wellness</a><a href="index.html#library" data-topic="Environment &amp; Equity">Environment &amp; Equity</a><a href="index.html#library" data-topic="Policy &amp; Implementation">Policy &amp; Implementation</a><a href="index.html#library" data-topic="Digital Health &amp; AI">Digital Health &amp; AI</a><a href="index.html#topics" >Explore all topics</a></div></details>
+      <a href="academy.html" >AJPC Academy</a>
+      <details class="nav-dropdown journal-dropdown"><summary>Journal <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu">
+        <a href="index.html#jobs" >Jobs</a>
+        <a href="editorial-board.html" >Editorial Board</a>
+        <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+        <a href="about.html" >Sources &amp; Accessibility</a>
+      </div></details>
+    </nav>
+  </div>
 
   <main id="main" class="video-page">
     <section class="video-hero"><div class="container video-hero-grid">
@@ -45,8 +66,8 @@
 
     <section class="video-library" aria-labelledby="videoLibraryTitle"><div class="container">
       <div class="section-heading"><div><div class="kicker">Featured explainer</div><h2 id="videoLibraryTitle">Watch and read</h2></div><span class="native-pill">Volume 29</span></div>
-      <article class="video-explainer-card">
-        <div class="video-frame"><video controls preload="metadata" playsinline aria-label="The Plaque Paradox video explainer" aria-describedby="videoDescription">
+      <article class="video-explainer-card" id="featured-explainer">
+        <div class="video-frame"><video controls poster="assets/videos/plaque-paradox-poster.jpg" preload="metadata" playsinline aria-label="The Plaque Paradox video explainer" aria-describedby="videoDescription">
           <source src="assets/videos/the-plaque-paradox.mp4" type="video/mp4" />
           Your browser does not support embedded video. <a href="assets/videos/the-plaque-paradox.mp4">Download the MP4</a>.
         </video></div>
@@ -67,6 +88,6 @@
     <div><h4>Journal</h4><ul><li><a href="index.html#current-issue">Current issue</a></li><li><a href="index.html#library">All articles</a></li><li><a href="editorial-board.html">Editorial board</a></li></ul></div>
     <div><h4>Multimedia</h4><ul><li><a href="videos.html">Video explainers</a></li><li><a href="index.html#interviews">Author interviews</a></li><li><a href="academy.html">AJPC Academy</a></li></ul></div>
   </div></div><div class="container footer-bottom"><a href="about.html">Content sources &amp; accessibility</a></div></footer>
-  <script src="assets/navigation.js?v=20261205-3" defer></script>
+  <script src="assets/navigation.js?v=redesign-1" defer></script>
 </body>
 </html>

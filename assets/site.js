@@ -80,45 +80,128 @@
       </div>`;
   }
 
+  let issueArticles = [];
+  let issueType = '';
+  const typeLabels = { 'Research Article':'Research', 'Review Article':'Reviews', 'Editorial':'Editorials', 'Brief Report':'Brief reports', 'Discussion':'Discussion', 'Letter':'Letters' };
+  const arrowIcon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+  const playIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg>';
+  const pauseIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7Zm7 0h4v14h-4Z"/></svg>';
+  const byline = article => article.authorNames?.length
+    ? article.authorNames.slice(0, 3).join(', ') + (article.authorNames.length > 3 ? ', et al.' : '')
+    : article.authorsShort || '';
+
+  function renderIssueRows() {
+    const container = document.getElementById('currentIssueThemes');
+    if (!container) return;
+    const topic = document.getElementById('issueTopicFilter')?.value || '';
+    const papers = issueArticles.filter(article => (!issueType || (article.articleType || 'Article') === issueType) && (!topic || article.theme === topic));
+    document.querySelectorAll('[data-issue-type]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.issueType === issueType)));
+    const status = document.getElementById('issueResultCount');
+    if (status) status.textContent = papers.length === issueArticles.length ? `${papers.length} ${papers.length === 1 ? 'paper' : 'papers'}` : `${papers.length} of ${issueArticles.length} papers`;
+    container.innerHTML = papers.map(article => {
+      const panelId = abstractId(article, 'issue');
+      const year = (article.published || '').slice(0, 4);
+      const citation = [year, article.volume].filter(Boolean).join(';') + (article.articleNumber ? `:${article.articleNumber}` : '');
+      const open = /^CC BY(?:-NC(?:-ND)?)? (?:3|4)\.0$/.test(article.license || '');
+      return `<article class="theme-paper">
+        <span class="article-kind" data-kind="${escapeHTML(article.articleType || 'Article')}">${escapeHTML(article.articleType || 'Article')}</span>
+        <div class="paper-title-row"><h3 class="paper-title"><a href="${articleURL(article)}">${escapeHTML(article.title)}</a></h3>${podcastButton(article, 'issue')}</div>
+        <p class="paper-byline">${escapeHTML(byline(article))}</p>
+        <div class="paper-publication"><div class="paper-citation"><span><cite>AJPC.</cite> ${escapeHTML(citation)}</span>
+          ${open ? '<span class="open-access"><svg class="icon" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8V5a3 3 0 0 1 6 0"/><rect x="3" y="8" width="10" height="9" rx="1"/><path d="M8 11v3"/></svg>Open access</span>' : ''}</div>
+          <div class="paper-row-actions"><button class="abstract-toggle-link" type="button" data-abstract-target="${escapeHTML(panelId)}" aria-expanded="false" aria-controls="${escapeHTML(panelId)}">Show abstract</button><a class="view-article" href="${articleURL(article)}">View article ${arrowIcon}</a></div>
+        </div>
+        <div class="abstract-preview paper-abstract" id="${escapeHTML(panelId)}" hidden><div class="kicker">Abstract</div><p>${escapeHTML(abstractText(article))}</p><a class="library-link" href="${articleURL(article)}">Read the full article →</a></div>
+        ${podcastPlayer(article, 'issue')}
+      </article>`;
+    }).join('') || '<div class="empty-state">No articles match these issue filters. <button class="text-link" data-issue-reset type="button">Reset issue filters</button></div>';
+  }
+
   function renderCurrentIssue(data) {
     const container = document.getElementById('currentIssueThemes');
-    const label = document.getElementById('currentIssueLabel');
-    const volumeLabel = document.getElementById('volumeLabel');
     if (!container || !Array.isArray(data.articles)) return;
-    if (data.currentVolume) {
-      if (label) {
-        const issueDate = data.currentIssueDate ? new Date(`${data.currentIssueDate}T00:00:00Z`) : null;
-        const issueLabel = issueDate && !Number.isNaN(issueDate.valueOf())
-          ? ` · ${new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(issueDate)}` : '';
-        label.textContent = `Volume ${data.currentVolume}${issueLabel}`;
-      }
-      if (volumeLabel) volumeLabel.textContent = `Volume ${data.currentVolume}`;
+    const issueDate = data.currentIssueDate ? new Date(`${data.currentIssueDate}T00:00:00Z`) : null;
+    const month = issueDate && !Number.isNaN(issueDate.valueOf())
+      ? new Intl.DateTimeFormat('en-US', { month:'long', year:'numeric', timeZone:'UTC' }).format(issueDate) : '';
+    const label = document.getElementById('currentIssueLabel');
+    if (label) label.textContent = `Volume ${data.currentVolume}${month ? ` · ${month}` : ''}`;
+    const heroDate = document.getElementById('heroIssueDate');
+    if (heroDate) heroDate.textContent = [month, data.currentVolume ? `Volume ${data.currentVolume}` : ''].filter(Boolean).join(' / ');
+    issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : [];
+    const articleOrder = ['Research Article','Review Article','Brief Report','Editorial','Discussion','Letter'];
+    issueArticles.sort((a,b) => {
+      const rank = article => articleOrder.includes(article.articleType) ? articleOrder.indexOf(article.articleType) : 100;
+      return rank(a) - rank(b) || (b.published || '').localeCompare(a.published || '') || String(a.articleNumber || '').localeCompare(String(b.articleNumber || ''), undefined, {numeric:true});
+    });
+    const types = [...new Set(issueArticles.map(article => article.articleType || 'Article'))];
+    const preferred = Object.keys(typeLabels);
+    types.sort((a,b) => (preferred.includes(a) ? preferred.indexOf(a) : 100) - (preferred.includes(b) ? preferred.indexOf(b) : 100) || a.localeCompare(b));
+    const filters = document.getElementById('issueTypeFilters');
+    if (filters) filters.innerHTML = ['', ...types].map(type => `<button type="button" data-issue-type="${escapeHTML(type)}" aria-pressed="${String(type === issueType)}" aria-controls="currentIssueThemes">${escapeHTML(typeLabels[type] || type || 'All articles')} (${type ? issueArticles.filter(article => (article.articleType || 'Article') === type).length : issueArticles.length})</button>`).join('');
+    const topicFilter = document.getElementById('issueTopicFilter');
+    if (topicFilter) {
+      const topics = [...new Set(issueArticles.map(article => article.theme).filter(Boolean))].sort();
+      topicFilter.innerHTML = '<option value="">All topics</option>' + topics.map(topic => `<option value="${escapeHTML(topic)}">${escapeHTML(topic)}</option>`).join('');
     }
-    const issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : [];
-    const themes = data.themeOrder?.length ? data.themeOrder : [...new Set(issueArticles.map(a => a.theme).filter(Boolean))];
-    const visibleThemes = themes.length ? themes : ['Current issue papers'];
-    container.innerHTML = visibleThemes.map(theme => {
-      const papers = issueArticles.filter(article => (article.theme || 'Current issue papers') === theme);
-      if (!papers.length) return '';
-      return `<section class="theme-section">
-        <div class="theme-heading"><h3>${escapeHTML(theme)}</h3><span>${papers.length} ${papers.length === 1 ? 'paper' : 'papers'}</span></div>
-        <div class="theme-list">${papers.map(article => {
-          const panelId = abstractId(article, 'issue');
-          return `
-          <article class="theme-paper">
-            <div class="paper-title-row"><h4 class="paper-title"><button class="article-title-toggle" type="button" data-abstract-target="${escapeHTML(panelId)}" aria-expanded="false" aria-controls="${escapeHTML(panelId)}">${escapeHTML(article.title)}</button></h4>${podcastButton(article, 'issue')}</div>
-            <div class="paper-byline"><strong>${escapeHTML(article.authorsShort || '')}</strong>${escapeHTML(dateLabel(article.published))}</div>
-            <span class="paper-arrow" aria-hidden="true">+</span>
-            <div class="abstract-preview paper-abstract" id="${escapeHTML(panelId)}" hidden>
-              <div class="kicker">Abstract</div>
-              <p>${escapeHTML(abstractText(article))}</p>
-              <a class="library-link" href="${articleURL(article)}">Open full text on AJPC →</a>
-            </div>
-            ${podcastPlayer(article, 'issue')}
-          </article>`;
-        }).join('')}</div>
-      </section>`;
-    }).join('') || '<p class="feed-status">No current issue articles are indexed yet.</p>';
+    renderIssueRows();
+    renderFeaturedBriefing();
+  }
+
+  document.getElementById('issueTypeFilters')?.addEventListener('click', event => {
+    const button = event.target.closest('[data-issue-type]');
+    if (!button) return;
+    issueType = button.dataset.issueType || '';
+    renderIssueRows();
+  });
+  document.getElementById('issueTopicFilter')?.addEventListener('change', renderIssueRows);
+  document.getElementById('currentIssueThemes')?.addEventListener('click', event => {
+    if (!event.target.closest('[data-issue-reset]')) return;
+    issueType = '';
+    const topic = document.getElementById('issueTopicFilter');
+    if (topic) topic.value = '';
+    renderIssueRows();
+  });
+
+  async function renderFeaturedBriefing() {
+    const root = document.getElementById('featuredBriefing');
+    if (!root) return;
+    const candidates = [...issueArticles, ...articleIndex.filter(article => !issueArticles.includes(article))].filter(article => podcastFor(article)).slice(0, 5);
+    for (const article of candidates) {
+      const podcast = podcastFor(article);
+      try {
+        const response = await fetch(podcast.audio, {method:'HEAD'});
+        if (!response.ok) continue;
+        const bars = [4,8,6,12,19,31,40,28,44,33,25,18,27,15,10,6,8,11,17,29,38,26,19,11,15,18,13,8,6,5,9,15,20,34,28,18,24,13,9,5,11,20,13,7,4];
+        const waveform = `<svg viewBox="0 0 350 50" fill="none" aria-hidden="true">${bars.map((height,index) => `<path d="M${index * 7.7 + 2} ${25-height/2}v${height}" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" opacity="${index < 22 ? 1 : .34}"/>`).join('')}</svg>`;
+        root.innerHTML = `<div class="briefing-wave"><button class="briefing-play" id="featuredPlay" type="button" aria-label="Play briefing: ${escapeHTML(article.title)}" aria-pressed="false" aria-controls="featuredAudio">${playIcon}</button>${waveform}</div>
+          <a class="featured-episode" href="${articleURL(article)}" title="${escapeHTML(article.title)}">${escapeHTML(article.title)}</a>
+          <p class="featured-duration">${escapeHTML(podcast.duration || '')}${podcast.aiGenerated ? ' · AI-generated briefing' : ' · Article briefing'}</p>
+          <audio class="featured-audio" id="featuredAudio" controls preload="none" src="${escapeHTML(podcast.audio)}" hidden></audio>`;
+        const audio = document.getElementById('featuredAudio');
+        const button = document.getElementById('featuredPlay');
+        const setPlaying = playing => {
+          button.setAttribute('aria-pressed', String(playing));
+          button.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} briefing: ${article.title}`);
+          button.innerHTML = playing ? pauseIcon : playIcon;
+        };
+        button.addEventListener('click', () => {
+          audio.hidden = false;
+          if (audio.paused) audio.play().catch(() => { setPlaying(false); });
+          else audio.pause();
+        });
+        audio.addEventListener('play', () => setPlaying(true));
+        audio.addEventListener('pause', () => setPlaying(false));
+        audio.addEventListener('ended', () => setPlaying(false));
+        audio.addEventListener('error', () => {
+          button.disabled = true;
+          button.setAttribute('aria-label','Audio temporarily unavailable');
+          audio.hidden = true;
+          root.querySelector('.featured-duration').textContent = 'Audio temporarily unavailable. Read the source article above.';
+        });
+        return;
+      } catch { /* Try another real episode before displaying a fallback. */ }
+    }
+    root.innerHTML = '<p class="source-note">No audio episode is available right now. Browse the article library below.</p>';
   }
 
   function renderLibrary({ append = false } = {}) {
@@ -241,16 +324,20 @@
     if (sort) sort.value = 'newest';
   }
   document.getElementById('resetFilters')?.addEventListener('click', () => { resetFilters(); renderLibrary(); });
-  document.getElementById('browseAudio')?.addEventListener('click', () => {
+  function browseAudio(event) {
+    event?.preventDefault();
     resetFilters();
     document.getElementById('mediaFilter').value = 'audio';
     openLibrary();
     renderLibrary();
-    document.getElementById('library')?.scrollIntoView({ behavior: 'smooth' });
-  });
+    document.getElementById('library')?.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches ? 'auto' : 'smooth' });
+  }
+  document.getElementById('browseAudio')?.addEventListener('click', browseAudio);
+  document.querySelectorAll('[data-browse-audio]').forEach(link => link.addEventListener('click', browseAudio));
   function openLibrary() {
     const disclosure = document.querySelector('.library-disclosure');
     if (disclosure) disclosure.open = true;
+    if (window.location.hash !== '#library') window.location.hash = '#library';
   }
   document.querySelectorAll('a[href="#library"]').forEach(link => link.addEventListener('click', openLibrary));
   if (window.location.hash === '#library') openLibrary();
@@ -276,7 +363,7 @@
     if (topic) topic.value = '';
     openLibrary();
     renderLibrary();
-    document.getElementById('library')?.scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('library')?.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches ? 'auto' : 'smooth' });
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && searchPanel?.classList.contains('open')) {
@@ -320,6 +407,21 @@
       renderFeatured(articleIndex.find(a => a.featured) || articleIndex[0]);
       renderCurrentIssue(data);
       populateTopics();
+      const query = typeof URLSearchParams !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+      if (query?.has('q')) {
+        const value = query.get('q');
+        document.getElementById('librarySearch').value = value;
+        document.getElementById('globalSearchInput').value = value;
+        openLibrary();
+      }
+      if (query?.has('topic')) {
+        document.getElementById('topicFilter').value = query.get('topic');
+        openLibrary();
+      }
+      if (query?.get('format') === 'audio') {
+        document.getElementById('mediaFilter').value = 'audio';
+        openLibrary();
+      }
       renderLibrary();
       const status = document.getElementById('libraryStatus');
       if (status) {

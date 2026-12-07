@@ -11,6 +11,10 @@
   wrap.prepend(bar);
   wrap.classList.add('nav-enhanced');
   const button = bar.querySelector('button');
+  const menus = [...nav.querySelectorAll('.nav-dropdown')];
+  menus.forEach(menu => menu.addEventListener('toggle', () => {
+    if (menu.open) menus.forEach(other => { if (other !== menu) other.open = false; });
+  }));
   function setOpen(open, returnFocus = false) {
     wrap.classList.toggle('is-open', open);
     button.setAttribute('aria-expanded', String(open));
@@ -19,9 +23,52 @@
   }
   button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
   nav.addEventListener('click', event => {
-    if (event.target.closest('a')) setOpen(false);
+    const link = event.target.closest('a');
+    if (!link) return;
+    if (link.dataset.topic && document.body.dataset.page !== 'index') {
+      const target = new URL(link.href);
+      target.searchParams.set('topic', link.dataset.topic);
+      link.href = target.href;
+    }
+    menus.forEach(menu => { menu.open = false; });
+    setOpen(false);
+  });
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target)) menus.forEach(menu => { menu.open = false; });
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') setOpen(false, true);
+    if (event.key !== 'Escape') return;
+    const openMenu = menus.find(menu => menu.open);
+    if (openMenu) {
+      openMenu.open = false;
+      openMenu.querySelector('summary').focus();
+    } else if (button.getAttribute('aria-expanded') === 'true') setOpen(false, true);
   });
+  if (document.body.dataset.page === 'index') {
+    const sections = ['current-issue', 'library', 'interviews', 'topics', 'jobs'].map(id => document.getElementById(id)).filter(Boolean);
+    function selectSection(id) {
+      nav.querySelectorAll('a[aria-current]').forEach(link => link.removeAttribute('aria-current'));
+      const link = nav.querySelector(`a[href="#${id}"]`);
+      link?.setAttribute('aria-current', 'location');
+      menus.forEach(menu => menu.classList.toggle('is-active', !!menu.querySelector('a[aria-current]') || (id === 'topics' && !menu.classList.contains('journal-dropdown'))));
+    }
+    function updateSelection() {
+      const passed = sections.filter(section => section.getBoundingClientRect().top <= 120);
+      selectSection(passed.at(-1)?.id || 'current-issue');
+    }
+    let scheduled = false;
+    window.addEventListener('scroll', () => {
+      if (!scheduled) {
+        scheduled = true;
+        requestAnimationFrame(() => { scheduled = false; updateSelection(); });
+      }
+    }, {passive:true});
+    window.addEventListener('hashchange', () => {
+      const id = window.location.hash.slice(1);
+      if (sections.some(section => section.id === id)) selectSection(id);
+    });
+    updateSelection();
+  } else {
+    menus.forEach(menu => menu.classList.toggle('is-active', !!menu.querySelector('a[aria-current]')));
+  }
 })();

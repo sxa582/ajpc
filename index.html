@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261206-5" />
+  <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=redesign-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -16,52 +17,82 @@
   <link rel="canonical" href="https://sxa582.github.io/ajpc/" />
   <meta property="og:url" content="https://sxa582.github.io/ajpc/" />
 </head>
-<body>
+<body class="journal-site" data-page="index">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="brand-header">
     <div class="container brand-row">
-      <a class="header-society-logo" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology"><img src="assets/aspc-logo-small.png" alt="ASPC"  width="500" height="200" decoding="async" /></a>
-      <a class="site-brand" href="index.html" aria-label="AJPC home">
-        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" />
+      <a class="society-brand" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology">
+        <img src="assets/aspc-logo-small.png" alt="ASPC" width="500" height="200" decoding="async" />
+        <span>American Society for<br />Preventive Cardiology</span>
+      </a>
+      <a class="site-brand" href="index.html" aria-label="American Journal of Preventive Cardiology home">
+        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" width="2000" height="388" decoding="async" />
+        <span class="journal-affiliation">Official journal of the American Society for Preventive Cardiology</span>
       </a>
       <div class="brand-actions">
-        <button class="round-btn" id="searchToggle" type="button" aria-controls="searchPanel" aria-label="Open search" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-        <a class="btn btn-accent" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit</a>
+        <form class="header-search" id="globalSearch" action="index.html#library" method="get" role="search">
+          <label class="sr-only" for="globalSearchInput">Search articles, authors, topics, DOI or PMCID</label>
+          <input id="globalSearchInput" name="q" type="search" placeholder="Search articles, authors, topics…" />
+          <button type="submit" aria-label="Search AJPC"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg></button>
+        </form>
+        <a class="btn btn-accent submit-manuscript" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit manuscript</a>
       </div>
     </div>
   </header>
 
   <div class="nav-wrap">
     <nav class="container nav-inner" aria-label="Primary navigation">
-      <a href="#current-issue">Current Issue</a>
+      <a href="#current-issue" aria-current="page" >Current Issue</a>
       <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
-      <a href="#library">All Articles</a>
-      <a href="#interviews">Author Interviews</a>
-      <a href="videos.html">Video Explainers</a>
-      <a href="#topics">Topics</a>
-      <a href="#jobs">Jobs</a>
-      <a href="academy.html">AJPC Academy</a>
-      <a href="editorial-board.html">Editorial Board</a>
-      <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+      <a href="#library" >All Articles</a>
+      <a href="#interviews" >Author Interviews</a>
+      <a href="videos.html" >Video Explainers</a>
+      <details class="nav-dropdown"><summary>Topics <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="#library" data-topic="Lipids &amp; Atherosclerosis">Lipids &amp; Atherosclerosis</a><a href="#library" data-topic="General Prevention">General Prevention</a><a href="#library" data-topic="Obesity &amp; Metabolism">Obesity &amp; Metabolism</a><a href="#library" data-topic="Hypertension">Hypertension</a><a href="#library" data-topic="Lifestyle &amp; Wellness">Lifestyle &amp; Wellness</a><a href="#library" data-topic="Environment &amp; Equity">Environment &amp; Equity</a><a href="#library" data-topic="Policy &amp; Implementation">Policy &amp; Implementation</a><a href="#library" data-topic="Digital Health &amp; AI">Digital Health &amp; AI</a><a href="#topics" >Explore all topics</a></div></details>
+      <a href="academy.html" >AJPC Academy</a>
+      <details class="nav-dropdown journal-dropdown"><summary>Journal <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu">
+        <a href="#jobs" >Jobs</a>
+        <a href="editorial-board.html" >Editorial Board</a>
+        <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+        <a href="about.html" >Sources &amp; Accessibility</a>
+      </div></details>
     </nav>
   </div>
 
-  <div class="search-panel" id="searchPanel">
-    <form class="container search-form" id="globalSearch" role="search">
-      <input id="globalSearchInput" type="search" placeholder="Search articles, authors, topics, DOI or PMCID" aria-label="Search AJPC" />
-      <button class="btn btn-accent" type="submit">Search</button>
-    </form>
-  </div>
-
   <main id="main"><noscript><div class="container"><p>This library uses JavaScript to load articles and search. You can also <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology">browse AJPC on the publisher’s site</a>.</p></div></noscript>
-    <section class="page-intro"><div class="container">
-      <div class="kicker">American Journal of Preventive Cardiology</div>
-      <h1>Research for cardiovascular prevention.</h1>
-      <p>Explore open-access research, listen to article briefings, and connect evidence with the practice of preventive cardiology.</p>
-      <div class="intro-actions"><a class="btn btn-accent" href="#current-issue">Read the current issue</a><a class="btn btn-outline" href="#library">Search the article library</a></div>
+    <section class="issue-hero" aria-labelledby="issueHeroTitle"><div class="container issue-hero-inner">
+      <div class="issue-hero-copy"><p class="issue-dateline"><span>Current issue</span><span id="heroIssueDate">Latest issue</span></p>
+      <h1 id="issueHeroTitle">Research for cardiovascular prevention.</h1>
+      <p class="issue-hero-subtitle">Original research, reviews and expert perspectives to advance the prevention of cardiovascular disease.</p></div>
+      <img class="hero-heart" src="assets/heart-line-art.svg" width="300" height="330" alt="" aria-hidden="true" />
     </div></section>
+    <section class="latest-section" id="current-issue" aria-labelledby="currentIssueHeading">
+      <div class="container issue-layout">
+        <div class="issue-content"><div class="editorial-heading"><h2 id="currentIssueHeading">Current issue</h2><p class="sr-only" id="currentIssueLabel">Current issue</p></div>
+          <div class="issue-type-filters" id="issueTypeFilters" role="group" aria-label="Filter current issue by article type"></div>
+          <div class="issue-browse-tools"><label for="issueTopicFilter">Browse by topic</label><select id="issueTopicFilter"><option value="">All topics</option></select><p id="issueResultCount" role="status"></p></div>
+          <div class="theme-groups editorial-article-list" id="currentIssueThemes"><p class="feed-status">Loading current issue papers…</p></div>
+        </div>
+        <aside class="issue-sidebar" aria-label="Listen, watch, and explore">
+          <section class="editorial-panel briefing-panel" aria-labelledby="briefingTitle">
+            <div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12H3v8h4v-8H4Zm16 0h1v8h-4v-8h3Z"/></svg><h2 id="briefingTitle">AJPC Briefing</h2></div>
+            <p class="panel-subtitle">Listen to research in minutes.</p>
+            <div id="featuredBriefing"><p class="source-note">Finding an available episode…</p></div>
+            <p class="briefing-description">Key findings and clinical context from AJPC research.</p>
+            <a class="panel-link" href="?format=audio#library" data-browse-audio>Browse all audio briefings <span aria-hidden="true">→</span></a>
+          </section>
+          <section class="editorial-panel video-panel" aria-labelledby="videoPanelTitle">
+            <div class="video-panel-copy"><div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="m10 9 6 3-6 3Z"/></svg><h2 id="videoPanelTitle">Video explainers</h2></div>
+            <p>Brief, visual overviews of selected AJPC research and clinical topics.</p>
+            <a class="panel-link" href="videos.html">Explore videos <span aria-hidden="true">→</span></a></div>
+            <a class="video-thumbnail" href="videos.html#featured-explainer" aria-label="Watch The Plaque Paradox video explainer"><img src="assets/videos/plaque-paradox-poster.jpg" alt="The Plaque Paradox video" width="960" height="540" loading="lazy" /><svg class="icon thumbnail-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg></a>
+          </section>
+          <a class="editorial-panel press-panel" href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">
+            <div><div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6ZM14 2v6h6M9 12h8M9 16h6"/></svg><h2>Articles in Press</h2></div><p>Read newly accepted articles, published online ahead of print.</p></div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </a>
+          <div class="sidebar-journal-note"><span class="kicker">Open science. Shared progress.</span><p>Advancing the science and practice of cardiovascular prevention.</p><a class="panel-link" href="editorial-board.html">Meet the editorial board <span aria-hidden="true">→</span></a></div>
+        </aside>
+      </div>
+    </section>
     <section class="lead-section" id="research">
       <details class="container journal-overview"><summary>Journal overview and editor’s message</summary><div class="lead-grid">
         <figure class="journal-performance reveal">
@@ -78,32 +109,11 @@
         </figure>
       </div></details>
     </section>
-
-    <section class="latest-section" id="current-issue">
-      <div class="container">
-        <aside class="press-panel reveal" aria-labelledby="pressPanelTitle">
-          <div>
-            <div class="kicker">Published online first</div>
-            <h2 id="pressPanelTitle">Articles in Press</h2>
-            <p>Explore accepted AJPC papers available online ahead of assignment to a journal issue.</p>
-          </div>
-          <a class="btn btn-accent" href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">View articles in press <span aria-hidden="true">↗</span></a>
-        </aside>
-        <div class="section-heading reveal">
-          <div><div class="kicker" id="currentIssueLabel">Current issue</div><h2>Current issue</h2></div>
-          <span class="native-pill">Read on AJPC</span>
-        </div>
-        <div class="theme-groups" id="currentIssueThemes">
-          <p class="feed-status">Loading current issue papers…</p>
-        </div>
-      </div>
-    </section>
-
     <section id="library">
       <div class="container">
         <details class="library-disclosure reveal">
           <summary class="section-heading">
-            <div><div class="kicker">AJPC Open Library</div><h2>Explore the open-access library</h2></div>
+            <div><div class="kicker">AJPC Open Library</div><h2>All articles</h2></div>
             <span class="library-summary-meta"><span class="muted" id="libraryCount">Loading…</span><span class="disclosure-icon" aria-hidden="true">+</span></span>
           </summary>
           <div class="library-disclosure-content">
@@ -190,10 +200,10 @@
         <div><h4>Authors</h4><ul><li><a href="#authors">Submit</a></li><li><a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">Guide for authors</a></li><li><a href="about.html#coverage">About the open library</a></li></ul></div>
         <div><h4>Connect</h4><ul><li><a href="#jobs">Career center</a></li><li><a href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer">ASPC</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><span>© 2026 AJPC prototype. Article content retains its original copyright and license.</span><a href="about.html">Content sources &amp; accessibility</a></div>
+      <div class="footer-bottom"><span>Article content retains its original copyright and license.</span><a href="about.html">Content sources &amp; accessibility</a></div>
     </div>
   </footer>
-  <script src="assets/site.js?v=20261206-5" defer></script>
-  <script src="assets/navigation.js?v=20261205-3" defer></script>
+  <script src="assets/site.js?v=redesign-1" defer></script>
+  <script src="assets/navigation.js?v=redesign-1" defer></script>
 </body>
 </html>

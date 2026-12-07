@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261206-5" />
+  <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=redesign-1" />
   <meta property="og:title" content="About this reader | AJPC" />
   <meta property="og:description" content="Content sources, open-access coverage, audio summaries, and accessibility in the AJPC reader." />
   <meta property="og:type" content="website" />
@@ -16,32 +17,44 @@
   <link rel="canonical" href="https://sxa582.github.io/ajpc/about.html" />
   <meta property="og:url" content="https://sxa582.github.io/ajpc/about.html" />
 </head>
-<body>
+<body class="journal-site" data-page="about">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="brand-header">
     <div class="container brand-row">
-      <a class="header-society-logo" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology"><img src="assets/aspc-logo-small.png" alt="ASPC"  width="500" height="200" decoding="async" /></a>
-      <a class="site-brand" href="index.html" aria-label="AJPC home">
-        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" />
+      <a class="society-brand" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology">
+        <img src="assets/aspc-logo-small.png" alt="ASPC" width="500" height="200" decoding="async" />
+        <span>American Society for<br />Preventive Cardiology</span>
+      </a>
+      <a class="site-brand" href="index.html" aria-label="American Journal of Preventive Cardiology home">
+        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" width="2000" height="388" decoding="async" />
+        <span class="journal-affiliation">Official journal of the American Society for Preventive Cardiology</span>
       </a>
       <div class="brand-actions">
-        <a class="btn btn-accent" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit</a>
+        <form class="header-search" id="globalSearch" action="index.html#library" method="get" role="search">
+          <label class="sr-only" for="globalSearchInput">Search articles, authors, topics, DOI or PMCID</label>
+          <input id="globalSearchInput" name="q" type="search" placeholder="Search articles, authors, topics…" />
+          <button type="submit" aria-label="Search AJPC"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg></button>
+        </form>
+        <a class="btn btn-accent submit-manuscript" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit manuscript</a>
       </div>
     </div>
   </header>
 
   <div class="nav-wrap">
-    <nav class="container nav-inner reader-primary-nav" aria-label="Primary navigation">
-      <a href="index.html#current-issue">Current Issue</a>
+    <nav class="container nav-inner" aria-label="Primary navigation">
+      <a href="index.html#current-issue" >Current Issue</a>
       <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
-      <a href="index.html#library">All Articles</a>
-      <a href="index.html#interviews">Author Interviews</a>
-      <a href="videos.html">Video Explainers</a>
-      <a href="index.html#topics">Topics</a>
-      <a href="index.html#jobs">Jobs</a>
-      <a href="academy.html">AJPC Academy</a>
-      <a href="editorial-board.html">Editorial Board</a>
-      <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+      <a href="index.html#library" >All Articles</a>
+      <a href="index.html#interviews" >Author Interviews</a>
+      <a href="videos.html" >Video Explainers</a>
+      <details class="nav-dropdown"><summary>Topics <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="index.html#library" data-topic="Lipids &amp; Atherosclerosis">Lipids &amp; Atherosclerosis</a><a href="index.html#library" data-topic="General Prevention">General Prevention</a><a href="index.html#library" data-topic="Obesity &amp; Metabolism">Obesity &amp; Metabolism</a><a href="index.html#library" data-topic="Hypertension">Hypertension</a><a href="index.html#library" data-topic="Lifestyle &amp; Wellness">Lifestyle &amp; Wellness</a><a href="index.html#library" data-topic="Environment &amp; Equity">Environment &amp; Equity</a><a href="index.html#library" data-topic="Policy &amp; Implementation">Policy &amp; Implementation</a><a href="index.html#library" data-topic="Digital Health &amp; AI">Digital Health &amp; AI</a><a href="index.html#topics" >Explore all topics</a></div></details>
+      <a href="academy.html" >AJPC Academy</a>
+      <details class="nav-dropdown journal-dropdown"><summary>Journal <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu">
+        <a href="index.html#jobs" >Jobs</a>
+        <a href="editorial-board.html" >Editorial Board</a>
+        <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+        <a href="about.html" aria-current="page" >Sources &amp; Accessibility</a>
+      </div></details>
     </nav>
   </div>
 
@@ -49,7 +62,7 @@
   <section><div class="container about-content">
     <h2 id="coverage">What the library includes</h2><p>This noncommercial reader includes American Journal of Preventive Cardiology articles available in PubMed Central under verified CC BY, CC BY-NC, and CC BY-NC-ND licenses. All papers use the native AJPC reader. Full text for CC BY-NC and CC BY-NC-ND papers is formatted from its preserved original JATS source, with continuous scrolling and section navigation. Figures, references, and rights notices are retained; the unchanged source XML and original PDF are linked. Figures load from the official PMC archive. Records without verified reuse permission remain excluded. It does not include every publisher release. Articles may appear on the publisher’s website before they reach PMC. Visit <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press">Articles in Press</a> for online-first publisher releases.</p>
     <h2>Original records and attribution</h2><p>Each reading page provides its authors, DOI, PMCID, original source, and license. Article content retains its original copyright. Figure credit lines and any third-party exclusions in the original record continue to apply. The original publisher and PMC records remain the sources for publication status, corrections, and retractions.</p>
-    <h2>Audio and summaries</h2><p>Automated article briefings currently use CC BY sources only; hosting a noncommercial-licensed original does not enable automated adaptation of it. Article briefings supplement the full paper. Automatically generated episodes are labeled as AI-generated and include a transcript and source citations. They are educational summaries, not personalized medical advice. Read the original study for its complete methods, findings, and limitations.</p>
+    <h2>Audio and summaries</h2><p>Article briefings supplement the full paper. Automatically generated episodes are labeled as AI-generated and include a transcript and source citations. They are educational summaries, not personalized medical advice. Read the original study for its complete methods, findings, and limitations.</p>
     <h2>Career opportunities</h2><p>Job previews show limited public listing metadata from the <a href="https://careers.aspconline.org/jobs/">ASPC Career Center</a>. The last checked date is shown with the preview. Job availability, applications, and employer terms must be confirmed on the source listing.</p>
     <h2 id="accessibility">Using this site</h2><p>Use the skip link to reach the main content, Tab to move between controls, Enter or Space to activate buttons, and Escape to close the mobile navigation or search panel. Article tables support keyboard scrolling. Every audio episode links to its source article; newly automated episodes also include a text transcript.</p>
     <p>The site uses Google Fonts and links to external services. Those providers apply their own policies. This reader does not ask visitors to create an account or submit job applications here.</p>
@@ -65,6 +78,6 @@
       </div>
     </div>
   <div class="container footer-bottom"><a href="about.html">Content sources &amp; accessibility</a></div></footer>
-  <script src="assets/navigation.js?v=20261205-3" defer></script>
+  <script src="assets/navigation.js?v=redesign-1" defer></script>
 </body>
 </html>
