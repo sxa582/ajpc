@@ -1406,5 +1406,63 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632167": {
+    "sourceHash": "28708a200e1d517dad039aa85556d3120e66a727709a8184db6b638b2d384f6d",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T01:04:08.212381+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T01:04:08.212394+00:00",
+    "transcript": "data/transcripts/PMC13632167-28708a200e1d517d-aec0af59.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This observational ChinaHEART study included 358,650 adults aged 35–75 without prior cardiovascular disease; people classified as low risk were excluded. Compared with the lowest Life’s Simple 7 score group, the highest group had a 0.014 mm lower mean-maximum carotid intima-media thickness (cIMT) and 12% lower odds of cIMT above 1.0 mm (OR 0.88, 95% CI 0.86–0.90). Among 333,223 participants with follow-up, 25,577 cardiovascular events occurred over a median of about 49 months. Each 0.1 mm higher cIMT was associated with a 6% higher hazard of a first cardiovascular event (HR 1.06, 95% CI 1.06–1.07). Statistical mediation attributed 3.64% of the score–event association to cIMT (95% CI 2.76%–4.80%). Cardiovascular health and cIMT were both assessed at baseline, so their temporal order is unclear and mediation does not establish causality. Residual confounding, ultrasound variability, and self-reported nonfatal events may affect the estimates. The selected cohort limits generalizability, and the study did not test whether ultrasound screening improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.\n\nThe paper is titled “Association between cardiovascular health factors, carotid intima-media thickness and cardiovascular outcomes in primary prevention population for cardiovascular disease,” by Chaoqun Wu and colleagues. The researchers asked whether better cardiovascular health was linked to thinner carotid artery walls, and how much that ultrasound measure might account for the association between cardiovascular health and future disease.\n\nThis was an observational study of three hundred fifty-eight thousand six hundred fifty adults in China, aged thirty-five to seventy-five, with no previous cardiovascular disease. People classified as low risk for cardiovascular disease over ten years were excluded. At baseline, researchers assessed cardiovascular health using Life’s Simple Seven, which covers smoking, body mass index, physical activity, diet, total cholesterol, blood pressure, and fasting blood glucose. They also assessed carotid wall thickness by ultrasound. The primary outcome was a first cardiovascular disease event.\n\nCompared with the lowest score group, the highest group had carotid walls that were, on average, fourteen thousandths of a millimeter thinner, and had twelve percent lower odds of thickness above one millimeter. The difference in average thickness between score groups was not statistically significant in the intermediate risk subgroup.\n\nAmong about three hundred thirty-three thousand participants with follow-up, roughly twenty-five thousand six hundred cardiovascular events occurred over a median of about forty-nine months. Each additional tenth of a millimeter in baseline thickness was associated with a six percent higher hazard of a first cardiovascular event.\n\nIn the mediation analysis, carotid wall thickness accounted for an estimated three point six four percent of the association between the overall health score and cardiovascular events. The ninety-five percent confidence interval ran from two point seven six to four point eight zero percent. The estimated share varied across risk factors and outcomes. For example, in a secondary analysis of ischemic heart disease, it was higher in men than in women. No mediation was detected for physical activity.\n\nCardiovascular health and artery wall thickness were both measured at baseline, so the study could not establish which came first. The mediation estimate does not prove a causal pathway. Unmeasured factors, variation in ultrasound measurements, and reliance on self-reports for nonfatal events could also affect the results. The selected cohort was not representative of the general population.\n\nThe takeaway is that carotid wall thickness marked higher future risk in this cohort, but accounted for only a small share of the association between cardiovascular health and later events. The study did not test whether using ultrasound to guide prevention improves outcomes. For the full methods and subgroup results, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The observational design precludes definitive causal inference. Cardiovascular health and cIMT were both measured at baseline, which does not establish their temporal order. Residual confounding is possible, particularly for self-reported lifestyle factors and medication use. Ultrasound measurements could vary by operator, and there was no systematic reliability assessment across sites. Nonfatal events were self-reported without universal medical-record adjudication, allowing misclassification. The cohort was not a random probability sample, excluded low-risk adults, and used the Framingham Risk Score for stratification. The findings do not establish whether screening improves outcomes.",
+    "claims": [
+      {
+        "claim": "The highest Life’s Simple 7 score group had 0.014 mm lower mean-maximum cIMT and 12% lower odds of elevated cIMT than the lowest group.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Participants in the highest LS7 quartile had a 0.014 mm lower mean-max cIMT and a 12 % lower risk (OR: 0.88, 95 % CI: 0.86-0.90) of elevated cIMT compared to those in the lowest quartile."
+      },
+      {
+        "claim": "The association between the health score and average cIMT was not statistically significant in the intermediate-risk subgroup.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "but was no longer significant in the middle-risk subgroups"
+      },
+      {
+        "claim": "Among 333,223 participants with at least one follow-up visit, 25,577 cardiovascular events occurred over a median of approximately 49 months.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Among 333,223 participants who had at least one follow-up visit, there were 25,577 CVD events during a median follow-up of approximately 49 months."
+      },
+      {
+        "claim": "Each 0.1 mm higher mean-maximum cIMT was associated with a 6% higher hazard of a cardiovascular event.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "A 0.1 mm higher in mean-max cIMT was associated with a 6 % higher risk of CVD (HR: 1.06, 95 % CI: 1.06-1.07)"
+      },
+      {
+        "claim": "The estimated proportion of the overall cardiovascular health score–event association mediated by cIMT was 3.64% (95% CI 2.76%–4.80%).",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Mediation analysis demonstrated that cIMT mediated a significant but modest portion of the overall CVH-CVD relationship, accounting for 3.64 % (95 % CI: 2.76 %-4.80 %) of the effect."
+      },
+      {
+        "claim": "In the secondary analysis for ischemic heart disease, the estimated mediated proportion was higher in men than in women.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "males exhibited higher mediation proportions than females (e.g., 6.54 % vs. 2.44 % for the CVH score’s effect on IHD, p for interaction=0.03)"
+      },
+      {
+        "claim": "No mediation through cIMT was detected for physical activity.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "No mediation effect of cIMT was found for physical activity in relation to these events."
+      }
+    ],
+    "pmcid": "PMC13632167",
+    "doi": "10.1016/j.ajpc.2026.101531",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }

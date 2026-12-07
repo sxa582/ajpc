@@ -1612,7 +1612,13 @@
       "sourceHash": "8ea79166dca9a234e485ca591e372ba94866453c4246ad7c4b2441e88ddd8d3f",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The narration says the AI method weights “each tiny volume of the scan,” implying that it scores the entire scan. The source describes calcium weighting within the segmented coronary arteries. Revise this to “assigns a weight to each tiny volume within the mapped coronary arteries.”",
+      "usageSettled": true,
+      "usageUsd": 0.099232,
+      "inputTokens": 36571,
+      "outputTokens": 2609
     },
     {
       "id": "aec0af5908b54713a03d509465c9475e",
@@ -1620,7 +1626,11 @@
       "sourceHash": "28708a200e1d517dad039aa85556d3120e66a727709a8184db6b638b2d384f6d",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.064028,
+      "inputTokens": 21864,
+      "outputTokens": 2030
     }
   ]
 }
