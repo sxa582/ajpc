@@ -110,6 +110,17 @@
 
 /* Multimedia resources, visually integrated with the issue rather than dashboard cards. */
 .issue-sidebar { display: grid; gap: 20px; padding-top: 7px; min-width: 0; }
+.issue-sidebar:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.social-panel { border-top: 3px solid var(--accent); }
+.social-x-mark { width: 33px; flex: 0 0 33px; font-size: 2rem; line-height: 1; color: var(--ink); }
+.social-intro { font-size: .82rem; line-height: 1.5; color: var(--muted); margin: 12px 0 16px; }
+.social-intro a { color: var(--accent); }
+.social-timeline { min-width: 0; margin: 0 0 16px; }
+.social-timeline iframe { max-width: 100% !important; }
+.social-timeline > a { display: block; padding: 22px 0; color: var(--accent); font-size: .85rem; }
+@media (min-width: 1051px) {
+  .issue-sidebar { position: sticky; top: 68px; max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line-dark) transparent; padding-right: 7px; padding-bottom: 12px; }
+}
 .editorial-panel { background: #f8f6f6; padding: 23px 25px; border-radius: 4px; min-width: 0; }
 .panel-title { display: flex; align-items: center; gap: 15px; }
 .panel-title > .icon { width: 33px; height: 33px; color: var(--accent); }

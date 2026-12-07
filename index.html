@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=explainers-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=social-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -73,7 +73,7 @@
           <div class="issue-browse-tools"><label for="issueTopicFilter">Browse by topic</label><select id="issueTopicFilter"><option value="">All topics</option></select><p id="issueResultCount" role="status"></p></div>
           <div class="theme-groups editorial-article-list" id="currentIssueThemes"><p class="feed-status">Loading current issue papers…</p></div>
         </div>
-        <aside class="issue-sidebar" aria-label="Listen, watch, and explore">
+        <aside class="issue-sidebar" aria-label="Listen, watch, and explore" tabindex="0">
           <section class="editorial-panel briefing-panel" aria-labelledby="briefingTitle">
             <div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12H3v8h4v-8H4Zm16 0h1v8h-4v-8h3Z"/></svg><h2 id="briefingTitle">AJPC Briefing</h2></div>
             <p class="panel-subtitle">Listen to research in minutes.</p>
@@ -90,6 +90,12 @@
           <a class="editorial-panel press-panel" href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">
             <div><div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6ZM14 2v6h6M9 12h8M9 16h6"/></svg><h2>Articles in Press</h2></div><p>Read newly accepted articles, published online ahead of print.</p></div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
           </a>
+          <section class="editorial-panel social-panel" aria-labelledby="socialPanelTitle">
+            <div class="panel-title"><span class="social-x-mark" aria-hidden="true">𝕏</span><h2 id="socialPanelTitle">AJPC on X</h2></div>
+            <p class="social-intro">News and conversation from <a href="https://x.com/ajpcardio" target="_blank" rel="noopener noreferrer">@ajpcardio</a>.</p>
+            <div class="social-timeline"><a class="twitter-timeline" data-height="420" data-theme="light" data-chrome="noheader nofooter noborders transparent" data-dnt="true" data-aria-polite="polite" href="https://twitter.com/ajpcardio" target="_blank" rel="noopener noreferrer">Posts by @ajpcardio on X</a></div>
+            <a class="panel-link" href="https://x.com/ajpcardio" target="_blank" rel="noopener noreferrer">View @ajpcardio on X <span aria-hidden="true">→</span></a>
+          </section>
           <div class="sidebar-journal-note"><span class="kicker">Open science. Shared progress.</span><p>Advancing the science and practice of cardiovascular prevention.</p><a class="panel-link" href="editorial-board.html">Meet the editorial board <span aria-hidden="true">→</span></a></div>
         </aside>
       </div>
@@ -207,5 +213,6 @@
   <script src="assets/article-utils.js?v=explainers-1" defer></script>
   <script src="assets/site.js?v=briefings-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
