@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse and listen to AJPC audio briefings. Search preventive cardiology research by article, author, topic, issue, or year." />
+  <title>Audio Briefings | AJPC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=briefings-1" />
+  <meta property="og:title" content="Audio Briefings | AJPC" />
+  <meta property="og:description" content="Browse and listen to AJPC audio briefings, with links to the full research papers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://sxa582.github.io/ajpc/assets/ajpc-logo-full.png" />
+  <link rel="canonical" href="https://sxa582.github.io/ajpc/briefings.html" />
+  <meta property="og:url" content="https://sxa582.github.io/ajpc/briefings.html" />
+</head>
+<body class="journal-site" data-page="briefings">
+  <a class="skip-link" href="#main">Skip to audio briefings</a>
+  <header class="brand-header">
+    <div class="container brand-row">
+      <a class="society-brand" href="https://www.aspconline.org/" target="_blank" rel="noopener noreferrer" aria-label="American Society for Preventive Cardiology">
+        <img src="assets/aspc-logo-small.png" alt="ASPC" width="500" height="200" decoding="async" />
+        <span>American Society for<br />Preventive Cardiology</span>
+      </a>
+      <a class="site-brand" href="index.html" aria-label="American Journal of Preventive Cardiology home">
+        <img class="site-brand-logo" src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology" width="2000" height="388" decoding="async" />
+        <span class="journal-affiliation">Official journal of the American Society for Preventive Cardiology</span>
+      </a>
+      <div class="brand-actions">
+        <form class="header-search" id="globalSearch" action="index.html#library" method="get" role="search">
+          <label class="sr-only" for="globalSearchInput">Search articles, authors, topics, DOI or PMCID</label>
+          <input id="globalSearchInput" name="q" type="search" placeholder="Search articles, authors, topics…" />
+          <button type="submit" aria-label="Search AJPC"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg></button>
+        </form>
+        <a class="btn btn-accent submit-manuscript" href="https://www.editorialmanager.com/ajpc/default.aspx" target="_blank" rel="noopener noreferrer">Submit manuscript</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-wrap">
+    <nav class="container nav-inner" aria-label="Primary navigation">
+      <a href="index.html#current-issue" >Current Issue</a>
+      <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
+      <a href="index.html#library" >All Articles</a>
+      <a href="briefings.html" aria-current="page">Audio Briefings</a>
+      <a href="index.html#interviews" >Author Interviews</a>
+      <a href="videos.html" >Video Explainers</a>
+      <details class="nav-dropdown"><summary>Topics <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="index.html#library" data-topic="Lipids &amp; Atherosclerosis">Lipids &amp; Atherosclerosis</a><a href="index.html#library" data-topic="General Prevention">General Prevention</a><a href="index.html#library" data-topic="Obesity &amp; Metabolism">Obesity &amp; Metabolism</a><a href="index.html#library" data-topic="Hypertension">Hypertension</a><a href="index.html#library" data-topic="Lifestyle &amp; Wellness">Lifestyle &amp; Wellness</a><a href="index.html#library" data-topic="Environment &amp; Equity">Environment &amp; Equity</a><a href="index.html#library" data-topic="Policy &amp; Implementation">Policy &amp; Implementation</a><a href="index.html#library" data-topic="Digital Health &amp; AI">Digital Health &amp; AI</a><a href="index.html#topics" >Explore all topics</a></div></details>
+      <a href="academy.html" >AJPC Academy</a>
+      <details class="nav-dropdown journal-dropdown"><summary>Journal <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu">
+        <a href="index.html#jobs" >Jobs</a>
+        <a href="editorial-board.html" >Editorial Board</a>
+        <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
+        <a href="about.html" >Sources &amp; Accessibility</a>
+      </div></details>
+    </nav>
+  </div>
+
+  <main id="main" class="briefings-page">
+    <section class="briefings-hero"><div class="container"><div class="kicker">AJPC Briefing</div><h1>Research, ready to listen.</h1><p>Concise audio briefings from the American Journal of Preventive Cardiology. Find an episode, listen here, or explore the full paper.</p><span class="briefings-total" id="briefingTotal">Loading available briefings…</span></div></section>
+    <section class="briefings-library"><div class="container">
+      <div class="section-heading"><h2>All audio briefings</h2><span id="briefingCount" role="status">Loading…</span></div>
+      <p class="source-note" id="briefingStatus">Loading the briefing catalogue…</p>
+      <div class="briefing-controls">
+        <label class="filter-field">Search briefings<input id="briefingSearch" type="search" placeholder="Title, author, DOI, or PMCID" /></label>
+        <label class="filter-field">Topic<select id="briefingTopic"><option value="">All topics</option></select></label>
+        <label class="filter-field">Issue<select id="briefingVolume"><option value="">All volumes</option></select></label>
+        <label class="filter-field">Year<select id="briefingYear"><option value="">All years</option></select></label>
+        <label class="filter-field">Sort<select id="briefingSort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+        <button class="text-link" id="clearBriefings" type="button">Clear filters</button>
+      </div>
+      <div id="briefingList" class="briefing-list"></div>
+      <div class="library-paging"><p id="briefingRange" role="status"></p><button class="btn btn-outline" id="moreBriefings" type="button" hidden>Show more briefings</button></div>
+      <noscript><p>Enable JavaScript to browse and play article briefings, or <a href="https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings">download the published audio files</a>.</p></noscript>
+    </div></section>
+  </main>
+
+  <footer><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand-logo" href="index.html"><img src="assets/ajpc-logo-full.png" alt="AJPC — The American Journal of Preventive Cardiology"  width="2000" height="388" decoding="async" /></a><p class="footer-copy">Advancing research, education, and clinical practice in cardiovascular prevention.</p></div>
+    <div><h4>Journal</h4><ul><li><a href="index.html#current-issue">Current issue</a></li><li><a href="index.html#library">All articles</a></li><li><a href="briefings.html">Audio briefings</a></li><li><a href="editorial-board.html">Editorial board</a></li></ul></div>
+    <div><h4>Multimedia</h4><ul><li><a href="videos.html">Video explainers</a></li><li><a href="index.html#interviews">Author interviews</a></li><li><a href="academy.html">AJPC Academy</a></li></ul></div>
+  </div></div><div class="container footer-bottom"><a href="about.html">Content sources &amp; accessibility</a></div></footer>
+  <script src="assets/article-utils.js?v=briefings-1" defer></script>
+  <script src="assets/briefings.js?v=briefings-1" defer></script>
+  <script src="assets/navigation.js?v=redesign-1" defer></script>
+</body>
+</html>

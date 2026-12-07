@@ -112,6 +112,8 @@ For a production journal site, run `sync_ajpc.py` on a schedule, commit or publi
 
 ## Official technical references
 
+Audio briefings are hosted in the [AJPC Briefings release](https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings), with a dedicated [audio library](https://sxa582.github.io/ajpc/briefings.html). To add a recording, [edit the release](https://github.com/sxa582/ajpc/releases/edit/ajpc-briefings), attach an individual MP3 named `PMC12345678.mp3` (using the article's real PMCID), and save. The hourly **Sync briefing release** workflow validates the file and links it to the paper. A newer upload replaces the preferred recording for that paper. See [upload and sync details](docs/automation.md#release-hosted-audio-briefings).
+
 See [Website automations](docs/automation.md) for the ASPC job preview, podcast setup, budget limits, automatic publishing checks, and remaining activation requirements. Automated briefings use OpenAI writing and local Kokoro narration within the configured monthly allowance; eligible new papers publish only after source, factual, and audio checks pass. Set the site's canonical base URL in `config/site.json` before moving to a different domain.
 
 - PMC developer services: https://pmc.ncbi.nlm.nih.gov/tools/developers/

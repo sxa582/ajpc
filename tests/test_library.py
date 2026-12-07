@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 pmc = importlib.import_module('import_pmc')
 content = importlib.import_module('briefing_content')
 policy = importlib.import_module('content_policy')
+media = importlib.import_module('release_media')
 
 
 class LibraryIntegrityTests(unittest.TestCase):
@@ -76,7 +77,29 @@ class LibraryIntegrityTests(unittest.TestCase):
                 content.validate_draft(summary, content.generation_source(article))
                 transcript = (ROOT / podcast['transcript']).read_text(encoding='utf-8')
                 content.validate_narration(summary['script'], transcript)
-                self.assertTrue((ROOT / podcast['audio']).is_file())
+                if podcast.get('audioStorage') == 'github-release':
+                    self.assertTrue(media.safe_release_url(podcast['audio'], 'sxa582/ajpc', 'ajpc-briefings'))
+                    self.assertGreater(podcast['releaseAssetId'], 0)
+                    self.assertRegex(podcast['audioSha256'], r'^[a-f0-9]{64}$')
+                    self.assertGreater(podcast['audioBytes'], 1000)
+                else:
+                    self.assertTrue((ROOT / podcast['audio']).is_file())
+
+    def test_all_release_recordings_have_an_indexed_source_and_verified_asset_metadata(self):
+        podcasts = json.loads((ROOT/'data/podcasts.json').read_text(encoding='utf-8'))
+        for pmcid, recording in podcasts.items():
+            if recording.get('audioStorage') != 'github-release':
+                continue
+            with self.subTest(pmcid=pmcid):
+                article = json.loads((ROOT/f'data/articles/{pmcid}.json').read_text(encoding='utf-8'))
+                # Source updates may supersede a recording; the UI hides stale audio.
+                self.assertRegex(recording['sourceHash'], r'^[a-f0-9]{64}$')
+                self.assertTrue(media.safe_release_url(recording['audio'], 'sxa582/ajpc', 'ajpc-briefings'))
+                self.assertRegex(recording['audioSha256'], r'^[a-f0-9]{64}$')
+                self.assertGreater(recording['releaseAssetId'], 0)
+                self.assertGreater(recording['audioBytes'], 1000)
+                self.assertGreater(recording['durationSeconds'], 0)
+                self.assertNotIn('alternativeRecordings', recording)
 
 
 if __name__ == '__main__':

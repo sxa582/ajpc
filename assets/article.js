@@ -53,7 +53,7 @@
   }
 
   function render(article, podcast, briefings, sourceView) {
-    if (!allowsAutomatedBriefing(article, podcast)) podcast = null;
+    if (!window.AJPCArticleUtils.allowsRecording(article, podcast)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
     const candidate = briefings?.[article.pmcid];
     const briefing = allowsAutomatedBriefing(article, candidate) && article.contentHash && candidate?.sourceHash === article.contentHash ? candidate : null;

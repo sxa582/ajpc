@@ -1,0 +1,42 @@
+name: Sync briefing release
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 * * * *'
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name != 'release' || github.event.release.tag_name == 'ajpc-briefings'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install media validation dependencies
+        run: python -m pip install 'numpy==2.5.5' 'soundfile==0.14.0' 'lxml==6.1.1'
+      - name: Index validated owner uploads
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/manage_briefing_media.py sync
+      - name: Validate library and publish updated audio links
+        run: |
+          python -m unittest discover -s tests -v
+          git config user.name 'AJPC Briefings'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/podcasts.json
+          git diff --cached --quiet || git commit -m 'Index validated release-hosted briefings'
+          git push

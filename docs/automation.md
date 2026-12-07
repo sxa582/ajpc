@@ -66,3 +66,20 @@ Failed attempts are recorded and are not automatically repeated for the same sou
 - [Kokoro implementation and voice interface](https://github.com/hexgrad/kokoro)
 - [Kokoro model release](https://huggingface.co/hexgrad/Kokoro-82M)
 - [PubMed correction and retraction links](https://www.nlm.nih.gov/bsd/policy/errata.html)
+## Release-hosted audio briefings
+
+The public [audio library](https://sxa582.github.io/ajpc/briefings.html) and article players read `data/podcasts.json`. MP3 bytes live in the [AJPC Briefings release](https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings), outside the Pages checkout.
+
+To add more recordings:
+
+1. Open [Edit AJPC Briefings release](https://github.com/sxa582/ajpc/releases/edit/ajpc-briefings).
+2. Attach individual MP3 files named with their article's PMCID: `PMC12345678.mp3` or `PMC12345678-description.mp3`. Do not upload a ZIP. The paper must already exist in the article library.
+3. Save the release. The **Sync briefing release** workflow checks hourly (minute 37; GitHub may delay scheduled runs). To index immediately, open [the workflow](https://github.com/sxa582/ajpc/actions/workflows/sync-briefings.yml) and choose **Run workflow** on `main`.
+
+There is one preferred recording per paper. New owner uploads replace the preferred recording; the provided batch takes precedence over earlier audio. Uploading a replacement under a distinct filename preserves its verified URL and lets the sync choose the newest upload. Do not reuse a filename containing `-auto-`, which is reserved for generated audio awaiting pipeline checks. A supplied replacement does not inherit the earlier recording's transcript or AI validation labels.
+
+The sync reads every release-asset page, checks the uploaded state and SHA-256, decodes audio, rejects silent or invalid files, and matches the PMCID to the indexed source. Bounds are 100 MiB, 10–1,800 seconds, and 40 million decoded samples per recording. Unknown papers and unregistered generated files are skipped. A failed validation preserves the previous published catalogue; deleted release assets become unavailable. Treat release editing access as publishing access: owner-upload permission is enabled in `config/briefing-media.json` under the owner's instruction.
+
+Local batch upload is also supported: `python scripts/manage_briefing_media.py upload-folder --folder "PATH" --git-credential`. It reads the source files without changing them and confirms GitHub's uploaded checksum. GitHub authentication stays in memory. The scheduled workflow uses its built-in `GITHUB_TOKEN`; no additional secret or OpenAI spending is needed for uploading existing recordings.
+
+Automatic podcast generation uses the same release after its existing source, factual, budget, and narration checks pass. It strips the GitHub token from the narration subprocess. Unregistered `-auto-` uploads are never automatically published by the owner-upload scanner. Browsers use native audio playback for release URLs; cross-origin `fetch(HEAD)` is not used as a media availability check.

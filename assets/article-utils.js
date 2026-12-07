@@ -53,5 +53,18 @@
     return 'See the original source license for reuse conditions.';
   };
   target.allowsAutomatedBriefing = (article, briefing) => /^CC BY (3|4)\.0$/.test(article.license || '') || Boolean(briefing?.aiGenerated && briefing.permissionBasis === 'owner-instruction' && article.contentHash && briefing.sourceHash === article.contentHash);
+  target.audioURL = value => {
+    if (typeof value !== 'string') return null;
+    if (/^assets\/podcasts\/PMC\d+[-A-Za-z0-9_.]*\.mp3$/.test(value)) return value;
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && url.hostname === 'github.com' && !url.username && !url.password && !url.search && !url.hash
+        && /^\/sxa582\/ajpc\/releases\/download\/ajpc-briefings\/PMC\d+[-A-Za-z0-9_.]*\.mp3$/.test(url.pathname) ? url.href : null;
+    } catch { return null; }
+  };
+  target.allowsRecording = (article, recording) => Boolean(recording && recording.available !== false && target.audioURL(recording.audio)
+    && (!recording.sourceHash || recording.sourceHash === article.contentHash)
+    && (target.allowsAutomatedBriefing(article, recording) || (recording.ownerProvided && recording.permissionBasis === 'owner-instruction'
+      && article.contentHash && recording.sourceHash === article.contentHash)));
   target.sanitizeHTML = sanitizeHTML;
 })(typeof module === 'object' && module.exports ? module.exports : (window.AJPCArticleUtils = {}));
