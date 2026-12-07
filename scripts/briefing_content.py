@@ -122,7 +122,9 @@ def validate_draft(draft, source):
         quote = re.sub(r'\s+', ' ', str(claim.get('evidenceQuote', ''))).strip()
         section = sections.get(claim.get('sourceSection'), '')
         if not claim.get('claim') or len(quote) < 25 or quote not in section:
-            raise ValueError('A claim has no exact supporting quote in its cited source section')
+            raise ValueError('A claim has no exact supporting quote in its cited source section. '
+                             f'Section: {claim.get("sourceSection")}. Rejected quote: {quote[:500]}. '
+                             'Choose a short, continuous verbatim prose passage from that section; do not concatenate table cells.')
     return draft
 
 
