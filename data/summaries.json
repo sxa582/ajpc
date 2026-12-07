@@ -1091,5 +1091,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13632076": {
+    "sourceHash": "a83f71e067c3c1e5fe7c57fef14085bf05586d9c425b7c06b0e0a737f65356c5",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-07T00:48:47.582444+00:00",
+    "publicationStatusCheckedAt": "2026-12-07T00:48:47.582458+00:00",
+    "transcript": "data/transcripts/PMC13632076-a83f71e067c3c1e5-879875e7.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In an observational analysis of 3,182 adults in the Multi-Ethnic Study of Atherosclerosis followed for an average of 9.6 years, higher scores on the High Fat and Processed Meat pattern were associated with higher odds of coronary artery calcification progression (adjusted OR 1.20, 95% CI 1.01–1.43). Higher Whole Grains and Fruit scores were associated with lower odds of progression (OR 0.87, 95% CI 0.76–0.98). Both progression associations persisted after weighting for dropout. With additional adjustment for body mass index, the High Fat and Processed Meat association weakened and was no longer statistically significant (OR 1.17, 95% CI 0.99–1.40); the Whole Grains and Fruit association remained statistically significant. The association between Whole Grains and Fruit and newly detected calcification was no longer significant after either dropout weighting or body mass index adjustment. Neither of the other two patterns was significantly associated with calcification outcomes. Progression associations differed between White and Black participants, but subgroup estimates were imprecise. Self-reported diet, selective follow-up, and residual confounding limit interpretation; the study does not establish causation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This is an AI-generated AJPC article briefing. It is for education, not personal medical advice. Today's article is “Diet patterns are associated with progression of coronary artery calcification and differ across race and ethnicity: The Multi-Ethnic Study of Atherosclerosis,” by Mohetaboer Momin and colleagues.\n\nThe question was whether people's usual eating patterns were linked to calcium buildup in the arteries of the heart over time. This was an observational study, not a diet trial. The analysis included three thousand one hundred eighty-two adults who were free of clinical cardiovascular disease at enrollment and followed for an average of nine point six years. Researchers identified four eating patterns from food questionnaires and used heart scans to assess new calcification, increases in calcium scores, and how quickly those scores rose.\n\nAfter adjustment for demographic and cardiovascular risk factors, each one point higher score on the High Fat and Processed Meat pattern was associated with twenty percent higher odds of progression. The ninety-five percent confidence interval ranged from one to forty-three percent higher odds. Each one point higher score on the Whole Grains and Fruit pattern was associated with thirteen percent lower odds of progression, with a confidence interval ranging from two to twenty-four percent lower odds. The annual change analysis showed the same directions.\n\nAmong people with no calcium at baseline, higher Whole Grains and Fruit scores were linked to lower odds of newly detected calcium. That result was no longer statistically significant after weighting for dropout or after adjusting for body mass index. The High Fat and Processed Meat pattern was not significantly linked to new calcification. Neither the Vegetables and Fish pattern nor the Beans, Tomatoes, and Refined Grains pattern was significantly associated with the calcification outcomes.\n\nBoth progression associations persisted after weighting for dropout. But after additional adjustment for body mass index, the High Fat and Processed Meat estimate weakened to seventeen percent higher odds, and the confidence interval included no difference. The Whole Grains and Fruit association remained statistically significant. In subgroup analyses, both progression associations were evident among White participants but not statistically clear among Black participants. Those estimates were less precise and do not establish why the groups differed.\n\nDiet was self-reported, participants lost to follow-up tended to have higher baseline risk, and factors not fully accounted for could still explain part of the results. Coronary calcium is a marker of plaque burden, but a change on a scan is not the same outcome as a heart attack or stroke. The study therefore cannot tell us whether changing these eating patterns would alter calcification or prevent those events. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was an observational analysis, so residual confounding remains possible and the results do not establish what would happen if people changed their diets. Dietary intake was self-reported. Participants excluded from the analysis tended to be older and have higher cardiometabolic risk and baseline calcium scores; selective dropout and death may have affected the results and their generalizability. The signal for newly detected calcification did not persist after dropout weighting or body mass index adjustment. With body mass index adjustment, the High Fat and Processed Meat progression estimate weakened and was no longer statistically significant (OR 1.17, 95% CI 0.99–1.40). Subgroup estimates were imprecise and cannot establish the reasons for differences across race and ethnicity. Calcification on imaging is not equivalent to a clinical cardiovascular event.",
+    "claims": [
+      {
+        "claim": "Higher High Fat and Processed Meat scores were associated with higher adjusted odds of progression, while higher Whole Grains and Fruit scores were associated with lower odds.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the High Fat and Processed Meat pattern was positively associated with progression (OR 1.20, 95% CI 1.01–1.43, P = 0.03). The Whole Grains and Fruit pattern was inversely associated with CAC progression (OR 0.87, 95% CI 0.76–0.98, P = 0.03)."
+      },
+      {
+        "claim": "The two patterns showed the same directions of association for higher categories of annual calcium score change.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the High Fat and Processed Meat pattern was positively associated with higher CAC change categories (OR 1.18, 95% CI 1.04–1.34, P = 0.01). The Whole Grains and Fruit pattern was inversely associated with higher CAC change categories (OR 0.91, 95% CI 0.83–0.99, P = 0.03)."
+      },
+      {
+        "claim": "In the primary models, Whole Grains and Fruit was associated with lower odds of new calcification, whereas High Fat and Processed Meat was not significantly associated with new calcification.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the Whole Grains and Fruit dietary pattern was inversely associated with incident CAC when modeled continuously (OR 0.89, 95% CI 0.80–0.99, P = 0.04). The High Fat and Processed Meat pattern was not significantly associated with incident CAC (OR 1.13, 95% CI 0.97–1.32, P = 0.12)."
+      },
+      {
+        "claim": "Dropout weighting removed statistical significance for the new calcification finding, but progression and annual change associations persisted.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Importantly, sensitivity analyses using inverse probability of censoring weighting (IPCW) revealed that associations between the High Fat and Processed Meat and Whole Grains and Fruit patterns with CAC incidence were attenuated and no longer statistically significant. These results suggest that incidence findings are more susceptible to dropout bias. In contrast, associations with CAC progression and annualized change remained robust under IPCW"
+      },
+      {
+        "claim": "With body mass index adjustment, Whole Grains and Fruit was no longer significantly associated with new calcification but remained associated with progression; High Fat and Processed Meat was no longer significantly associated with progression.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The association between the Whole Grains and Fruit dietary pattern and CAC incident is no longer significant. For CAC progression, OR for High-fat and Processed Meat pattern dropped (OR = 1.17; 95% CI: 0.99–1.40, P = 0.057), and OR for the Whole Grains and Fruit pattern stayed the same (OR = 0.879; 95% CI: 0.77–0.99, P = 0.048)."
+      },
+      {
+        "claim": "Neither the Vegetables and Fish pattern nor the Beans, Tomatoes, and Refined Grains pattern had a statistically significant association with calcification outcomes.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "No significant associations were found for the Vegetables and Fish or the Beans, Tomatoes, and Refined Grains patterns."
+      },
+      {
+        "claim": "Progression associations for the two main patterns differed between White and Black participants in the subgroup analysis.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Associations between dietary patterns and CAC progression were evident among White participants but were attenuated among Black participants (P-interaction=0.009 and 0.006, respectively)."
+      },
+      {
+        "claim": "Participants excluded from the analysis tended to be older and have higher baseline risk and calcification scores.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "excluded participants were older, had higher cardiometabolic risk factors and baseline CAC score, consistent with selective attrition due to death and dropout."
+      }
+    ],
+    "pmcid": "PMC13632076",
+    "doi": "10.1016/j.ajpc.2026.101791",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }

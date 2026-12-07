@@ -1538,7 +1538,11 @@
       "sourceHash": "a83f71e067c3c1e5fe7c57fef14085bf05586d9c425b7c06b0e0a737f65356c5",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.06895,
+      "inputTokens": 22880,
+      "outputTokens": 2319
     },
     {
       "id": "79083c83a3064e60b2df8ba986c33344",
@@ -1546,7 +1550,13 @@
       "sourceHash": "235a44e612c1800c618bdc9e47bc0d82d3064681be55ce4a2002c3689811fd77",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The summary and narration describe the 42 participants as having no recorded lipid-lowering treatment claim over six months. The abstract uses that shorthand, but Table 1 defines medication use as a claim that began during the six-month baseline and extended beyond the index date. Say that 42 participants had no treatment recorded under the study’s definition, rather than implying that no claim of any kind appeared during those six months.; Clarify the measurement windows when presenting the two analyses. The main snapshot assessed apheresis within 14 days before the index date, which the narration states but the summary omits. The pathway analysis used three-month intervals as well as a separate apheresis category. Mention both differences so readers and listeners do not assume that the 38.3% and 43.2% estimates differ only because of how apheresis was classified.; The narration discloses Regeneron’s funding and sponsorship of the patient support program but omits that five authors were Regeneron employees and shareholders. Include this material disclosure in the narration rather than leaving it only in the separate limitations field.",
+      "usageSettled": true,
+      "usageUsd": 0.067344,
+      "inputTokens": 20162,
+      "outputTokens": 2702
     }
   ]
 }
