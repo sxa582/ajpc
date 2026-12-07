@@ -70,6 +70,8 @@ Failed attempts are recorded and are not automatically repeated for the same sou
 
 The public [audio library](https://sxa582.github.io/ajpc/briefings.html) and article players read `data/podcasts.json`. MP3 bytes live in the [AJPC Briefings release](https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings), outside the Pages checkout.
 
+After successful article, job, briefing generation, or release-indexing workflows on `main`, **Publish automated site updates** explicitly requests a Pages rebuild. This is required because [commits pushed using `GITHUB_TOKEN` do not trigger branch-based Pages builds](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). The publisher needs only Pages write access and executes no checked-out workflow code. It can also be run manually.
+
 To add more recordings:
 
 1. Open [Edit AJPC Briefings release](https://github.com/sxa582/ajpc/releases/edit/ajpc-briefings).
