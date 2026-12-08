@@ -205,7 +205,11 @@
 .journal-site .briefing { background: var(--charcoal); border-radius: 0; box-shadow: none; }
 .journal-site .editor-column { background: var(--soft); border: 0; }
 .journal-site .topic-grid { gap: 0 28px; border-top: 1px solid var(--line); }
-.journal-site .topic-link { min-height: 100px; padding: 22px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; transform: none; }
+.journal-site .topic-link { min-height: 100px; padding: 22px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; transform: none; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 13px; align-items: center; }
+.journal-site .topic-icon { width: 32px; height: 32px; color: var(--accent); }
+.journal-site .topic-copy { min-width: 0; }
+.journal-site .topic-copy strong, .journal-site .topic-copy span { display: block; }
+.journal-site .topic-copy span { margin-top: 6px; line-height: 1.5; }
 .journal-site .topic-link strong { font: 600 1.15rem/1.35 var(--serif); }
 .journal-site .topic-link:hover { color: var(--accent); background: transparent; transform: none; }
 .journal-site .topic-link span { font-size: .8rem; }
