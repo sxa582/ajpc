@@ -6,6 +6,7 @@ This project converts the supplied AJPC landing-page concept into a static journ
 
 - `index.html` — redesigned AJPC landing page and searchable article library
 - `article.html` — native full-text article reader
+- `aspc-abstracts.html` — searchable ASPC congress collection, with 175 individual abstract pages (see [import and source details](docs/aspc-abstracts.md))
 - `assets/styles.css` — visual system adapted from the supplied template
 - `assets/site.js` — issue feed, search, topic filtering, and internal article links
 - `assets/article.js` — article rendering, table of contents, citation copy, print view, figures, tables, and references
