@@ -3,6 +3,7 @@ import html
 import json
 from pathlib import Path
 from urllib.parse import urljoin
+from share_links import populate_sharing
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -32,6 +33,7 @@ def build(root=ROOT):
         result = template
         for key, value in values.items():
             result = result.replace('{{' + key + '}}', value)
+        result = populate_sharing(result, record['title'], urljoin(base, record['url']))
         (destination / (entry['id'] + '.html')).write_text(result, encoding='utf-8')
     print(f'Built {len(entries)} native ASPC abstract pages')
 
