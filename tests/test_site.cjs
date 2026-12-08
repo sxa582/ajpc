@@ -16,11 +16,12 @@ async function page(hash = '', options = {}) {
   const nav = element();
   const topic = element();
   topic.dataset = { topic: 'Lipids & Atherosclerosis' };
+  const documentListeners = {};
   const document = {
-    getElementById: id => ids[id] || null,
+    getElementById: id => ids[id] || options.elements?.[id] || null,
     querySelector: () => null,
-    querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : [],
-    addEventListener() {}, createElement: element,
+    querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : selector === '[data-podcast-target]' ? (options.podcastButtons || []) : selector === 'audio' ? (options.audios || []) : [],
+    addEventListener(type, handler) { (documentListeners[type] ||= []).push(handler); }, createElement: element,
   };
   const window = { AJPCArticleUtils:require('../assets/article-utils.js'), location: { hash, search: options.query || '' }, matchMedia:()=>({matches:!!options.reducedMotion}), addEventListener() {} };
   const articles = options.articles || [
@@ -33,8 +34,67 @@ async function page(hash = '', options = {}) {
     fetch: async url => ({ ok: !options.failIndex || url.includes('podcasts'), status: 503, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
   });
   await new Promise(resolve => setImmediate(resolve));
-  return { ids, window, nav, topic };
+  return { ids, window, nav, topic, documentListeners };
 }
+
+function playbackFixture() {
+  const status = {hidden: true, textContent: ''};
+  const classes = new Set();
+  const button = {dataset: {podcastTarget: 'issue-podcast-PMC1'}, attributes: {},
+    setAttribute(key, value) { this.attributes[key] = value; },
+    classList: {toggle(name, active) { if (active) classes.add(name); else classes.delete(name); }}};
+  const audio = {paused: true, plays: 0, currentTime: 42,
+    play() { this.plays++; this.paused = false; return Promise.resolve(); },
+    pause() { this.paused = true; }, closest() { return panel; }};
+  const panel = {id: 'issue-podcast-PMC1', hidden: true,
+    querySelector(selector) { return selector === 'audio' ? audio : status; }};
+  const otherAudio = {pauses: 0, pause() { this.pauses++; }};
+  const options = {elements: {[panel.id]: panel}, podcastButtons: [button], audios: [audio, otherAudio]};
+  return {status, button, audio, panel, otherAudio, options, classes};
+}
+
+test('a headphone click starts audio immediately and resumes an open paused player', async () => {
+  const fixture = playbackFixture();
+  const {documentListeners} = await page('', fixture.options);
+  const click = () => documentListeners.click.forEach(handler => handler({target: {closest: () => fixture.button}}));
+  click();
+  assert.equal(fixture.audio.plays, 1);
+  assert.equal(fixture.panel.hidden, false);
+  assert.equal(fixture.button.attributes['aria-expanded'], 'true');
+  fixture.audio.pause();
+  click();
+  assert.equal(fixture.audio.plays, 2);
+  assert.equal(fixture.audio.currentTime, 42);
+  assert.equal(fixture.panel.hidden, false);
+});
+
+test('headphone highlights follow actual media state and other audio pauses', async () => {
+  const fixture = playbackFixture();
+  const {documentListeners} = await page('', fixture.options);
+  const emit = type => documentListeners[type].forEach(handler => handler({target: fixture.audio}));
+  emit('play');
+  assert.equal(fixture.classes.has('playing'), true);
+  assert.equal(fixture.otherAudio.pauses, 1);
+  emit('pause');
+  assert.equal(fixture.classes.has('playing'), false);
+  emit('play'); emit('ended');
+  assert.equal(fixture.classes.has('playing'), false);
+});
+
+test('failed headphone playback keeps controls available and permits retry', async () => {
+  const fixture = playbackFixture();
+  fixture.audio.play = () => Promise.reject(new Error('Unavailable'));
+  const {documentListeners} = await page('', fixture.options);
+  const click = () => documentListeners.click.forEach(handler => handler({target: {closest: () => fixture.button}}));
+  click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(fixture.panel.hidden, false);
+  assert.equal(fixture.status.hidden, false);
+  assert.match(fixture.status.textContent, /download the MP3/);
+  fixture.audio.play = () => Promise.resolve();
+  click();
+  assert.equal(fixture.status.hidden, true);
+});
 
 test('global search opens the library and reveals matching articles', async () => {
   const { ids, window } = await page();
