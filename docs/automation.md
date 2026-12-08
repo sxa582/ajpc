@@ -98,7 +98,7 @@ Future MP4s can be [uploaded to this release](https://github.com/sxa582/ajpc/rel
 
 The homepage embeds the public `@ajpcardio` profile using [X's official timeline widget](https://docs.x.com/x-for-websites/timelines/overview), showing up to three posts inline, with a light theme, X attribution, and `data-dnt="true"`. The post limit avoids a separate timeline scroll area; new posts appear when the page is refreshed. No API key or paid feed service is configured. The direct profile link stays visible if X or a content blocker prevents the timeline from loading. During signed-out Chrome verification, the widget script loaded but X's syndication feed returned HTTP 429 (rate limit exceeded); availability of actual posts depends on X serving the visitor's request.
 
-The sidebar begins with a native expandable Editor-in-Chief message, transcribed from the existing original graphic and linked to it. It opens as readable text above AJPC Briefing. The former duplicate graphic in Journal overview has been removed.
+The sidebar includes a native expandable Editor-in-Chief message, transcribed from the existing original graphic and linked to it. It opens as readable text above AJPC Briefing. The former duplicate graphic in Journal overview has been removed.
 
 An owner-provided October 2026 / Volume 29 cover now appears above the editor message. Its original image bytes are preserved in `assets/ajpc-volume-29-cover.png`. The image opens at full size, and its issue link uses `?volume=29#library` to open the article library with the matching volume filter. The cover is labeled with its own issue date and volume independently of the current-issue heading.
 
