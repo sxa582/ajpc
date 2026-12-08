@@ -432,6 +432,10 @@
         document.getElementById('topicFilter').value = query.get('topic');
         openLibrary();
       }
+      if (query?.has('volume')) {
+        document.getElementById('volumeFilter').value = query.get('volume');
+        openLibrary();
+      }
       if (query?.get('format') === 'audio') {
         document.getElementById('mediaFilter').value = 'audio';
         openLibrary();

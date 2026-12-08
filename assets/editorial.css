@@ -110,6 +110,12 @@
 
 /* Multimedia resources, visually integrated with the issue rather than dashboard cards. */
 .issue-sidebar { display: grid; gap: 20px; padding-top: 7px; min-width: 0; overflow: visible; }
+.journal-site .journal-cover-panel { display: grid; grid-template-columns: minmax(0, 160px) minmax(0, 1fr); grid-column: 1 / -1; align-items: center; gap: 22px; margin: 0; padding: 20px; background: var(--paper); border: 1px solid var(--line); }
+.journal-cover-image { display: block; box-shadow: 0 5px 16px #15151518; }
+.journal-cover-image img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; }
+.journal-cover-panel figcaption { min-width: 0; }
+.journal-cover-panel h2 { margin: 10px 0 5px; font: 600 1.65rem/1.2 var(--serif); letter-spacing: -.025em; }
+.journal-cover-panel p { margin: 0 0 17px; color: var(--muted); font-size: .86rem; }
 .journal-site .editor-message-panel { padding: 0; border-top: 3px solid var(--accent); scroll-margin-top: 68px; }
 .editor-message-panel > summary { display: block; position: relative; padding: 20px 24px; cursor: pointer; list-style: none; }
 .editor-message-panel > summary::-webkit-details-marker { display: none; }
@@ -380,6 +386,8 @@
   .journal-site .podcast-trigger { width: 42px; height: 42px; flex-basis: 42px; }
   .journal-site .paper-abstract { margin-inline: 0; padding: 15px; }
   .issue-sidebar { grid-template-columns: minmax(0, 1fr); gap: 17px; padding: 0; }
+  .journal-site .journal-cover-panel { grid-template-columns: minmax(0, 124px) minmax(0, 1fr); padding: 16px; gap: 16px; }
+  .journal-cover-panel h2 { font-size: 1.4rem; }
   .briefing-panel { grid-row: auto; }
   .panel-title h2 { font-size: 1.7rem; }
   .editorial-panel { padding: 23px; }
