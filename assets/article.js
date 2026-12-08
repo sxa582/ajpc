@@ -84,7 +84,7 @@
     const podcastCard = podcast ? `<div class="article-podcast-card">
       <div class="article-podcast-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0v5a2 2 0 0 1-2 2h-2v-6h3v-1a6 6 0 0 0-12 0v1h3v6H7a2 2 0 0 1-2-2v-5Z"/></svg></div>
       <div class="article-podcast-copy"><strong>${escapeHTML(podcast.title || 'AJPC Briefing')}</strong><span>${escapeHTML(podcast.description || 'Listen to a concise audio briefing for this article.')} ${escapeHTML(podcast.duration || '')}</span></div>
-      <audio controls preload="metadata" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
+      <audio controls preload="metadata" data-audio-title="${escapeHTML(article.title)}" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
       <p class="source-note">Read the source article for full context.</p>
     </div>` : '';
@@ -112,7 +112,7 @@
           <ol>${toc.map(item => `<li data-level="${item.level || 1}"><a href="#${item.id}">${escapeHTML(item.title)}</a></li>`).join('')}</ol>
         </nav>
         <article class="article-body" id="articleBody">
-          ${briefing ? `<aside class="abstract-box"><div class="kicker">Article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Read the full paper for complete findings, methods, and limitations.</p></aside>` : ''}
+          ${briefing ? `<aside class="abstract-box"><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Read the full paper for complete findings, methods, and limitations.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
           ${sourceView ? sourceView.html : ''}
           ${sections.map(sectionHTML).join('')}
@@ -161,6 +161,9 @@
     const doiURL = article.doi ? `https://doi.org/${article.doi}` : '#';
     document.getElementById('doiLink').href = doiURL;
     document.getElementById('doiLink').hidden = !article.doi;
+    const pdf = window.AJPCArticleUtils.pdfURL(article);
+    document.getElementById('pdfLink').hidden = !pdf;
+    if (pdf) document.getElementById('pdfLink').href = pdf;
     ['copyCitation', 'downloadCitation', 'printArticle'].forEach(id => { document.getElementById(id).disabled = false; });
     document.getElementById('doiLinkFooter').href = doiURL;
     document.getElementById('pmcLinkFooter').href = article.pmcUrl || '#';

@@ -28,6 +28,13 @@ class ArticlePreviewTests(unittest.TestCase):
                 self.assertEqual(page.xpath('//meta[@name="twitter:title"]/@content'), [article['title']])
                 self.assertEqual(page.xpath('//meta[@name="citation_title"]/@content'), [article['title']])
                 self.assertEqual(page.xpath('//meta[@name="citation_doi"]/@content'), [article['doi']] if article.get('doi') else [])
+                pdf = builder.pdf_url(article)
+                self.assertTrue(pdf)
+                self.assertEqual(page.xpath('//a[@id="pdfLink"]/@href'), [pdf])
+                self.assertFalse(page.xpath('//a[@id="pdfLink"]/@hidden'))
+                self.assertEqual(page.xpath('//meta[@name="citation_pdf_url"]/@content'), [pdf])
+                if article.get('originalPdfUrl'):
+                    self.assertEqual(pdf, article['originalPdfUrl'])
                 canonical = 'https://sxa582.github.io/ajpc/' + builder.page_name(entry['pmcid'])
                 self.assertEqual(page.xpath('//link[@rel="canonical"]/@href'), [canonical])
                 self.assertEqual(page.xpath('//meta[@property="og:url"]/@content'), [canonical])
