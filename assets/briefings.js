@@ -39,7 +39,7 @@
         </div>
         <div class="briefing-episode-player"><span class="episode-recording-label">Article briefing</span>
           <audio controls preload="none" aria-label="Audio briefing: ${escape(a.title)}" src="${escape(r.audio)}"></audio>
-          <div class="episode-links"><a href="article.html?pmcid=${encodeURIComponent(a.pmcid)}">Read article <span aria-hidden="true">→</span></a><a class="episode-download" href="${escape(r.audio)}" download>Download MP3</a></div>
+          <div class="episode-links"><a href="${utils.articlePath(a.pmcid)}">Read article <span aria-hidden="true">→</span></a><a class="episode-download" href="${escape(r.audio)}" download>Download MP3</a></div>
           <p class="episode-audio-error" role="status" hidden></p>
         </div>
       </article>`;

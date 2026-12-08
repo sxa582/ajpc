@@ -67,6 +67,7 @@
     && (target.allowsAutomatedBriefing(article, recording) || (recording.ownerProvided && recording.permissionBasis === 'owner-instruction'
       && article.contentHash && recording.sourceHash === article.contentHash)));
   target.sanitizeHTML = sanitizeHTML;
+  target.articlePath = pmcid => /^PMC\d+$/.test(String(pmcid || '').toUpperCase()) ? `article-${String(pmcid).toUpperCase()}.html` : null;
   target.videoURL = value => {
     if (typeof value !== 'string') return null;
     try {

@@ -3,6 +3,14 @@ const assert = require('node:assert/strict');
 const { citationRIS, safeURL, licenseMessage, allowsAutomatedBriefing } = require('../assets/article-utils.js');
 const {audioURL, allowsRecording} = require('../assets/article-utils.js');
 const {videoURL, allowsVideo} = require('../assets/article-utils.js');
+const {articlePath} = require('../assets/article-utils.js');
+
+test('article paths use static preview pages and reject invalid identifiers', () => {
+  assert.equal(articlePath('PMC13632076'),'article-PMC13632076.html');
+  assert.equal(articlePath('pmc1'),'article-PMC1.html');
+  assert.equal(articlePath('../PMC1'),null);
+  assert.equal(articlePath('PMC1" onclick="alert(1)'),null);
+});
 
 test('video companions use verified release URLs and hide stale source versions', () => {
   const article = {contentHash:'source'};

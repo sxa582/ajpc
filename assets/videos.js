@@ -17,7 +17,7 @@
         <div class="video-explainer-copy"><div class="kicker">${escape(a.theme)} · ${escape(v.duration)} · Volume ${escape(a.volume)}</div>
           <h2>${escape(v.title)}</h2><h3>${escape(a.title)}</h3><p class="video-authors">${escape(a.authorsShort)}</p>
           <p>A visual companion to the source paper. Read the full article for its methods, results, and limitations.</p>
-          <div class="video-actions"><a class="btn btn-accent" href="article.html?pmcid=${encodeURIComponent(v.pmcid)}">Read the full article</a><a class="btn btn-outline" href="${escape(v.video)}" download>Download video</a></div>
+          <div class="video-actions"><a class="btn btn-accent" href="${window.AJPCArticleUtils.articlePath(v.pmcid)}">Read the full article</a><a class="btn btn-outline" href="${escape(v.video)}" download>Download video</a></div>
         </div></article>`;
     }).join('') || '<p>No video explainers are currently available.</p>';
     const pmcid = new URLSearchParams(location.search).get('pmcid');

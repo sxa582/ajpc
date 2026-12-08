@@ -6,6 +6,7 @@ This project converts the supplied AJPC landing-page concept into a static journ
 
 - `index.html` — redesigned AJPC landing page and searchable article library
 - `article.html` — native full-text article reader
+- `article-PMC….html` — static, paper-specific sharing/citation pages using the native reader (see [preview generation](docs/article-previews.md))
 - `aspc-abstracts.html` — searchable ASPC congress collection, with 175 individual abstract pages (see [import and source details](docs/aspc-abstracts.md))
 - `assets/styles.css` — visual system adapted from the supplied template
 - `assets/site.js` — issue feed, search, topic filtering, and internal article links
@@ -41,6 +42,7 @@ NCBI asks automated clients to identify themselves with a contact email. Set it 
 ```bash
 export NCBI_EMAIL="your-email@journal.org"
 python scripts/sync_ajpc.py --download-assets --keep-going
+python scripts/build_article_pages.py
 ```
 
 On Windows PowerShell:
@@ -48,6 +50,7 @@ On Windows PowerShell:
 ```powershell
 $env:NCBI_EMAIL="your-email@journal.org"
 python scripts/sync_ajpc.py --download-assets --keep-going
+python scripts/build_article_pages.py
 ```
 
 The script paginates all PMC search results, downloads JATS XML through NCBI EFetch, checks each article’s license, and accepts CC BY, CC BY-NC, and CC BY-NC-ND versions 3.0 and 4.0 for the confirmed noncommercial use recorded in `config/site.json`. Other or unverified licenses are excluded and identified in the sync report. Noncommercial-licensed articles retain an exact copy of their original JATS XML and a complete HTML rendering generated with NLM’s pinned stylesheet. SHA-256 checks validate the stored XML and rendered HTML. A text-conservation check rejects missing body/back-matter passages. Figures and supplemental files use official versioned PMC Cloud URLs; original inline graphics missing there are restored from Europe PMC’s public supplementary-file archive, preserving credits and rights notices in the rendered work. Automated rewriting and reference-author enrichment are not applied to these sources. There is no default 1,000-record cap. `--limit N` explicitly limits a refresh; `--pmcid` refreshes selected records. Both retain unrelated existing entries.

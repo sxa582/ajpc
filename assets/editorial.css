@@ -208,6 +208,17 @@
 .journal-site .topic-link { min-height: 100px; padding: 22px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; transform: none; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 13px; align-items: center; }
 .journal-site .topic-icon { width: 32px; height: 32px; color: var(--accent); }
 .journal-site .issue-show-all { margin-top: 22px; min-height: 44px; }
+.journal-site .journal-metrics-source { color: var(--muted); font: 400 .78rem/1.6 var(--sans); margin-top: 14px; }
+.journal-site .journal-metrics-source a, .journal-site .journal-policy-links a, .journal-site .journal-resource-grid a { text-decoration: underline; text-underline-offset: 3px; color: var(--accent); }
+.journal-resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 24px 0 38px; }
+.journal-resource-grid article { border: 1px solid var(--line); border-top: 3px solid var(--accent); padding: 22px; min-width: 0; }
+.journal-resource-grid h3 { font: 600 1.15rem/1.4 var(--serif); margin-top: 0; }
+.journal-resource-grid p { font-size: .9rem; line-height: 1.65; }
+.journal-resource-grid a { display: block; margin-top: 12px; font-size: .85rem; overflow-wrap: anywhere; }
+.journal-policy-links { padding-left: 22px; line-height: 1.8; }
+.journal-policy-links li { margin-bottom: 14px; }
+.loading-reader h1, .loading-reader p { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .journal-resource-grid { grid-template-columns: minmax(0, 1fr); } }
 .journal-site .editorial-article-list:not(.issue-expanded) > .theme-paper:nth-of-type(n+9) { display: none; }
 .journal-site .topic-copy { min-width: 0; }
 .journal-site .topic-copy strong, .journal-site .topic-copy span { display: block; }

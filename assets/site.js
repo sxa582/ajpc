@@ -8,7 +8,7 @@
   const browsing = window.AJPCBrowseState;
   const libraryValues = () => Object.fromEntries(Object.entries(browsing?.fields || {}).map(([key, id]) => [key, document.getElementById(id)?.value || '']));
   const libraryReturnPath = () => browsing?.libraryPath(libraryValues(), visibleCount);
-  const articleURL = (article, context) => `article.html?pmcid=${encodeURIComponent(article.pmcid)}${context === 'library' && browsing ? `&amp;return=${encodeURIComponent(libraryReturnPath())}` : ''}`;
+  const articleURL = (article, context) => `${window.AJPCArticleUtils.articlePath(article.pmcid)}${context === 'library' && browsing ? `?return=${encodeURIComponent(libraryReturnPath())}` : ''}`;
   const abstractText = article => article.abstractText || article.summary || 'An abstract is not available in the local article index.';
   const abstractId = (article, context) => `${context}-abstract-${String(article.pmcid || article.doi || article.title).replace(/[^a-z0-9_-]/gi, '-')}`;
   const dateLabel = value => {
@@ -414,7 +414,7 @@
 
   function rememberLibraryPosition(event) {
     const link = event.target.closest?.('a');
-    if (!link?.closest?.('.library-card') || !link.getAttribute('href')?.startsWith('article.html?')) return;
+    if (!link?.closest?.('.library-card') || !/^article-PMC\d+\.html\?/.test(link.getAttribute('href') || '')) return;
     try { browsing?.remember(window.sessionStorage, libraryReturnPath(), window.scrollY); } catch { /* Storage can be disabled. */ }
   }
   document.addEventListener('pointerdown', rememberLibraryPosition);
