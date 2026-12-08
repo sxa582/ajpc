@@ -185,7 +185,7 @@
 .journal-site .section-heading { border: 0; align-items: end; margin-bottom: 27px; }
 .journal-site .section-heading .kicker { margin-bottom: 7px; }
 .journal-site .library-disclosure { border-top: 1px solid var(--line-dark); }
-.journal-site .library-disclosure > summary { padding-block: 28px; margin: 0; }
+.journal-site .library-disclosure > .section-heading { padding-block: 28px; margin: 0; }
 .journal-site .library-disclosure-content { padding-top: 0; }
 .journal-site .library-grid { display: block; }
 .journal-site .library-card { display: block; min-height: 0; padding: 23px 0; border: 0; border-bottom: 1px solid var(--line); background: var(--paper); box-shadow: none; transform: none; }
@@ -397,7 +397,7 @@
   .journal-site main > section:not(.issue-hero):not(.latest-section):not(.article-hero) { padding-block: 33px; }
   .journal-site .section-heading { align-items: start; gap: 15px; }
   .journal-site .section-heading .native-pill { font-size: .65rem; }
-  .journal-site .library-disclosure > summary { padding-block: 24px; flex-wrap: wrap; }
+  .journal-site .library-disclosure > .section-heading { padding-block: 24px; flex-wrap: wrap; }
   .journal-site .library-controls { padding: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .journal-site .filter-field:first-child { grid-column: 1 / -1; }
   .journal-site .filter-field { min-width: 0; }

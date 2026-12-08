@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=journal-cover-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=library-search-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -126,11 +126,11 @@
     </section>
     <section id="library">
       <div class="container">
-        <details class="library-disclosure reveal">
-          <summary class="section-heading">
+        <div class="library-disclosure reveal">
+          <div class="section-heading">
             <div><div class="kicker">AJPC Open Library</div><h2>All articles</h2></div>
-            <span class="library-summary-meta"><span class="muted" id="libraryCount">Loading…</span><span class="disclosure-icon" aria-hidden="true">+</span></span>
-          </summary>
+            <span class="muted" id="libraryCount" role="status">Loading…</span>
+          </div>
           <div class="library-disclosure-content">
             <p class="feed-status" id="libraryStatus" role="status">Loading the PMC article library…</p>
             <div class="article-library-toolbar library-controls">
@@ -141,9 +141,9 @@
               <label class="filter-field">Format<select id="mediaFilter" aria-label="Filter by format"><option value="">All articles</option><option value="audio">With audio briefing</option></select></label>
               <label class="filter-field">Sort<select id="sortOrder" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
             </div>
-            <div class="library-grid" id="libraryGrid"></div><div class="library-paging"><p id="libraryRange" role="status"></p><button class="btn btn-outline" id="loadMoreArticles" type="button" hidden>Show more articles</button><button class="text-link" id="resetFilters" type="button">Reset filters</button></div>
+            <div class="library-grid" id="libraryGrid" hidden></div><div class="library-paging" id="libraryPaging" hidden><p id="libraryRange" role="status"></p><button class="btn btn-outline" id="loadMoreArticles" type="button" hidden>Show more articles</button><button class="text-link" id="resetFilters" type="button">Reset filters</button></div>
           </div>
-        </details>
+        </div>
       </div>
     </section>
 
@@ -219,7 +219,7 @@
     </div>
   </footer>
   <script src="assets/article-utils.js?v=plain-intro-1" defer></script>
-  <script src="assets/site.js?v=journal-cover-1" defer></script>
+  <script src="assets/site.js?v=library-search-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
   <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

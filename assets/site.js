@@ -135,8 +135,9 @@
     const types = [...new Set(issueArticles.map(article => article.articleType || 'Article'))];
     const preferred = Object.keys(typeLabels);
     types.sort((a,b) => (preferred.includes(a) ? preferred.indexOf(a) : 100) - (preferred.includes(b) ? preferred.indexOf(b) : 100) || a.localeCompare(b));
+    issueType = types.includes('Research Article') ? 'Research Article' : '';
     const filters = document.getElementById('issueTypeFilters');
-    if (filters) filters.innerHTML = ['', ...types].map(type => `<button type="button" data-issue-type="${escapeHTML(type)}" aria-pressed="${String(type === issueType)}" aria-controls="currentIssueThemes">${escapeHTML(typeLabels[type] || type || 'All articles')} (${type ? issueArticles.filter(article => (article.articleType || 'Article') === type).length : issueArticles.length})</button>`).join('');
+    if (filters) filters.innerHTML = [...types, ''].map(type => `<button type="button" data-issue-type="${escapeHTML(type)}" aria-pressed="${String(type === issueType)}" aria-controls="currentIssueThemes">${escapeHTML(typeLabels[type] || type || 'All articles')} (${type ? issueArticles.filter(article => (article.articleType || 'Article') === type).length : issueArticles.length})</button>`).join('');
     const topicFilter = document.getElementById('issueTopicFilter');
     if (topicFilter) {
       const topics = [...new Set(issueArticles.map(article => article.theme).filter(Boolean))].sort();
@@ -155,7 +156,7 @@
   document.getElementById('issueTopicFilter')?.addEventListener('change', renderIssueRows);
   document.getElementById('currentIssueThemes')?.addEventListener('click', event => {
     if (!event.target.closest('[data-issue-reset]')) return;
-    issueType = '';
+    issueType = issueArticles.some(article => article.articleType === 'Research Article') ? 'Research Article' : '';
     const topic = document.getElementById('issueTopicFilter');
     if (topic) topic.value = '';
     renderIssueRows();
@@ -229,6 +230,20 @@
     const sort = document.getElementById('sortOrder')?.value || 'newest';
     if (!grid) return;
     if (!append) visibleCount = 18;
+    const searching = Boolean(search || topic || volume || year || media);
+    grid.hidden = !searching;
+    const paging = document.getElementById('libraryPaging');
+    if (paging) paging.hidden = !searching;
+    if (!searching) {
+      grid.innerHTML = '';
+      renderedCount = 0;
+      if (count) count.textContent = `${articleIndex.length} ${articleIndex.length === 1 ? 'article' : 'articles'}`;
+      const range = document.getElementById('libraryRange');
+      if (range) range.textContent = '';
+      const more = document.getElementById('loadMoreArticles');
+      if (more) more.hidden = true;
+      return;
+    }
     const filtered = articleIndex.filter(article => {
       const haystack = normalized([article.title, article.authorNames?.join(' '), article.authorsShort, article.theme, article.doi, article.pmcid, article.abstractText, article.summary].filter(Boolean).join(' '));
       return (!search || haystack.includes(search)) && (!topic || article.theme === topic)
@@ -349,8 +364,6 @@
   document.getElementById('browseAudio')?.addEventListener('click', browseAudio);
   document.querySelectorAll('[data-browse-audio]').forEach(link => link.addEventListener('click', browseAudio));
   function openLibrary() {
-    const disclosure = document.querySelector('.library-disclosure');
-    if (disclosure) disclosure.open = true;
     if (window.location.hash !== '#library') window.location.hash = '#library';
   }
   document.querySelectorAll('a[href="#library"]').forEach(link => link.addEventListener('click', openLibrary));
@@ -443,11 +456,8 @@
       renderLibrary();
       const status = document.getElementById('libraryStatus');
       if (status) {
-        const updated = data.generatedAt ? new Date(data.generatedAt) : null;
-        const label = updated && !Number.isNaN(updated.valueOf())
-          ? ` Updated ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(updated)}.` : '';
-        const forthcoming = data.forthcomingVolumes?.length ? ` Includes forthcoming volume ${data.forthcomingVolumes.join(', ')} papers.` : '';
-        status.textContent = `${articleIndex.length} open-access articles available from PubMed Central.${label}${forthcoming} Includes CC BY, CC BY-NC, and CC BY-NC-ND articles for this noncommercial site. Noncommercial-licensed full text retains its source XML and uses source-based HTML formatting. See Articles in Press for publisher releases.`;
+        status.textContent = '';
+        status.hidden = true;
       }
     })
     .catch(error => {
@@ -457,10 +467,13 @@
       const grid = document.getElementById('libraryGrid');
       if (featured) featured.innerHTML = '<div class="error-reader">The article library is temporarily unavailable. Please try again shortly.</div>';
       if (issue) issue.innerHTML = '<p class="feed-status">Article feed unavailable.</p>';
-      if (grid) grid.innerHTML = '<div class="empty-state">Please try again shortly or <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/issues">browse AJPC on the publisher’s website</a>.</div>';
+      if (grid) {
+        grid.hidden = false;
+        grid.innerHTML = '<div class="empty-state">Please try again shortly or <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/issues">browse AJPC on the publisher’s website</a>.</div>';
+      }
       const status = document.getElementById('libraryStatus');
       const count = document.getElementById('libraryCount');
-      if (status) status.textContent = 'The article library is temporarily unavailable.';
+      if (status) { status.hidden = false; status.textContent = 'The article library is temporarily unavailable.'; }
       if (count) count.textContent = 'Unavailable';
     });
 })();
