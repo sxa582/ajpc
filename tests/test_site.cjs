@@ -40,7 +40,7 @@ async function page(hash = '', options = {}) {
 function playbackFixture() {
   const status = {hidden: true, textContent: ''};
   const classes = new Set();
-  const button = {dataset: {podcastTarget: 'issue-podcast-PMC1'}, attributes: {},
+  const button = {dataset: {podcastTarget: 'issue-podcast-PMC1', podcastTitle: 'Example paper'}, attributes: {},
     setAttribute(key, value) { this.attributes[key] = value; },
     classList: {toggle(name, active) { if (active) classes.add(name); else classes.delete(name); }}};
   const audio = {paused: true, plays: 0, currentTime: 42,
@@ -53,7 +53,7 @@ function playbackFixture() {
   return {status, button, audio, panel, otherAudio, options, classes};
 }
 
-test('a headphone click starts audio immediately and resumes an open paused player', async () => {
+test('headphones start playback, stop and collapse on the next click, then resume on reopening', async () => {
   const fixture = playbackFixture();
   const {documentListeners} = await page('', fixture.options);
   const click = () => documentListeners.click.forEach(handler => handler({target: {closest: () => fixture.button}}));
@@ -61,7 +61,15 @@ test('a headphone click starts audio immediately and resumes an open paused play
   assert.equal(fixture.audio.plays, 1);
   assert.equal(fixture.panel.hidden, false);
   assert.equal(fixture.button.attributes['aria-expanded'], 'true');
-  fixture.audio.pause();
+  assert.match(fixture.button.attributes['aria-label'], /Stop briefing and close player/);
+  fixture.classes.add('playing');
+  click();
+  assert.equal(fixture.audio.paused, true);
+  assert.equal(fixture.audio.plays, 1);
+  assert.equal(fixture.panel.hidden, true);
+  assert.equal(fixture.button.attributes['aria-expanded'], 'false');
+  assert.equal(fixture.classes.has('playing'), false);
+  assert.equal(fixture.button.attributes['aria-label'], 'Listen to the briefing for Example paper');
   click();
   assert.equal(fixture.audio.plays, 2);
   assert.equal(fixture.audio.currentTime, 42);
@@ -92,6 +100,8 @@ test('failed headphone playback keeps controls available and permits retry', asy
   assert.equal(fixture.status.hidden, false);
   assert.match(fixture.status.textContent, /download the MP3/);
   fixture.audio.play = () => Promise.resolve();
+  click();
+  assert.equal(fixture.panel.hidden, true);
   click();
   assert.equal(fixture.status.hidden, true);
 });
