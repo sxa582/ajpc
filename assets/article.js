@@ -3,7 +3,7 @@
 
   const root = document.getElementById('readerRoot');
   const params = new URLSearchParams(window.location.search);
-  const pmcid = (params.get('pmcid') || '').toUpperCase();
+  const pmcid = (document.body.dataset.pmcid || params.get('pmcid') || '').toUpperCase();
   const returnPath = window.AJPCBrowseState?.safeReturnPath(params.get('return'));
   if (returnPath) {
     const destination = new URL(returnPath, window.location.href);
@@ -191,22 +191,27 @@
       citation_issue: article.issue, citation_firstpage: article.articleNumber };
     Object.entries(metadata).forEach(([name, content]) => {
       if (!content) return;
-      const meta = document.createElement('meta');
-      meta.name = name; meta.content = content; document.head.appendChild(meta);
+      const meta = document.querySelector(`meta[name="${name}"]`) || document.createElement('meta');
+      meta.name = name; meta.content = content; if (!meta.parentNode) document.head.appendChild(meta);
     });
+    document.querySelectorAll('meta[name="citation_author"]').forEach(meta => meta.remove());
     (article.authors || []).forEach(author => {
       const meta = document.createElement('meta');
-      meta.name = 'citation_author'; meta.content = author.display; document.head.appendChild(meta);
+      meta.name = 'citation_author'; meta.content = author.display || [author.given, author.surname].filter(Boolean).join(' '); document.head.appendChild(meta);
     });
-    const canonicalURL = new URL(window.location.href);
-    canonicalURL.hash = '';
-    canonicalURL.search = `?pmcid=${encodeURIComponent(article.pmcid)}`;
-    const canonical = document.createElement('link');
-    canonical.rel = 'canonical'; canonical.href = canonicalURL.href; document.head.appendChild(canonical);
+    const canonicalURL = new URL(window.AJPCArticleUtils.articlePath(article.pmcid), window.location.href);
+    const canonical = document.querySelector('link[rel="canonical"]') || document.createElement('link');
+    canonical.rel = 'canonical'; canonical.href = canonicalURL.href; if (!canonical.parentNode) document.head.appendChild(canonical);
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.content = document.title;
     const ogType = document.querySelector('meta[property="og:type"]');
     if (ogType) ogType.content = 'article';
+    if (!document.body.dataset.pmcid && window.history?.replaceState) {
+      const migrated = new URL(canonicalURL);
+      if (returnPath) migrated.searchParams.set('return', returnPath);
+      migrated.hash = window.location.hash;
+      window.history.replaceState(null, '', migrated);
+    }
 
     const links = [...document.querySelectorAll('.reader-toc a')];
     const observed = sourceView ? sourceView.toc.map(item => document.getElementById(item.id)).filter(Boolean) : [...document.querySelectorAll('.article-section')];

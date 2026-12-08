@@ -30,8 +30,12 @@ jobs:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
         run: python scripts/sync_ajpc.py --download-assets --keep-going --report sync-report.json
+      - name: Build article sharing and citation pages
+        run: python scripts/build_article_pages.py
       - name: Verify article files and preserved source documents
         run: python -m unittest discover -s tests -p test_library.py -v
+      - name: Verify article sharing pages
+        run: python -m unittest discover -s tests -p test_article_pages.py -v
       - name: Save sync report
         if: always()
         uses: actions/upload-artifact@v7
@@ -65,6 +69,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data
           git add sitemap.xml robots.txt
+          git add -- 'article-PMC*.html'
           if [ -d assets/pmc ]; then
             git add assets/pmc
           fi
