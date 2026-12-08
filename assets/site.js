@@ -5,7 +5,10 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
   })[character]);
 
-  const articleURL = article => `article.html?pmcid=${encodeURIComponent(article.pmcid)}`;
+  const browsing = window.AJPCBrowseState;
+  const libraryValues = () => Object.fromEntries(Object.entries(browsing?.fields || {}).map(([key, id]) => [key, document.getElementById(id)?.value || '']));
+  const libraryReturnPath = () => browsing?.libraryPath(libraryValues(), visibleCount);
+  const articleURL = (article, context) => `article.html?pmcid=${encodeURIComponent(article.pmcid)}${context === 'library' && browsing ? `&amp;return=${encodeURIComponent(libraryReturnPath())}` : ''}`;
   const abstractText = article => article.abstractText || article.summary || 'An abstract is not available in the local article index.';
   const abstractId = (article, context) => `${context}-abstract-${String(article.pmcid || article.doi || article.title).replace(/[^a-z0-9_-]/gi, '-')}`;
   const dateLabel = value => {
@@ -54,7 +57,6 @@
       <audio controls preload="none" aria-label="Audio briefing: ${escapeHTML(article.title)}" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <p class="source-note podcast-playback-status" role="status" hidden></p>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
-      ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
       <small>Read the source article for full context.</small>
     </div>`;
   };
@@ -82,6 +84,8 @@
 
   let issueArticles = [];
   let issueType = '';
+  let issueExpanded = false;
+  const initialIssueCount = 8;
   const typeLabels = { 'Research Article':'Research', 'Review Article':'Reviews', 'Editorial':'Editorials', 'Brief Report':'Brief reports', 'Discussion':'Discussion', 'Letter':'Letters' };
   const arrowIcon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
   const playIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg>';
@@ -90,7 +94,7 @@
     ? article.authorNames.slice(0, 3).join(', ') + (article.authorNames.length > 3 ? ', et al.' : '')
     : article.authorsShort || '';
 
-  function renderIssueRows() {
+  function renderIssueRows({displayOnly = false} = {}) {
     const container = document.getElementById('currentIssueThemes');
     if (!container) return;
     const topic = document.getElementById('issueTopicFilter')?.value || '';
@@ -98,6 +102,17 @@
     document.querySelectorAll('[data-issue-type]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.issueType === issueType)));
     const status = document.getElementById('issueResultCount');
     if (status) status.textContent = papers.length === issueArticles.length ? `${papers.length} ${papers.length === 1 ? 'paper' : 'papers'}` : `${papers.length} of ${issueArticles.length} papers`;
+    container.classList.toggle('issue-expanded', issueExpanded);
+    const more = document.getElementById('showIssueArticles');
+    if (more) {
+      more.hidden = papers.length <= initialIssueCount;
+      more.textContent = issueExpanded ? 'Show fewer articles' : `Show all ${papers.length} ${typeLabels[issueType] === 'Research' ? 'research articles' : 'articles'}`;
+      more.setAttribute('aria-expanded', String(issueExpanded));
+    }
+    if (displayOnly) {
+      if (!issueExpanded) container.querySelectorAll(`.theme-paper:nth-of-type(n+${initialIssueCount + 1}) audio`).forEach(audio => audio.pause());
+      return;
+    }
     container.innerHTML = papers.map(article => {
       const panelId = abstractId(article, 'issue');
       const year = (article.published || '').slice(0, 4);
@@ -152,12 +167,19 @@
     const button = event.target.closest('[data-issue-type]');
     if (!button) return;
     issueType = button.dataset.issueType || '';
+    issueExpanded = false;
     renderIssueRows();
   });
-  document.getElementById('issueTopicFilter')?.addEventListener('change', renderIssueRows);
+  document.getElementById('issueTopicFilter')?.addEventListener('change', () => { issueExpanded = false; renderIssueRows(); });
+  document.getElementById('showIssueArticles')?.addEventListener('click', () => {
+    issueExpanded = !issueExpanded;
+    renderIssueRows({displayOnly:true});
+    if (!issueExpanded) document.getElementById('currentIssueHeading')?.scrollIntoView({block:'start'});
+  });
   document.getElementById('currentIssueThemes')?.addEventListener('click', event => {
     if (!event.target.closest('[data-issue-reset]')) return;
     issueType = issueArticles.some(article => article.articleType === 'Research Article') ? 'Research Article' : '';
+    issueExpanded = false;
     const topic = document.getElementById('issueTopicFilter');
     if (topic) topic.value = '';
     renderIssueRows();
@@ -220,7 +242,7 @@
     root.innerHTML = '<p class="source-note">No audio episode is available right now. Browse the article library below.</p>';
   }
 
-  function renderLibrary({ append = false } = {}) {
+  function renderLibrary({ append = false, restore = false } = {}) {
     const grid = document.getElementById('libraryGrid');
     const count = document.getElementById('libraryCount');
     const search = normalized(document.getElementById('librarySearch')?.value || '').trim().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '');
@@ -230,7 +252,11 @@
     const media = document.getElementById('mediaFilter')?.value || '';
     const sort = document.getElementById('sortOrder')?.value || 'newest';
     if (!grid) return;
-    if (!append) visibleCount = 18;
+    if (!append && !restore) visibleCount = 18;
+    if (browsing && window.history?.replaceState) {
+      const path = browsing.libraryPath(libraryValues(), visibleCount).split('#')[0];
+      window.history.replaceState(null, '', path + (window.location.hash || ''));
+    }
     const searching = Boolean(search || topic || volume || year || media);
     grid.hidden = !searching;
     const paging = document.getElementById('libraryPaging');
@@ -267,7 +293,7 @@
         </div>
         <div class="library-actions">
           <button class="abstract-toggle-link" type="button" data-abstract-target="${escapeHTML(panelId)}" aria-expanded="false" aria-controls="${escapeHTML(panelId)}">Show abstract</button>
-          <a class="library-link" href="${articleURL(article)}">Open full text on AJPC →</a>
+          <a class="library-link" href="${articleURL(article, 'library')}">Open full text on AJPC →</a>
         </div>
         ${podcastPlayer(article, 'library')}
       </article>`;
@@ -386,6 +412,14 @@
     }
   }
 
+  function rememberLibraryPosition(event) {
+    const link = event.target.closest?.('a');
+    if (!link?.closest?.('.library-card') || !link.getAttribute('href')?.startsWith('article.html?')) return;
+    try { browsing?.remember(window.sessionStorage, libraryReturnPath(), window.scrollY); } catch { /* Storage can be disabled. */ }
+  }
+  document.addEventListener('pointerdown', rememberLibraryPosition);
+  document.addEventListener('click', rememberLibraryPosition);
+
   document.getElementById('librarySearch')?.addEventListener('input', renderLibrary);
   document.getElementById('topicFilter')?.addEventListener('change', renderLibrary);
   ['volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder'].forEach(id => document.getElementById(id)?.addEventListener('change', renderLibrary));
@@ -502,7 +536,23 @@
         document.getElementById('mediaFilter').value = 'audio';
         openLibrary();
       }
-      renderLibrary();
+      if (query?.has('year')) document.getElementById('yearFilter').value = query.get('year');
+      if (['newest','oldest','title'].includes(query?.get('sort'))) document.getElementById('sortOrder').value = query.get('sort');
+      visibleCount = browsing?.resultLimit(query?.get('limit') || 18) || 18;
+      renderLibrary({restore:true});
+      const returning = query?.get('resume') === '1' || window.performance?.getEntriesByType('navigation')?.[0]?.type === 'back_forward';
+      if (returning && browsing) {
+        let y = null;
+        try { y = browsing.position(window.sessionStorage, libraryReturnPath()); } catch { /* Storage can be disabled. */ }
+        if (y !== null) {
+          Promise.resolve(document.fonts?.ready).then(() => window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
+            const previous = document.documentElement.style.scrollBehavior;
+            document.documentElement.style.scrollBehavior = 'auto';
+            window.scrollTo(0, y);
+            document.documentElement.style.scrollBehavior = previous;
+          })));
+        }
+      }
       const status = document.getElementById('libraryStatus');
       if (status) {
         status.textContent = '';

@@ -5,14 +5,16 @@ const vm = require('node:vm');
 const path = require('node:path');
 
 async function page(hash = '', options = {}) {
-  const element = () => ({ value: '', textContent: '', innerHTML: '', open: false, listeners: {},
+  const element = () => ({ value: '', textContent: '', innerHTML: '', open: false, listeners: {}, attributes: {},
+    setAttribute(name, value) { this.attributes[name] = value; }, getAttribute(name) { return this.attributes[name]; },
+    classList: {toggle() {}}, querySelectorAll() { return []; },
     addEventListener(event, handler) {
       const previous = this.listeners[event];
       this.listeners[event] = previous ? (...args) => { previous(...args); handler(...args); } : handler;
     },
     appendChild() {}, scrollIntoView(options) { this.scrollOptions = options; }, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate', 'showIssueArticles', 'currentIssueHeading'].map(id => [id, element()]));
   const nav = element();
   const topic = element();
   topic.dataset = { topic: 'Lipids & Atherosclerosis' };
@@ -23,7 +25,8 @@ async function page(hash = '', options = {}) {
     querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : selector === '[data-podcast-target]' ? (options.podcastButtons || []) : selector === 'audio' ? (options.audios || []) : [],
     addEventListener(type, handler) { (documentListeners[type] ||= []).push(handler); }, createElement: element,
   };
-  const window = { AJPCArticleUtils:require('../assets/article-utils.js'), location: { hash, search: options.query || '' }, matchMedia:()=>({matches:!!options.reducedMotion}), addEventListener() {} };
+  const window = { AJPCArticleUtils:require('../assets/article-utils.js'), AJPCBrowseState:require('../assets/browse-state.js'), location: { hash, search: options.query || '' }, matchMedia:()=>({matches:!!options.reducedMotion}), addEventListener() {} };
+  window.history = {replaceState(state, title, path) { const url = new URL(path, 'https://example.org/ajpc/'); window.location.hash = url.hash; window.location.search = url.search; }};
   const articles = options.articles || [
     { pmcid: 'PMC1', title: 'Current lipid research', volume: '30', theme: 'Lipids & Atherosclerosis' },
     { pmcid: 'PMC2', title: 'Future diabetes research', volume: '31', theme: 'Obesity & Metabolism' },
@@ -153,6 +156,35 @@ test('current issue excludes forthcoming articles and labels its collection date
   assert.equal(ids.currentIssueLabel.textContent, 'Volume 30 · December 2026');
   assert.equal(ids.libraryStatus.textContent, '');
   assert.equal(ids.libraryStatus.hidden, true);
+});
+
+test('issue expansion toggles controls without rebuilding existing players', async () => {
+  const articles=Array.from({length:22},(_,i)=>({pmcid:`PMC${i+1}`,title:`Paper ${i+1}`,volume:'30',articleType:'Research Article'}));
+  const {ids}=await page('',{articles});
+  const original=ids.currentIssueThemes.innerHTML;
+  assert.equal(ids.showIssueArticles.textContent,'Show all 22 research articles');
+  ids.showIssueArticles.listeners.click();
+  assert.equal(ids.currentIssueThemes.innerHTML,original);
+  assert.equal(ids.showIssueArticles.getAttribute('aria-expanded'),'true');
+  ids.showIssueArticles.listeners.click();
+  assert.equal(ids.currentIssueThemes.innerHTML,original);
+  assert.equal(ids.showIssueArticles.getAttribute('aria-expanded'),'false');
+});
+
+test('restored search keeps filters, sorting, pagination and a safe article return link', async () => {
+  const articles=Array.from({length:45},(_,i)=>({pmcid:`PMC${i+1}`,title:`Paper ${i+1}`,volume:'30',published:'2026-06-01',theme:'General Prevention'}));
+  const {ids,window}=await page('#library',{articles,query:'?q=Paper&topic=General+Prevention&volume=30&year=2026&sort=title&limit=36'});
+  assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g)||[]).length,36);
+  assert.equal(ids.yearFilter.value,'2026');
+  assert.equal(ids.sortOrder.value,'title');
+  const href=ids.libraryGrid.innerHTML.match(/href="([^"]*return=[^"]*)"/)[1].replaceAll('&amp;','&');
+  const destination=new URL(href,'https://example.org/ajpc/');
+  const back=new URL(destination.searchParams.get('return'),'https://example.org/ajpc/');
+  assert.equal(back.searchParams.get('q'),'Paper');
+  assert.equal(back.searchParams.get('topic'),'General Prevention');
+  assert.equal(back.searchParams.get('limit'),'36');
+  ids.librarySearch.value='different'; ids.librarySearch.listeners.input({});
+  assert.equal(new URLSearchParams(window.location.search).get('limit'),null);
 });
 
 test('global search clears topic filters and topic navigation clears old searches', async () => {
