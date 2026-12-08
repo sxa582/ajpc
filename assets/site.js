@@ -54,7 +54,7 @@
       <audio controls preload="none" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
       ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
-      ${podcast.aiGenerated ? '<small>AI-generated narration and summary. Read the source article for full context.</small>' : ''}
+      <small>Read the source article for full context.</small>
     </div>`;
   };
 
@@ -189,7 +189,7 @@
         const waveform = `<svg viewBox="0 0 350 50" fill="none" aria-hidden="true">${bars.map((height,index) => `<path d="M${index * 7.7 + 2} ${25-height/2}v${height}" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" opacity="${index < 22 ? 1 : .34}"/>`).join('')}</svg>`;
         root.innerHTML = `<div class="briefing-wave"><button class="briefing-play" id="featuredPlay" type="button" aria-label="Play briefing: ${escapeHTML(article.title)}" aria-pressed="false" aria-controls="featuredAudio">${playIcon}</button>${waveform}</div>
           <a class="featured-episode" href="${articleURL(article)}" title="${escapeHTML(article.title)}">${escapeHTML(article.title)}</a>
-          <p class="featured-duration">${escapeHTML(podcast.duration || '')}${podcast.aiGenerated ? ' · AI-generated briefing' : ' · Article briefing'}</p>
+          <p class="featured-duration">${escapeHTML(podcast.duration || '')} · Article briefing</p>
           <audio class="featured-audio" id="featuredAudio" controls preload="none" src="${escapeHTML(podcast.audio)}" hidden></audio>`;
         const audio = document.getElementById('featuredAudio');
         const button = document.getElementById('featuredPlay');

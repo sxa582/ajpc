@@ -37,7 +37,7 @@
           <h2><a href="article.html?pmcid=${encodeURIComponent(a.pmcid)}">${escape(a.title)}</a></h2><p class="episode-authors">${escape(authors)}</p>
           <p class="episode-citation"><cite>AJPC.</cite> ${escape(citation)}<span>${escape(a.theme || '')}</span></p>
         </div>
-        <div class="briefing-episode-player"><span class="episode-recording-label">${r.aiGenerated ? 'AI-generated briefing' : 'Supplied recording'}</span>
+        <div class="briefing-episode-player"><span class="episode-recording-label">Article briefing</span>
           <audio controls preload="none" aria-label="Audio briefing: ${escape(a.title)}" src="${escape(r.audio)}"></audio>
           <div class="episode-links"><a href="article.html?pmcid=${encodeURIComponent(a.pmcid)}">Read article <span aria-hidden="true">→</span></a><a class="episode-download" href="${escape(r.audio)}" download>Download MP3</a>${r.transcript ? `<a href="${escape(r.transcript)}">Transcript</a>` : ''}</div>
           <p class="episode-audio-error" role="status" hidden></p>

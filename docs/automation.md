@@ -44,10 +44,12 @@ A manual **voice_smoke_test** dispatch installs the actual narrator and saves a 
 
 - Validate the source license and complete local article text; never substitute an abstract for missing full text or silently truncate oversized papers.
 - Check PubMed for corrections, updates, retractions, and expressions of concern before reservation and again before paid generation.
-- Write a 50–200 word summary, explicit limitations, and a single-narrator script targeting 450–480 words (accepted range 400–530, matching the supplied pipeline) following the supplied AJPC opening, title/author introduction, and closing. Include an AI disclosure and spell out numbers, units, and comparisons for speech.
+- Write a 50–200 word summary, explicit limitations, and a single-narrator script targeting 450–480 words (accepted range 400–530, matching the supplied pipeline) following the supplied AJPC opening, title/author introduction, and closing. Include the educational note and spell out numbers, units, and comparisons for speech. Do not add an AI-generation announcement to the summary or narration.
 - Require 3–8 claims with exact evidence quotes from source sections. A separate model request fact-checks the summary and entire script, including primary versus secondary/exploratory findings and protocol versus observed results.
 - Confirm Kokoro reports complete text coverage, reject missing negations or words, and reject empty, silent, invalid, excessively long, or implausibly short audio. Encode MP3 directly without an intermediate WAV file and verify the MP3 metadata and checksum.
-- Publish the transcript, AI disclosure, source fingerprint, and MP3 only after checks pass. Source changes hide stale generated summaries and audio.
+- Publish the transcript, source fingerprint, and MP3 only after checks pass. Source changes hide stale generated summaries and audio. Internal generation provenance remains available for source checks and duplicate prevention; the public player uses the neutral article-briefing label.
+
+The manual **Revise existing briefing introductions** workflow re-narrates the exact checked scripts with the old production announcement replaced by the educational note. It makes no text-generation requests, keeps study wording and source checks unchanged, excludes owner-supplied recordings, and commits each completed episode with its matching transcript and verified release checksum. It is idempotent and records `introRevision` on revised episodes. The website rebuilds after a successful run.
 
 Text-coverage checks confirm the script supplied to Kokoro, not an independent transcription of its audible pronunciation. Routine editorial spot checks of scientific accuracy and pronunciation remain useful. PubMed notices can lag the publisher.
 
