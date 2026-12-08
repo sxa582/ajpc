@@ -77,7 +77,7 @@
       <audio controls preload="metadata" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
       ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
-      ${podcast.aiGenerated ? '<p class="source-note">AI-generated narration and summary. Read the source article for full context.</p>' : ''}
+      <p class="source-note">Read the source article for full context.</p>
     </div>` : '';
 
     root.innerHTML = `
@@ -103,7 +103,7 @@
           <ol>${toc.map(item => `<li data-level="${item.level || 1}"><a href="#${item.id}">${escapeHTML(item.title)}</a></li>`).join('')}</ol>
         </nav>
         <article class="article-body" id="articleBody">
-          ${briefing ? `<aside class="abstract-box"><div class="kicker">AI-generated article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Automatically generated from this article and checked against its source text. It may contain errors; the full paper below remains authoritative.</p></aside>` : ''}
+          ${briefing ? `<aside class="abstract-box"><div class="kicker">Article briefing</div><h2>At a glance</h2><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Read the full paper for complete findings, methods, and limitations.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
           ${sourceView ? sourceView.html : ''}
           ${sections.map(sectionHTML).join('')}

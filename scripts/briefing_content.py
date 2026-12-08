@@ -7,7 +7,8 @@ import unicodedata
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-DISCLOSURE = 'This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.'
+LEGACY_DISCLOSURE = 'This is an AI-generated AJPC article briefing. It is for education, not personal medical advice.'
+DISCLOSURE = 'This briefing is for education, not personal medical advice.'
 SCRIPT_FORMAT = 'ajpc-kokoro-v1'
 OPENING = 'Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology.'
 CLOSING = 'Thank you for listening to AJPC Briefing.'
@@ -98,8 +99,8 @@ def validate_draft(draft, source):
         count = len(script.split()) if isinstance(script, str) else 0
         raise ValueError(f'Narration must contain {minimum}–{maximum} words (received {count})')
     if modern:
-        if not script.startswith(OPENING) or not script.endswith(CLOSING) or DISCLOSURE not in script:
-            raise ValueError('Narration must retain the AJPC opening, closing, and AI disclosure')
+        if not script.startswith(OPENING) or not script.endswith(CLOSING) or not any(note in script for note in (DISCLOSURE, LEGACY_DISCLOSURE)):
+            raise ValueError('Narration must retain the AJPC opening, closing, and educational note')
         authors = source.get('authors', [])
         intro = normalized_words(script[:1600])
         name = normalized_words(authors[0]) if authors else []
@@ -107,8 +108,8 @@ def validate_draft(draft, source):
             raise ValueError('Narration must introduce the supplied first author')
         if len(authors) > 1 and 'and colleagues' not in script[:1600].lower():
             raise ValueError('Narration must acknowledge the first author and colleagues')
-    elif not script.startswith(DISCLOSURE):
-        raise ValueError('Narration must begin with the AI disclosure')
+    elif not script.startswith((DISCLOSURE, LEGACY_DISCLOSURE)):
+        raise ValueError('Narration must begin with the educational note')
     if any(character.isnumeric() or unicodedata.category(character) == 'Sm' or character in '%‰‱/' for character in script):
         raise ValueError('Narration must use spoken words for numbers, units, and mathematical comparisons')
     if not draft.get('limitations'):

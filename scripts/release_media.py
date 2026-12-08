@@ -164,7 +164,7 @@ def release_fields(asset, config):
     if not safe_release_url(url, config['repository'], config['releaseTag']):
         raise ValueError('Audio URL does not belong to the configured release')
     return {'audio':url, 'audioStorage':'github-release', 'releaseAssetId':asset['id'],
-            'releaseAssetName':asset['name'], 'releaseTag':config['releaseTag']}
+            'releaseAssetName':asset['name'], 'releaseTag':config['releaseTag'], 'uploadedAt':asset.get('created_at', '')}
 
 
 def publish_generated(root, pmcid, source_hash, raw):

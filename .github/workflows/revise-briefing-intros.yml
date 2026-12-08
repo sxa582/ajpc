@@ -1,0 +1,35 @@
+name: Revise existing briefing introductions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  narration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements/podcasts.txt
+      - uses: ./.github/actions/setup-kokoro
+      - name: Validate existing checked scripts
+        run: python -m unittest discover -s tests -v
+      - name: Revise narration without OpenAI requests
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'AJPC Briefings'
+          git config user.email 'actions@users.noreply.github.com'
+          python -u scripts/revise_briefing_intros.py --commit
