@@ -21,7 +21,7 @@
     })[character]);
   }
 
-  const { sanitizeHTML, citationRIS, licenseMessage, allowsAutomatedBriefing } = window.AJPCArticleUtils;
+  const { sanitizeHTML, citationRIS, licenseMessage } = window.AJPCArticleUtils;
 
   const slugify = (value, index) => {
     const slug = String(value || `section-${index + 1}`).toLowerCase()
@@ -62,11 +62,9 @@
     return `${authors}. ${article.title}. ${journalBits}. doi:${article.doi || ''}`.replace(/\s+/g, ' ').trim();
   }
 
-  function render(article, podcast, briefings, sourceView, video) {
+  function render(article, podcast, sourceView, video) {
     if (!window.AJPCArticleUtils.allowsRecording(article, podcast)) podcast = null;
     if (podcast?.sourceHash && podcast.sourceHash !== article.contentHash) podcast = null;
-    const candidate = briefings?.[article.pmcid];
-    const briefing = allowsAutomatedBriefing(article, candidate) && article.contentHash && candidate?.sourceHash === article.contentHash ? candidate : null;
     document.title = `${article.title} | AJPC`;
     const sections = Array.isArray(article.sections) ? article.sections : [];
     const sourceDocument = article.fullTextFormat === 'source-html' && /^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '') ? article.sourceHtml : null;
@@ -112,7 +110,6 @@
           <ol>${toc.map(item => `<li data-level="${item.level || 1}"><a href="#${item.id}">${escapeHTML(item.title)}</a></li>`).join('')}</ol>
         </nav>
         <article class="article-body" id="articleBody">
-          ${briefing ? `<aside class="abstract-box"><p>${escapeHTML(briefing.summary)}</p><p class="source-note">Read the full paper for complete findings, methods, and limitations.</p></aside>` : ''}
           ${abstract ? `<section class="abstract-box article-section" id="abstract"><h2>Abstract</h2>${abstract}</section>` : ''}
           ${sourceView ? sourceView.html : ''}
           ${sections.map(sectionHTML).join('')}
@@ -240,10 +237,9 @@
       return response.json();
     }),
     fetch('data/podcasts.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
-    fetch('data/summaries.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {}).catch(() => ({})),
     fetch('data/videos.json', { cache: 'no-store' }).then(response => response.ok ? response.json() : {videos:[]}).catch(() => ({videos:[]}))
   ])
-    .then(async ([article, podcasts, briefings, videos]) => {
+    .then(async ([article, podcasts, videos]) => {
       let sourceView = null;
       if (article.fullTextFormat === 'source-html') {
         if (!/^data\/fulltext\/PMC\d+\.html$/.test(article.sourceHtml || '')) throw new Error('Invalid article source path');
@@ -252,7 +248,7 @@
         sourceView = window.AJPCSourceReader.prepareSourceDocument(await response.text(), article.sourceHtml);
       }
       const video = videos.videos?.find(v => v.pmcid === pmcid && window.AJPCArticleUtils.allowsVideo(article,v) && /^assets\/videos\/[A-Za-z0-9_-]+\.jpg$/.test(v.poster));
-      render(article, podcasts[pmcid], briefings, sourceView, video);
+      render(article, podcasts[pmcid], sourceView, video);
     })
     .catch(error => {
       console.error(error);
