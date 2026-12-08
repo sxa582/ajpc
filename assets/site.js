@@ -41,7 +41,7 @@
     const podcast = podcastFor(article);
     if (!podcast) return '';
     const playerId = podcastId(article, context);
-    return `<button class="podcast-trigger" type="button" data-podcast-target="${escapeHTML(playerId)}" aria-expanded="false" aria-controls="${escapeHTML(playerId)}" aria-label="Listen to the briefing for ${escapeHTML(article.title)}" title="Listen to ${escapeHTML(podcast.title || 'AJPC Briefing')}">
+    return `<button class="podcast-trigger" type="button" data-podcast-target="${escapeHTML(playerId)}" data-podcast-title="${escapeHTML(article.title)}" aria-expanded="false" aria-controls="${escapeHTML(playerId)}" aria-label="Listen to the briefing for ${escapeHTML(article.title)}" title="Listen to ${escapeHTML(podcast.title || 'AJPC Briefing')}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0v5a2 2 0 0 1-2 2h-2v-6h3v-1a6 6 0 0 0-12 0v1h3v6H7a2 2 0 0 1-2-2v-5Z"/></svg>
     </button>`;
   };
@@ -307,12 +307,24 @@
       if (!player) return;
       const audio = player.querySelector('audio');
       if (!audio) return;
+      const title = podcastToggle.dataset.podcastTitle || 'this article';
+      if (!player.hidden) {
+        audio.pause();
+        player.hidden = true;
+        podcastToggle.setAttribute('aria-expanded', 'false');
+        podcastToggle.setAttribute('aria-label', `Listen to the briefing for ${title}`);
+        podcastToggle.setAttribute('title', `Listen to the briefing for ${title}`);
+        setPodcastPlaying(audio, false);
+        return;
+      }
       player.hidden = false;
       podcastToggle.setAttribute('aria-expanded', 'true');
+      podcastToggle.setAttribute('aria-label', `Stop briefing and close player for ${title}`);
+      podcastToggle.setAttribute('title', `Stop briefing and close player for ${title}`);
       const status = player.querySelector('.podcast-playback-status');
       if (status) status.hidden = true;
       // Keep play inside the click gesture so mobile browsers can start immediately.
-      // Clicking again resumes paused audio and keeps the native controls available.
+      // Reopening a collapsed player resumes from its saved position.
       try {
         audio.play()?.catch(error => {
           if (error?.name !== 'AbortError' && audio.paused) podcastPlaybackError(audio);
