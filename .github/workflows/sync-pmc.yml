@@ -36,6 +36,8 @@ jobs:
         run: python -m unittest discover -s tests -p test_library.py -v
       - name: Verify article sharing pages
         run: python -m unittest discover -s tests -p test_article_pages.py -v
+      - name: Verify article sharing links
+        run: python -m unittest discover -s tests -p test_sharing.py -v
       - name: Save sync report
         if: always()
         uses: actions/upload-artifact@v7

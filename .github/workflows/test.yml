@@ -24,5 +24,6 @@ jobs:
       - run: node --test tests/*.cjs
       - run: node --check assets/site.js
       - run: node --check assets/browse-state.js
+      - run: node --check assets/sharing.js
       - run: node --check assets/aspc-abstracts.js
       - run: node --check assets/source-reader.js && node --check assets/article.js

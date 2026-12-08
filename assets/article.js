@@ -202,6 +202,7 @@
     const canonicalURL = new URL(window.AJPCArticleUtils.articlePath(article.pmcid), window.location.href);
     const canonical = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canonical.rel = 'canonical'; canonical.href = canonicalURL.href; if (!canonical.parentNode) document.head.appendChild(canonical);
+    window.AJPCSharing?.update(document, article.title, canonicalURL.href);
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.content = document.title;
     const ogType = document.querySelector('meta[property="og:type"]');

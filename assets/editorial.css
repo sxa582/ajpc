@@ -218,6 +218,14 @@
 .journal-policy-links { padding-left: 22px; line-height: 1.8; }
 .journal-policy-links li { margin-bottom: 14px; }
 .loading-reader h1, .loading-reader p { overflow-wrap: anywhere; }
+.article-share { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; padding: 16px 0; }
+.article-share[hidden] { display: none; }
+.article-share .share-label { color: var(--muted); font: 600 .8rem/1.4 var(--sans); margin-right: 6px; }
+.article-share a { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 3px; color: var(--accent); font: 600 .8rem/1.4 var(--sans); text-decoration: none; }
+.article-share a:hover, .article-share a:focus-visible { background: var(--soft-red); border-color: var(--accent); }
+.article-share svg { width: 17px; height: 17px; flex: 0 0 17px; }
+@media (max-width: 500px) { .article-share { gap: 7px; } .article-share .share-label { flex-basis: 100%; } .article-share a { padding-inline: 10px; } }
+@media print { .article-share { display: none !important; } }
 @media (max-width: 760px) { .journal-resource-grid { grid-template-columns: minmax(0, 1fr); } }
 .journal-site .editorial-article-list:not(.issue-expanded) > .theme-paper:nth-of-type(n+9) { display: none; }
 .journal-site .topic-copy { min-width: 0; }

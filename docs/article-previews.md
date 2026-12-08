@@ -1,5 +1,7 @@
 # Article previews and journal information
 
+Article and congress-abstract readers include Email, X/Twitter, and LinkedIn sharing links. They use the clean canonical URL and source title, without search-return parameters or fragment identifiers. Static pages work without JavaScript; the legacy reader initializes its links after loading the paper. No external sharing SDK or paid API is used. Clicking a link opens the visitor's mail app or a social composer for them to complete. Source templates contain the button markup; `share_links.py` and `assets/sharing.js` build and update their destinations.
+
 Each indexed paper has a static `article-PMC….html` URL. Its initial HTML includes the source title, abstract preview, authors, publication date, DOI, citation tags, canonical URL, Open Graph/Twitter metadata, and ScholarlyArticle JSON-LD. These pages use the existing native reader, with original source documents, figures, and rights notices. The static abstract fallback remains readable without JavaScript.
 
 `article.html?pmcid=…` bookmarks still load the reader. After a successful load, the browser address moves to the corresponding static page, retaining the library return context and section fragment. All catalogue links and sitemap article entries use the static URLs. No generated medical text or paid API is used for metadata.

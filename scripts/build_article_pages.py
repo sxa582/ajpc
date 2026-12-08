@@ -7,6 +7,7 @@ import html
 import json
 import re
 from pathlib import Path
+from share_links import populate_sharing
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -97,6 +98,7 @@ def build(root=ROOT, entries=None):
         result = re.sub(r'^[ \t]*<(?:title\b[^>]*>.*?</title|meta\b[^>]*(?:name="description"|property="og:[^"]+")[^>]*|link\b[^>]*rel="canonical"[^>]*)>[ \t]*\n', '', template, flags=re.M)
         result = result.replace('</head>', '  ' + head + '\n</head>')
         result = result.replace('data-page="article"', f'data-page="article" data-pmcid="{pmcid}"')
+        result = populate_sharing(result, article['title'], base.rstrip('/') + '/' + page_name(pmcid))
         authors = ', '.join(author.get('display') or ' '.join(filter(None, [author.get('given'), author.get('surname')])) for author in article.get('authors', []))
         credit = ' · '.join(str(article[key]) for key in ('journal', 'published', 'volume', 'doi') if article.get(key))
         rights = html.escape(' '.join(filter(None, [article.get('license'), article.get('copyright')])))
