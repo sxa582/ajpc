@@ -14,6 +14,8 @@ The sync report includes license counts and individual exclusions. `config/site.
 
 The current issue uses collection/print dates, not the highest volume number. Its initial view selects Research when available, with All articles last in the type controls. The library retains forthcoming papers and supports full author, abstract, DOI, PMCID, volume, year, and audio searches. Library controls are always visible; article results appear only after text or a filter is entered, and clearing all criteria hides the results again. Header search, topic links, and volume-specific issue links apply the corresponding criteria directly.
 
+The journal overview displays the owner-provided publication-timelines graphic directly, without a disclosure. `assets/ajpc-publication-timelines.png` retains the original supplied bytes. Desktop uses the full banner; phone layouts show its four panels in a readable two-by-two grid using the same image. The generic five-minute briefing and Meet the people promotional panels have been removed from the homepage.
+
 ## ASPC jobs
 
 `Refresh ASPC job previews` refreshes up to six titles, employers, locations, and source links daily from the public ASPC Career Center. It does not copy full descriptions, application forms, applicant data, logos, or tracking scripts. Applications stay on ASPC.
