@@ -4,6 +4,12 @@ const { citationRIS, safeURL, licenseMessage, allowsAutomatedBriefing } = requir
 const {audioURL, allowsRecording} = require('../assets/article-utils.js');
 const {videoURL, allowsVideo} = require('../assets/article-utils.js');
 const {articlePath} = require('../assets/article-utils.js');
+const {pdfURL} = require('../assets/article-utils.js');
+
+test('PDF access uses the versioned PMC source and rejects malformed identifiers', () => {
+  assert.equal(pdfURL({pmcidVersion:'PMC10037181.1'}),'https://pmc-oa-opendata.s3.amazonaws.com/PMC10037181.1/PMC10037181.1.pdf');
+  for (const version of ['', 'PMC1', 'PMC1.1/../../evil', 'https://evil.test', 'PMC1.1"']) assert.equal(pdfURL({pmcidVersion:version}),null);
+});
 
 test('article paths use static preview pages and reject invalid identifiers', () => {
   assert.equal(articlePath('PMC13632076'),'article-PMC13632076.html');

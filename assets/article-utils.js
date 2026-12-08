@@ -68,6 +68,10 @@
       && article.contentHash && recording.sourceHash === article.contentHash)));
   target.sanitizeHTML = sanitizeHTML;
   target.articlePath = pmcid => /^PMC\d+$/.test(String(pmcid || '').toUpperCase()) ? `article-${String(pmcid).toUpperCase()}.html` : null;
+  target.pdfURL = article => {
+    const version = article.pmcidVersion || '';
+    return /^PMC\d+\.\d+$/.test(version) ? `https://pmc-oa-opendata.s3.amazonaws.com/${version}/${version}.pdf` : null;
+  };
   target.videoURL = value => {
     if (typeof value !== 'string') return null;
     try {

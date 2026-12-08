@@ -30,6 +30,11 @@ def abstract_text(article):
     return re.sub(r'\s+', ' ', ' '.join(paragraphs)).strip()
 
 
+def pdf_url(article):
+    version = article.get('pmcidVersion', '')
+    return f'https://pmc-oa-opendata.s3.amazonaws.com/{version}/{version}.pdf' if re.fullmatch(r'PMC\d+\.\d+', version) else ''
+
+
 def metadata(article, base):
     title = article['title']
     abstract = abstract_text(article)
@@ -56,7 +61,7 @@ def metadata(article, base):
              'citation_publication_date': article.get('published', ''), 'citation_doi': article.get('doi', ''),
              'citation_volume': article.get('volume', ''), 'citation_issue': article.get('issue', ''),
              'citation_firstpage': article.get('articleNumber', ''), 'citation_abstract_html_url': url}
-    pdf = article.get('originalPdfUrl', '')
+    pdf = pdf_url(article)
     if pdf.startswith('https://'):
         names['citation_pdf_url'] = pdf
     tags += [f'<meta name="{key}" content="{escape(value)}" />' for key, value in names.items() if value]
@@ -99,6 +104,10 @@ def build(root=ROOT, entries=None):
         result = result.replace('</head>', '  ' + head + '\n</head>')
         result = result.replace('data-page="article"', f'data-page="article" data-pmcid="{pmcid}"')
         result = populate_sharing(result, article['title'], base.rstrip('/') + '/' + page_name(pmcid))
+        pdf = pdf_url(article)
+        if pdf:
+            result = re.sub(r'(<a id="pdfLink"[^>]*?)href="[^"]*"([^>]*?) hidden>',
+                            lambda m: m[1] + f'href="{html.escape(pdf, quote=True)}"' + m[2] + '>', result)
         authors = ', '.join(author.get('display') or ' '.join(filter(None, [author.get('given'), author.get('surname')])) for author in article.get('authors', []))
         credit = ' · '.join(str(article[key]) for key in ('journal', 'published', 'volume', 'doi') if article.get(key))
         rights = html.escape(' '.join(filter(None, [article.get('license'), article.get('copyright')])))

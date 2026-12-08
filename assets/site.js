@@ -214,7 +214,7 @@
         root.innerHTML = `<div class="briefing-wave"><button class="briefing-play" id="featuredPlay" type="button" aria-label="Play briefing: ${escapeHTML(article.title)}" aria-pressed="false" aria-controls="featuredAudio">${playIcon}</button>${waveform}</div>
           <a class="featured-episode" href="${articleURL(article)}" title="${escapeHTML(article.title)}">${escapeHTML(article.title)}</a>
           <p class="featured-duration">${escapeHTML(podcast.duration || '')} · Article briefing</p>
-          <audio class="featured-audio" id="featuredAudio" controls preload="none" src="${escapeHTML(podcast.audio)}" hidden></audio>`;
+          <audio class="featured-audio" id="featuredAudio" controls preload="none" data-audio-title="${escapeHTML(article.title)}" src="${escapeHTML(podcast.audio)}" hidden></audio>`;
         const audio = document.getElementById('featuredAudio');
         const button = document.getElementById('featuredPlay');
         const setPlaying = playing => {
