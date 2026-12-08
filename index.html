@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=library-search-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=compact-library-2" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -115,31 +115,34 @@
       </div>
     </section>
     <section class="lead-section" id="research">
-      <details class="container journal-overview"><summary>Journal overview</summary><div class="lead-grid">
-        <figure class="journal-performance reveal">
-          <img
-            src="assets/ajpc-journal-performance-banner1.png"
-            alt="AJPC, the official journal of the American Society for Preventive Cardiology. Submission to first decision: 8 days; submission to decision after review: 52 days; submission to acceptance: 96 days; acceptance to online publication: 2 days."
-           width="1999" height="448" decoding="async" loading="lazy" />
+      <div class="container journal-overview">
+        <figure class="journal-performance">
+          <img class="journal-overview-wide" src="assets/ajpc-publication-timelines.png" alt="Submission to first decision: 8 days; submission to decision after review: 52 days; submission to acceptance: 96 days; acceptance to online publication: 2 days." width="2134" height="366" decoding="async" loading="lazy" />
+          <div class="journal-overview-mobile">
+            <div class="journal-metric-panel" style="--panel:0"><img src="assets/ajpc-publication-timelines.png" alt="Submission to first decision: 8 days" width="2134" height="366" loading="lazy" /></div>
+            <div class="journal-metric-panel" style="--panel:1"><img src="assets/ajpc-publication-timelines.png" alt="Submission to decision after review: 52 days" width="2134" height="366" loading="lazy" /></div>
+            <div class="journal-metric-panel" style="--panel:2"><img src="assets/ajpc-publication-timelines.png" alt="Submission to acceptance: 96 days" width="2134" height="366" loading="lazy" /></div>
+            <div class="journal-metric-panel" style="--panel:3"><img src="assets/ajpc-publication-timelines.png" alt="Acceptance to online publication: 2 days" width="2134" height="366" loading="lazy" /></div>
+          </div>
         </figure>
-      </div></details>
+      </div>
     </section>
     <section id="library">
       <div class="container">
         <div class="library-disclosure reveal">
           <div class="section-heading">
             <div><div class="kicker">AJPC Open Library</div><h2>All articles</h2></div>
-            <span class="muted" id="libraryCount" role="status">Loading…</span>
+            <span class="muted" id="libraryCount" role="status" hidden></span>
           </div>
           <div class="library-disclosure-content">
             <p class="feed-status" id="libraryStatus" role="status">Loading the PMC article library…</p>
-            <div class="article-library-toolbar library-controls">
-              <label class="filter-field">Search articles<input id="librarySearch" type="search" placeholder="Title, author, abstract, DOI, or PMCID" aria-label="Search article library" /></label>
+            <div class="library-search-bar"><label class="filter-field">Search articles<input id="librarySearch" type="search" placeholder="Title, author, abstract, DOI, or PMCID" aria-label="Search article library" autocomplete="off" /></label></div>
+            <div class="article-library-toolbar library-controls" id="libraryRefinements" hidden>
               <label class="filter-field">Topic<select id="topicFilter" aria-label="Filter by topic" autocomplete="off"><option value="">All topics</option></select></label>
-              <label class="filter-field">Volume<select id="volumeFilter" aria-label="Filter by volume"><option value="">All volumes</option></select></label>
-              <label class="filter-field">Year<select id="yearFilter" aria-label="Filter by year"><option value="">All years</option></select></label>
-              <label class="filter-field">Format<select id="mediaFilter" aria-label="Filter by format"><option value="">All articles</option><option value="audio">With audio briefing</option></select></label>
-              <label class="filter-field">Sort<select id="sortOrder" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+              <label class="filter-field">Volume<select id="volumeFilter" aria-label="Filter by volume" autocomplete="off"><option value="">All volumes</option></select></label>
+              <label class="filter-field">Year<select id="yearFilter" aria-label="Filter by year" autocomplete="off"><option value="">All years</option></select></label>
+              <label class="filter-field">Format<select id="mediaFilter" aria-label="Filter by format" autocomplete="off"><option value="">All articles</option><option value="audio">With audio briefing</option></select></label>
+              <label class="filter-field">Sort<select id="sortOrder" aria-label="Sort articles" autocomplete="off"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
             </div>
             <div class="library-grid" id="libraryGrid" hidden></div><div class="library-paging" id="libraryPaging" hidden><p id="libraryRange" role="status"></p><button class="btn btn-outline" id="loadMoreArticles" type="button" hidden>Show more articles</button><button class="text-link" id="resetFilters" type="button">Reset filters</button></div>
           </div>
@@ -152,28 +155,6 @@
       <p>Conversations with AJPC authors are coming soon. In the meantime, explore our video explainer and available article audio briefings.</p>
       <div class="intro-actions"><a class="btn btn-outline" href="videos.html">Watch the video explainer</a><a class="btn btn-outline" href="briefings.html">Browse audio briefings</a></div>
     </div></section>
-
-    <section id="practice">
-      <div class="container practice-grid">
-        <article class="briefing reveal">
-          <div class="kicker" style="color:#ffb8c4">Clinical Briefing</div>
-          <h2>The five-minute prevention briefing</h2>
-          <p>A disciplined summary format that brings the clinical question, main finding, limitations, and practical meaning to the top.</p>
-          <div class="key-points">
-            <div class="key-point"><span>01</span><div><strong>Question</strong><br />What problem did the investigators test?</div></div>
-            <div class="key-point"><span>02</span><div><strong>Findings</strong><br />What is the clearest actionable result?</div></div>
-            <div class="key-point"><span>03</span><div><strong>Meaning</strong><br />How should this influence prevention practice?</div></div>
-          </div>
-          <a class="btn btn-accent" href="#library">Browse articles</a>
-        </article>
-        <aside class="editor-column reveal">
-          <div class="kicker">Explore the journal</div>
-          <h2>Meet the people behind AJPC.</h2>
-          <p>Explore the journal’s editorial leadership and its commitment to cardiovascular prevention research.</p>
-          <a class="btn btn-outline" href="editorial-board.html">Meet the editorial board</a>
-        </aside>
-      </div>
-    </section>
 
     <section class="topics-section" id="topics">
       <div class="container">
@@ -219,7 +200,7 @@
     </div>
   </footer>
   <script src="assets/article-utils.js?v=plain-intro-1" defer></script>
-  <script src="assets/site.js?v=library-search-1" defer></script>
+  <script src="assets/site.js?v=compact-library-2" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
   <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

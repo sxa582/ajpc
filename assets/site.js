@@ -30,6 +30,7 @@
   let podcastIndex = {};
   let visibleCount = 18;
   let renderedCount = 0;
+  let librarySearchEdited = false;
   const normalized = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const podcastFor = article => {
     const podcast = podcastIndex[article.pmcid];
@@ -230,14 +231,17 @@
     const sort = document.getElementById('sortOrder')?.value || 'newest';
     if (!grid) return;
     if (!append) visibleCount = 18;
-    const searching = Boolean(search || topic || volume || year || media);
+    const searching = Boolean(search);
     grid.hidden = !searching;
+    if (count) count.hidden = !searching;
+    const refinements = document.getElementById('libraryRefinements');
+    if (refinements) refinements.hidden = !searching;
     const paging = document.getElementById('libraryPaging');
     if (paging) paging.hidden = !searching;
     if (!searching) {
       grid.innerHTML = '';
       renderedCount = 0;
-      if (count) count.textContent = `${articleIndex.length} ${articleIndex.length === 1 ? 'article' : 'articles'}`;
+      if (count) count.textContent = '';
       const range = document.getElementById('libraryRange');
       if (range) range.textContent = '';
       const more = document.getElementById('loadMoreArticles');
@@ -245,7 +249,7 @@
       return;
     }
     const filtered = articleIndex.filter(article => {
-      const haystack = normalized([article.title, article.authorNames?.join(' '), article.authorsShort, article.theme, article.doi, article.pmcid, article.abstractText, article.summary].filter(Boolean).join(' '));
+      const haystack = normalized([article.title, article.authorNames?.join(' '), article.authorsShort, article.theme, article.doi, article.pmcid, article.abstractText, article.summary, `Volume ${article.volume || ''}`, podcastFor(article) ? 'Audio briefing' : ''].filter(Boolean).join(' '));
       return (!search || haystack.includes(search)) && (!topic || article.theme === topic)
         && (!volume || String(article.volume) === volume) && (!year || article.published?.startsWith(year))
         && (!media || !!podcastFor(article));
@@ -337,7 +341,7 @@
     }
   }
 
-  document.getElementById('librarySearch')?.addEventListener('input', renderLibrary);
+  document.getElementById('librarySearch')?.addEventListener('input', () => { librarySearchEdited = true; renderLibrary(); });
   document.getElementById('topicFilter')?.addEventListener('change', renderLibrary);
   ['volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder'].forEach(id => document.getElementById(id)?.addEventListener('change', renderLibrary));
   document.getElementById('loadMoreArticles')?.addEventListener('click', () => {
@@ -352,10 +356,12 @@
     const sort = document.getElementById('sortOrder');
     if (sort) sort.value = 'newest';
   }
-  document.getElementById('resetFilters')?.addEventListener('click', () => { resetFilters(); renderLibrary(); });
+  document.getElementById('resetFilters')?.addEventListener('click', () => { librarySearchEdited = true; resetFilters(); renderLibrary(); });
   function browseAudio(event) {
     event?.preventDefault();
     resetFilters();
+    librarySearchEdited = true;
+    document.getElementById('librarySearch').value = 'Audio briefing';
     document.getElementById('mediaFilter').value = 'audio';
     openLibrary();
     renderLibrary();
@@ -371,18 +377,29 @@
   window.addEventListener('hashchange', () => {
     if (window.location.hash === '#library') openLibrary();
   });
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    const query = new URLSearchParams(window.location.search || '');
+    if (!query.get('q')?.trim() && !query.get('topic')?.trim() && !query.get('volume')?.trim() && query.get('format') !== 'audio') {
+      librarySearchEdited = false;
+      resetFilters();
+      renderLibrary();
+    }
+  });
   document.querySelectorAll('[data-topic]').forEach(link => link.addEventListener('click', () => {
     resetFilters();
+    librarySearchEdited = true;
     const select = document.getElementById('topicFilter');
     if (select) select.value = link.dataset.topic || '';
     const search = document.getElementById('librarySearch');
-    if (search) search.value = '';
+    if (search) search.value = link.dataset.topic || '';
     renderLibrary();
   }));
 
   document.getElementById('globalSearch')?.addEventListener('submit', event => {
     event.preventDefault();
     const value = document.getElementById('globalSearchInput')?.value || '';
+    librarySearchEdited = true;
     resetFilters();
     const librarySearch = document.getElementById('librarySearch');
     if (librarySearch) librarySearch.value = value;
@@ -434,23 +451,27 @@
       renderFeatured(articleIndex.find(a => a.featured) || articleIndex[0]);
       renderCurrentIssue(data);
       populateTopics();
+      if (!librarySearchEdited) resetFilters();
       const query = typeof URLSearchParams !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
-      if (query?.has('q')) {
+      if (!librarySearchEdited && query?.has('q')) {
         const value = query.get('q');
         document.getElementById('librarySearch').value = value;
         document.getElementById('globalSearchInput').value = value;
         openLibrary();
       }
-      if (query?.has('topic')) {
+      if (!librarySearchEdited && query?.has('topic')) {
         document.getElementById('topicFilter').value = query.get('topic');
+        if (!document.getElementById('librarySearch').value) document.getElementById('librarySearch').value = query.get('topic');
         openLibrary();
       }
-      if (query?.has('volume')) {
+      if (!librarySearchEdited && query?.get('volume') && articleIndex.some(article => String(article.volume) === query.get('volume'))) {
         document.getElementById('volumeFilter').value = query.get('volume');
+        if (!document.getElementById('librarySearch').value) document.getElementById('librarySearch').value = `Volume ${query.get('volume')}`;
         openLibrary();
       }
-      if (query?.get('format') === 'audio') {
+      if (!librarySearchEdited && query?.get('format') === 'audio') {
         document.getElementById('mediaFilter').value = 'audio';
+        if (!document.getElementById('librarySearch').value) document.getElementById('librarySearch').value = 'Audio briefing';
         openLibrary();
       }
       renderLibrary();
@@ -474,6 +495,6 @@
       const status = document.getElementById('libraryStatus');
       const count = document.getElementById('libraryCount');
       if (status) { status.hidden = false; status.textContent = 'The article library is temporarily unavailable.'; }
-      if (count) count.textContent = 'Unavailable';
+      if (count) { count.hidden = false; count.textContent = 'Unavailable'; }
     });
 })();
