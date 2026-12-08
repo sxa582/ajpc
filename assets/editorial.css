@@ -109,8 +109,23 @@
 .journal-site .podcast-player a { font-size: .78rem; line-height: 1.5; }
 
 /* Multimedia resources, visually integrated with the issue rather than dashboard cards. */
-.issue-sidebar { display: grid; gap: 20px; padding-top: 7px; min-width: 0; }
-.issue-sidebar:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.issue-sidebar { display: grid; gap: 20px; padding-top: 7px; min-width: 0; overflow: visible; }
+.journal-site .editor-message-panel { padding: 0; border-top: 3px solid var(--accent); scroll-margin-top: 68px; }
+.editor-message-panel > summary { display: block; position: relative; padding: 20px 24px; cursor: pointer; list-style: none; }
+.editor-message-panel > summary::-webkit-details-marker { display: none; }
+.editor-message-panel > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -5px; }
+.editor-message-heading { display: block; font: 600 1.5rem/1.25 var(--serif); letter-spacing: -.025em; }
+.editor-message-name { display: block; margin-top: 10px; color: var(--muted); font-size: .77rem; line-height: 1.5; }
+.editor-message-toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; color: var(--accent); font-size: .78rem; font-weight: 650; }
+.editor-message-toggle .icon { width: 18px; height: 18px; }
+.editor-message-label-open, .editor-message-panel[open] .editor-message-label-closed { display: none; }
+.editor-message-panel[open] .editor-message-label-open { display: inline; }
+.editor-message-panel[open] .editor-message-toggle .icon { transform: rotate(180deg); }
+.editor-message-body { padding: 0 24px 24px; }
+.editor-message-body p { margin: 0 0 16px; font: 400 .93rem/1.75 var(--sans); }
+.editor-message-body blockquote { margin: 20px 0; padding: 0 0 0 16px; border-left: 3px solid var(--accent); color: var(--accent-dark); font: italic 500 1.15rem/1.6 var(--serif); }
+.editor-message-body .editor-message-signature { font-size: .8rem; color: var(--muted); }
+.editor-message-body .editor-message-signature strong { color: var(--ink); }
 .social-panel { border-top: 3px solid var(--accent); }
 .social-x-mark { width: 33px; flex: 0 0 33px; font-size: 2rem; line-height: 1; color: var(--ink); }
 .social-intro { font-size: .82rem; line-height: 1.5; color: var(--muted); margin: 12px 0 16px; }
@@ -119,7 +134,7 @@
 .social-timeline iframe { max-width: 100% !important; }
 .social-timeline > a { display: block; padding: 22px 0; color: var(--accent); font-size: .85rem; }
 @media (min-width: 1051px) {
-  .issue-sidebar { position: sticky; top: 68px; max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line-dark) transparent; padding-right: 7px; padding-bottom: 12px; }
+  .issue-sidebar { position: sticky; top: var(--sidebar-top, 68px); padding-bottom: 12px; }
 }
 .editorial-panel { background: #f8f6f6; padding: 23px 25px; border-radius: 4px; min-width: 0; }
 .panel-title { display: flex; align-items: center; gap: 15px; }
@@ -314,6 +329,7 @@
   .hero-heart { right: 0; opacity: .2; }
   .issue-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .issue-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .editor-message-panel { grid-column: 1 / -1; }
   .briefing-panel { grid-row: span 2; }
   .sidebar-journal-note { grid-column: 1 / -1; }
   .journal-site .paper-title { font-size: 1.45rem; }

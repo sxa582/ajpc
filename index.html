@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=social-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=editor-message-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -73,7 +73,17 @@
           <div class="issue-browse-tools"><label for="issueTopicFilter">Browse by topic</label><select id="issueTopicFilter"><option value="">All topics</option></select><p id="issueResultCount" role="status"></p></div>
           <div class="theme-groups editorial-article-list" id="currentIssueThemes"><p class="feed-status">Loading current issue papers…</p></div>
         </div>
-        <aside class="issue-sidebar" aria-label="Listen, watch, and explore" tabindex="0">
+        <aside class="issue-sidebar" aria-label="Journal messages, audio, video, and updates">
+          <details class="editorial-panel editor-message-panel" id="editorMessage">
+            <summary><span class="editor-message-heading">Message from the Editor-in-Chief</span><span class="editor-message-name">Khurram Nasir, MD, MSc, MPH</span><span class="editor-message-toggle"><span class="editor-message-label-closed">Read message</span><span class="editor-message-label-open">Close message</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+            <div class="editor-message-body">
+              <p>The <em>American Journal of Preventive Cardiology</em> is committed to advancing the science and practice of cardiovascular prevention. Our goal is to provide a trusted home for rigorous, clinically meaningful, and forward-looking research that improves how cardiovascular disease is predicted, prevented, and treated. As prevention continues to evolve, AJPC aims to bring together investigators, clinicians, educators, and emerging voices across disciplines. We welcome work spanning traditional risk factors, cardiometabolic health, imaging, digital health, artificial intelligence, implementation science, health equity, environmental determinants of cardiovascular health, and new approaches to translating evidence into practice.</p>
+              <p>Beyond publishing high-quality research, AJPC seeks to foster discussion, highlight the people and ideas shaping our field, and help translate new discoveries into better cardiovascular health for patients and communities.</p>
+              <blockquote>We invite you to read, contribute, and help shape the next chapter of preventive cardiology.</blockquote>
+              <p class="editor-message-signature"><strong>Khurram Nasir, MD, MSc, MPH</strong><br />Editor-in-Chief, AJPC<br />Professor, Houston Methodist</p>
+              <a class="panel-link" href="assets/editor-in-chief-message-20260808.png" target="_blank" rel="noopener noreferrer">View original message <span aria-hidden="true">↗</span></a>
+            </div>
+          </details>
           <section class="editorial-panel briefing-panel" aria-labelledby="briefingTitle">
             <div class="panel-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12H3v8h4v-8H4Zm16 0h1v8h-4v-8h3Z"/></svg><h2 id="briefingTitle">AJPC Briefing</h2></div>
             <p class="panel-subtitle">Listen to research in minutes.</p>
@@ -93,7 +103,7 @@
           <section class="editorial-panel social-panel" aria-labelledby="socialPanelTitle">
             <div class="panel-title"><span class="social-x-mark" aria-hidden="true">𝕏</span><h2 id="socialPanelTitle">AJPC on X</h2></div>
             <p class="social-intro">News and conversation from <a href="https://x.com/ajpcardio" target="_blank" rel="noopener noreferrer">@ajpcardio</a>.</p>
-            <div class="social-timeline"><a class="twitter-timeline" data-height="420" data-theme="light" data-chrome="noheader nofooter noborders transparent" data-dnt="true" data-aria-polite="polite" href="https://twitter.com/ajpcardio" target="_blank" rel="noopener noreferrer">Posts by @ajpcardio on X</a></div>
+            <div class="social-timeline"><a class="twitter-timeline" data-tweet-limit="3" data-theme="light" data-chrome="noheader nofooter noborders transparent" data-dnt="true" data-aria-polite="polite" href="https://twitter.com/ajpcardio" target="_blank" rel="noopener noreferrer">Posts by @ajpcardio on X</a></div>
             <a class="panel-link" href="https://x.com/ajpcardio" target="_blank" rel="noopener noreferrer">View @ajpcardio on X <span aria-hidden="true">→</span></a>
           </section>
           <div class="sidebar-journal-note"><span class="kicker">Open science. Shared progress.</span><p>Advancing the science and practice of cardiovascular prevention.</p><a class="panel-link" href="editorial-board.html">Meet the editorial board <span aria-hidden="true">→</span></a></div>
@@ -101,18 +111,12 @@
       </div>
     </section>
     <section class="lead-section" id="research">
-      <details class="container journal-overview"><summary>Journal overview and editor’s message</summary><div class="lead-grid">
+      <details class="container journal-overview"><summary>Journal overview</summary><div class="lead-grid">
         <figure class="journal-performance reveal">
           <img
             src="assets/ajpc-journal-performance-banner1.png"
             alt="AJPC, the official journal of the American Society for Preventive Cardiology. Submission to first decision: 8 days; submission to decision after review: 52 days; submission to acceptance: 96 days; acceptance to online publication: 2 days."
            width="1999" height="448" decoding="async" loading="lazy" />
-        </figure>
-        <figure class="editor-message reveal">
-          <img
-            src="assets/editor-in-chief-message-20260808.png"
-            alt="A message from AJPC Editor-in-Chief Khurram Nasir about the journal's commitment to advancing preventive cardiology research and translating discoveries into better cardiovascular health."
-           width="1930" height="929" decoding="async" loading="lazy" />
         </figure>
       </div></details>
     </section>
@@ -213,6 +217,7 @@
   <script src="assets/article-utils.js?v=plain-intro-1" defer></script>
   <script src="assets/site.js?v=plain-intro-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
+  <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
