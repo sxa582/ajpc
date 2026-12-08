@@ -61,13 +61,15 @@ class Converter:
                 levels = {}
                 for level in abstract.findall('w:lvl', NS):
                     start_node = level.find('w:start', NS)
+                    label_node = level.find('w:lvlText', NS)
                     levels[level.get(W+'ilvl')] = (level.find('w:numFmt', NS).get(W+'val'),
-                        int(start_node.get(W+'val')) if start_node is not None else 1)
+                        int(start_node.get(W+'val')) if start_node is not None else 1,
+                        label_node.get(W+'val') if label_node is not None else '')
                 for override in num.findall('w:lvlOverride', NS):
                     start = override.find('w:startOverride', NS)
                     if start is not None:
                         key = override.get(W+'ilvl')
-                        levels[key] = (levels[key][0], int(start.get(W+'val')))
+                        levels[key] = (levels[key][0], int(start.get(W+'val')), levels[key][2])
                 self.numbers[num.get(W+'numId')] = levels
 
     def validate_source(self):
@@ -150,7 +152,7 @@ class Converter:
             number = num.find('w:numId', NS).get(W+'val')
             level_node = num.find('w:ilvl', NS)
             level = level_node.get(W+'val') if level_node is not None else '0'
-            fmt, start = self.numbers[number][level]
+            fmt, start, label = self.numbers[number][level]
             key = (number, level)
             self.counters[key] = self.counters.get(key, start - 1) + 1
             if fmt == 'bullet':
@@ -158,6 +160,17 @@ class Converter:
             types = {'decimal': '1', 'lowerLetter': 'a', 'upperLetter': 'A', 'lowerRoman': 'i', 'upperRoman': 'I'}
             if fmt not in types:
                 raise ValueError('Unsupported numbering: ' + fmt)
+            # Word autoformatted one numeric range as a list with the label %1.0.
+            # A browser's default 1. marker would silently change the displayed value.
+            if label != '%' + str(int(level) + 1) + '.':
+                if fmt != 'decimal':
+                    raise ValueError('Review custom non-decimal numbering')
+                def substitute(match):
+                    other_level = str(int(match[1]) - 1)
+                    return str(self.counters.get((number, other_level), self.numbers[number][other_level][1]))
+                marker = re.sub(r'%(\d+)', substitute, label)
+                accessible = html.escape(marker + ' ' + visible(p), quote=True)
+                return f'<ol class="source-list custom-number"><li data-marker="{html.escape(marker, quote=True)}" aria-label="{accessible}">{content}</li></ol>'
             return f'<ol class="source-list" type="{types[fmt]}" start="{self.counters[key]}"><li>{content}</li></ol>'
         return f'<p>{content}</p>'
 

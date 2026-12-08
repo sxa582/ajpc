@@ -104,6 +104,31 @@ class ASPCIntegrityTests(unittest.TestCase):
             page = html.parse(str(path))
             self.assertTrue(page.xpath('//nav//a[@href="aspc-abstracts.html"]'), path.name)
 
+    def test_word_numeric_range_list_label_retains_decimal_value(self):
+        # This is a real source range, autoformatted by Word as a numbered list.
+        matches = []
+        for entry in self.index:
+            page = html.parse(str(ROOT / entry['url']))
+            matches.extend(page.xpath('//li[@data-marker]'))
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0].get('data-marker'), '1.0')
+        self.assertEqual(matches[0].get('aria-label'), '1.0 to 5.0)*')
+
+    def test_converter_keeps_custom_word_number_labels(self):
+        w = source.NS['w']
+        document = f'<w:document xmlns:w="{w}"><w:body><w:p><w:pPr><w:numPr><w:ilvl w:val="0"/><w:numId w:val="10"/></w:numPr></w:pPr><w:r><w:t>to 5.0)*</w:t></w:r></w:p></w:body></w:document>'
+        numbering = f'<w:numbering xmlns:w="{w}"><w:abstractNum w:abstractNumId="0"><w:lvl w:ilvl="0"><w:start w:val="1"/><w:numFmt w:val="decimal"/><w:lvlText w:val="%1.0"/></w:lvl></w:abstractNum><w:num w:numId="10"><w:abstractNumId w:val="0"/></w:num></w:numbering>'
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'range.docx'
+            with ZipFile(path, 'w') as archive:
+                archive.writestr('word/document.xml', document)
+                archive.writestr('word/numbering.xml', numbering)
+                archive.writestr('word/_rels/document.xml.rels', '<Relationships/>')
+            converter = source.Converter(path)
+            result = converter.paragraph(converter.doc.find('w:body/w:p', source.NS))
+            self.assertIn('data-marker="1.0"', result)
+            self.assertIn('aria-label="1.0 to 5.0)*"', result)
+
 
 if __name__ == '__main__':
     unittest.main()
