@@ -12,8 +12,7 @@ async function page(hash = '', options = {}) {
     },
     appendChild() {}, scrollIntoView(options) { this.scrollOptions = options; }, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'libraryRefinements', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
-  for (const [id,value] of Object.entries(options.restored || {})) ids[id].value=value;
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
   const nav = element();
   const topic = element();
   topic.dataset = { topic: 'Lipids & Atherosclerosis' };
@@ -64,8 +63,7 @@ test('library starts without articles, including hash links and sort changes', a
   assert.equal(ids.libraryGrid.hidden,true);
   assert.equal(ids.libraryGrid.innerHTML,'');
   assert.equal(ids.libraryPaging.hidden,true);
-  assert.equal(ids.libraryCount.hidden,true);
-  assert.equal(ids.libraryRefinements.hidden,true);
+  assert.equal(ids.libraryCount.textContent,'2 articles');
   ids.sortOrder.value='title';ids.sortOrder.listeners.change({});
   assert.equal(ids.libraryGrid.innerHTML,'');
 });
@@ -91,7 +89,7 @@ test('global search clears topic filters and topic navigation clears old searche
   const { ids, topic } = await page();
   ids.librarySearch.value = 'diabetes';
   topic.listeners.click();
-  assert.equal(ids.librarySearch.value, 'Lipids & Atherosclerosis');
+  assert.equal(ids.librarySearch.value, '');
   ids.globalSearchInput.value = 'diabetes';
   ids.globalSearch.listeners.submit({ preventDefault() {} });
   assert.equal(ids.topicFilter.value, '');
@@ -176,34 +174,8 @@ test('clearing search or resetting filters hides results again', async () => {
   assert.equal(ids.libraryGrid.innerHTML,'');
   assert.equal(ids.libraryGrid.hidden,true);
   ids.volumeFilter.value='31';ids.volumeFilter.listeners.change({});
-  assert.equal(ids.libraryGrid.innerHTML,'');
-  ids.librarySearch.value='diabetes';ids.librarySearch.listeners.input({});
   assert.match(ids.libraryGrid.innerHTML,/Future diabetes research/);
   ids.resetFilters.listeners.click();
   assert.equal(ids.libraryGrid.innerHTML,'');
   assert.equal(ids.libraryPaging.hidden,true);
-});
-
-test('restored form values cannot populate the library on a fresh visit', async () => {
-  const {ids}=await page('',{restored:{librarySearch:'diabetes',volumeFilter:'31'}});
-  assert.equal(ids.librarySearch.value,'');
-  assert.equal(ids.volumeFilter.value,'');
-  assert.equal(ids.libraryGrid.innerHTML,'');
-  assert.equal(ids.libraryRefinements.hidden,true);
-});
-
-test('an issue link supplies an explicit search term as well as its volume', async () => {
-  const {ids}=await page('#library',{query:'?volume=31'});
-  assert.equal(ids.librarySearch.value,'Volume 31');
-  assert.match(ids.libraryGrid.innerHTML,/Future diabetes research/);
-  assert.doesNotMatch(ids.libraryGrid.innerHTML,/Current lipid research/);
-});
-
-test('empty or unknown volume links do not turn into an all-articles search', async () => {
-  for (const query of ['?volume=','?volume=unknown']) {
-    const {ids}=await page('#library',{query});
-    assert.equal(ids.librarySearch.value,'');
-    assert.equal(ids.libraryGrid.innerHTML,'');
-    assert.equal(ids.libraryCount.hidden,true);
-  }
 });

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=compact-library-2" />
+  <link rel="stylesheet" href="assets/editorial.css?v=overview-banner-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -132,17 +132,17 @@
         <div class="library-disclosure reveal">
           <div class="section-heading">
             <div><div class="kicker">AJPC Open Library</div><h2>All articles</h2></div>
-            <span class="muted" id="libraryCount" role="status" hidden></span>
+            <span class="muted" id="libraryCount" role="status">Loading…</span>
           </div>
           <div class="library-disclosure-content">
             <p class="feed-status" id="libraryStatus" role="status">Loading the PMC article library…</p>
-            <div class="library-search-bar"><label class="filter-field">Search articles<input id="librarySearch" type="search" placeholder="Title, author, abstract, DOI, or PMCID" aria-label="Search article library" autocomplete="off" /></label></div>
-            <div class="article-library-toolbar library-controls" id="libraryRefinements" hidden>
+            <div class="article-library-toolbar library-controls">
+              <label class="filter-field">Search articles<input id="librarySearch" type="search" placeholder="Title, author, abstract, DOI, or PMCID" aria-label="Search article library" /></label>
               <label class="filter-field">Topic<select id="topicFilter" aria-label="Filter by topic" autocomplete="off"><option value="">All topics</option></select></label>
-              <label class="filter-field">Volume<select id="volumeFilter" aria-label="Filter by volume" autocomplete="off"><option value="">All volumes</option></select></label>
-              <label class="filter-field">Year<select id="yearFilter" aria-label="Filter by year" autocomplete="off"><option value="">All years</option></select></label>
-              <label class="filter-field">Format<select id="mediaFilter" aria-label="Filter by format" autocomplete="off"><option value="">All articles</option><option value="audio">With audio briefing</option></select></label>
-              <label class="filter-field">Sort<select id="sortOrder" aria-label="Sort articles" autocomplete="off"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+              <label class="filter-field">Volume<select id="volumeFilter" aria-label="Filter by volume"><option value="">All volumes</option></select></label>
+              <label class="filter-field">Year<select id="yearFilter" aria-label="Filter by year"><option value="">All years</option></select></label>
+              <label class="filter-field">Format<select id="mediaFilter" aria-label="Filter by format"><option value="">All articles</option><option value="audio">With audio briefing</option></select></label>
+              <label class="filter-field">Sort<select id="sortOrder" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
             </div>
             <div class="library-grid" id="libraryGrid" hidden></div><div class="library-paging" id="libraryPaging" hidden><p id="libraryRange" role="status"></p><button class="btn btn-outline" id="loadMoreArticles" type="button" hidden>Show more articles</button><button class="text-link" id="resetFilters" type="button">Reset filters</button></div>
           </div>
@@ -200,7 +200,7 @@
     </div>
   </footer>
   <script src="assets/article-utils.js?v=plain-intro-1" defer></script>
-  <script src="assets/site.js?v=compact-library-2" defer></script>
+  <script src="assets/site.js?v=library-search-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
   <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

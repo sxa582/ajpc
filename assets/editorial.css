@@ -197,10 +197,7 @@
 .journal-site .library-actions { justify-content: flex-end; margin-top: 9px; }
 .journal-site .library-actions .library-link { font-size: .85rem; font-weight: 650; }
 .journal-site .library-abstract { padding: 18px; margin: 15px 0 0; background: var(--soft); border: 0; }
-.journal-site .library-controls { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; padding: 20px; background: var(--soft); border-bottom: 1px solid var(--line); }
-.library-search-bar { padding: 20px; background: var(--soft); border-block: 1px solid var(--line); }
-.library-search-bar .filter-field { display: grid; gap: 8px; font-weight: 600; }
-.library-search-bar input { width: 100%; }
+.journal-site .library-controls { grid-template-columns: minmax(220px, 2fr) repeat(5, minmax(100px, 1fr)); gap: 12px; padding: 20px; background: var(--soft); border-block: 1px solid var(--line); }
 .journal-site .filter-field { font-size: .74rem; }
 .journal-site .filter-field input, .journal-site .filter-field select { font-size: .8rem; min-height: 44px; padding-inline: 9px; border-radius: 2px; }
 .journal-site .native-pill { background: var(--soft); color: var(--muted); border: 0; border-radius: 2px; font-size: .76rem; font-weight: 550; text-transform: none; letter-spacing: 0; }
@@ -403,7 +400,6 @@
   .journal-site .section-heading .native-pill { font-size: .65rem; }
   .journal-site .library-disclosure > .section-heading { padding-block: 24px; flex-wrap: wrap; }
   .journal-site .library-controls { padding: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .library-search-bar { padding: 14px; }
   .journal-site .journal-overview-wide { display: none; }
   .journal-overview-mobile { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .journal-metric-panel { position: relative; overflow: hidden; aspect-ratio: 2134 / 1464; }
