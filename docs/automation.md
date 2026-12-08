@@ -12,7 +12,7 @@ The full set of 760 newly eligible PDFs totals about 1,197 MiB, exceeding GitHub
 
 The sync report includes license counts and individual exclusions. `config/site.json` records the owner’s confirmation that this site is noncommercial.
 
-The current issue uses collection/print dates, not the highest volume number. The library retains forthcoming papers and supports full author, abstract, DOI, PMCID, volume, year, and audio searches.
+The current issue uses collection/print dates, not the highest volume number. Its initial view selects Research when available, with All articles last in the type controls. The library retains forthcoming papers and supports full author, abstract, DOI, PMCID, volume, year, and audio searches. Library controls are always visible; article results appear only after text or a filter is entered, and clearing all criteria hides the results again. Header search, topic links, and volume-specific issue links apply the corresponding criteria directly.
 
 ## ASPC jobs
 

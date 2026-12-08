@@ -12,14 +12,13 @@ async function page(hash = '', options = {}) {
     },
     appendChild() {}, scrollIntoView(options) { this.scrollOptions = options; }, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
-  const disclosure = element();
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate'].map(id => [id, element()]));
   const nav = element();
   const topic = element();
   topic.dataset = { topic: 'Lipids & Atherosclerosis' };
   const document = {
     getElementById: id => ids[id] || null,
-    querySelector: selector => selector === '.library-disclosure' ? disclosure : null,
+    querySelector: () => null,
     querySelectorAll: selector => selector === '[data-topic]' ? [topic] : selector === 'a[href="#library"]' ? [nav, topic] : [],
     addEventListener() {}, createElement: element,
   };
@@ -34,37 +33,45 @@ async function page(hash = '', options = {}) {
     fetch: async url => ({ ok: !options.failIndex || url.includes('podcasts'), status: 503, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
   });
   await new Promise(resolve => setImmediate(resolve));
-  return { ids, disclosure, nav, topic };
+  return { ids, window, nav, topic };
 }
 
 test('global search opens the library and reveals matching articles', async () => {
-  const { ids, disclosure } = await page();
+  const { ids, window } = await page();
   ids.globalSearchInput.value = 'diabetes';
   ids.globalSearch.listeners.submit({ preventDefault() {} });
-  assert.equal(disclosure.open, true);
+  assert.equal(window.location.hash, '#library');
+  assert.equal(ids.libraryGrid.hidden, false);
   assert.match(ids.libraryGrid.innerHTML, /Future diabetes research/);
   assert.doesNotMatch(ids.libraryGrid.innerHTML, /Current lipid research/);
 });
 
-test('topic and library navigation open the disclosure', async () => {
-  const { ids, disclosure, nav, topic } = await page();
+test('library navigation leaves results empty and topic navigation applies a search', async () => {
+  const { ids, window, nav, topic } = await page();
   nav.listeners.click();
-  assert.equal(disclosure.open, true);
-  disclosure.open = false;
+  assert.equal(window.location.hash, '#library');
+  assert.equal(ids.libraryGrid.hidden, true);
   topic.listeners.click();
-  assert.equal(disclosure.open, true);
+  assert.equal(ids.libraryGrid.hidden, false);
   assert.equal(ids.topicFilter.value, 'Lipids & Atherosclerosis');
   assert.match(ids.libraryGrid.innerHTML, /Current lipid research/);
   assert.doesNotMatch(ids.libraryGrid.innerHTML, /Future diabetes research/);
 });
 
-test('library deep links open the disclosure on load', async () => {
-  assert.equal((await page('#library')).disclosure.open, true);
+test('library starts without articles, including hash links and sort changes', async () => {
+  const {ids}=await page('#library');
+  assert.equal(ids.libraryGrid.hidden,true);
+  assert.equal(ids.libraryGrid.innerHTML,'');
+  assert.equal(ids.libraryPaging.hidden,true);
+  assert.equal(ids.libraryCount.textContent,'2 articles');
+  ids.sortOrder.value='title';ids.sortOrder.listeners.change({});
+  assert.equal(ids.libraryGrid.innerHTML,'');
 });
 
 test('an unavailable index replaces loading messages and offers the publisher library', async () => {
   const { ids } = await page('', { failIndex: true });
   assert.equal(ids.libraryCount.textContent, 'Unavailable');
+  assert.equal(ids.libraryGrid.hidden, false);
   assert.match(ids.libraryStatus.textContent, /temporarily unavailable/);
   assert.match(ids.libraryGrid.innerHTML, /https:\/\/www.sciencedirect.com\/journal\/american-journal-of-preventive-cardiology\/issues/);
 });
@@ -74,7 +81,8 @@ test('current issue excludes forthcoming articles and labels its collection date
   assert.match(ids.currentIssueThemes.innerHTML, /Current lipid research/);
   assert.doesNotMatch(ids.currentIssueThemes.innerHTML, /Future diabetes research/);
   assert.equal(ids.currentIssueLabel.textContent, 'Volume 30 · December 2026');
-  assert.match(ids.libraryStatus.textContent, /forthcoming volume 31/);
+  assert.equal(ids.libraryStatus.textContent, '');
+  assert.equal(ids.libraryStatus.hidden, true);
 });
 
 test('global search clears topic filters and topic navigation clears old searches', async () => {
@@ -91,6 +99,7 @@ test('global search clears topic filters and topic navigation clears old searche
 test('library pagination appends cards and resets when filters change', async () => {
   const articles = Array.from({ length: 25 }, (_, index) => ({ pmcid: `PMC${index + 1}`, title: `Paper ${index + 1}`, volume: index < 10 ? '30' : '31', published: '2026-12-01' }));
   const { ids } = await page('', { articles });
+  ids.librarySearch.value='Paper';ids.librarySearch.listeners.input({});
   assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g) || []).length, 18);
   ids.loadMoreArticles.listeners.click();
   assert.equal((ids.libraryGrid.innerHTML.match(/class="library-card"/g) || []).length, 25);
@@ -126,6 +135,9 @@ test('issue type counts are derived from the current volume and combine with top
   assert.match(ids.issueTypeFilters.innerHTML,/All articles \(3\)/);
   assert.match(ids.issueTypeFilters.innerHTML,/Research \(2\)/);
   assert.match(ids.issueTypeFilters.innerHTML,/Reviews \(1\)/);
+  assert.match(ids.issueTypeFilters.innerHTML,/data-issue-type="Research Article" aria-pressed="true"/);
+  assert.ok(ids.issueTypeFilters.innerHTML.indexOf('Research (2)')<ids.issueTypeFilters.innerHTML.indexOf('All articles (3)'));
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/A review paper|Forthcoming research/);
   ids.issueTypeFilters.listeners.click({target:{closest:()=>({dataset:{issueType:'Research Article'}})}});
   assert.match(ids.currentIssueThemes.innerHTML,/A research paper/);
   assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/A review paper|Forthcoming research/);
@@ -138,7 +150,7 @@ test('issue type counts are derived from the current volume and combine with top
 
 test('header search and audio deep links restore useful library filters', async () => {
   const search = await page('#library',{query:'?q=diabetes'});
-  assert.equal(search.disclosure.open,true);
+  assert.equal(search.ids.libraryGrid.hidden,false);
   assert.match(search.ids.libraryGrid.innerHTML,/Future diabetes research/);
   assert.doesNotMatch(search.ids.libraryGrid.innerHTML,/Current lipid research/);
   const audio = await page('#library',{query:'?format=audio'});
@@ -152,4 +164,18 @@ test('search respects reduced-motion preferences when revealing the library', as
   ids.globalSearchInput.value='lipid';
   ids.globalSearch.listeners.submit({preventDefault(){}});
   assert.equal(ids.library.scrollOptions.behavior,'auto');
+});
+
+test('clearing search or resetting filters hides results again', async () => {
+  const {ids}=await page();
+  ids.librarySearch.value='lipid';ids.librarySearch.listeners.input({});
+  assert.match(ids.libraryGrid.innerHTML,/Current lipid research/);
+  ids.librarySearch.value='  ';ids.librarySearch.listeners.input({});
+  assert.equal(ids.libraryGrid.innerHTML,'');
+  assert.equal(ids.libraryGrid.hidden,true);
+  ids.volumeFilter.value='31';ids.volumeFilter.listeners.change({});
+  assert.match(ids.libraryGrid.innerHTML,/Future diabetes research/);
+  ids.resetFilters.listeners.click();
+  assert.equal(ids.libraryGrid.innerHTML,'');
+  assert.equal(ids.libraryPaging.hidden,true);
 });
