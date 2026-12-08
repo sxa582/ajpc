@@ -100,4 +100,6 @@ The homepage embeds the public `@ajpcardio` profile using [X's official timeline
 
 The sidebar begins with a native expandable Editor-in-Chief message, transcribed from the existing original graphic and linked to it. It opens as readable text above AJPC Briefing. The former duplicate graphic in Journal overview has been removed.
 
+An owner-provided October 2026 / Volume 29 cover now appears above the editor message. Its original image bytes are preserved in `assets/ajpc-volume-29-cover.png`. The image opens at full size, and its issue link uses `?volume=29#library` to open the article library with the matching volume filter. The cover is labeled with its own issue date and volume independently of the current-issue heading.
+
 On desktop widths above 1050px, the issue sidebar follows scrolling without an internal scrollbar or height limit. When taller than the viewport, it travels with the page and sticks at its lower or upper edge according to the scroll direction. `assets/sidebar.js` updates its sticky offset and observes height changes from the editor message, audio player, and X widget. Tablets and phones use normal page flow. Sticky positioning stops at the end of the issue section so it cannot overlap later content or the footer.
