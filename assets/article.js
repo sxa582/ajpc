@@ -4,6 +4,16 @@
   const root = document.getElementById('readerRoot');
   const params = new URLSearchParams(window.location.search);
   const pmcid = (params.get('pmcid') || '').toUpperCase();
+  const returnPath = window.AJPCBrowseState?.safeReturnPath(params.get('return'));
+  if (returnPath) {
+    const destination = new URL(returnPath, window.location.href);
+    destination.searchParams.set('resume', '1');
+    const back = document.querySelector('.home-link');
+    if (back) {
+      back.href = `index.html${destination.search}#library`;
+      back.textContent = '← Back to results';
+    }
+  }
 
   function escapeHTML(value) {
     return String(value ?? '').replace(/[&<>'"]/g, character => ({
@@ -76,7 +86,6 @@
       <div class="article-podcast-copy"><strong>${escapeHTML(podcast.title || 'AJPC Briefing')}</strong><span>${escapeHTML(podcast.description || 'Listen to a concise audio briefing for this article.')} ${escapeHTML(podcast.duration || '')}</span></div>
       <audio controls preload="metadata" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
-      ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
       <p class="source-note">Read the source article for full context.</p>
     </div>` : '';
 

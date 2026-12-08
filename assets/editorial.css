@@ -207,6 +207,8 @@
 .journal-site .topic-grid { gap: 0 28px; border-top: 1px solid var(--line); }
 .journal-site .topic-link { min-height: 100px; padding: 22px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; transform: none; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 13px; align-items: center; }
 .journal-site .topic-icon { width: 32px; height: 32px; color: var(--accent); }
+.journal-site .issue-show-all { margin-top: 22px; min-height: 44px; }
+.journal-site .editorial-article-list:not(.issue-expanded) > .theme-paper:nth-of-type(n+9) { display: none; }
 .journal-site .topic-copy { min-width: 0; }
 .journal-site .topic-copy strong, .journal-site .topic-copy span { display: block; }
 .journal-site .topic-copy span { margin-top: 6px; line-height: 1.5; }

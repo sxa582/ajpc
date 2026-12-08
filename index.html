@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=topic-icons-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=browsing-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -46,12 +46,12 @@
       <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press" target="_blank" rel="noopener noreferrer">Articles in Press</a>
       <a href="#library" >All Articles</a>
       <a href="briefings.html">Audio Briefings</a>
-      <a href="#interviews" >Author Interviews</a>
+      <a href="aspc-abstracts.html">ASPC Abstracts</a>
       <a href="videos.html" >Video Explainers</a>
       <details class="nav-dropdown"><summary>Topics <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="#library" data-topic="Lipids &amp; Atherosclerosis">Lipids &amp; Atherosclerosis</a><a href="#library" data-topic="General Prevention">General Prevention</a><a href="#library" data-topic="Obesity &amp; Metabolism">Obesity &amp; Metabolism</a><a href="#library" data-topic="Hypertension">Hypertension</a><a href="#library" data-topic="Lifestyle &amp; Wellness">Lifestyle &amp; Wellness</a><a href="#library" data-topic="Environment &amp; Equity">Environment &amp; Equity</a><a href="#library" data-topic="Policy &amp; Implementation">Policy &amp; Implementation</a><a href="#library" data-topic="Digital Health &amp; AI">Digital Health &amp; AI</a><a href="#topics" >Explore all topics</a></div></details>
       <a href="academy.html" >AJPC Academy</a>
       <details class="nav-dropdown journal-dropdown"><summary>Journal <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu">
-        <a href="aspc-abstracts.html">ASPC Abstracts</a>
+        <a href="#interviews" >Author Interviews</a>
         <a href="#jobs" >Jobs</a>
         <a href="editorial-board.html" >Editorial Board</a>
         <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/publish/guide-for-authors" target="_blank" rel="noopener noreferrer">For Authors</a>
@@ -73,6 +73,7 @@
           <div class="issue-type-filters" id="issueTypeFilters" role="group" aria-label="Filter current issue by article type"></div>
           <div class="issue-browse-tools"><label for="issueTopicFilter">Browse by topic</label><select id="issueTopicFilter"><option value="">All topics</option></select><p id="issueResultCount" role="status"></p></div>
           <div class="theme-groups editorial-article-list" id="currentIssueThemes"><p class="feed-status">Loading current issue papers…</p></div>
+          <button class="btn btn-outline issue-show-all" id="showIssueArticles" type="button" aria-controls="currentIssueThemes" aria-expanded="false" hidden>Show all research articles</button>
         </div>
         <aside class="issue-sidebar" aria-label="Journal messages, audio, video, and updates">
           <figure class="editorial-panel journal-cover-panel">
@@ -200,8 +201,9 @@
       <div class="footer-bottom"><span>Article content retains its original copyright and license.</span><a href="about.html">Content sources &amp; accessibility</a></div>
     </div>
   </footer>
+  <script src="assets/browse-state.js?v=browsing-1" defer></script>
   <script src="assets/article-utils.js?v=plain-intro-1" defer></script>
-  <script src="assets/site.js?v=headphone-toggle-1" defer></script>
+  <script src="assets/site.js?v=browsing-1" defer></script>
   <script src="assets/navigation.js?v=redesign-1" defer></script>
   <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
