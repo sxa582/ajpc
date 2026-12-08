@@ -51,7 +51,8 @@
     const playerId = podcastId(article, context);
     return `<div class="podcast-player" id="${escapeHTML(playerId)}" hidden>
       <div class="podcast-player-label"><strong>${escapeHTML(podcast.title || 'AJPC Briefing')}</strong><span>${escapeHTML(podcast.duration || '')}</span></div>
-      <audio controls preload="none" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
+      <audio controls preload="none" aria-label="Audio briefing: ${escapeHTML(article.title)}" src="${escapeHTML(podcast.audio)}">Your browser does not support audio playback.</audio>
+      <p class="source-note podcast-playback-status" role="status" hidden></p>
       <a href="${escapeHTML(podcast.audio)}" download>Download MP3</a>
       ${podcast.transcript ? `<a href="${escapeHTML(podcast.transcript)}">Read transcript</a>` : ''}
       <small>Read the source article for full context.</small>
@@ -280,16 +281,45 @@
     if (more) more.hidden = renderedCount >= filtered.length;
   }
 
+  function setPodcastPlaying(audio, playing) {
+    const panel = audio.closest?.('.podcast-player');
+    if (!panel) return;
+    const status = panel.querySelector('.podcast-playback-status');
+    if (playing && status) status.hidden = true;
+    document.querySelectorAll('[data-podcast-target]').forEach(button => {
+      if (button.dataset.podcastTarget === panel.id) button.classList.toggle('playing', playing);
+    });
+  }
+
+  function podcastPlaybackError(audio) {
+    setPodcastPlaying(audio, false);
+    const status = audio.closest?.('.podcast-player')?.querySelector('.podcast-playback-status');
+    if (status) {
+      status.textContent = 'Could not start this briefing. Try the audio controls or download the MP3.';
+      status.hidden = false;
+    }
+  }
+
   document.addEventListener('click', event => {
     const podcastToggle = event.target.closest('[data-podcast-target]');
     if (podcastToggle) {
       const player = document.getElementById(podcastToggle.dataset.podcastTarget || '');
       if (!player) return;
-      const expanded = player.hidden;
-      player.hidden = !expanded;
-      podcastToggle.setAttribute('aria-expanded', String(expanded));
-      podcastToggle.classList.toggle('playing', expanded);
-      if (!expanded) player.querySelector('audio')?.pause();
+      const audio = player.querySelector('audio');
+      if (!audio) return;
+      player.hidden = false;
+      podcastToggle.setAttribute('aria-expanded', 'true');
+      const status = player.querySelector('.podcast-playback-status');
+      if (status) status.hidden = true;
+      // Keep play inside the click gesture so mobile browsers can start immediately.
+      // Clicking again resumes paused audio and keeps the native controls available.
+      try {
+        audio.play()?.catch(error => {
+          if (error?.name !== 'AbortError' && audio.paused) podcastPlaybackError(audio);
+        });
+      } catch {
+        podcastPlaybackError(audio);
+      }
       return;
     }
     const toggle = event.target.closest('[data-abstract-target]');
@@ -308,6 +338,13 @@
   });
   document.addEventListener('play', event => {
     document.querySelectorAll('audio').forEach(player => { if (player !== event.target) player.pause(); });
+    setPodcastPlaying(event.target, true);
+  }, true);
+  for (const type of ['pause', 'ended']) {
+    document.addEventListener(type, event => setPodcastPlaying(event.target, false), true);
+  }
+  document.addEventListener('error', event => {
+    if (event.target.closest?.('.podcast-player')) podcastPlaybackError(event.target);
   }, true);
 
   function populateTopics() {
