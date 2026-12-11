@@ -11,7 +11,7 @@ class PressNavigationTests(unittest.TestCase):
             with self.subTest(page=page.name):
                 source = page.read_text(encoding='utf-8')
                 self.assertNotIn('href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press"', source)
-                destination = '../../articles-in-press.html' if page.is_relative_to(ROOT / 'aspc') else 'articles-in-press.html'
+                destination = '../../articles-in-press.html' if page.is_relative_to(ROOT / 'aspc') or page.parent.name == 'templates' else 'articles-in-press.html'
                 self.assertIn('href="' + destination + '"', source)
                 self.assertNotIn('href="articles-in-press.html" target="_blank"', source)
                 self.assertIn('assets/navigation.js?v=press-links-2', source)
