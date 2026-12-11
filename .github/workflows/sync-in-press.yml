@@ -1,0 +1,39 @@
+name: Refresh AJPC RSS articles
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  rss:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test RSS parser and article list
+        run: |
+          python -m unittest discover -s tests -p test_in_press.py -v
+          node --test tests/test_in_press.cjs
+      - name: Refresh all publisher RSS records
+        run: python scripts/sync_in_press.py
+      - name: Publish RSS metadata and list
+        run: |
+          git config user.name 'AJPC RSS Sync'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/in-press.json articles-in-press.html
+          git diff --cached --quiet || git commit -m 'Refresh AJPC publisher RSS articles'
+          git push

@@ -1,0 +1,30 @@
+
+/* Publisher RSS metadata is readable without JavaScript; progressive search/pages are optional. */
+.journal-site .rss-section { padding: 48px 0; border-top: 1px solid var(--line); background: var(--paper); scroll-margin-top: 95px; }
+.rss-intro { max-width: 920px; color: var(--muted); font-size: 1rem; line-height: 1.65; margin: 14px 0 24px; }
+.rss-controls { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 18px; border-bottom: 2px solid var(--ink); padding: 0 0 20px; }
+.rss-controls label { display: grid; gap: 7px; width: min(100%, 490px); font: 600 .9rem var(--sans); }
+.rss-controls input { width: 100%; min-height: 46px; padding: 10px 12px; color: var(--ink); border: 1px solid var(--line-dark); border-radius: 3px; background: var(--paper); font: 400 1rem var(--sans); }
+.rss-controls p { margin: 0 0 9px; color: var(--muted); font-size: .9rem; }
+.rss-article-list { list-style: none; padding: 0; margin: 0 0 22px; }
+.rss-article { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.rss-article[hidden], .rss-controls[hidden], #rss-show-more[hidden] { display: none !important; }
+.rss-article h3 { max-width: 1100px; font: 600 clamp(1.16rem, 1.7vw, 1.45rem)/1.4 var(--serif); letter-spacing: -.015em; margin: 6px 0 10px; overflow-wrap: anywhere; }
+.rss-article-meta { color: var(--accent); font: 600 .86rem/1.5 var(--sans); margin: 0; }
+.rss-article-authors { max-width: 1100px; font: 400 .95rem/1.65 var(--sans); color: var(--muted); margin: 0; overflow-wrap: anywhere; }
+.rss-article-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 9px; }
+.rss-article-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: .88rem; }
+.rss-article-links a:last-child { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.rss-source { margin-top: 25px; max-width: 1050px; font-size: .86rem; line-height: 1.7; }
+.rss-source a { text-decoration: underline; }
+@media (max-width: 680px) {
+  .journal-site .rss-section { padding: 34px 0; scroll-margin-top: 70px; }
+  .rss-section .section-heading { align-items: start; flex-wrap: wrap; gap: 14px; }
+  .rss-section .section-heading h2 { font-size: 1.9rem; }
+  .rss-controls label { width: 100%; }
+  .rss-controls p { margin-bottom: 0; }
+  .rss-article { padding: 21px 0; }
+}
+
+.rss-section .section-heading h1 { margin: 0; color: var(--ink); font: 650 clamp(2rem, 3vw, 2.65rem)/1.15 var(--serif); letter-spacing: -.035em; }
+@media (max-width:680px) { .rss-section .section-heading h1 { font-size: 1.9rem; } }

@@ -1,5 +1,11 @@
 (() => {
   'use strict';
+  // Existing article pages share this script; keep their journal navigation on-site.
+  document.querySelectorAll('.nav-inner a[href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press"], .press-panel[href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology/articles-in-press"]').forEach(link => {
+    link.href = 'articles-in-press.html';
+    link.removeAttribute('target');
+    link.removeAttribute('rel');
+  });
   const nav = document.querySelector('.nav-inner');
   const wrap = nav?.closest('.nav-wrap');
   if (!nav || !wrap) return;

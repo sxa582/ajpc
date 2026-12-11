@@ -6,6 +6,7 @@ on:
     workflows:
       - Sync AJPC articles from PMC
       - Refresh ASPC job previews
+      - Refresh AJPC RSS articles
       - Generate checked AJPC briefings
       - Sync briefing release
       - Revise existing briefing introductions
