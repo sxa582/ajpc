@@ -66,7 +66,7 @@ def article_links(value):
         raise ValueError('Unexpected article URL in AJPC feed')
     pii = match.group(1).upper()
     canonical = f'https://www.sciencedirect.com/science/article/pii/{pii}'
-    return pii, canonical, canonical + '/pdfft?isDTMRedir=true&download=true'
+    return pii, canonical
 
 
 def parse_feed(raw):
@@ -93,7 +93,7 @@ def parse_feed(raw):
         authors = [value for value in creators if value] or [value.strip() for value in field(description, 'Author(s)').split(',') if value.strip()]
         if not title or not authors or not published or JOURNAL.casefold() not in source.casefold():
             raise ValueError('Incomplete RSS article metadata; existing list preserved')
-        pii, article_url, pdf_url = article_links(item.findtext('link', '').strip())
+        pii, article_url = article_links(item.findtext('link', '').strip())
         if pii in seen:
             continue
         seen.add(pii)
@@ -102,7 +102,7 @@ def parse_feed(raw):
             'pii': pii, 'title': title, 'authors': authors, 'publicationDate': published,
             'source': source, 'volume': volume.group(1) if volume else '',
             'status': 'Available online' if not volume and re.search(r'available online', published, re.I) else 'Issue assigned',
-            'articleUrl': article_url, 'pdfUrl': pdf_url,
+            'articleUrl': article_url,
         })
     return {
         'journal': JOURNAL, 'sourceUrl': FEED_URL,
@@ -121,7 +121,7 @@ def render_section(payload):
               <p class="rss-article-meta">{escape(volume + article['publicationDate'])}</p>
               <h3 id="rss-{escape(article['pii'])}">{escape(article['title'])}</h3>
               <p class="rss-article-authors">{escape(', '.join(article['authors']))}</p>
-              <div class="rss-article-links"><a class="text-link" href="{escape(article['pdfUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">Full text PDF <span aria-hidden="true">↗</span></a><a href="{escape(article['articleUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">ScienceDirect details <span aria-hidden="true">↗</span></a></div>
+              <div class="rss-article-links"><a href="{escape(article['articleUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">ScienceDirect details <span aria-hidden="true">↗</span></a></div>
             </article>
           </li>''')
     updated = payload['generatedAt']
@@ -129,7 +129,7 @@ def render_section(payload):
     <section class="rss-section" id="articles-in-press" aria-labelledby="rss-heading">
       <div class="container">
         <div class="section-heading"><div><div class="kicker">Latest from ScienceDirect</div><h1 id="rss-heading">Articles in Press &amp; latest online</h1></div><a class="text-link" href="{FEED_URL}" target="_blank" rel="noopener noreferrer">RSS feed</a></div>
-        <p class="rss-intro">Browse all articles in the publisher’s RSS feed, including articles in press and issues in progress that may not yet be available in PMC. Full text PDFs open on ScienceDirect.</p>
+        <p class="rss-intro">Browse all articles in the publisher’s RSS feed, including articles in press and issues in progress that may not yet be available in PMC. Article details open on ScienceDirect.</p>
         <div class="rss-controls" id="rss-controls" hidden><label for="rss-search">Search these articles<input id="rss-search" type="search" placeholder="Search titles, authors or volume" /></label><p id="rss-count" role="status" aria-live="polite"></p></div>
         <ol class="rss-article-list" id="rss-articles">
 {chr(10).join(cards)}

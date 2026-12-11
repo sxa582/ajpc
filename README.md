@@ -129,7 +129,7 @@ See [Website automations](docs/automation.md) for the ASPC job preview, podcast 
 
 The local [Articles in Press page](articles-in-press.html) lists **every record in the ScienceDirect RSS feed**, including assigned and forthcoming issues that may not yet be in PMC. It does not filter by PMCID or restrict the list to unassigned in-press papers. The publisher currently supplies 100 records; the feed is a rolling window, not the complete journal archive.
 
-Titles, full author lists, publication dates and assigned volumes are rendered into the static HTML. The list works without JavaScript. Optional local search and progressive pages of 20 keep the full feed easy to browse on phones. The full-text PDF and article-detail links go directly to ScienceDirect; no publisher PDFs or article bodies are copied.
+Titles, full author lists, publication dates and assigned volumes are rendered into the static HTML. The list works without JavaScript. Optional local search and progressive pages of 20 keep the full feed easy to browse on phones. Article-detail links go directly to ScienceDirect; the RSS list has no direct PDF links. No publisher PDFs or article bodies are copied.
 
 The **Refresh AJPC RSS articles** GitHub Actions workflow runs every six hours and can be run manually. It fetches the feed on the runner, validates journal and article links, strips tracking parameters, deduplicates by publisher identifier, writes `data/in-press.json` and refreshes the marked section of `articles-in-press.html`. The existing publisher workflow requests a Pages rebuild after a successful refresh. No API key or browser RSS proxy is needed. An empty, malformed, unexpected or unavailable feed fails without replacing the published list. Monitor workflow failures and the visible list update date for staleness.
 
@@ -143,4 +143,4 @@ python scripts/sync_in_press.py
 python scripts/sync_in_press.py --feed-file /path/to/feed.xml
 ```
 
-Keep the `<!-- ajpc-rss:start -->` and `<!-- ajpc-rss:end -->` markers in the Articles in Press page. Do not edit generated records by hand. Source metadata and ordering come from the publisher and may change as issues progress. The PDF link uses ScienceDirect's publisher PDF route; access and any authentication are controlled by ScienceDirect.
+Keep the `<!-- ajpc-rss:start -->` and `<!-- ajpc-rss:end -->` markers in the Articles in Press page. Do not edit generated records by hand. Source metadata and ordering come from the publisher and may change as issues progress. Article access and any authentication are controlled by ScienceDirect.

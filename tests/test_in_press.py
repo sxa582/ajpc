@@ -44,10 +44,10 @@ class RSSTests(unittest.TestCase):
         entries = [item(pii=f'S26666677{i:08d}', source=rss.JOURNAL + ', Volume 31', date='January 2027') for i in range(125)]
         self.assertEqual(len(rss.parse_feed(feed(*entries))['articles']), 125)
 
-    def test_strips_tracking_and_links_to_publisher_pdf(self):
+    def test_strips_tracking_and_keeps_publisher_article_link(self):
         article = rss.parse_feed(feed(item()))['articles'][0]
         self.assertNotIn('dgcid', article['articleUrl'])
-        self.assertTrue(article['pdfUrl'].startswith(article['articleUrl'] + '/pdfft?'))
+        self.assertNotIn('pdfUrl', article)
         self.assertEqual(rss.article_links(article['articleUrl'] + '#fragment')[0], article['pii'])
 
     def test_rejects_external_insecure_and_wrong_journal_article_urls(self):
@@ -119,7 +119,9 @@ class SiteIntegrationTests(unittest.TestCase):
         for article in payload['articles']:
             self.assertIn(rss.html.escape(article['title']), page)
             self.assertIn(rss.html.escape(', '.join(article['authors'])), page)
-            self.assertIn(rss.html.escape(article['pdfUrl'], quote=True), page)
+            self.assertIn(rss.html.escape(article['articleUrl'], quote=True), page)
+        self.assertNotIn('/pdfft?', page)
+        self.assertNotIn('Full text PDF', page)
         self.assertNotIn('class="rss-article" hidden', page)
         self.assertIn('id="rss-heading"', page)
 
