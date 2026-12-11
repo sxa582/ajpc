@@ -140,7 +140,7 @@ class SiteIntegrationTests(unittest.TestCase):
         page = (root / 'articles-in-press.html').read_text(encoding='utf-8')
         for asset in ('assets/in-press.css', 'assets/in-press.js', 'assets/navigation.js'):
             self.assertTrue((root / asset).exists())
-            self.assertIn(asset + '?v=rss-1', page)
+            self.assertIn(asset + ('?v=press-links-2' if asset == 'assets/navigation.js' else '?v=rss-1'), page)
         workflow = (root / '.github/workflows/sync-in-press.yml').read_text(encoding='utf-8')
         publisher = (root / '.github/workflows/publish-site.yml').read_text(encoding='utf-8')
         self.assertIn("cron: '23 */6 * * *'", workflow)
