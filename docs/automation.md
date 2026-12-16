@@ -72,7 +72,7 @@ Failed attempts are recorded and are not automatically repeated for the same sou
 - [PubMed correction and retraction links](https://www.nlm.nih.gov/bsd/policy/errata.html)
 ## Release-hosted audio briefings
 
-The public [audio library](https://sxa582.github.io/ajpc/briefings.html) and article players read `data/podcasts.json`. MP3 bytes live in the [AJPC Briefings release](https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings), outside the Pages checkout.
+The public [audio library](https://ajpcardio.com/briefings.html) and article players read `data/podcasts.json`. MP3 bytes live in the [AJPC Briefings release](https://github.com/sxa582/ajpc/releases/tag/ajpc-briefings), outside the Pages checkout.
 
 After successful article, job, briefing generation, or release-indexing workflows on `main`, **Publish automated site updates** explicitly requests a Pages rebuild. This is required because [commits pushed using `GITHUB_TOKEN` do not trigger branch-based Pages builds](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). The publisher needs only Pages write access and executes no checked-out workflow code. It can also be run manually.
 
@@ -92,7 +92,7 @@ Automatic podcast generation uses the same release after its existing source, fa
 
 ## Release-hosted video explainers
 
-The original **The Plaque Paradox** and three owner-provided MP4s are hosted in the [AJPC Video Explainers release](https://github.com/sxa582/ajpc/releases/tag/ajpc-explainers). The [video library](https://sxa582.github.io/ajpc/videos.html) reads `data/videos.json`; source article pages link to their matching video. The website stores only the thumbnails. Each record includes its PMCID, source fingerprint, release asset ID, SHA-256, size, duration, and actual video dimensions. Originals were checked in Chrome for playback and seeking before upload; GitHub's asset digests match the originals.
+The original **The Plaque Paradox** and three owner-provided MP4s are hosted in the [AJPC Video Explainers release](https://github.com/sxa582/ajpc/releases/tag/ajpc-explainers). The [video library](https://ajpcardio.com/videos.html) reads `data/videos.json`; source article pages link to their matching video. The website stores only the thumbnails. Each record includes its PMCID, source fingerprint, release asset ID, SHA-256, size, duration, and actual video dimensions. Originals were checked in Chrome for playback and seeking before upload; GitHub's asset digests match the originals.
 
 Future MP4s can be [uploaded to this release](https://github.com/sxa582/ajpc/releases/edit/ajpc-explainers). Use a PMCID filename with a distinct suffix for replacements, then add its verified metadata and thumbnail to `data/videos.json`. Video indexing is curated; the hourly audio scanner handles MP3s only. Video companions with a stale source fingerprint are hidden until reviewed. No video is generated or re-encoded as part of this upload process.
 

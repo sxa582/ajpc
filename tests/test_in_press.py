@@ -134,7 +134,7 @@ class SiteIntegrationTests(unittest.TestCase):
         self.assertIn('href="articles-in-press.html" aria-current="page"', page)
         self.assertIn('href="index.html#current-issue"', page)
         self.assertIn('href="index.html#library"', page)
-        self.assertIn('href="https://sxa582.github.io/ajpc/articles-in-press.html"', page)
+        self.assertIn('href="https://ajpcardio.com/articles-in-press.html"', page)
         self.assertNotIn('assets/site.js', page)
 
     def test_page_styles_scripts_and_scheduled_publishing_are_wired(self):

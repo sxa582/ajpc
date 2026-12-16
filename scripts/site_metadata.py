@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape
 
 def write_sitemap(entries, project_root: Path):
     config_path = project_root / 'config/site.json'
-    config = json.loads(config_path.read_text()) if config_path.exists() else {'baseUrl': 'https://sxa582.github.io/ajpc'}
+    config = json.loads(config_path.read_text()) if config_path.exists() else {'baseUrl': 'https://ajpcardio.com'}
     base = config['baseUrl'].rstrip('/')
     pages = ['', 'academy.html', 'briefings.html', 'videos.html', 'editorial-board.html', 'about.html', 'aspc-abstracts.html']
     urls = [base + '/' + page for page in pages]

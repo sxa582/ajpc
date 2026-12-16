@@ -35,7 +35,7 @@ class ArticlePreviewTests(unittest.TestCase):
                 self.assertEqual(page.xpath('//meta[@name="citation_pdf_url"]/@content'), [pdf])
                 if article.get('originalPdfUrl'):
                     self.assertEqual(pdf, article['originalPdfUrl'])
-                canonical = 'https://sxa582.github.io/ajpc/' + builder.page_name(entry['pmcid'])
+                canonical = 'https://ajpcardio.com/' + builder.page_name(entry['pmcid'])
                 self.assertEqual(page.xpath('//link[@rel="canonical"]/@href'), [canonical])
                 self.assertEqual(page.xpath('//meta[@property="og:url"]/@content'), [canonical])
                 self.assertEqual(page.xpath('//body/@data-pmcid'), [entry['pmcid']])

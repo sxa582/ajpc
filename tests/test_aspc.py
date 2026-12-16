@@ -99,7 +99,7 @@ class ASPCIntegrityTests(unittest.TestCase):
         urls = set(sitemap.xpath('//*[local-name()="loc"]/text()'))
         for entry in self.index:
             self.assertIn(entry['url'], links)
-            self.assertIn('https://sxa582.github.io/ajpc/' + entry['url'], urls)
+            self.assertIn('https://ajpcardio.com/' + entry['url'], urls)
         for path in ROOT.glob('*.html'):
             page = html.parse(str(path))
             self.assertTrue(page.xpath('//nav//a[@href="aspc-abstracts.html"]'), path.name)
