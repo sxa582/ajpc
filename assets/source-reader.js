@@ -14,6 +14,30 @@
     const back = template.content.querySelector('#article-back');
     const footer = template.content.querySelector('#article-footer');
     if (!body) throw new Error('The complete article body is unavailable');
+
+    // Hide PMC delivery flags and stylesheet boilerplate only in the native
+    // reader. The archived original HTML and JATS XML remain unchanged.
+    if (footer) {
+      for (const area of footer.querySelectorAll('.metadata-area')) {
+        const heading = [...area.children].find(node => node.matches('.metadata-entry') && /^Custom metadata:\s*$/i.test(node.textContent.trim()));
+        if (!heading) continue;
+        let removed = false;
+        for (const entry of area.querySelectorAll('.metadata-chunk > .metadata-entry')) {
+          const key = entry.querySelector('.generated > .data')?.textContent.trim() || '';
+          if (/^pmc-(?:(?:status|prop)-[a-z0-9-]+|license-ref)$/i.test(key)) {
+            entry.remove();
+            removed = true;
+          }
+        }
+        if (removed && [...area.children].every(node => node === heading || (node.matches('.metadata-chunk') && !node.children.length && !node.textContent.trim()))) area.remove();
+      }
+      for (const branding of footer.querySelectorAll('.branding')) {
+        if (!/^This display is generated from NISO JATS XML with jats-html\.xsl\. The XSLT engine is libxslt\.$/.test(branding.textContent.trim().replace(/\s+/g, ' '))) continue;
+        const rule = branding.previousElementSibling;
+        if (rule?.matches('hr.part-rule')) rule.remove();
+        branding.remove();
+      }
+    }
     const panels = front ? [...front.children].filter(node => node.querySelector('.callout-title')) : [];
     const ids = new Map();
     let counter = 0;
