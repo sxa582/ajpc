@@ -12,6 +12,15 @@
   try {
     const view = prepareSourceDocument(fixture.replace('<h2>Methods</h2>', '<h2>Methods</h2><h5 class="label">1</h5>'), '../data/fulltext/PMC1.html');
     const native = parse(view.html);
+    const adminRow = (key, value) => `<p class="metadata-entry"><span class="generated"><span class="data">${key}</span>: </span>${value}</p>`;
+    const metadataArea = rows => `<div class="metadata-area"><p class="metadata-entry"><span class="generated">Custom metadata: </span></p><div class="metadata-chunk">${rows}</div></div>`;
+    const technical = metadataArea(adminRow('pmc-status-qastatus', '0') + adminRow('pmc-prop-open-access', 'yes') + adminRow('pmc-license-ref', 'CC BY-NC-ND')) + metadataArea(adminRow('pmc-status-live', 'yes') + adminRow('author-record', 'Original author-provided metadata')) + '<hr class="part-rule"><div class="branding"><p>This display is generated from NISO JATS XML with <b>jats-html.xsl</b>. The XSLT engine is libxslt.</p></div>';
+    const adminFixture = fixture.replace('Original license terms and notices.</p>', 'Original license terms and notices.</p>' + technical);
+    const adminView = parse(prepareSourceDocument(adminFixture, '../data/fulltext/PMC1.html').html);
+    for (const forbidden of ['pmc-status-qastatus', 'pmc-prop-open-access', 'pmc-license-ref', 'pmc-status-live', 'The XSLT engine is libxslt']) assert(!adminView.textContent.includes(forbidden), 'Technical metadata survived: ' + forbidden);
+    assert(adminView.textContent.includes('Original author-provided metadata') && adminView.textContent.includes('Original license terms and notices.'), 'Author metadata or license text was lost');
+    assert(adminView.querySelectorAll('.source-metadata-area').length === 1, 'Empty technical metadata area survived');
+    assert(!adminView.querySelector('.source-branding, hr.source-part-rule'), 'Technical rendering footer survived');
     assert(!native.querySelector('script,style,iframe,form,input,h1'), 'Active content or duplicated title survived');
     assert(!native.querySelector('[onclick],[onerror],[style],#readerRoot,.reader-shell'), 'Source content can interfere with reader');
     assert(native.querySelector('a[href^="#jats-PMC1-"]'), 'Reference anchor was not connected');
@@ -53,6 +62,12 @@
           while (walker.nextNode()) {
             const node = walker.currentNode;
             if (node.parentElement?.closest('head,style,script,title')) continue;
+            // Omit only the technical metadata and generated XSLT credit from display checks.
+            const branding = node.parentElement?.closest('#article-footer .branding');
+            if (branding?.textContent.trim().replace(/\s+/g, ' ') === 'This display is generated from NISO JATS XML with jats-html.xsl. The XSLT engine is libxslt.') continue;
+            const entry = node.parentElement?.closest('#article-footer .metadata-chunk > .metadata-entry');
+            const area = entry?.closest('.metadata-area');
+            if (area && [...area.children].some(item => item.matches('.metadata-entry') && item.textContent.trim() === 'Custom metadata:') && /^pmc-(?:(?:status|prop)-[a-z0-9-]+|license-ref)$/i.test(entry.querySelector('.generated > .data')?.textContent.trim() || '')) continue;
             const text = normalize(node.textContent);
             if (text.length >= 40) assert(displayed.includes(text), 'Source passage omitted: ' + node.textContent.slice(0, 80));
           }
