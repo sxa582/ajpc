@@ -1,0 +1,678 @@
+{
+  "pmcid": "PMC13914444",
+  "pmid": "43248767",
+  "doi": "10.1016/j.ajpc.2026.101801",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914444/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Artificial intelligence in cardio-obstetrics: Current evidence, implementation gaps, and a roadmap",
+  "articleType": "Review Article",
+  "published": "2026-08-27",
+  "issueDate": "2027-01-01",
+  "pmcidVersion": "PMC13914444.1",
+  "year": "2026",
+  "volume": "31",
+  "issue": "",
+  "articleNumber": "101801",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Author(s)2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Ugochukwu",
+      "surname": "Ebubechukwu",
+      "display": "Ugochukwu Ebubechukwu"
+    },
+    {
+      "given": "Onyinye",
+      "surname": "Ugoala",
+      "display": "Onyinye Ugoala"
+    },
+    {
+      "given": "Rahmeh",
+      "surname": "Al-Asmar",
+      "display": "Rahmeh Al-Asmar"
+    },
+    {
+      "given": "Adriana C.",
+      "surname": "Mares",
+      "display": "Adriana C. Mares"
+    },
+    {
+      "given": "Alison L.",
+      "surname": "Bailey",
+      "display": "Alison L. Bailey"
+    },
+    {
+      "given": "Deepa",
+      "surname": "Raghunathan",
+      "display": "Deepa Raghunathan"
+    },
+    {
+      "given": "Kamala P.",
+      "surname": "Tamirisa",
+      "display": "Kamala P. Tamirisa"
+    },
+    {
+      "given": "Julia",
+      "surname": "Grapsa",
+      "display": "Julia Grapsa"
+    },
+    {
+      "given": "Martha",
+      "surname": "Gulati",
+      "display": "Martha Gulati"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Medicine, SUNY Downstate Health Sciences University, Brooklyn, NY, USA",
+    "bDepartment of Cardiovascular Medicine, University of Texas Health Science Center of Houston, Houston, TX, USA",
+    "cDepartment of Internal Medicine, Texas Tech University Health Sciences Center, Amarillo, TX, USA",
+    "dFaculty of Medicine, University of Jordan, Amman, Jordan",
+    "eDepartment of Medicine, Georgetown University School of Medicine, WA, DC, USA",
+    "fDepartment of Cardiology, WVU Heart & Vascular Institute, West Virginia University, Morgantown, WV, USA",
+    "gDivision of Cardiology, Department of Internal Medicine, UT Southwestern Medical Center, Dallas, TX, USA",
+    "hDepartment of Cardiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA, USA",
+    "iDepartment of Cardiology, Davis Women’s Heart Center, Houston Methodist DeBakey Heart and Vascular Center, Houston, TX, USA",
+    "jBaim Institute for Clinical Research, Boston, MA, USA"
+  ],
+  "keywords": [
+    "Artificial intelligence",
+    "Maternal cardiac health",
+    "Machine learning",
+    "Deep learning",
+    "Cardiovascular risk screening",
+    "Health equity",
+    "Implementation",
+    "Digital twins",
+    "Cardio-obstetrics"
+  ],
+  "abstract": [
+    {
+      "html": "Cardiovascular disease (CVD) remains the leading cause of death during pregnancy, including the postpartum period, in the United States, with most cases being preventable. There is an urgent need for innovative approaches to mitigate the burden of CVD in pregnant women. In recent years, artificial intelligence (AI) and machine learning (ML) have been explored across various medical specialties. This state-of-the-art review critically appraises current AI applications in maternal cardiac health using a four-tier evidence readiness framework: pregnancy specific evidence with validation (AI-ECG/digital-stethoscope detection for left-ventricular systolic dysfunction in pregnant and postpartum women), pregnancy-specific modeling evidence requiring further validation (approaches for preeclampsia and hypertensive disorder of pregnancy risk screening), extrapolation from nonpregnant adult populations (applications for arrhythmias, coronary artery disease, and echocardiographic interpretation) and hypothesis-generating applications (applications in congenital and valvular heart disease, digital twins, generative AI and large language models). Currently, most applications remain underdeveloped in pregnancy-specific validation, equity evaluation, clinical-workflow integration, and prospective evidence of improved outcomes. We propose an implementation framework and evidence-readiness roadmap to guide responsible use of AI/ML in cardio-obstetric care."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Cardiovascular disease (CVD) affects approximately 1–4% of all pregnancies worldwide and is the leading cause of death in women [1,2]. In developed countries, such as the United States, CVD represents approximately 34% of all pregnancy-related deaths, making it the leading cause of death in pregnancy [3,4]. CVDs, such as hypertensive disorders of pregnancy, peripartum cardiomyopathies, coronary artery diseases, arrhythmias, valvular and thromboembolic diseases, constitute a significant burden of maternal morbidity. Although recent years have seen tremendous advancements in healthcare delivery, maternal mortality continues to rise in the U.S., with most cardiovascular causes of death identified as preventable [5]. Women remain less likely than men to receive guideline-directed optimal cardiovascular care, whether for established CVD or primary prevention [2,[6], [7], [8]]. Various geographical, cultural, sociodemographic, and socioeconomic factors significantly impact women’s health during pregnancy. The core gap in contemporary cardio-obstetric care is the lack of dynamic, validated, pregnancy-specific risk assessment tools that operate across the reproductive life course, from preconception through the postpartum period and into long-term cardiovascular prevention. Existing tools, such as the modified World Health Organization (mWHO) classification and CARPREG II, rely on static baseline clinical parameters. They fail to capture dynamic, non-linear physiological shifts or subtle multi-system decompensation during pregnancy."
+        },
+        {
+          "type": "paragraph",
+          "html": "The era of artificial intelligence (AI) and machine learning (ML) may herald a shift from singular or fragmented evaluations to a more personalized, optimal assessment of risk across a woman’s life course [4]. Accordingly, this review takes an evidence-maturity approach. We distinguish pregnancy-specific evidence that has undergone clinical evaluation from pregnancy-specific prediction models that still need validation; separate evidence generated in nonpregnant adults from evidence directly applicable to pregnancy; and identify future applications for which the current evidence is primarily hypothesis-generating. This framework clarifies what is supported now, what remains promising but unvalidated, and what evidence is required before implementation in routine cardio-obstetric practice."
+        }
+      ]
+    },
+    {
+      "title": "Literature search methodology",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "A narrative literature search of PubMed/MEDLINE, EMBASE, and Google Scholar was conducted through June 2026 for English-language publications, using combinations of terms related to artificial intelligence, machine learning, deep learning, large language models, cardio-obstetrics, maternal cardiovascular disease, pregnancy, pregnancy-related cardiovascular disease, preeclampsia, hypertensive disorders of pregnancy, peripartum cardiomyopathy, arrhythmia, coronary artery disease, congenital heart disease, valvular heart disease, venous thromboembolism, and maternal health equity. Eligible study designs included original research (cohort, case-control, cross-sectional, and randomized controlled trials), systematic reviews, meta-analyses, narrative reviews, and clinical guidelines. Because this was a narrative review rather than a systematic review, we selected studies based on relevance to the review&#x27;s objectives, with emphasis on pregnancy-specific evidence, clinically evaluated AI applications, externally validated prediction models, and established AI applications in nonpregnant cardiovascular populations that may inform cardio-obstetric care. We considered studies addressing AI applications in the broader maternal health domain when they provided relevant methodological or translational insights. The evidence was subsequently categorized according to clinical maturity: (1) pregnancy-specific validated tools with external or prospective evaluation, (2) pregnancy-specific modeling evidence without robust external validation, (3) adult-population evidence extrapolated to pregnancy, and (4) conceptual or future applications. We emphasize clinical actionability and implementation readiness rather than comprehensive cataloging of every published model."
+        }
+      ]
+    },
+    {
+      "title": "Brief overview of artificial intelligence, machine learning, and deep learning",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The term “artificial intelligence” (AI), first coined in 1956 by John McCarthy, refers to machines that simulate human intelligence, building on Alan Turing&#x27;s ideas [[9], [10], [11]]. AI models process medical data from literature and electronic health records (EHRs) to predict risks and suggest healthcare recommendations. Some AI can make predictions without explicit programming, a concept known as machine learning (ML), defined by Arthur Samuel in 1959 [10]. In maternal healthcare, ML uses diverse data, including demographic, clinical, laboratory, and radiological data, to predict cardiovascular risks and to guide treatments. Techniques such as supervised and unsupervised learning identify patterns; for example, supervised learning (where existing datasets are used to train models to predict the risk of future maternal CVD) can predict pre-eclampsia risk early in pregnancy, while unsupervised learning detects high-risk women using echocardiographic data without prespecified outcomes. Deep learning (DL), a sophisticated form of ML inspired by the brain, uses neural networks to analyze complex data, such as ultrasound images and vital signs, to detect early cardiac issues or subtle temporal changes [12,13]."
+        }
+      ]
+    },
+    {
+      "title": "Evidence-graded applications of AI and ML in maternal cardiovascular health",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "- Tier 1: pregnancy-specific evidence with clinical validation",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "AI-Enabled ECG and Digital-Stethoscope Screening for Left Ventricular Systolic Dysfunction/Peripartum Cardiomyopathy."
+        },
+        {
+          "type": "paragraph",
+          "html": "Among current cardio-obstetric applications, AI-based detection of left ventricular systolic dysfunction (LVSD) in pregnant and postpartum women is the most clinically advanced, supported by at least one randomized trial. (Table 1) Peripartum cardiomyopathy (PPCM) is a severe, pregnancy-specific cardiomyopathy. PPCM is diagnosed when LVSD, defined as a left ventricular ejection fraction below 45%, occurs near the end of pregnancy or in the months after delivery. PPCM accounts for 23% of maternal deaths from cardiovascular issues in the late postpartum period [14]. It can be challenging to diagnose due to symptoms that overlap with the normal physiologic changes of pregnancy. While most patients recover, in some women, it can be a fatal maternal complication. Lee et al. developed a deep-learning model using 122,733 ECG-echocardiography pairs from a broad clinical population and evaluated it in 271 ECG-echocardiography pairs from 157 unique pregnant and postpartum women [15]. The external cohort was restricted to ECGs obtained within 1 month before delivery or up to 5 months postpartum [15]. The study provided pregnancy-specific evidence that an ECG-based deep-learning model can identify reduced LV systolic function in the peripartum period and could be an ideal screening tool for PPCM."
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Clinical applications and future directions of AI in cardio-obstetrics.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\">Domain</th><th colspan=\"1\" rowspan=\"1\">Targeted Clinical / Research Action</th><th colspan=\"1\" rowspan=\"1\">Data Inputs &amp; Modality</th><th colspan=\"1\" rowspan=\"1\">Performance / Research Metrics</th><th colspan=\"1\" rowspan=\"1\">Evidence Readiness &amp; Key Limitations</th></tr><tr><td colspan=\"1\" rowspan=\"1\">LVSD / PPCM</td><td colspan=\"1\" rowspan=\"1\">Trigger confirmatory echocardiography; expedite cardio-obstetric evaluation and guideline-directed heart-failure therapy when clinically indicated; facilitate longitudinal LV-function surveillance.</td><td colspan=\"1\" rowspan=\"1\">AI-enabled 12-lead ECG; single-lead ECG; phonocardiography/digital stethoscope.</td><td colspan=\"1\" rowspan=\"1\">AUC approximately 0.94–0.98 in relevant evaluations; randomized trial: LVSD detection 4.1% vs 2.0% with AI-enabled digital-stethoscope screening versus usual care.</td><td colspan=\"1\" rowspan=\"1\">Tier 1: Pregnancy-specific clinical evaluation. Most clinically mature application. Requires broader multicenter validation, workflow evaluation, cost-effectiveness assessment, and demonstration of downstream clinical benefit.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Preeclampsia / HDP</td><td colspan=\"1\" rowspan=\"1\">Intensify BP surveillance; consider MFM/cardio-obstetric co-management; identify patients for established preventive strategies and remote BP monitoring.</td><td colspan=\"1\" rowspan=\"1\">Serial 12-lead ECG; longitudinal EHR laboratories, vitals, demographics, and clinical history; hemodynamic data.</td><td colspan=\"1\" rowspan=\"1\">Internal AUC approximately 0.71–0.92; some external validation AUCs approximately 0.57–0.70.</td><td colspan=\"1\" rowspan=\"1\">Tier 2: Pregnancy-specific modeling requiring further validation. Promising but susceptible to dataset shift and performance loss across institutions. Requires prospective multicenter validation, calibration, and clinical-utility assessment.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Arrhythmia / AF</td><td colspan=\"1\" rowspan=\"1\">Trigger confirmatory ECG or ambulatory monitoring; support selected rhythm-surveillance strategies; avoid inappropriate treatment based solely on AI-generated signals.</td><td colspan=\"1\" rowspan=\"1\">Continuous PPG wearable signals; single-lead/intermittent smartwatch ECG; 12-lead ECG.</td><td colspan=\"1\" rowspan=\"1\">General adult studies report sensitivity/specificity approaching 93.7%/98.2% in selected cohorts.</td><td colspan=\"1\" rowspan=\"1\">Tier 3: Extrapolation from nonpregnant populations. Pregnancy-specific validation remains limited. Altered heart rate, ectopy, autonomic physiology, signal characteristics, and disease prevalence may affect performance.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Ischemic Heart Disease / SCAD</td><td colspan=\"1\" rowspan=\"1\">Support acute chest-pain triage and interpretation of coronary imaging when clinically indicated; facilitate urgent expert cardiovascular assessment.</td><td colspan=\"1\" rowspan=\"1\">Stress echocardiography; automated coronary angiography; potentially CCTA and IVUS/OCT.</td><td colspan=\"1\" rowspan=\"1\">Stress-echo AI AUC approximately 0.93; CathAI coronary-stenosis AUC approximately 0.87.</td><td colspan=\"1\" rowspan=\"1\">Tier 3: Extrapolation from nonpregnant populations. Existing models predominantly target atherosclerotic CAD rather than pregnancy-associated SCAD. Pregnancy-specific SCAD algorithms remain an important unmet need.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Valvular Heart Disease</td><td colspan=\"1\" rowspan=\"1\">Support quantitative echocardiographic assessment and longitudinal surveillance; inform multidisciplinary delivery and intervention planning.</td><td colspan=\"1\" rowspan=\"1\">Deep-learning echocardiography; automated B-mode and Doppler measurements; phonocardiography.</td><td colspan=\"1\" rowspan=\"1\">Coverage probability approximately 0.80 for B-mode and 0.84 for Doppler versus expert measurements.</td><td colspan=\"1\" rowspan=\"1\">Tier 3: Extrapolation from nonpregnant populations. Pregnancy-related changes in loading conditions may cause miscalibration. Pregnancy-specific reference ranges and prospective validation are needed.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Congenital Heart Disease</td><td colspan=\"1\" rowspan=\"1\">Individualize preconception and pregnancy risk assessment; support longitudinal surveillance; assist delivery-site planning and multidisciplinary cardio-obstetric decision-making.</td><td colspan=\"1\" rowspan=\"1\">Echocardiography; ECG; EHR; cardiac MRI; prior surgical/interventional history; longitudinal clinical data.</td><td colspan=\"1\" rowspan=\"1\">Research-stage: incremental discrimination, calibration, reclassification, and decision-curve benefit versus established tools such as modified WHO and CARPREG II.</td><td colspan=\"1\" rowspan=\"1\">Tier 4: Future/hypothesis-generating. Pregnancy-specific AI evidence remains limited. Requires large multicenter CHD datasets, standardized phenotyping, external validation, and comparison with established pregnancy-risk scores.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Digital Twins</td><td colspan=\"1\" rowspan=\"1\">Simulate individualized maternal cardiovascular trajectories and potentially compare hypothetical surveillance or treatment strategies.</td><td colspan=\"1\" rowspan=\"1\">Longitudinal EHR; ECG; echocardiography; hemodynamics; laboratory biomarkers; imaging; wearable/digital-health data.</td><td colspan=\"1\" rowspan=\"1\">Research-stage: physiologic-model fidelity, calibration, uncertainty quantification, prospective predictive accuracy, and decision-analytic benefit.</td><td colspan=\"1\" rowspan=\"1\">Tier 4: Future/hypothesis-generating. Requires validated models of pregnancy physiology, maternal-fetal interactions, disease trajectories, and treatment effects. Not currently suitable for autonomous clinical decision-making.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Generative AI / LLMs</td><td colspan=\"1\" rowspan=\"1\">Extract cardiovascular risk factors from unstructured records; summarize longitudinal history; assist documentation, referral communication, and patient education.</td><td colspan=\"1\" rowspan=\"1\">Large language models; clinical NLP; unstructured EHR notes.</td><td colspan=\"1\" rowspan=\"1\">Variable performance depending on task and model; hallucination remains a major safety concern.</td><td colspan=\"1\" rowspan=\"1\">Tier 4: Emerging/hypothesis-generating. Requires human-in-the-loop oversight, source verification, privacy safeguards, prospective evaluation, and governance of unsupported outputs.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">AI-Enabled Drug Research &amp; Development</td><td colspan=\"1\" rowspan=\"1\">Identify therapeutic targets and biomarkers; predict drug response and toxicity; enable patient stratification; prioritize candidate compounds and facilitate precision drug development for pregnancy-associated cardiovascular disease.</td><td colspan=\"1\" rowspan=\"1\">PreOMICS: genomics, transcriptomics, proteomics, metabolomics, epigenomics, pharmacogenomics; integrated with EHR, imaging, and clinical phenotypes.</td><td colspan=\"1\" rowspan=\"1\">Research-stage: target-validation accuracy, biomarker performance, drug-response prediction, external validation, pharmacogenomic concordance, and prospective translational outcomes.</td><td colspan=\"1\" rowspan=\"1\">Tier 4: Future/hypothesis-generating. Requires pregnancy-specific multi-omic datasets, robust causal inference, validation of drug-response signatures, maternal-fetal safety assessment, and regulatory pathways for AI-enabled therapeutic development.</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "The most important advance came from a pragmatic randomized clinical trial by Adedinsewo et al., which evaluated AI-guided screening in pregnant and postpartum women [16]. Participants were randomized to usual clinical assessment or screening with AI-enabled 12-lead ECG and digital-stethoscope recordings [16]. Among 1195 participants completing the trial, LVSD was identified in 24 of 587 (4.1%) women in the intervention arm versus 12 of 608 (2.0%) in the control arm using the AI-enabled digital stethoscope (P = 0.032) [16]. The corresponding difference for AI-ECG was not statistically significant (3.4%vs 2.0%; P = 0.125) [16]. This study demonstrated that AI-guided screening using a digital stethoscope significantly improved the diagnosis of LVSD in pregnant and postpartum women. A separate three-site cohort evaluated AI-enabled cardiac screening in 100 pregnant and postpartum women (median age 31) undergoing 12-lead ECG, digital stethoscope, and echocardiography within 24 h [17]. AI-ECG detected cardiomyopathy with an AUC of 1.0 (100% sensitivity, 99–100% specificity); the AI-enabled digital stethoscope achieved an AUC of 0.97–0.98 for reduced ejection fraction (&lt;45% and &lt;50% thresholds), with 100% sensitivity and 90% specificity, supporting reproducibility across sites [17]."
+        },
+        {
+          "type": "paragraph",
+          "html": "These findings are significant because they extend beyond traditional screening methods, demonstrating that an AI-driven screening pathway can identify cases of LVSD that might otherwise go unnoticed. However, detecting more cases does not necessarily lead to better clinical outcomes. Future research is needed to see if AI-based detection actually improves maternal cardiovascular health. Currently, the best role for this technology is as a new screening method rather than an autonomous diagnostic tool. For instance, a positive AI screening result for LVSD should lead to confirmatory echocardiography and clinical evaluation, with escalation to cardio-obstetric care if necessary. (Fig. 1) Implementation studies should assess the positive predictive value in real-world populations, the impact on downstream testing, time to diagnosis, clinician acceptance, and patient-centered outcomes."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Screening pathway for the cardio-obstetric patient for left ventricular systolic dysfunction.",
+          "src": "assets/pmc/PMC13914444/gr1.webp",
+          "alt": "Fig. 1 Screening pathway for the cardio-obstetric patient for left ventricular systolic dysfunction.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914444.1/gr1.webp",
+          "assetETag": "\"c2b02a7e9299445d062ad9699d802729\""
+        }
+      ]
+    },
+    {
+      "title": "- Tier 2: pregnancy-specific modeling evidence requiring further clinical validation",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This tier comprises models developed and/or validated in pregnant populations, but they remain in the retrospective modeling or derivation phase and lack prospective or randomized validation. Many exhibit significant decline in performance during external validation, highlighting that pregnancy-specific derivation alone does not indicate clinical readiness (Table 1)."
+        },
+        {
+          "type": "paragraph",
+          "html": "<strong>Preeclampsia and Hypertensive Disorders of Pregnancy:</strong>"
+        },
+        {
+          "type": "paragraph",
+          "html": "Globally, preeclampsia and hypertensive disorders of pregnancy are significant contributors to maternofetal morbidity [18]. Preeclampsia has been shown to affect 2–8% of women and doubles the future risk of CVD compared to women without hypertensive disorders of pregnancy [19,20]. Olano et al. evaluated noninvasive impedance cardiography in 405 high-risk pregnant women at 17–33 weeks&#x27; gestation and used a decision-tree approach to identify hemodynamic patterns associated with early- and late-onset preeclampsia [18]. The model included variables related to cardiovascular performance, contractility, and afterload, highlighting the potential of noninvasive hemodynamic assessment for early preeclampsia detection, and accurately identified high-risk pregnant women who developed preeclampsia, achieving 95% accuracy [18]. While promising as a noninvasive method for early preeclampsia detection, accuracy alone does not prove clinical usefulness, especially if prevalence, calibration, and threshold-based performance are not thoroughly evaluated. The key clinical question is whether the prediction can accurately identify a subgroup that would benefit from increased monitoring or preventive treatment to improve outcomes."
+        },
+        {
+          "type": "paragraph",
+          "html": "Butler et al. developed a convolutional neural network using raw 12-lead ECG data from pregnant women [21]. The development cohort included 904 ECGs from 759 women, and the external validation cohort included 817 ECGs from 141 women [21]. The cross-validated AUC was 0.85 (95% CI, 0.77–0.93), and the external validation AUC was 0.81 (95% CI, 0.77–0.84) [21]. Prediction 30–90 days before diagnosis remained reassuring, with reported AUCs of 0.89–0.92 [21]. These results suggest that ECG signals may hold hidden physiological clues related to preeclampsia before standard clinical diagnosis. However, prospective evaluation is required to establish whether ECG-AI improves management beyond established clinical and laboratory risk assessment. Similarly, Eberhard et al. developed MERLIN, an interpretable longitudinal ML platform using EHR data from &gt;101,000 patients, to longitudinally predict preeclampsia risk across three hospitals in the New England region [22]. The model showed a 6.1% incidence of preeclampsia and achieved AUCs of approximately 0.71–0.80 in development and internal evaluation, but performance declined to approximately 0.57–0.70 in external validation [22]. No significant differences in performance were found based on race or ethnicity. This performance decline represents an important finding rather than a minor limitation. A model with acceptable discrimination in one health system may therefore provide poorly calibrated or clinically misleading predictions elsewhere."
+        }
+      ]
+    },
+    {
+      "title": "- Tier 3: extrapolation from nonpregnant adult populations",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "A substantial proportion of the cardiovascular AI literature comes from nonpregnant adults. These studies are valuable because they establish technical feasibility and provide candidate architectures, but they should not be interpreted as evidence that an algorithm is ready for pregnancy. The physiologic and epidemiologic differences between pregnant and nonpregnant populations can alter model performance, and pregnancy-specific prospective validation is required before routine use (Table 1)."
+        }
+      ]
+    },
+    {
+      "title": "Arrhythmia and wearable monitoring",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In a recent study from the United States National Inpatient Sample from 2010–2019, arrhythmias were present in 12.3% of pregnant women with CVD [23]. Pregnancy poses an increased arrhythmogenic risk from alterations in hemodynamics, hormonal fluctuations, and increased sensitivity of the autonomic nervous system to circulating catecholamines [24]. These factors can also exacerbate underlying known arrhythmias during pregnancy. Supraventricular tachycardias, such as atrial fibrillation (AF) and flutter (AFL), have reportedly shown a rising incidence affecting about 27 per 100,000 pregnant women [25]. In general adult populations, deep-learning ECG models can identify atrial fibrillation (AF) and estimate future AF risk. Khurshid et al. developed ECG-AI in a training cohort and externally validated in datasets from Brigham and Women&#x27;s Hospital and the UK Biobank [26]. Performance was comparable to the CHARGE-AF clinical risk score, and combined ECG-AI plus clinical risk factors improved prediction [26]. These findings establish that ECG waveforms contain information beyond conventionally measured clinical variables, but remain limited to non-pregnant cohorts. Wearable devices (e.g., Apple Heart Study PPV 84%, Fitbit Heart Study PPV 98.2%, WATCH-AF sensitivity 93.7%) have also demonstrated the ability to detect AF using photoplethysmography or single-lead ECG [[27], [28], [29], [30]]. However, these studies were not designed to establish screening performance in pregnancy. Pregnancy-related changes in heart rate, autonomic tone, ectopy, signal acquisition, and symptom burden may affect performance. In addition, because the baseline prevalence of AF is low among young pregnant women, unselected wearable screening yields high rates of false positives, causing unnecessary clinical anxiety and a low diagnostic yield. No expert consensus exists on their use as screening tools, as neither wearable has been validated in pregnant populations."
+        }
+      ]
+    },
+    {
+      "title": "Coronary artery disease",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "AI has demonstrated substantial capability in coronary imaging among general adult populations. AI models for automated stress echocardiography (EchoGo, AUC 0.93) and coronary angiography interpretation (CathAI, AUC ∼0.87) automate coronary stenosis assessment in adult cohorts [[31], [32], [33], [34]]. However, coronary artery disease (CAD) is relatively uncommon during pregnancy and affects about 4.9 per 10,000 pregnant women in the United States [35]. Recognizing and treating standard modifiable risk factors associated with CAD remain the cornerstone of preventive cardiology [36]. Spontaneous coronary artery dissection (SCAD) represents an important cause of acute coronary syndrome in pregnant and postpartum women and has been implicated in over 40% of all cases [37]. The diagnostic challenge is therefore different from the one represented in most adult CAD datasets."
+        },
+        {
+          "type": "paragraph",
+          "html": "The most relevant pregnancy-specific clinical question is not whether AI can detect generic coronary stenosis, but whether multimodal AI can improve recognition and characterization of SCAD and other pregnancy-associated causes of acute chest pain. Currently, no dedicated AI models exist for early SCAD recognition or automated intracoronary imaging (IVUS/OCT) dissection flap detection in pregnant and postpartum women. Future studies should prioritize pregnancy and postpartum cohorts, angiographic phenotypes of SCAD, expert adjudication, and integration with clinical presentation rather than extrapolating from atherosclerotic CAD datasets."
+        }
+      ]
+    },
+    {
+      "title": "AI-enabled echocardiographic interpretation",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "AI can automate echocardiographic view recognition, segmentation, measurement, and interpretation in general adult populations [[38], [39], [40]]. Deep learning echo systems (e.g., EchoNet-Measurements) automate Doppler and B-mode chamber quantification [40]. Automated Doppler and structural measurements may reduce interobserver variability and improve efficiency. However, pregnancy-specific echocardiography presents a distinct challenge because normal pregnancy produces physiologic changes in chamber dimensions, stroke volume, heart rate, and Doppler parameters. Because pregnancy-associated physiology could plausibly alter the performance of any of these tools, these models require pregnancy-specific training, recalibration, and evaluation across gestational stages and relevant cardiac phenotypes, as well as pregnancy-specific validation, before they can be considered reliable for cardio-obstetric care. In women with suspected PPCM, for example, an AI model should be judged not only on segmentation accuracy but also on whether it improves timely recognition of clinically important LV dysfunction."
+        }
+      ]
+    },
+    {
+      "title": "Venous thromboembolism",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Venous thromboembolism (VTE) significantly contributes to the burden of maternal morbidity and mortality, with an incidence of about 0.5–2.0 per 1000 pregnant women [[41], [42], [43]]. VTE accounts for about 3.2% of maternal deaths globally [44]. In the United States, VTE is responsible for 10–14% of maternal deaths, with pulmonary embolism (PE) being the leading cause [44,45]. The risk of VTE rises significantly during pregnancy and postpartum compared to non-pregnant women, with a 4– 5-fold increase during pregnancy and a 60-fold increase during the postpartum period [41,46,47]. This risk becomes even greater for women with a history of VTE or thrombophilia, those using assisted reproductive technology, obstetric characteristics (e.g., cesarean delivery, preeclampsia, placental abruption, twin pregnancy, etc.), and other comorbid medical conditions [45,[48], [49], [50]]. Hence, efforts to reduce the burden of VTE in pregnant women using AI/ML become crucial for improving overall maternal cardiovascular health."
+        },
+        {
+          "type": "paragraph",
+          "html": "EHR-based ML algorithms, such as HOPE-CAT, have demonstrated the feasibility of identifying cardiovascular risk factors from longitudinal clinical data [51]. Although VTE was identified in about 16 women (out of the final sample of 604 patients), pregnancy-specific VTE AI evidence remains limited. The challenge is particularly important because pregnancy changes the baseline distribution of several biomarkers and clinical features. For example, d-dimer concentrations increase physiologically during pregnancy, complicating direct application of nonpregnant diagnostic thresholds [41,45]. AI models therefore require pregnancy-calibrated models to avoid over-testing. At present, AI should not replace established clinical algorithms for suspected VTE; its most plausible near-term role is as an adjunct to structured risk assessment in carefully validated populations."
+        }
+      ]
+    },
+    {
+      "title": "- Tier 4: future/hypothesis-generating applications",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This tier comprises conceptual applications that lack pregnancy-specific data or evidence and represents research-gap questions rather than tools approaching clinical translation (Table 1)."
+        }
+      ]
+    },
+    {
+      "title": "Congenital heart disease",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Congenital heart diseases (CHDs) affect about 8.2 per 10,000 pregnant women [35]. Although the absolute rate of severe cardiac complications (heart failure and cardiac arrhythmias) in pregnancy complicated by CHD is generally low (&lt;2%), a maternal history of CHD is associated with an increased risk of maternal morbidity (stroke, heart failure, and arrhythmia) and neonatal complications [52,53]. Women with CHD have heterogeneous pregnancy risk, and existing tools such as mWHO and CARPREG II remain important components of clinical assessment [[51], [52], [53], [54], [55], [56], [57]]. AI-enabled interpretation of phonocardiograms could in principle support classification according to the mWHO risk class. Currently, pregnancy-specific AI evidence in CHD remains limited. The main opportunity lies in a methodological approach: creating large, multicenter datasets that consistently detail CHD phenotypes, ventricular function, arrhythmias, heart failure, delivery, and neonatal outcomes. These AI models should be benchmarked against existing risk scores and assessed for added clinical value. Until such data is available, AI-based CHD risk classification should be viewed as hypothesis-generating rather than a substitute for traditional cardio-obstetric risk assessments."
+        }
+      ]
+    },
+    {
+      "title": "Valvular heart disease",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Valvular heart disorders (VHDs) are among the most common CVDs in pregnancy [35]. Globally, VHD accounts for about 27% of maternal CVDs [58]. CHD-related causes are more common in high-income countries, while rheumatic heart disease is prevalent in low-income countries [58,59]. VHDs affect about 25.7 per 10,000 pregnant women in the US [35]. As discussed above, AI has demonstrated the ability to automate echocardiographic measurements and recognize valvular abnormalities in general adult populations [[38], [39], [40]]. These capabilities could, in theory, eventually support longitudinal assessment of valve gradients, regurgitant volumes, ventricular remodeling, and pulmonary pressures during pregnancy. Nevertheless, as in CHD, pregnancy-specific evidence remains limited. The physiologic increase in blood volume and cardiac output can alter gradients and flow-dependent measurements, potentially causing model miscalibration. Future studies should develop pregnancy-specific reference distributions and evaluate whether automated measurements improve multidisciplinary decision-making regarding continuous surveillance, timing of delivery, and intervention. AI should complement expert imaging interpretation and multidisciplinary cardio-obstetric assessment."
+        }
+      ]
+    },
+    {
+      "title": "Emerging frameworks",
+      "level": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "(a) Concept of Digital Twins:"
+        },
+        {
+          "type": "paragraph",
+          "html": "Digital twins represent a future long-term conceptual direction rather than a current clinical application in maternal cardiovascular care (Table 2). High-resolution models (digital twins) of an individual patient with a local disease phenotype are created in unlimited copies based on computational models [60]. These computational models are then used to test different drugs or interventions to identify the most suitable one for the patient [60]. For maternal cardiovascular care, this concept is attractive because pregnancy is dynamic and individualized. However, clinically credible maternal cardiovascular digital twins would require validated models of pregnancy physiology, maternal-fetal interactions, disease-specific trajectories, medication effects, and uncertainty. At present, no maternal-specific digital twin implementation exists, and cardiac digital twins to date have largely been confined to electrophysiological modeling rather than to integrated multi-system physiology; modeling the added hemodynamic and multi-organ complexity of pregnancy is far beyond current capability. Accordingly, digital twins should be framed as a research horizon. Moving from cohort-based to individualized, data-driven risk assessment is a plausible long-term direction for precision medicine in cardio-obstetric care, but digital twins remain a futuristic approach rather than a near-term clinical tool. Any future clinical application would require extensive prospective validation and transparent demonstration that simulation improves decisions compared with established multidisciplinary care.(b) Drug Research and Development:"
+        },
+        {
+          "type": "table",
+          "label": "Table 2",
+          "caption": "Maturity and implementation readiness of artificial intelligence tools in maternal cardiovascular care.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\">Readiness</th><th colspan=\"1\" rowspan=\"1\">Examples</th><th colspan=\"1\" rowspan=\"1\">What is still needed</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Closest to clinical implementation</td><td colspan=\"1\" rowspan=\"1\">AI-enabled ECG/digital-stethoscope screening for LVSD/PPCM in pregnant and postpartum women; evidence includes pregnancy-specific evaluation and a randomized clinical trial.</td><td colspan=\"1\" rowspan=\"1\">Requires broader external validation, workflow evaluation, and demonstration of patient-centered benefit.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Promising but not yet ready for routine use</td><td colspan=\"1\" rowspan=\"1\">ECG-, hemodynamic-, and EHR-based prediction of preeclampsia/HDP and cardiovascular events among women with HDP.</td><td colspan=\"1\" rowspan=\"1\">Requires external validation, calibration, decision analysis, prospective impact studies, and clear action pathways.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Evidence mainly extrapolated from adults</td><td colspan=\"1\" rowspan=\"1\">AI for AF/arrhythmia, wearable monitoring, CAD, coronary angiography, CCTA, and automated echocardiographic interpretation.</td><td colspan=\"1\" rowspan=\"1\">Pregnancy-specific physiology and disease prevalence require dedicated validation before clinical use.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Future/hypothesis-generating</td><td colspan=\"1\" rowspan=\"1\">AI for CHD/VHD risk stratification and maternal cardiovascular digital twins.</td><td colspan=\"1\" rowspan=\"1\">Requires pregnancy-specific datasets, validated physiologic models, and substantial prospective research.</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "Research and drug development during pregnancy have long faced challenges due to safety and ethical issues. However, AI offers opportunities to design clinical trials that assess the safety and efficacy of cardiac medications in pregnant women. For example, the PregOMICS platform uses computational repurposing to leverage large-scale data and identify compounds that could potentially treat pre-eclampsia [61]. Recent research has highlighted several promising candidates, including steroid hormones, lipid regulators, and vitamins, many of which are already under investigation [62]. This method not only saves time but also helps circumvent the ethical and practical challenges associated with clinical trials involving pregnant women.(c) Generative AI and Large Language Models:"
+        },
+        {
+          "type": "paragraph",
+          "html": "Generative AI and large language models (LLMs) represent a distinct class of technologies from predictive AI models. In cardio-obstetrics, potential applications include summarizing longitudinal records, extracting cardiovascular risk factors from unstructured clinical notes, supporting patient education, translating complex medical information into accessible language, and facilitating referral and care coordination. These applications may be particularly relevant during the postpartum period, when fragmented care, competing caregiving responsibilities, transportation barriers, and loss to follow-up can disrupt cardiovascular prevention. However, LLMs should not currently be considered autonomous clinical decision-makers. Real-world evaluations have demonstrated limitations in diagnostic accuracy, guideline adherence, instruction following, robustness, and factual reliability [63,64]. Hallucination should be specifically addressed in the context of generative AI, as an LLM may produce plausible yet unsupported information [63,65]. When using LLM outputs in maternal cardiovascular care, clinicians must still review them, verify sources, safeguard privacy, and set clear limits on autonomous recommendations [66]."
+        }
+      ]
+    },
+    {
+      "title": "Implementation, equity, and responsible deployment",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Major translational gaps in cardio-obstetric AI include limited pregnancy-specific algorithms and a lack of evidence that these algorithms improve maternal clinical outcomes. Therefore, implementation should follow an evidence-to-workflow pathway rather than immediate deployment after retrospective model development. (Fig. 2) Responsible use of AI/ML tools in maternal cardiovascular care requires: (1) pregnancy-specific datasets spanning diverse populations and gestational stages; (2) external validation in independent cohorts; (3) calibration and reporting of performance across subgroups (race, ethnicity, language, socioeconomic status); (4) a clearly defined clinical action the model output is intended to trigger; (5) workflow integration planning; (6) patient consent and transparency when AI informs care; (7) regulatory oversight; and (8) prospective studies demonstrating that model-guided care improves outcomes, not merely that a model discriminates risk. Fig. 3 outlines the technical, operational, and clinical milestones required before deploying AI tools in cardio-obstetric workflows."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 2",
+          "caption": "Proposed responsible implementation framework for artificial intelligence in cardio-obstetrics.",
+          "src": "assets/pmc/PMC13914444/gr2.webp",
+          "alt": "Fig. 2 Proposed responsible implementation framework for artificial intelligence in cardio-obstetrics.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914444.1/gr2.webp",
+          "assetETag": "\"153deeae4a2b0ec591ef2ea5303a028a\""
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 3",
+          "caption": "Checklist for pre-deployment artificial intelligence audit flowchart.",
+          "src": "assets/pmc/PMC13914444/gr3.webp",
+          "alt": "Fig. 3 Checklist for pre-deployment artificial intelligence audit flowchart.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914444.1/gr3.webp",
+          "assetETag": "\"b4718bc23da96b425a3944d3f0a5f7fd\""
+        }
+      ]
+    },
+    {
+      "title": "Pregnancy-specific data, external validation, and calibration",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Training and validation datasets should represent the populations in which the tool will be used, including variation in race and ethnicity, geography, socioeconomic status, insurance continuity, language, comorbidity burden, gestational stage, delivery setting, and postpartum follow-up. Models developed from general adult datasets should not be assumed to generalize to pregnancy. External validation should occur across institutions and healthcare systems with different patient mixes and data architectures. Report performance separately by gestational stage, postpartum stage, race and ethnicity, age, comorbidity burden, and other clinically relevant groups. A single overall AUC can conceal clinically important differences in calibration or sensitivity. Calibration is particularly important when AI predictions trigger clinical action or support decision-making [67]. A model can have good discrimination while systematically overestimating or underestimating absolute risk [68,69]. The model threshold should be selected based on the action that follows. For example, a threshold intended to trigger echocardiography may be different from one intended to determine delivery at a tertiary cardio-obstetric center. Threshold selection should be evaluated prospectively and should account for resource availability and the potential harms of false-positive recommendations."
+        }
+      ]
+    },
+    {
+      "title": "Maternal health equity",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Maternal mortality in the United States shows stark racial disparities, with Black women three to four times more likely to experience a pregnancy-related death compared to Non-Hispanic White women [70,71]. These disparities are largely influenced by structural, sociodemographic, socioeconomic, geographic, and healthcare-system factors [71]. Standard algorithms rely on clinical and laboratory variables and omit structural barriers such as unstable housing, food insecurity, and lack of transportation [66]. Therefore, AI models must incorporate validated SDOH data to ensure equitable risk estimation [66]. Models trained on privileged cohorts perform poorly in under-resourced settings, risking under-diagnosis in high-risk patients [66]. Pregnancy-specific implementation must therefore address language barriers, digital access, rural specialist availability, fragmented postpartum care, and differences in access to confirmatory testing. An algorithm that identifies high risk but is deployed where echocardiography, cardio-obstetric consultation, or postpartum follow-up is unavailable may widen rather than reduce disparities."
+        }
+      ]
+    },
+    {
+      "title": "Data security and regulatory oversight",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Maternal AI models frequently process highly sensitive longitudinal health information, including pregnancy history, genetic and family history, mental health information, reproductive information, and social determinants of health. Data governance should therefore include appropriate de-identification, access controls, secure data infrastructure, and transparent policies regarding secondary data use. All models and algorithms used in maternal cardiovascular care should comply with HIPAA (Health Insurance Portability and Accountability Act). Healthcare institutions and research networks should ensure PHI is de-identified unless approved by an Institutional Review Board (IRB) or Privacy Board [72]. Under HIPAA, disclosed PHI can be used only for preparatory research, such as programming an ML algorithm [72]. In addition, regulatory bodies such as the Food and Drug Administration, along with professional organizations like the American Heart Association, European Society of Cardiology, American College of Cardiology, and the American and Royal Colleges of Obstetricians and Gynecologists, must ensure clear and standardized guidelines for the routine utilization of AI tools for maternal cardiovascular screening and risk assessment."
+        }
+      ]
+    },
+    {
+      "title": "Responsibility, liability, and informed consent",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "As most of these tools are currently intended primarily to augment physicians in healthcare delivery, clinicians remain primarily responsible for patient care, with assistive AI algorithms providing support [73]. The decision of when to accept information generated by AI or to reject it falls primarily to the clinician. Therefore, clinicians must ensure they have the required basic knowledge and certification before utilizing these tools for routine maternal cardiovascular care. Furthermore, every patient must be informed when these algorithms are used and be aware of their right to accept or refuse AI-generated, individualized recommendations in their cardio-obstetric care."
+        }
+      ]
+    },
+    {
+      "title": "A roadmap for AI-enabled maternal cardiovascular prevention",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The key long-term opportunity for cardio-obstetric AI lies in prevention throughout the maternal cardiovascular lifespan, rather than solely predicting isolated acute events. Pregnancy offers multiple opportunities to assess physiology and uncover women whose cardiovascular risks might otherwise go unnoticed. <strong>(Central Illustration).</strong>•<em>Preconception</em>: Detect undiagnosed cardiomyopathy, structural heart issues, major risk factors, and identify women who could benefit from preconception cardio-obstetric evaluation.•<em>Early pregnancy</em>: Establish a baseline cardiovascular profile and identify women at higher risk for HDP, PPCM, or other complications.•<em>Late pregnancy</em>: Use ongoing data to monitor changes in blood pressure, ECG results, symptoms, and other indicators that may necessitate closer surveillance.•<em>Delivery hospitalization</em>: Identify women at increased risk for acute cardiovascular events and support appropriate monitoring and delivery planning.•Early postpartum: Detect ongoing hypertension, LV dysfunction, arrhythmias, or other problems, and reduce follow-up drop-off using integrated digital tools.•<em>Long-term prevention</em>: Link adverse pregnancy outcomes and AI-generated cardiovascular risk profiles with structured risk assessment and preventive care after pregnancy."
+        },
+        {
+          "type": "paragraph",
+          "html": "This continuum depends on longitudinal data linkage. The ideal AI model would not only produce predictions at each stage but also update risk assessments as new clinical information emerges. Such a model should focus on clinically relevant decisions and be assessed against standard-of-care benchmarks."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "AI in cardio-obstetrics is a developing area with uneven evidence. Currently, the strongest pregnancy-specific data support using AI-enabled screening for LVSD/PPCM with ECG and digital stethoscope signals, including randomized trials showing improved detection. (Fig. 4) Models for preeclampsia, HDP, and cardiovascular events are becoming more advanced and relevant but require further validation and calibration before routine use. Conversely, much research on arrhythmia, coronary artery disease, and automated echocardiography is based on nonpregnant adults. These studies offer a technical basis but should not be considered ready for pregnancy-specific application. AI in CHD, VHD, and digital twins mainly remains speculative (Table 2)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 4",
+          "caption": "Evidence readiness of artificial intelligence in maternal cardiovascular health at a glance.",
+          "src": "assets/pmc/PMC13914444/gr4.webp",
+          "alt": "Fig. 4 Evidence readiness of artificial intelligence in maternal cardiovascular health at a glance.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914444.1/gr4.webp",
+          "assetETag": "\"2cce2d124799feaf60dc9538b9a452dc\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The next stage in cardio-obstetric AI development should focus on translating existing knowledge rather than creating new models. Key steps include developing pregnancy-specific datasets, conducting multicenter external validation, calibrating models across gestational and postpartum stages, transparently evaluating subgroup performance, ensuring maternal equity and validation in diverse populations, integrating AI into clinical workflows, prospectively assessing clinical outcomes, and maintaining ongoing monitoring after deployment. The primary goal should not be only to achieve a high AUC, but to ensure AI-guided care improves maternal and fetal health outcomes, reduces preventable cardiovascular issues, and broadens access to quality cardiovascular prevention for all."
+        }
+      ]
+    },
+    {
+      "title": "Data availability statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Not applicable."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Ugochukwu Ebubechukwu:</strong> Writing – review &amp; editing, Writing – original draft, Visualization, Supervision, Resources, Project administration, Conceptualization. <strong>Onyinye Ugoala:</strong> Writing – original draft, Visualization, Resources. <strong>Rahmeh Al-Asmar:</strong> Writing – original draft. <strong>Adriana C. Mares:</strong> Writing – original draft. <strong>Alison L. Bailey:</strong> Writing – review &amp; editing, Supervision. <strong>Deepa Raghunathan:</strong> Writing – review &amp; editing, Supervision. <strong>Kamala P. Tamirisa:</strong> Writing – review &amp; editing, Supervision. <strong>Julia Grapsa:</strong> Writing – review &amp; editing, Supervision. <strong>Martha Gulati:</strong> Writing – review &amp; editing, Visualization, Supervision, Project administration, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Kamala P. Tamirisa: Consultant for Boston Scientific and Zoll Medical."
+        },
+        {
+          "type": "paragraph",
+          "html": "Martha Gulati: Supported by the Davis Endowment in Women’s Cardiovascular Medicine &amp; Research. Consultant fees/honoraria: Amgen, Bayer, BI and Pfizer unrelated to this work. Given their role as an executive editor at the journal, Martha Gulati had no involvement in the peer-review of this article and has no access to information regarding its peer-review. Full responsibility for the editorial process for this article was delegated to another journal editor."
+        },
+        {
+          "type": "paragraph",
+          "html": "All authors have reported that they have no relevant relationships to disclose related to the contents of this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Ramlakhan KP, Johnson MR, Roos-Hesselink JW. Roos-Hesselink JW. Pregnancy and cardiovascular disease. Nat Rev Cardiol. 2020;17(11):718–731. DOI: 10.1038/s41569-020-0390-z. PMID: 32518358"
+    },
+    {
+      "text": "Vogel B, Acevedo M, Appelman Y, Bairey Merz CN, Chieffo A, Figtree GA, Guerrero M, Kunadian V, Lam CSP, Maas AHEM, Mihailidou AS, Olszanecka A, Poole JE, Saldarriaga C, Saw J, Zühlke L, Mehran R. The Lancet women and cardiovascular disease Commission: reducing the global burden by 2030. Lancet. 2021;397(10292):2385–2438. DOI: 10.1016/S0140-6736(21)00684-X. PMID: 34010613"
+    },
+    {
+      "text": "Vervoort D, Wang R, Li G, Filbey L, Maduka O, Brewer LC, Mamas MA, Bahit MC, Ahmed SB, Van Spall HGC. Addressing the global burden of cardiovascular disease in women: JACC State-of-the-art review. J Am Coll Cardiol. 2024;83(25):2690–2707. DOI: 10.1016/j.jacc.2024.04.028. PMID: 38897679"
+    },
+    {
+      "text": "Adedinsewo DA, Pollak AW, Phillips SD, Smith TL, Svatikova A, Hayes SN, Mulvagh SL, Norris C, Roger VL, Noseworthy PA, Yao X, Carter RE. Cardiovascular disease screening in women: leveraging artificial intelligence and digital tools. Circ Res. 2022;130(4):673–690. DOI: 10.1161/CIRCRESAHA.121.319876. PMCID: PMC8889564. PMID: 35175849"
+    },
+    {
+      "text": "Protecting maternal heart health: prevention and care before, during, and after pregnancy. 2026. DOI: 10.17226/29425. PMID: 42462067"
+    },
+    {
+      "text": "Navar AM, Wang TY, Li S, Robinson JG, Goldberg AC, Virani S, Roger VL, Wilson PWF, Elassal J, Lee LV, Peterson ED. Lipid management in contemporary community practice: results from the Provider assessment of Lipid Management (PALM) Registry. Am Heart J. 2017;193:84–92. DOI: 10.1016/j.ahj.2017.08.005. PMCID: PMC5714300. PMID: 29129260"
+    },
+    {
+      "text": "Cannon CP, de Lemos JA, Rosenson RS, Ballantyne CM, Liu Y, Yazdi D, Elliott-Davey M, Mues KE, Bhatt DL, Kosiborod MN, GOULD Investigators. Getting to an ImprOved understanding of low-density lipoprotein-cholesterol and Dyslipidemia management (GOULD): methods and baseline data of a registry of high cardiovascular risk patients in the United States. Am Heart J. 2020;219:70–77. DOI: 10.1016/j.ahj.2019.10.014. PMID: 31726422"
+    },
+    {
+      "text": "Cannon CP, de Lemos JA, Rosenson RS, Ballantyne CM, Liu Y, Gao Q, Palagashvilli T, Alam S, Mues KE, Bhatt DL, Kosiborod MN, GOULD Investigators. Use of lipid-lowering therapies over 2 years in GOULD, a registry of patients with atherosclerotic cardiovascular disease in the US. JAMA Cardiol. 2021;6(9):1060. DOI: 10.1001/jamacardio.2021.1810. PMCID: PMC8209562. PMID: 34132735"
+    },
+    {
+      "text": "Reddy S, Fox J, Purohit MP. Artificial intelligence-enabled healthcare delivery. J R Soc Med. 2019;112(1):22–28. DOI: 10.1177/0141076818815510. PMCID: PMC6348559. PMID: 30507284"
+    },
+    {
+      "text": "Kabra R, Israni S, Vijay B, Baru C, Mendu R, Fellman M, Sridhar A, Mason P, Cheung JW, DiBiase L, Mahapatra S, Kalifa J, Lubitz SA, Noseworthy PA, Navara R, McManus DD, Cohen M, Chung MK, Trayanova N, Gopinathannair R, Lakkireddy D. Emerging role of artificial intelligence in cardiac electrophysiology. Cardiovasc Digit Health J. 2022;3(6):263–275. DOI: 10.1016/j.cvdhj.2022.09.001. PMCID: PMC9795267. PMID: 36589314"
+    },
+    {
+      "text": "Mintz Y, Brodie R. Introduction to artificial intelligence in medicine. Minim Invasive Ther Allied Technol. 2019;28(2):73–81. DOI: 10.1080/13645706.2019.1575882. PMID: 30810430"
+    },
+    {
+      "text": "Zhang J, Xiao S, Zhu Y, Zhang Z, Cao H, Xie M, Zhang L. Advances in the application of artificial intelligence in fetal echocardiography. J Am Soc Echocardiogr. 2024;37(5):550–561. DOI: 10.1016/j.echo.2023.12.013. PMID: 38199332"
+    },
+    {
+      "text": "Horgan R, Nehme L, Abuhamad A. Artificial intelligence in obstetric ultrasound: a scoping review. Prenat Diagn. 2023;43(9):1176–1219. DOI: 10.1002/pd.6411. PMID: 37503802"
+    },
+    {
+      "text": "Main EK, McCain CL, Morton CH, Holtby S, Lawton ES. Pregnancy-related mortality in California: causes, characteristics, and improvement opportunities. Obs Gynecol. 2015;125(4):938–947. DOI: 10.1097/AOG.0000000000000746. PMID: 25751214"
+    },
+    {
+      "text": "Lee Y, Choi B, Lee MS, Jin U, Yoon S, Jo YY, Kwon JM. An artificial intelligence electrocardiogram analysis for detecting cardiomyopathy in the peripartum period. Int J Cardiol. 2022;352:72–77. DOI: 10.1016/j.ijcard.2022.01.064. PMID: 35122911"
+    },
+    {
+      "text": "Adedinsewo DA, Morales-Lara AC, Afolabi BB, Kushimo OA, Mbakwem AC, Ibiyemi KF, Ogunmodede JA, Raji HO, Ringim SH, Habib AA, Hamza SM, Ogah OS, Obajimi G, Saanu OO, Jagun OE, Inofomoh FO, Adeolu T, Karaye KM, Gaya SA, Alfa I, Yohanna C, Venkatachalam KL, Dugan J, Yao X, Sledge HJ, Johnson PW, Wieczorek MA, Attia ZI, Phillips SD, Yamani MH, Tobah YB, Rose CH, Sharpe EE, Lopez-Jimenez F, Friedman PA, Noseworthy PA, Carter RE, SPEC-AI Nigeria Investigators. Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial. Nat Med. 2024;30(10):2897–2906. DOI: 10.1038/s41591-024-03243-9. PMCID: PMC11485252. PMID: 39223284"
+    },
+    {
+      "text": "Adedinsewo D, Morales-Lara AC, Hardway H, Johnson P, Young KA, Garzon-Siatoya WT, Butler Tobah YS, Rose CH, Burnette D, Seccombe K, Fussell M, Phillips S, Lopez-Jimenez F, Attia ZI, Friedman PA, Carter RE, Noseworthy PA. Artificial intelligence–based screening for cardiomyopathy in an obstetric population: a pilot study. Cardiovasc Digit Health J. 2024;5(3):132–140. DOI: 10.1016/j.cvdhj.2024.03.005. PMCID: PMC11232425. PMID: 38989045"
+    },
+    {
+      "text": "Olano D, Espeche W, Minetto J, Leiva Sisnieguez BC, Cerri G, Martinez C, Carrera Ramos P, Leiva Sisnieguez CE, Salazar MR. Prediction for the development of preeclampsia through non-invasive hemodynamics using machine learning, distinguishing early from late. Pregnancy Hypertens. 2025;41. DOI: 10.1016/j.preghy.2025.101242. PMID: 40737756"
+    },
+    {
+      "text": "Wang G, Zhang Y, Li S, Zhang J, Jiang D, Li X, Li Y, Du J. A machine learning-based prediction model for cardiovascular risk in women with preeclampsia. Front Cardiovasc Med. 2021;8. DOI: 10.3389/fcvm.2021.736491. PMCID: PMC8578855. PMID: 34778400"
+    },
+    {
+      "text": "Haug EB, Horn J, Markovitz AR, Fraser A, Vatten LJ, Macdonald-Wallis C, Tilling K, Romundstad PR, Rich-Edwards JW, Åsvold BO. Life course trajectories of cardiovascular risk factors in women with and without hypertensive disorders in first pregnancy: the HUNT study in Norway. J Am Heart Assoc. 2018;7(15). DOI: 10.1161/JAHA.118.009250. PMCID: PMC6201453. PMID: 30371249"
+    },
+    {
+      "text": "Butler L, Gunturkun F, Chinthala L, Karabayir I, Tootooni MS, Bakir-Batu B, Celik T, Akbilgic O, Davis RL. AI-based preeclampsia detection and prediction with electrocardiogram data. Front Cardiovasc Med. 2024;11. DOI: 10.3389/fcvm.2024.1360238. PMCID: PMC10945012. PMID: 38500752"
+    },
+    {
+      "text": "Eberhard BW, Cohen RY, Wheeler N, Kleinlein R, Rigoni J, Bates DW, Gray KJ, Kovacheva VP. Development and validation of an interpretable longitudinal preeclampsia risk prediction using machine learning. PLOS ONE. 2025;20(6). DOI: 10.1371/journal.pone.0323873. PMCID: PMC12151434. PMID: 40493626"
+    },
+    {
+      "text": "Williamson CG, Altendahl M, Martinez G, Ng A, Lin JP, Benharash P, Afshar Y. Cardiovascular disease in pregnancy: clinical outcomes and cost-associated burdens from a national cohort at delivery. JACC Adv. 2024;3(8). DOI: 10.1016/j.jacadv.2024.101071. PMCID: PMC11268102. PMID: 39050813"
+    },
+    {
+      "text": "Tamirisa KP, Elkayam U, Briller JE, Mason PK, Pillarisetti J, Merchant FM, Patel H, Lakkireddy DR, Russo AM, Volgman AS, Vaseghi M. Arrhythmias in pregnancy. JACC Clin Electrophysiol. 2022;8(1):120–135. DOI: 10.1016/j.jacep.2021.10.004. PMID: 35057977"
+    },
+    {
+      "text": "Lucà F, Oliva F, Abrignani MG, Russo MG, Parrini I, Cornara S, Ceravolo R, Rao CM, Favilli S, Pozzi A, Giubilato S, Di Fusco SA, Sarubbi B, Calvanese R, Chieffo A, Gelsomino S, Riccio C, Grimaldi M, Colivicchi F, Gulizia MM, The Management And Quality Working Group Pediatric Cardiology Working Group And Arrhythmias Working Groups Anmco OBO. The challenge of managing atrial fibrillation during pregnancy. Rev Cardiovasc Med. 2023;24(10):279. DOI: 10.31083/j.rcm2410279. PMCID: PMC11273119. PMID: 39077579"
+    },
+    {
+      "text": "Khurshid S, Friedman S, Reeder C, Di Achille P, Diamant N, Singh P, Harrington LX, Wang X, Al-Alusi MA, Sarma G, Foulkes AS, Ellinor PT, Anderson CD, Ho JE, Philippakis AA, Batra P, Lubitz SA. ECG-based deep learning and clinical risk factors to predict atrial fibrillation. Circulation. 2022;145(2):122–133. DOI: 10.1161/CIRCULATIONAHA.121.057480. PMCID: PMC8748400. PMID: 34743566"
+    },
+    {
+      "text": "Dörr M, Nohturfft V, Brasier N, Bosshard E, Djurdjevic A, Gross S, Raichle CJ, Rhinisperger M, Stöckli R, Eckstein J. The WATCH AF trial: smartWATCHes for detection of atrial fibrillation. JACC Clin Electrophysiol. 2019;5(2):199–208. DOI: 10.1016/j.jacep.2018.10.006. PMID: 30784691"
+    },
+    {
+      "text": "Perez MV, Mahaffey KW, Hedlin H, Rumsfeld JS, Garcia A, Ferris T, Balasubramanian V, Russo AM, Rajmane A, Cheung L, Hung G, Lee J, Kowey P, Talati N, Nag D, Gummidipundi SE, Beatty A, Hills MT, Desai S, Granger CB, Desai M, Turakhia MP, Apple Heart Study Investigators. Large-scale assessment of a smartwatch to identify atrial fibrillation. N Engl J Med. 2019;381(20):1909–1917. DOI: 10.1056/NEJMoa1901183. PMCID: PMC8112605. PMID: 31722151"
+    },
+    {
+      "text": "Lubitz SA, Faranesh AZ, Selvaggi C, Atlas SJ, McManus DD, Singer DE, Pagoto S, McConnell MV, Pantelopoulos A, Foulkes AS. Detection of atrial fibrillation in a large population using wearable devices: the Fitbit heart study. Circulation. 2022;146(19):1415–1424. DOI: 10.1161/CIRCULATIONAHA.122.060291. PMCID: PMC9640290. PMID: 36148649"
+    },
+    {
+      "text": "Guo Y, Wang H, Zhang H, Liu T, Liang Z, Xia Y, Yan L, Xing Y, Shi H, Li S, Liu Y, Liu F, Feng M, Chen Y, Lip GYH, MAFA II Investigators. Mobile photoplethysmographic technology to detect atrial fibrillation. J Am Coll Cardiol. 2019;74(19):2365–2375. DOI: 10.1016/j.jacc.2019.08.019. PMID: 31487545"
+    },
+    {
+      "text": "Upton R, Mumith A, Beqiri A, Parker A, Hawkes W, Gao S, Porumb M, Sarwar R, Marques P, Markham D, Kenworthy J, O'Driscoll JM, Hassanali N, Groves K, Dockerill C, Woodward W, Alsharqi M, McCourt A, Wilkes EH, Heitner SB, Yadava M, Stojanovski D, Lamata P, Woodward G, Leeson P. Automated echocardiographic detection of severe coronary artery disease using artificial intelligence. JACC Cardiovasc Imaging. 2022;15(5):715–727. DOI: 10.1016/j.jcmg.2021.10.013. PMID: 34922865"
+    },
+    {
+      "text": "Avram R, Olgin JE, Ahmed Z, Verreault-Julien L, Wan A, Barrios J, Abreau S, Wan D, Gonzalez JE, Tardif JC, So DY, Soni K, Tison GH. CathAI: fully automated coronary angiography interpretation and stenosis estimation. npj Digit Med. 2023;6:142. DOI: 10.1038/s41746-023-00880-1. PMCID: PMC10421915. PMID: 37568050"
+    },
+    {
+      "text": "Lin A, Kolossváry M, Motwani M, Išgum I, Maurovich-Horvat P, Slomka PJ, Dey D. Artificial intelligence in cardiovascular imaging for risk stratification in coronary artery disease. Radiol Cardiothorac Imaging. 2021;3(1). DOI: 10.1148/ryct.2021200512. PMCID: PMC7978004. PMID: 33778661"
+    },
+    {
+      "text": "van Velzen SGM, Lessmann N, Velthuis BK, Bank IEM, van den Bongard DHJG, Leiner T, de Jong PA, Veldhuis WB, Correa A, Terry JG, Carr JJ, Viergever MA, Verkooijen HM, Išgum I. Deep learning for automatic calcium scoring in CT: validation using multiple cardiac CT and chest CT protocols. Radiology. 2020;295(1):66–79. DOI: 10.1148/radiol.2020191621. PMCID: PMC7106943. PMID: 32043947"
+    },
+    {
+      "text": "Majmundar M, Doshi R, Patel KN, Zala H, Kumar A, Kalra A. Prevalence, trends, and outcomes of cardiovascular diseases in pregnant patients in the USA: 2010-19. Eur Heart J. 2023;44(9):726–737. DOI: 10.1093/eurheartj/ehac669. PMID: 36342471"
+    },
+    {
+      "text": "Chhay P, Tang O, Ai L, Cordwell SJ, Gray MP, Yang JYH, Van Eyk JE, Psaltis PJ, Figtree GA. Digging deeper into cardiovascular plasma proteomics: opportunities and limitations of current platforms. Circ Genom Precis Med. 2025;18(5). DOI: 10.1161/CIRCGEN.125.005198. PMID: 41048024"
+    },
+    {
+      "text": "Nguyen AH, Murrin E, Moyo A, Sharma G, Sullivan SA, Maxwell GL, Kennedy JLW, Saad AF. Ischemic heart disease in pregnancy: a practical approach to management. Am J Obs Gynecol MFM. 2024;6(3). DOI: 10.1016/j.ajogmf.2024.101295. PMID: 38278176"
+    },
+    {
+      "text": "Nedadur R, Wang B, Tsang W. Artificial intelligence for the echocardiographic assessment of valvular heart disease. Heart. 2022;108(20):1592–1599. DOI: 10.1136/heartjnl-2021-319725. PMCID: PMC9554049. PMID: 35144983"
+    },
+    {
+      "text": "Zhang J, Gajjala S, Agrawal P, Tison GH, Hallock LA, Beussink-Nelson L, Lassen MH, Fan E, Aras MA, Jordan C, Fleischmann KE, Melisko M, Qasim A, Shah SJ, Bajcsy R, Deo RC. Fully automated echocardiogram interpretation in clinical practice. Circulation. 2018;138(16):1623–1635. DOI: 10.1161/CIRCULATIONAHA.118.034338. PMCID: PMC6200386. PMID: 30354459"
+    },
+    {
+      "text": "Sahashi Y, Ieki H, Yuan V, Christensen M, Vukadinovic M, Binder-Rodriguez C, Rhee J, Zou JY, He B, Cheng P, Ouyang D. Artificial intelligence automation of echocardiographic measurements. J Am Coll Cardiol. 2025;86(13):964–978. DOI: 10.1016/j.jacc.2025.07.053. PMID: 40914895"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists' Committee on Practice Bulletins—Obstetrics. 196: thromboembolism in pregnancy. Obs Gynecol. 2018;132(1):e1–e17. DOI: 10.1097/AOG.0000000000002706. PMID: 29939938"
+    },
+    {
+      "text": "Philipson J, Thunström E, Svanvik T, Norrsell H, Hellgren M, Westerlund E, Glise Sandblad K. Incidence and time trends of pregnancy-related first-time venous thromboembolism: a 33-year Swedish birth registry study. J Thromb Haemost. 2025;23(8):2473–2482. DOI: 10.1016/j.jtha.2025.03.009. PMID: 40234144"
+    },
+    {
+      "text": "Ram S, Ram HS, Neuhof B, Shperling RB, Chodick G, Yogev Y. Venous thromboembolism during pregnancy: trends, incidence, and risk patterns in a large cohort population. Int J Gynaecol Obs. 2023;160(3):962–968. DOI: 10.1002/ijgo.14414. PMID: 35979847"
+    },
+    {
+      "text": "Say L, Chou D, Gemmill A, Tunçalp Ö, Moller AB, Daniels J, Gülmezoglu AM, Temmerman M, Alkema L. Global causes of maternal death: a WHO systematic analysis. Lancet Glob Health. 2014;2(6):e323–e333. DOI: 10.1016/S2214-109X(14)70227-X. PMID: 25103301"
+    },
+    {
+      "text": "Varrias D, Spanos M, Kokkinidis DG, Zoumpourlis P, Kalaitzopoulos DR. Venous thromboembolism in pregnancy: challenges and solutions. Vasc Health Risk Manag. 2023;Volume 19:469–484. DOI: 10.2147/VHRM.S404537. PMCID: PMC10364824. PMID: 37492280"
+    },
+    {
+      "text": "Pomp ER, Lenselink AM, Rosendaal FR, Doggen CJ. Pregnancy, the postpartum period and prothrombotic defects: risk of venous thrombosis in the MEGA study. J Thromb Haemost. 2008;6(4):632–637. DOI: 10.1111/j.1538-7836.2008.02921.x. PMID: 18248600"
+    },
+    {
+      "text": "Heit JA, Kobbervig CE, James AH, Petterson TM, Bailey KR, Melton LJ. Trends in the incidence of venous thromboembolism during pregnancy or postpartum: a 30-year population-based study. Ann Intern Med. 2005;143(10):697–706. DOI: 10.7326/0003-4819-143-10-200511150-00006. PMID: 16287790"
+    },
+    {
+      "text": "Raia-Barjat T, Edebiri O, Chauleur C. Venous thromboembolism risk score and pregnancy. Front Cardiovasc Med. 2022;9. DOI: 10.3389/fcvm.2022.863612. PMCID: PMC9037588. PMID: 35479289"
+    },
+    {
+      "text": "Ewins K, Ní Ainle F. VTE risk assessment in pregnancy. Res Pr Thromb Haemost. 2020;4(2):183–192. DOI: 10.1002/rth2.12290. PMCID: PMC7040539. PMID: 32110748"
+    },
+    {
+      "text": "Blondon M, Harrington LB, Righini M, Boehlen F, Bounameaux H, Smith NL. Racial and ethnic differences in the risk of postpartum venous thromboembolism: a population-based, case-control study. J Thromb Haemost. 2014;12(12):2002–2009. DOI: 10.1111/jth.12747. PMID: 25279442"
+    },
+    {
+      "text": "Shara N, Mirabal-Beltran R, Talmadge B, Falah N, Ahmad M, Dempers R, Crovatt S, Eisenberg S, Anderson K. Use of machine learning for early detection of maternal cardiovascular conditions: retrospective study using electronic health record data. JMIR Cardio. 2024;8. DOI: 10.2196/53091. PMCID: PMC11074896. PMID: 38648629"
+    },
+    {
+      "text": "Lammers AE, Diller GP, Lober R, Möllers M, Schmidt R, Radke RM, De-Torres-Alba F, Kaleschke G, Marschall U, Bauer UM, Gerß J, Enders D, Baumgartner H. Maternal and neonatal complications in women with congenital heart disease: a nationwide analysis. Eur Heart J. 2021;42(41):4252–4260. DOI: 10.1093/eurheartj/ehab571. PMID: 34638134"
+    },
+    {
+      "text": "2026."
+    },
+    {
+      "text": "De Backer J, Haugaa KH, Hasselberg NE, de Hosson M, Brida M, Castelletti S, Cauldwell M, Cerbai E, Crotti L, de Groot NMS, Estensen ME, Goossens ES, Haring B, Kurpas D, McEniery CM, Peters SAE, Rakisheva A, Sambola A, Schlager O, Schoenhoff FS, Simoncini T, Steinbach F, Sudano I, Swan L, Valente AM, ESC Scientific Document Group. 2025 ESC guidelines for the management of cardiovascular diseases and pregnancy. Eur Heart J. 2025;46(43):4462–4568. DOI: 10.1093/eurheartj/ehaf193. PMID: 40878294"
+    },
+    {
+      "text": "Houri O, Schamroth Pravda N. Evaluating knowledge gaps in cardio-obstetrics: a comparative analysis of cardiologists, obstetricians, and generative artificial intelligence. JACC Adv. 2025;4(8). DOI: 10.1016/j.jacadv.2025.102040. PMCID: PMC12304745. PMID: 40700993"
+    },
+    {
+      "text": "Silversides CK, Grewal J, Mason J, Sermer M, Kiess M, Rychel V, Wald RM, Colman JM, Siu SC. Pregnancy outcomes in women with heart disease: the CARPREG II study. J Am Coll Cardiol. 2018;71(21):2419–2430. DOI: 10.1016/j.jacc.2018.02.076. PMID: 29793631"
+    },
+    {
+      "text": "van Hagen IM, Boersma E, Johnson MR, Thorne SA, Parsonage WA, Escribano Subías P, Leśniak-Sobelga A, Irtyuga O, Sorour KA, Taha N, Maggioni AP, Hall R, Roos-Hesselink JW, ROPAC investigators and EORP team. Global cardiac risk assessment in the Registry of Pregnancy and Cardiac disease: results of a registry from the European Society of Cardiology. Eur J Heart Fail. 2016;18(5):523–533. DOI: 10.1002/ejhf.501. PMID: 27006109"
+    },
+    {
+      "text": "Chen QF, Shi S, Wang YF, Shi J, Liu C, Xu T, Ni C, Zhou X, Lin W, Peng Y, Zhou XD. Global, regional, and national burden of valvular heart disease, 1990 to 2021. J Am Heart Assoc. 2024;13(24). DOI: 10.1161/JAHA.124.037991. PMCID: PMC11935544. PMID: 39673328"
+    },
+    {
+      "text": "Wander G, Hopkins TM, Scatola A, Ruby G, Johnson MR, Mehta-Lee S, Glicksberg BS, Krittanawong C. The role of artificial intelligence in cardio-obstetrics - current applications and future directions. Trends Cardiovasc Med. 2026;36(2):93–101. DOI: 10.1016/j.tcm.2025.09.002. PMID: 40915431"
+    },
+    {
+      "text": "Björnsson B, Borrebaeck C, Elander N, Gasslander T, Gawel DR, Gustafsson M, Jörnsten R, Lee EJ, Li X, Lilja S, Martínez-Enguita D, Matussek A, Sandström P, Schäfer S, Stenmarker M, Sun XF, Sysoev O, Zhang H, Benson M, Swedish Digital Twin Consortium. Digital twins to personalize medicine. Genome Med. 2020;12(1):4. DOI: 10.1186/s13073-019-0701-3. PMCID: PMC6938608. PMID: 31892363"
+    },
+    {
+      "text": "Goldstein JA, Bastarache LA, Denny JC, Pulley JM, Aronoff DM. PregOMICS - leveraging systems biology and bioinformatics for drug repurposing in maternal-child health. Am J Reprod Immunol. 2018;80(2). DOI: 10.1111/aji.12971. PMCID: PMC6105384. PMID: 29726581"
+    },
+    {
+      "text": "Tejera E, Pérez-Castillo Y, Chamorro A, Cabrera-Andrade A, Sanchez ME. A multi-objective approach for drug repurposing in preeclampsia. Molecules. 2021;26(4):777. DOI: 10.3390/molecules26040777. PMCID: PMC7913128. PMID: 33546161"
+    },
+    {
+      "text": "Hager P, Jungmann F, Holland R, Bhagat K, Hubrecht I, Knauer M, Vielhauer J, Makowski M, Braren R, Kaissis G, Rueckert D. Evaluation and mitigation of the limitations of large language models in clinical decision-making. Nat Med. 2024;30:2613–2622. DOI: 10.1038/s41591-024-03097-1. PMCID: PMC11405275. PMID: 38965432"
+    },
+    {
+      "text": "Goh E, Gallo R, Hom J, Strong E, Weng Y, Kerman H, Cool JA, Kanjee Z, Parsons AS, Ahuja N, Horvitz E, Yang D, Milstein A, Olson APJ, Rodman A, Chen JH. Large language model influence on diagnostic reasoning: a randomized clinical trial. JAMA Netw Open. 2024;7(10). DOI: 10.1001/jamanetworkopen.2024.40969. PMCID: PMC11519755. PMID: 39466245"
+    },
+    {
+      "text": "Zhou S, Xu Z, Zhang M, Xu C, Guo Y, Zhan Z, Fang Y, Ding S, Wang J, Xu K, Xia L, Yeung J, Zha D, Cai D, Melton GB, Lin M, Zhang R. Large language models for disease diagnosis: a scoping review. Npj Artif Intell. 2025;1(1):9. DOI: 10.1038/s44387-025-00011-z. PMCID: PMC12216946. PMID: 40607112"
+    },
+    {
+      "text": "Cross JL, Choma MA, Onofrey JA. Bias in medical AI: implications for clinical decision-making. PLOS Digit Health. 2024;3(11). DOI: 10.1371/journal.pdig.0000651. PMCID: PMC11542778. PMID: 39509461"
+    },
+    {
+      "text": "Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW, Topic Group ‘Evaluating diagnostic tests and prediction models’ of the STRATOS initiative. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17(1):230. DOI: 10.1186/s12916-019-1466-7. PMCID: PMC6912996. PMID: 31842878"
+    },
+    {
+      "text": "Alba AC, Agoritsas T, Walsh M, Hanna S, Iorio A, Devereaux PJ, McGinn T, Guyatt G. Discrimination and calibration of clinical prediction models: users’ guides to the medical literature. JAMA. 2017;318(14):1377. DOI: 10.1001/jama.2017.12126. PMID: 29049590"
+    },
+    {
+      "text": "Efthimiou O, Seo M, Chalkou K, Debray T, Egger M, Salanti G. Developing clinical prediction models: a step-by-step guide. BMJ. 2024;386. DOI: 10.1136/bmj-2023-078276. PMCID: PMC11369751. PMID: 39227063"
+    },
+    {
+      "text": "Howell EA. Reducing disparities in severe maternal morbidity and mortality. Clin Obs Gynecol. 2018;61(2):387–399. DOI: 10.1097/GRF.0000000000000349. PMCID: PMC5915910. PMID: 29346121"
+    },
+    {
+      "text": "Montalmant KE, Ettinger AK. The racial disparities in maternal mortality and impact of structural racism and implicit racial bias on pregnant black women: a review of the literature. J Racial Ethn Health Disparities. 2024;11(6):3658–3677. DOI: 10.1007/s40615-023-01816-x. PMID: 37957536"
+    },
+    {
+      "text": "Blogger C. 2023."
+    },
+    {
+      "text": "Bitterman DS, Aerts HJWL, Mak RH. Approaching autonomy in medical artificial intelligence. Lancet Digit Health. 2020;2(9):e447–e449. DOI: 10.1016/S2589-7500(20)30187-4. PMID: 33328110"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "1d968f372c4e14060e94a1248f075562fed2004c2ccb178ed74abc72ccd50206"
+}

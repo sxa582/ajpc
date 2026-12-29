@@ -1,0 +1,317 @@
+{
+  "pmcid": "PMC13914441",
+  "pmid": "43248738",
+  "doi": "10.1016/j.ajpc.2026.101803",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914441/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Retinal AI biomarker and cross-sectional association with CCTA-defined coronary atherosclerosis",
+  "articleType": "Brief Report",
+  "published": "2026-08-26",
+  "issueDate": "2027-01-01",
+  "pmcidVersion": "PMC13914441.1",
+  "year": "2026",
+  "volume": "31",
+  "issue": "",
+  "articleNumber": "101803",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Stella-Lida",
+      "surname": "Papadopoulou",
+      "display": "Stella-Lida Papadopoulou"
+    },
+    {
+      "given": "Konstantinos",
+      "surname": "Michailidis",
+      "display": "Konstantinos Michailidis"
+    },
+    {
+      "given": "Stratos",
+      "surname": "Iordanidis",
+      "display": "Stratos Iordanidis"
+    },
+    {
+      "given": "Viktoria",
+      "surname": "Liakopoulou",
+      "display": "Viktoria Liakopoulou"
+    },
+    {
+      "given": "Ioannis",
+      "surname": "Styliadis",
+      "display": "Ioannis Styliadis"
+    },
+    {
+      "given": "Dongjin",
+      "surname": "Nam",
+      "display": "Dongjin Nam"
+    },
+    {
+      "given": "Jaewon",
+      "surname": "Seo",
+      "display": "Jaewon Seo"
+    },
+    {
+      "given": "Simon",
+      "surname": "Nusinovici",
+      "display": "Simon Nusinovici"
+    },
+    {
+      "given": "Sahil",
+      "surname": "Thakur",
+      "display": "Sahil Thakur"
+    },
+    {
+      "given": "Tyler Hyungtaek",
+      "surname": "Rim",
+      "display": "Tyler Hyungtaek Rim"
+    },
+    {
+      "given": "Vasileios",
+      "surname": "Sachpekidis",
+      "display": "Vasileios Sachpekidis"
+    }
+  ],
+  "affiliations": [
+    "aCardiology Department, Papageorgiou General Hospital, Thessaloniki, Greece",
+    "bCardia Medical Center, Kozani, Greece",
+    "cMediwhale Inc., Seoul, Republic of Korea"
+  ],
+  "keywords": [
+    "Retinal imaging",
+    "Artificial intelligence",
+    "Atherosclerosis",
+    "Calcium score",
+    "Coronary computed tomography angiography",
+    "Cardiovascular risk prediction"
+  ],
+  "abstract": [],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Cardiovascular risk assessment tools depend on clinical history, physical measurements, and laboratory data, and they do not directly visualize subclinical coronary atherosclerosis [1,2]. Retinal photography offers a simple, safe, non-invasive vascular imaging modality, and prior work has shown that retinal deep learning models can estimate coronary artery calcium (CAC) and predict cardiovascular risk, [1,[3], [4], [5], [6]]. However, retinal AI has not been directly compared with coronary computed tomography angiography (CCTA) phenotypes, including non-calcified plaque, stenosis severity, and overall plaque burden, incorporated into standardized reporting frameworks such as Coronary Artery Disease Reporting and Data System (CAD-RADS) [7]. This is the first study to evaluate the performance of Dr. Noon CVD against CCTA atherosclerosis phenotypes, including CAC score, CAD-RADS, and CCTA-derived plaque burden, in a real-world dataset."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Study design and participants",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This prospective observational study was conducted using data from a private specialized cardiovascular imaging center (Cardia Medical Center, Kozani, Greece) in collaboration with Papageorgiou Hospital, Greece. Individuals referred for a clinically indicated CCTA (for atypical chest pain or risk assessment due to multiple cardiovascular risk factors) were recruited consecutively during a 12-month period. Exclusion criteria precluding reliable fundoscopy were dense cataract, active vitreous haemorrhage or retinal detachment, proliferative diabetic retinopathy (Stage 3–4), advanced glaucoma (C:D&gt;0.8 with visual field loss), wet or advanced dry age-related macular degeneration, previous retinal laser photocoagulation or vitreoretinal surgery. All data were de-identified prior to analysis. Verbal informed consent was obtained by all patients. The study conformed with the local Medical Association ethics regulations and received IRB approval according to the Declaration of Helsinki for biomedical research."
+        }
+      ]
+    },
+    {
+      "title": "Data collection and variable definitions",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Baseline demographic and clinical variables were extracted from routine clinical records and included age, sex, body mass index (BMI), smoking status, hypertension, diabetes mellitus, dyslipidaemia, statin use, and family history of cardiovascular disease. Several laboratory variables, including creatinine, lipid parameters, and lipoprotein(a), were not available for a substantial proportion of the population and were not included in primary adjusted analyses. Analyses were therefore conducted on an endpoint-specific complete-case basis."
+        }
+      ]
+    },
+    {
+      "title": "Retinal AI model",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Fundoscopy was performed immediately before CCTA by a trained operator. Retinal photographs were analysed using the Dr. Noon CVD system (Mediwhale Inc., Seoul, Republic of Korea), an AI-based model designed to estimate cardiovascular risk from retinal images (known as the Reti-CVD algorithm in validation studies). The model generates a continuous score, which was analysed also as categorical risk groups. High risk corresponds to a score above 0.4074 and moderate risk to 0.3093–0.4074 on the native 0 to 1 scale (equivalently, cut-offs of 31 and 41 on a 0 to 100 scale) [4]. A binary retinal score classification (low vs. moderate/high risk) was also used for analysis."
+        }
+      ]
+    },
+    {
+      "title": "CT-based coronary atherosclerosis phenotyping",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "CCTA was performed using a 128-slice multidetector CT scanner (SOMATOM go.Top; Siemens Healthineers, Forchheim, Germany) and interpreted by a single CT Level 3-accredited observer blinded to the retinal score. Atherosclerosis measures included Agatston CAC score and CCTA-based atherosclerosis markers. CAC was analysed both as a continuous variable and in categories (0, 1–99, ≥100) for agreement analyses. The CCTA findings were summarized using CAD-RADS classification (from 0 to 5) and plaque burden (PB) ranging from P1 (mild) to P4 (extensive)."
+        }
+      ]
+    },
+    {
+      "title": "Statistical analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Associations between Dr. Noon scores and CT-derived phenotypes were assessed using cross-tabulations and Spearman rank correlation coefficients with 95% confidence intervals (CIs). Agreement between categories was evaluated using weighted Cohen’s kappa coefficient. Diagnostic performance was evaluated using sensitivity, specificity, PPV, and NPV, for predefined endpoints: CAC&gt;0, CAD-RADS&gt;0, PB≥2, and CAD-RADS≥3. Multivariable logistic regression models were constructed to evaluate the association between retinal score and CCTA-derived disease. A clinical model was compared with a combined model incorporating the continuous Dr. Noon score Discrimination was assessed using the area under the receiver operating characteristic curve (AUC), with comparisons performed using the DeLong test for correlated ROC curves and continuous net reclassification improvement (NRI) was calculated for the primary outcome of CAD-RADS&gt;0.,"
+        }
+      ]
+    },
+    {
+      "title": "Repeatability analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "For a subset of 105 consecutive participants retinal imaging was repeated within one-hour interval before and after the CCTA. Short-term repeatability was assessed using the intraclass correlation coefficient (ICC)."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The final study population included 1107 individuals (mean age 54±9 years old, 66% male) with Dr. Noon score, CAC and CCTA imaging data available. Baseline characteristics are presented in Fig. 1A."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Retinal AI Biomarker and Cross-Sectional Association With CCTA-Defined Coronary Atherosclerosis. (A) Demographics and baseline characteristics of the study population. (B) Distribution of retinal risk category, plaque burden, and CAD-RADS for the subgroup of CAC=0 patients. (C) The proportion of patients classified as retinal high risk across CAD-RADS and plaque burden categories. (D) The prevalence of subclinical atherosclerosis (CADRADS&gt;0) and plaque burden≥2 across Dr. Noon risk groups. (E) Multivariate logistic regression analyses for the primary endpoint of any coronary atherosclerosis (CADRADS&gt;0). Abbreviations: AI, artificial intelligence; BMI, body mass index; CAC, coronary artery calcium; CADRADS, Coronary Artery Disease Reporting and Data System; CCTA, coronary computed tomography angiography; CI, confidence interval; CVD, cardiovascular disease; DM, diabetes mellitus; PB, plaque burden.",
+          "src": "assets/pmc/PMC13914441/gr1.webp",
+          "alt": "Fig. 1 Retinal AI Biomarker and Cross-Sectional Association With CCTA-Defined Coronary Atherosclerosis. (A) Demographics and baseline characteristics of the study population. (B) Distribution of retinal risk category, plaque burden, and CAD-RADS for the subgroup of CAC=0 patients. (C) The proportion of patients classified as retinal high risk across CAD-RADS and plaque burden categories. (D) The prevalence of subclinical atherosclerosis (CADRADS>0) and plaque burden≥2 across Dr. Noon risk groups. (E) Multivariate logistic regression analyses for the primary endpoint of any coronary atherosclerosis (CADRADS>0).Abbreviations: AI, artificial intelligence; BMI, body mass index; CAC, coronary artery calcium; CADRADS, Coronary Artery Disease Reporting and Data System; CCTA, coronary computed tomography angiography; CI, confidence interval; CVD, cardiovascular disease; DM, diabetes mellitus; PB, plaque burden.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914441.1/gr1.webp",
+          "assetETag": "\"ddc48c9cec19a895ef850ce86dc1bce1\""
+        },
+        {
+          "type": "paragraph",
+          "html": "Dr. Noon score correlated with CAC (Spearman ρ=0.44; p&lt;0.001) and increased significantly across CAC categories (p&lt;0.001). The proportion classified as high risk by the AI-derived retinal biomarker also increased across CAC categories (29.3% vs 55.9% vs 70.1%, p&lt;0.001). The retinal risk category, plaque burden, and CAD-RADS distribution for the CAC=0 patients are presented in Fig. 1B."
+        },
+        {
+          "type": "paragraph",
+          "html": "The retinal score differed significantly across the CAD-RADS categories (35.26 vs 40.02 vs 43.23 vs 42.67 vs 43.06 respectively, p&lt;0.001). The proportion classified as high risk significantly increased across CAD-RADS and plaque burden severity categories (p&lt;0.001 for both), Fig. 1C. The prevalence of subclinical atherosclerosis (CADRADS&gt;0) and PB≥2 significantly increased across Dr. Noon risk groups (p&lt;0.001 for both), Fig. 1D."
+        },
+        {
+          "type": "paragraph",
+          "html": "For detection of CCTA-defined atherosclerosis (CAD-RADS&gt;0), Dr. Noon score demonstrated sensitivity 92.1%, specificity 26.5%, PPV 69.3%, NPV 65.2%. For CAC&gt;0, sensitivity was 93.9%, specificity 23.8%, PPV 57.3%, NPV 78.3%. For significant stenosis defined as CAD-RADS ≥3, sensitivity was 96.8% and NPV was 98.1%, although specificity and PPV were low at 15.6% and 9.6%, respectively. For PB≥2, sensitivity was 96.4%, specificity 21.2%, PPV 42.6%, NPV 90.7%."
+        },
+        {
+          "type": "paragraph",
+          "html": "Among the retinal low risk patients (n=161) who might have been missed if deferred from further imaging in a theoretical triage strategy, there were 55 CADRADS&gt;0 patients, 15 PB≥2 patients and 3 CADRADS≥3 patients."
+        },
+        {
+          "type": "paragraph",
+          "html": "For the primary outcome of CAD-RADS&gt;0, the clinical model demonstrated good discrimination (AUC=0.779; 95%CI 0.752–0.806), Fig. 1E. Addition of continuous Dr. Noon score resulted in a small increase in discrimination, which did not reach statistical significance (DeLong p=0.095). Compared with the clinical model alone, the combined Dr. Noon model achieved a continuous NRI of 0.18 (95%CI 0.06–0.30), with event NRI 0.09 (95%CI 0.02–0.16) non-event NRI 0.09 (95%CI -0.02–0.18)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Repeated retinal scores were not different (37.16 vs 36.89, p=0.2). Short-term repeatability was excellent (ICC=0.974, p&lt;0.001). Risk group agreement was also excellent (weighted kappa=0.854, 95%CI 0.785-0.922)."
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In this prospective real-world cohort of CCTA-referred patients, Dr. Noon retinal score was consistently associated with multiple CT-based measures of coronary atherosclerosis. Higher retinal scores were associated with higher CAC, CAD-RADS, and plaque burden categories, with the strongest discrimination seen for the presence of CAC, which may partly reflect the AI retinal model’s training target. These findings extend previous observations linking retinal AI-derived cardiovascular risk with CAC by demonstrating associations across a broader range of CCTA-defined atherosclerotic phenotypes [1,[4], [5], [6]]."
+        },
+        {
+          "type": "paragraph",
+          "html": "In our study, the retinal score provided high sensitivity to detect presence of disease; however, this could be partly attributed to the small low-risk group, since a test that labels most patients positive has high sensitivity. Also, the very high NPV for CAD-RADS≥3 (98.1%) may be partly driven by low prevalence of disease; thus, the diagnostic accuracy results should be interpreted with caution."
+        },
+        {
+          "type": "paragraph",
+          "html": "Despite the clear association of retinal AI-derived score with coronary atherosclerosis phenotypes, the incremental value of the retinal AI score beyond conventional clinical variables was limited. Addition of the continuous Dr. Noon score to the clinical model resulted in only a small increase in discrimination, although continuous NRI suggested modest improvement in patient-level risk classification. However, the continuous NRI should be interpreted cautiously and can overstate clinical usefulness. These findings suggest that retinal AI is unlikely to replace established clinical risk assessment but may provide complementary information in selected patients."
+        },
+        {
+          "type": "paragraph",
+          "html": "One potentially relevant subgroup was patients with CAC=0. Among 529 participants with CAC=0, 402 were classified as moderate or high risk by retinal score, and 113 of these had atherosclerosis on CCTA. This observation raises the possibility that retinal AI could identify a subset of individuals in whom the absence of coronary calcium does not exclude non-calcified coronary atherosclerosis. However, this finding should be regarded as exploratory and does not establish that retinal AI should be used to select patients with CAC=0 for CCTA."
+        },
+        {
+          "type": "paragraph",
+          "html": "Several limitations should be considered. This single-center study included CCTA-referred population therefore extrapolation to unselected primary-prevention or screening populations is limited. Its cross-sectional design also prevents assessment of prognostic utility. Incomplete availability of laboratory data may have resulted in residual confounding, and association of statin use (included as a covariate) with disease, likely reflects confounding by indication. Importantly, prospective studies are needed to determine whether retinal AI improves patient selection, downstream imaging strategies, or clinical outcomes."
+        }
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In a selected cohort referred to clinically indicated CCTA, retinal AI score was associated with CAC, CAD-RADS, and plaque burden. The score showed high sensitivity but low specificity, and incremental discrimination beyond clinical variables was modest. These findings support further prospective evaluation of retinal AI as a potential adjunctive risk-enrichment tool."
+        }
+      ]
+    },
+    {
+      "title": "Submission declaration",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors of this manuscript confirm that:•The work described has not been published previously except in the form of a preprint, an abstract, a published lecture, academic thesis or registered report.•The article is not under consideration for publication elsewhere.•The article&#x27;s publication is approved by all authors and tacitly or explicitly by the responsible authorities where the work was carried out.•If accepted, the article will not be published elsewhere in the same form, in English or in any other language, including electronically, without the written consent of the copyright-holder."
+        }
+      ]
+    },
+    {
+      "title": "Funding sources",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This work was supported by the Technological Innovation R&amp;D Program (SCALEUP TIPS), funded by the Ministry of SMEs and Startups (MSS, Korea) (Grant No. RS-2025-25465723)."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Stella-Lida Papadopoulou:</strong> Writing – review &amp; editing, Writing – original draft, Methodology, Formal analysis, Conceptualization. <strong>Konstantinos Michailidis:</strong> Writing – review &amp; editing, Writing – original draft, Supervision, Resources, Methodology, Data curation, Conceptualization. <strong>Stratos Iordanidis:</strong> Writing – review &amp; editing, Project administration, Data curation. <strong>Viktoria Liakopoulou:</strong> Writing – review &amp; editing, Data curation. <strong>Ioannis Styliadis:</strong> Writing – review &amp; editing, Supervision, Resources. <strong>Dongjin Nam:</strong> Writing – review &amp; editing, Writing – original draft, Methodology, Formal analysis. <strong>Jaewon Seo:</strong> Writing – review &amp; editing, Methodology, Formal analysis. <strong>Simon Nusinovici:</strong> Writing – review &amp; editing, Supervision, Methodology, Formal analysis. <strong>Sahil Thakur:</strong> Writing – review &amp; editing, Writing – original draft, Supervision, Project administration, Methodology, Conceptualization. <strong>Tyler Hyungtaek Rim:</strong> Writing – review &amp; editing, Resources, Project administration. <strong>Vasileios Sachpekidis:</strong> Writing – review &amp; editing, Writing – original draft, Supervision, Project administration, Methodology, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests:"
+        },
+        {
+          "type": "paragraph",
+          "html": "D. Nam, J. Seo, S. Thakur, S. Nusinovici, and T. H. Rim report a relationship with Mediwhale Inc. that includes: employment. If there are other authors, they declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Rim TH, Lee CJ, Tham YC, Cheung N, Yu M, Lee G, Kim Y, Ting DSW, Chong CCY, Choi YS, Yoo TK, Ryu IH, Baik SJ, Kim YA, Kim SK, Lee SH, Lee BK, Kang SM, Wong EYM, Kim HC, Kim SS, Park S, Cheng CY, Wong TY. Deep-learning-based cardiovascular risk stratification using coronary artery calcium scores predicted from retinal photographs. Lancet Digit Health. 2021;3(5):e306–e316. DOI: 10.1016/S2589-7500(21)00043-1. PMID: 33890578"
+    },
+    {
+      "text": "Talha I, Elkhoudri N, Hilali A. Major limitations of cardiovascular risk scores. Cardiovasc Ther. 2024. DOI: 10.1155/2024/4133365. PMCID: PMC10917477. PMID: 38449908"
+    },
+    {
+      "text": "Yi JK, Rim TH, Park S, Kim SS, Kim HC, Lee CJ, Kim H, Lee G, Lim JSG, Tan YY, Yu M, Tham YC, Bakhai A, Shantsila E, Leeson P, Lip GYH, Chin CWL, Cheng CY. Cardiovascular disease risk assessment using a deep-learning-based retinal biomarker: a comparison with existing risk scores. Eur Heart J Digit Health. 2023;4(3):236–244. DOI: 10.1093/ehjdh/ztad023. PMCID: PMC10232236. PMID: 37265875"
+    },
+    {
+      "text": "Lee CJ, Rim TH, Kang HG, Yi JK, Lee G, Yu M, Park SH, Hwang JT, Tham YC, Wong TY, Cheng CY, Kim DW, Kim SS, Park S. Pivotal trial of a deep-learning-based retinal biomarker (Reti-CVD) in the prediction of cardiovascular disease: data from CMERC-HI. J Am Med Inform Assoc. 2023;31(1):130–138. DOI: 10.1093/jamia/ocad199. PMCID: PMC10746299. PMID: 37847669"
+    },
+    {
+      "text": "Tseng RMWW, Rim TH, Shantsila E, Yi JK, Park S, Kim SS, Lee CJ, Thakur S, Nusinovici S, Peng Q, Kim H, Lee G, Yu M, Tham YC, Bakhai A, Leeson P, Lip GYH, Wong TY, Cheng CY. Validation of a deep-learning-based retinal biomarker (Reti-CVD) in the prediction of cardiovascular disease: data from UK Biobank. BMC Med. 2023;21(1):28. DOI: 10.1186/s12916-022-02684-8. PMCID: PMC9872417. PMID: 36691041"
+    },
+    {
+      "text": "Nam D, Jang YH, Lee Y, Seo J, Thakur S, Nusinovici S, Kim M, Shin YU, Park HC, Hwang S. Clinical utility of an AI-based retinal imaging model for cardiovascular risk prediction in hypertensive retinopathy. Can J Ophthalmol. 2026;61(3):506–517. DOI: 10.1016/j.jcjo.2025.11.004. PMID: 41290195"
+    },
+    {
+      "text": "Cury RC, Leipsic J, Abbara S, Achenbach S, Berman D, Bittencourt M, Budoff M, Chinnaiyan K, Choi AD, Ghoshhajra B, Jacobs J, Koweek L, Lesser J, Maroules C, Rubin GD, Rybicki FJ, Shaw LJ, Williams MC, Williamson E, White CS, Villines TC, Blankstein R. CAD-RADS 2.0 - 2022 coronary artery disease - reporting and data system.: An expert consensus document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR) and the North America Society of Cardiovascular Imaging (NASCI). J Am Coll Radiol. 2022;19(11):1185–1212. DOI: 10.1016/j.jacr.2022.09.012. PMID: 36436841"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "10cd3a54a5a5b7fc79a1592033051b457947cb455485fd7ad258b3032c88a4e7"
+}

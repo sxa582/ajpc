@@ -1,0 +1,392 @@
+{
+  "pmcid": "PMC13914466",
+  "pmid": "43248860",
+  "doi": "10.1016/j.ajpc.2026.101815",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914466/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Modeled age and interval for CAC detection in adults with elevated lipoprotein(a): Insights from MESA",
+  "articleType": "Research Article",
+  "published": "2026-09-05",
+  "issueDate": "2027-01-01",
+  "pmcidVersion": "PMC13914466.1",
+  "year": "2026",
+  "volume": "31",
+  "issue": "",
+  "articleNumber": "101815",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Apurva",
+      "surname": "Khedagi",
+      "display": "Apurva Khedagi"
+    },
+    {
+      "given": "Alexander C.",
+      "surname": "Razavi",
+      "display": "Alexander C. Razavi"
+    },
+    {
+      "given": "Roger S.",
+      "surname": "Blumenthal",
+      "display": "Roger S. Blumenthal"
+    },
+    {
+      "given": "Michael",
+      "surname": "Tsai",
+      "display": "Michael Tsai"
+    },
+    {
+      "given": "Michael J.",
+      "surname": "Blaha",
+      "display": "Michael J. Blaha"
+    },
+    {
+      "given": "Omar",
+      "surname": "Dzaye",
+      "display": "Omar Dzaye"
+    },
+    {
+      "given": "Harpreet S.",
+      "surname": "Bhatia",
+      "display": "Harpreet S. Bhatia"
+    }
+  ],
+  "affiliations": [
+    "aDivision of Cardiovascular Medicine, University of California San Diego Health, La Jolla, CA, USA",
+    "bEmory Clinical Cardiovascular Research Institute, Emory University School of Medicine, Atlanta, GA, USA",
+    "cJohns Hopkins Ciccarone Center for Prevention of Cardiovascular Disease, Johns Hopkins University School of Medicine, Baltimore, MD, United States",
+    "dLaboratory Medicine and Pathology, University of Minnesota, Minneapolis, United States"
+  ],
+  "keywords": [
+    "Lipoprotein(a)",
+    "Coronary artery calcium",
+    "Prevention",
+    "ASCVD"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Prior studies have examined coronary artery calcium (CAC) testing among individuals with elevated lipoprotein(a) [Lp(a]. However, the optimal timing of initial and repeat CAC testing remains uncertain."
+    },
+    {
+      "html": "<strong>Objectives:</strong> To determine the age of initial and repeat CAC testing (when baseline CAC=0) among individuals with Lp(a) &gt;50 mg/dL."
+    },
+    {
+      "html": "<strong>Methods:</strong> Multi-Ethnic Study of Atherosclerosis (MESA) study participants with baseline Lp(a) were included. Multivariable logistic regression estimated modeled age with predicted probabilities of CAC&gt;0 (at 20% and 25% testing yield; number needed to screen [NNS] 5 and 4 respectively) by sex, Lp(a) level and risk factor burden. Weibull survival models estimated time to incident CAC and time to repeat testing at similar testing yields."
+    },
+    {
+      "html": "<strong>Results:</strong> Of 6700 MESA participants, 3362 had baseline CAC=0. Men had earlier modeled time to CAC&gt;0 than women. Among men with elevated Lp(a), earlier modeled ages for CAC testing were noted only in those with diabetes. Among women, earlier modeled ages for CAC testing were observed in those with elevated Lp(a) across all risk factors. The earliest testing ages were observed in men with elevated Lp(a) and diabetes + additional risk factor (25% yield: 33.4 years) and in women with elevated Lp(a) and high-risk factor burden (25% yield: 46.7 years). Among participants with baseline CAC=0, time to incident CAC&gt;0 was shorter in participants with elevated versus non-elevated Lp(a) (4.2–5.8 vs. 4.5–6.2 years)."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> Although, earlier modeled ages for CAC testing were observed in those with elevated Lp(a) in men with diabetes and in women regardless of risk factor burden, the warranty period of CAC=0 was only modestly shorter in individuals with elevated Lp(a)."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Over the last decade, the understanding of dyslipidemia beyond low-density lipoprotein cholesterol (LDL-C) and the use of tools such as coronary artery calcium (CAC) scoring has transformed the management of atherosclerotic cardiovascular disease (ASCVD) risk [1]. The 2026 American College of Cardiology/American Heart Association Multisociety Dyslipidemia Guidelines provides a Class 1 recommendation for the use of CAC scoring and measurement of lipoprotein(a) to guide initiation of lipid lowering therapies and risk assessment in those patient who remain uncertain about their true cardiovascular risk after initial risk estimation with the PREVENT score and consideration of risk enhancers [2]. CAC scoring, using non-contrast computed tomography (CT) of the chest, is a powerful tool to risk stratify adults at risk for ASCVD. Numerous studies have demonstrated that a CAC score &gt;100 is associated with up to 10-fold increase in ASCVD risk [3]. Individuals with a CAC score &gt;300 have an equal risk of major adverse cardiovascular events as those treated for established ASCVD [4]. Furthermore, one of the most powerful prognostic tools is a CAC score of 0, which has been demonstrated to be a powerful negative risk predictor for cardiovascular disease events and termed the “power of zero” [5]. The warranty period of a CAC score of 0 has been identified to be 3–7 years, depending on risk factor burden, after which repeat CAC scoring can be useful to guide further management [6]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Lipoprotein(a) (Lp[a]) is a an established, independent, causal risk factor for ASCVD [[7], [8], [9]]. Prior studies have shown that the absolute risk of events is low in individuals with elevated Lp(a) and CAC of 0 [9,10]. Thus, CAC scoring remains a useful tool to risk stratify individuals with elevated Lp(a) &gt;50 mg/dL (approximately 125nmol/L). However, whether elevated Lp(a) shifts the age at which CAC becomes detectable earlier remains unknown. This is particularly relevant given that Lp(a) is primarily genetically determined. Additionally, the timing for repeat CAC testing, and whether this differs among individuals with elevated Lp(a), remains unclear. Understanding the optimal age for initial and repeat CAC testing among these individuals with higher genetic risk would inform the clinical use of CAC testing in this population. Therefore, this study aimed to model the optimal age to initiate CAC testing and the timing for repeat CAC testing."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Study population",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This study used data from the Multi-Ethnic Study of Atherosclerosis (MESA). The study design of MESA has been published previously [11]. Briefly, MESA recruited 6814 adults above 45 years of age without known baseline cardiovascular disease. Participants were enrolled from July 2000 through September 2002 at six different centers in the United States. For the present analysis, a total of 6700 MESA participants with baseline Lp(a) measurement were included. The institutional review boards at each center approved the study and participants provided written informed consent."
+        }
+      ]
+    },
+    {
+      "title": "Cohort characterization",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "At the initial baseline visit, clinical characteristics including demographics, medical conditions, smoking history, family history, and use of medications were obtained using standardized questionnaires. Resting blood pressure and fasting glucose and lipid biomarker measurements were also obtained. A latex-enhanced turbidimetric immunoassay by Health Diagnostics Laboratory was used to measure plasma Lp(a) in mass units (mg/dL) [12]."
+        },
+        {
+          "type": "paragraph",
+          "html": "The primary outcome of this study was to determine the optimal timing for initial and repeat coronary artery calcium testing among individuals with elevated Lp(a). For modeling the age for initial testing, an outcome of CAC&gt;0 was chosen. While there are important clinical implications for detecting CAC&gt;100 or CAC&gt;300, the transition from a CAC of 0 to any detectable CAC represents the earliest measurable evidence of calcified coronary atherosclerosis and the earliest opportunity for risk reclassification and implementation of preventive therapies in individuals who may experience accelerated atherosclerosis due to elevated Lp(a). Among individuals with elevated Lp(a), CAC&gt;0 provides meaningful differentiation in terms of risk compared to CAC=0 [13]. This would be particularly relevant in younger individuals undergoing their first CAC assessment. This is also reflected in the 2026 Dyslipidemia Guidelines which provide recommendations for lipid lowering therapy starting with any detectable CAC [14]."
+        },
+        {
+          "type": "paragraph",
+          "html": "All participants had baseline CAC measurements either by using electron beam or multidetector CT at respective MESA centers. The scans were interpreted by a radiologist or a cardiologist at the MESA CT reading center [15]. All participants were scanned twice at baseline, with mean CAC (Agatston) scores used for all analyses. Within the overall cohort, 3362 participants had CAC=0 at baseline and half of those participants had repeat scans at exam 2 and the other half at exam 3. A smaller subset of participants underwent repeat CAC scoring at exams 4 and 5."
+        }
+      ]
+    },
+    {
+      "title": "Statistical analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Baseline characteristics were compared according to Lp(a) category (≤50 mg/dL vs. &gt;50 mg/dL). Categorical variables were compared using chi-squared tests and continuous variables were compared using Student’s <em>t</em>-tests or Mann-Whitney tests, as appropriate."
+        },
+        {
+          "type": "paragraph",
+          "html": "To determine the optimal age for initiating CAC testing among individuals by Lp(a) level (≤50 mg/dL and &gt;50 mg/dL), multivariable logistic regression models were developed separately among men and women with CAC &gt;0 as the dependent variable and age as the primary independent variable, adjusting for the presence of other ASCVD risk factors including hypertension, dyslipidemia (defined as low-density lipoprotein-cholesterol ≥160 mg/dL or triglycerides ≥150 mg/dL or high-density lipoprotein-cholesterol &lt;50 mg/dL in women / &lt;40 mg/dL in men), diabetes, cigarette smoking, and family history of myocardial infarction. These equations were used to calculate the age corresponding to a 25% predicted probability of CAC &gt;0 (corresponding to number needed to screen [NNS] of 4) for men and women separately as a function of risk factor burden to estimate the optimal age for initial CAC testing among individuals with and without elevated Lp(a) at each testing yield threshold. Confidence intervals were calculated by evaluating NNS ± 0.5 for each yield threshold. This was performed as a cross-sectional analysis based on the prevalence of CAC&gt;0 at the baseline examination."
+        },
+        {
+          "type": "paragraph",
+          "html": "Participants were subsequently grouped into predefined ASCVD risk categories to facilitate clinically meaningful data analyses. Optimal or low risk was defined as having 0 or 1 ASCVD risk factor, including family history of coronary heart disease, smoking history, hyperlipidemia, hypertension or diabetes. Moderate risk was defined as having two ASCVD risk factors, not including diabetes. High risk was defined as having three or more ASCVD risk factors, not including diabetes. Lastly, an additional category of diabetes mellitus + an additional risk factor (one to four total risk factors) was evaluated. This followed a similar previously established methodology [16]. Sensitivity analyses were performed using a NNS of 5 (20% yield) as well as using an Lp(a) threshold of 70 mg/dL. Analyses stratified by race/ethnicity were considered but were not performed due to negative multiplicative interaction testing between race/ethnicity and age among individuals with elevated Lp(a) (p = 0.700) and limited sample size to perform analyses further stratified by risk groups."
+        },
+        {
+          "type": "paragraph",
+          "html": "To determine the optimal timing for repeat scanning in those with an initial CAC score of 0 with and without elevated Lp(a), participants who underwent repeat CAC scanning at exams 2, 3, 4, and 5 were evaluated. Incident CAC was defined as conversion from CAC=0 to CAC&gt;0, and time to incident CAC was defined as time to the first repeat exam with CAC&gt;0. Survival models using a Weibull distribution were used to model the time to incident CAC. These were used to calculate time intervals for repeating testing based on testing yields of 15%, 20% and 25% (NNS of 6, 5, and 4, respectively). This was also based on previously established methodology [6]. This was performed as a longitudinal analysis among participants with CAC of 0 with subsequent repeat CAC testing. An additional sensitivity analysis was performed using an Lp(a) threshold of 70 mg/dL. Analyses were conducted using R (R Foundation for Statistical Computing, Vienna, Austria)."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "A total of 6700 participants (1340 with Lp(a)&gt; 50 mg/dL) were included in the analysis. Baseline characteristics by Lp(a) levels are shown in Table 1. Those with Lp(a) &gt;50 mg/dL were more often female and of Black race/ethnicity, with a greater burden of ASCVD risk factors. Prevalent CAC was not significantly different between groups. A total of 3362 participants had CAC=0 at baseline, of whom 684 had Lp(a) &gt;50 mg/dL. When examined by sex, there was a borderline significant difference in the distribution of race/ethnicity (p = 0.05), and women generally had a lower burden of risk factors than men. Additionally, elevated Lp(a) was significantly more common in women (22.5 vs. 17.2%, p &lt; 0.001) and CAC prevalence was significantly more common in men (61.0 vs. 39.8%, p &lt; 0.001, <strong>Supplemental Table 1</strong>)."
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Baseline characteristics by Lp(a) level.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"1\" rowspan=\"1\">Lp(a) ≤50 mg/dL (n = 5360)</th><th colspan=\"1\" rowspan=\"1\">Lp(a) &gt;50 mg/dL (n = 1340)</th><th colspan=\"1\" rowspan=\"1\">P-value</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Age, years</td><td colspan=\"1\" rowspan=\"1\">62.0 (10.28)</td><td colspan=\"1\" rowspan=\"1\">62.4 (10.06)</td><td colspan=\"1\" rowspan=\"1\">0.278</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Female sex</td><td colspan=\"1\" rowspan=\"1\">2744 (51.2)</td><td colspan=\"1\" rowspan=\"1\">795 (59.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Race / Ethnicity</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Black</td><td colspan=\"1\" rowspan=\"1\">1206 (22.5)</td><td colspan=\"1\" rowspan=\"1\">639 (47.7)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Chinese</td><td colspan=\"1\" rowspan=\"1\">719 (13.4)</td><td colspan=\"1\" rowspan=\"1\">75 (5.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Hispanic</td><td colspan=\"1\" rowspan=\"1\">1266 (23.6)</td><td colspan=\"1\" rowspan=\"1\">215 (16.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">White</td><td colspan=\"1\" rowspan=\"1\">2169 (40.5)</td><td colspan=\"1\" rowspan=\"1\">411 (30.7)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Hypertension</td><td colspan=\"1\" rowspan=\"1\">2330 (43.5)</td><td colspan=\"1\" rowspan=\"1\">666 (49.7)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diabetes</td><td colspan=\"1\" rowspan=\"1\">647 (12.1)</td><td colspan=\"1\" rowspan=\"1\">192 (14.3)</td><td colspan=\"1\" rowspan=\"1\">0.030</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Smoking</td><td colspan=\"1\" rowspan=\"1\">675 (12.6)</td><td colspan=\"1\" rowspan=\"1\">193 (14.5)</td><td colspan=\"1\" rowspan=\"1\">0.082</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Statin use</td><td colspan=\"1\" rowspan=\"1\">723 (13.5)</td><td colspan=\"1\" rowspan=\"1\">265 (19.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Systolic blood pressure, mmHg</td><td colspan=\"1\" rowspan=\"1\">126.08 (21.30)</td><td colspan=\"1\" rowspan=\"1\">128.10 (22.10)</td><td colspan=\"1\" rowspan=\"1\">0.002</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Total cholesterol, mg/dL</td><td colspan=\"1\" rowspan=\"1\">191.72 (35.07)</td><td colspan=\"1\" rowspan=\"1\">203.15 (36.52)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HDL cholesterol, mg/dL</td><td colspan=\"1\" rowspan=\"1\">50.29 (14.59)</td><td colspan=\"1\" rowspan=\"1\">53.57 (15.26)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LDL cholesterol, mg/dL</td><td colspan=\"1\" rowspan=\"1\">114.84 (30.82)</td><td colspan=\"1\" rowspan=\"1\">126.20 (32.11)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Lp(a), mg/dL</td><td colspan=\"1\" rowspan=\"1\">12.30 [5.90, 23.80]</td><td colspan=\"1\" rowspan=\"1\">76.70 [61.60, 99.98]</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Prevalent CAC</td><td colspan=\"1\" rowspan=\"1\">2682 (50.0)</td><td colspan=\"1\" rowspan=\"1\">656 (49.0)</td><td colspan=\"1\" rowspan=\"1\">0.498</td></tr><tr><td colspan=\"4\" rowspan=\"1\">Values are presented as n (%), mean (SD) or median [IQR]. CAC = coronary artery calcium; Lp(a) = lipoprotein(a).</td></tr></table>"
+        }
+      ]
+    },
+    {
+      "title": "Timing for initial for CAC testing",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The initial age for CAC testing to obtain a CAC &gt;0 by testing yield [25% (NNS = 4); 20% yield (NNS =5)] and risk factor burden was evaluated in a cross-section analysis. Among men with no risk factors, the age to scan among those with Lp(a)&gt; 50 mg/dL versus ≤50 mg/dL was 50.8 vs. 45.6 years (25% yield) and 47.2 vs. 42.4 years (20% yield, <strong>Supplemental Table 2A</strong>). Among men with elevated Lp(a), the age to scan was lower only when diabetes was present as a risk factor, either alone, or in combination with other risk factors (<strong>Central Illustration</strong>). Among men with Lp(a) &gt;50 mg/dL and diabetes + an additional risk factor, the modeled age to initiate CAC testing was lower than in men with Lp(a) ≤50 mg/dL (25% yield: 33.4 [31.4, 35.7] vs 35.5 [33.7, 37.5] years; 20% yield: 29.7 [28.2, 31.4] vs 32.2 [30.9, 33.7] years, <strong>Supplemental Table 2A</strong>) overall reflecting 2.1 years and 2.49 earlier age to initial CAC testing to achieve a 25% yield and 20% yield respectively (<strong>Central Illustration</strong>)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Among women, the modeled age for initial CAC testing was higher across all groups than in men. However, in contrast to men, women with elevated Lp(a) had earlier average age to test across all risk factor groups and testing yield thresholds compared to those with Lp(a) ≤50 mg/dL (<strong>Central Illustration</strong>). Among women with no risk factors, the age to scan for women with Lp(a)&gt; 50 mg/dL versus ≤50 mg/dL was 66.0 (64.6, 67.6) vs. 77.0 (75.4, 78.9) years (25% yield) and 63.4 (62.4, 64.6) vs. 74.1 (72.8, 75.4) years (20% yield, <strong>Supplemental Table 2B</strong>). The age to initial CAC testing decreased with increasing risk factor burden with the earliest age to initiate CAC testing noted in women with Lp(a) &gt;50 mg/dL in the high risk group (25% yield: 46.7 [45.5, 48.4] years; 20% yield: 44.2 [43.2, 45.4] years) and similarly among women with Lp(a) ≤50 mg/dL in the high risk group (25% yield: 63.9 [62.3, 65.8] years; 20% yield: 60.9 [59.7, 62.3] years, <strong>Supplemental Table 2B</strong>). Overall, women with elevated Lp(a) had modeled age to initial CAC testing that was 11.9–17.2 years and 11.5–16.7 years earlier than women with Lp(a) ≤50 mg/dL at the 25% and 20% testing yield threshold respectively (<strong>Central Illustration</strong>)."
+        },
+        {
+          "type": "paragraph",
+          "html": "In a sensitivity analysis, there were 410 participants with Lp(a) &gt;70 mg/dL and CAC=0 at baseline. The initial age to screen across all testing thresholds [25% (NNS = 4); 20% yield (NNS =5)] was generally modestly earlier for both men and women (<strong>Supplemental Table 3</strong>). There was no significant multiplicative interaction between Lp(a) and sex for CAC prevalence (p = 0.320)."
+        }
+      ]
+    },
+    {
+      "title": "Timing of repeat CAC testing",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Among participants with CAC=0 at baseline, those with elevated Lp(a) had a higher prevalence of CAC &gt;0 at each follow-up exam visit (Exam 2: 12.8%; Exam 3: 24.6%; Exam 4: 24.6%; Exam 5: 48.5%) compared to participants with Lp(a) ≤50 mg/dL (Exam 2: 11.0%; Exam 3: 20.7%; Exam 4: 29.7%; Exam 5: 45.5%) except for during Exam 4 which had the fewest participants in a longitudinal analysis (Fig. 1). The annualized rate of progression to CAC &gt;0 was also generally higher in participants with elevated Lp(a) (Exam 2: 7.6%; Exam 3: 7.7%; Exam 4: 5.3%; Exam 5: 5.0%) compared to participants with Lp(a) ≤50 mg/dL (Exam 2: 6.5%; Exam 3: 6.4%; Exam 4: 6.0; Exam 5: 4.7%, Fig. 1)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Time to Development of CAC&gt;0 by Lp(a) Level. Abbreviations per Table 1.",
+          "src": "assets/pmc/PMC13914466/gr1.webp",
+          "alt": "Fig. 1 Time to Development of CAC>0 by Lp(a) Level.Abbreviations per Table 1.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914466.1/gr1.webp",
+          "assetETag": "\"7cb310b261b0e99eff9f813f63fd3872\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The timing for developing incident CAC &gt;0 was similar, but modestly earlier at every testing yield threshold for participants with elevated Lp(a) &gt;50 mg/dL (25% yield: 5.79 years [5.57, 6.00]; 20% yield: 5.03 years [4.79, 5.25]; 15% yield: 4.22 years [3.98, 4.45]) than for participants with Lp(a) ≤50 mg/dL (25% yield: 6.16 years [6.04, 6.27]; 20% yield: 5.36 years [5.24, 5.48]; 15% yield: 4.52 years [4.39, 4.64], <strong>Central Illustration</strong>). Overall, the warranty period of CAC = 0 was similar, but modestly shorter for participants with elevated Lp(a) &gt;50 mg/dL (25% yield: 0.21 years; 20% yield: 0.33 years; 15% yield: 0.30 years)."
+        },
+        {
+          "type": "paragraph",
+          "html": "In a sensitivity analysis, the annualized rate of progression to CAC &gt;0 at each follow-up exam visit was similar among those with Lp(a) &gt;70 mg/dL (Exam 2: 8.7%; Exam 3: 7.4%; Exam 4: 5.2%; Exam 5: 5.0%%) to those with Lp(a) &gt;50 mg/dL. The time to develop incident CAC &gt;0 was modestly shorter among individuals with Lp(a) &gt;70 mg/dL (25% yield: 5.70 [5.40, 5.97]; 20% yield: 4.94 years [4.62, 5.22]; 15% yield: 4.13 years [3.81, 4.42], <strong>Supplemental Table 4</strong>) compared to those with Lp(a) &gt;50 mg/dL."
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "To our knowledge, this is the first study to evaluate the optimal timing for initial and repeat CAC testing in individuals with elevated Lp(a) (<strong>Central Illustration</strong>). In men with elevated Lp(a), the initial modeled age for CAC testing was lower compared to those without elevated Lp(a) only when diabetes was present. In contrast, the initial modeled age of CAC testing for women with elevated Lp(a) was lower than those without elevated Lp(a) regardless of risk factor burden. The time to developing incident CAC and testing intervals to repeat testing in individuals with baseline CAC of 0 were overall similar, though modestly earlier among individuals with elevated Lp(a) (4.2–5.8 vs. 4.5–6.2 years). These results help to guide the use of CAC scoring in individuals with elevated Lp(a)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Current guidelines recommend consideration of CAC scoring in selected adults &gt;40 years of age for men and ≥45 years for women at borderline or intermediate 10-year risk [2]. Prior studies have evaluated the use of CAC scoring in younger adults with ASCVD risk factors, including modeling the optimal age for initial testing [[16], [17], [18]]. In a prior study from the CAC consortium of adults aged 30–50 years, the optimal age to initiate CAC testing was evaluated across different testing yield thresholds and risk factor burden [16]. Our study followed a similar methodology, establishing optimal timing for testing specifically among individuals with elevated Lp(a). The resulting modeled ages to initiate CAC testing in our study were similar to those reported in the prior study. For example, for men with Lp(a) &lt;50 mg/dL, for a 25% yield in the present study, modeled ages were 46.4 years for low risk, 42.5 years for moderate risk, 38.1 years for high risk compared with 42.3 years, 37.5 years and 33.8 years, respectively, in the prior study. Prior studies have also evaluated the “warranty period” of a CAC of 0, evaluating the optimal time for repeat CAC testing based on testing yield and risk factor burden as 3–7 years [5,6]. Our study also extends this methodology specifically to individuals with elevated Lp(a)."
+        },
+        {
+          "type": "paragraph",
+          "html": "The utility of CAC scoring for ASCVD risk assessment in individuals with elevated Lp(a) has been previously evaluated. Given the highly prevalent nature of elevated Lp(a), there is need for further risk stratification of these individuals, and CAC shows promise in this population. Prior studies have demonstrated the association between elevated Lp(a) and the presence and progression of CAC [19,20]. In a previous analysis of MESA, individuals with elevated Lp(a) ≥30 mg/dL or Lp(a) ≥50 mg/dL had a larger absolute increase in CAC volume compared to those with normal Lp(a) (3.21 or 4.45 mm<sup>3</sup>/year higher respectively) [21]. Another analysis of MESA showed that individuals with Lp(a) ≥50 mg/dL had higher risk for rapid CAC progression (defined as ≥100 units per year), compared to those with Lp(a) &lt;50 mg/dL [22]. However, the association between Lp(a) and CAC progression may be weaker than for other lipid biomarkers [23]. Perhaps most clinically relevant, among individuals with elevated Lp(a), CAC of 0 is associated with low long-term risk of ASCVD events [9,10]. Thus, CAC scoring has significant clinical utility in understanding ASCVD risk among individuals with elevated Lp(a). However, the optimal timing for initial and repeat CAC testing in individuals with this genetically determined risk factor had not been previously established. This is particularly salient as the ideal management of elevated Lp(a) in younger individuals remains unclear."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our study provides guidance for the optimal age to initiate CAC testing in men and women with elevated Lp(a) based on risk factor burden. In men, this ranged from 33.4 to 50.8 years of age (NNS=4) or 26.9 to 44.5 years of age (NNS=6). In women, this ranged from 46.7 to 66 years of age (NNS=4) or 42.3 to 61.5 years of age (NNS=6). Notably, 49% of individuals with elevated Lp(a) had prevalent CAC at a mean age of 62 years. In men and women with elevated Lp(a), 1 in 4 had CAC &gt; 0 by age 50.8 years and 66 years, respectively. However, by age 42, 1 in 4 men with diabetes regardless of Lp(a) level would have CAC &gt; 0, which is slightly higher than the age (36.8 years) noted in a prior study [16]. Optimal ages to initiate CAC testing were lower with elevated Lp(a) for women across the risk factor spectrum, but only when diabetes was present for men. The finding that men with elevated Lp(a) did not consistently exhibit earlier modeled ages to initiate CAC testing compared with men without elevated Lp(a) while women with elevated Lp(a) did was contrary to our expectations. A possible explanation is the difference in race/ethnicity distribution, risk factor burden, and baseline CAC prevalence between men and women. Given that women in general had a lower burden of risk factors, had higher baseline Lp(a), and a much lower baseline prevalence of CAC, the contribution of Lp(a) to CAC may have been more prominent in women. It is worth noting that there was no significant interaction between Lp(a) and sex for CAC prevalence, which may suggest these findings are more likely related to differences in baseline characteristics than of the relationship between Lp(a) and CAC by sex. Prior studies have also observed an interaction between Lp(a) and diabetes, which may partially explain the finding related to diabetes in men [24]. One hypothesis is that this may be related to previous evidence showing that Lp(a) is largely associated with increased noncalcified plaque burden, whereas diabetes is linked to a higher burden of calcified plaque at an earlier age [6,[24], [25], [26]]. This distinction may be more apparent among men than women due to overall younger testing ages for CAC in men. However, non-calcified plaque was not characterized in MESA and this requires further study."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our study also provides guidance on the optimal timing for repeat CAC scoring in individuals with elevated Lp(a) and an initial CAC of 0, ranging from 4.2 (NNS=6) to 5.8 (NNS=4) years, which was similar, but modestly earlier than in individuals without elevated Lp(a). These differences are unlikely to be clinically significant. These findings help to illustrate how CAC can be used in individuals with elevated Lp(a) for risk stratification, including at what age initiation of testing is reasonable and when repeat testing should be considered in those with CAC of 0."
+        },
+        {
+          "type": "paragraph",
+          "html": "There are limitations to this study. In particular, the average age of the study cohort was 62 years and the projection for age for initial testing is modeled based on the relationship between age and coronary artery calcium. Given the genetic nature of elevated Lp(a) and association with premature ASCVD, these findings may be subject to selection bias as higher risk individuals with earlier events may have been excluded from MESA, though results were generally consistent in those with higher Lp(a) levels (&gt;70 mg/dL). Furthermore, MESA did not include participants younger than 45 years of age. The estimated ages for CAC testing initiation in our analysis extend below the lower age limit of the cohort and therefore our estimates require extrapolation beyond the observed data with the assumption that the relationships between risk factors and CAC development observed among participants aged 45–85 years remain applicable to younger individuals. However, the results for men and women with Lp(a) &lt;50 mg/dL are similar to prior work stratified by risk factor burden which increases confidence in these results [16]. Given that there are few cohorts with younger individuals available, we believe this provides clinically important data while further validation is needed. In addition, not all the participants within MESA had CAC scanning performed at each visit and repeat scanning intervals were not uniform and random. Thus, we are unable to estimate the exact timing of conversion from CAC=0 to CAC&gt;0. Ultimately, further prospective study is needed to validate these findings, particularly in younger individuals."
+        },
+        {
+          "type": "paragraph",
+          "html": "In conclusion, elevated Lp(a) was associated with earlier modeled ages for CAC detection in women overall, and in men with diabetes. Additionally, the warranty period of CAC of 0 was only modestly shorter among individuals with elevated Lp(a) compared to those without elevated Lp(a). These findings help to extend prior work evaluating optimal timing of initial CAC testing to individuals with elevated Lp(a) and expands the potential clinical application of studies evaluating the utility of CAC scoring among individuals with elevated Lp(a)."
+        },
+        {
+          "type": "paragraph",
+          "html": "<strong>Central Illustration</strong>"
+        },
+        {
+          "type": "figure",
+          "label": "",
+          "caption": "",
+          "src": "assets/pmc/PMC13914466/gr2.webp",
+          "alt": "",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914466.1/gr2.webp",
+          "assetETag": "\"d69a5f899975a1b770ae2cf2e72cd5ba\""
+        }
+      ]
+    },
+    {
+      "title": "Ethical review statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The study was deemed exempt from IRB review given the use of pre-existing de-identified data."
+        }
+      ]
+    },
+    {
+      "title": "Funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This study has received no external funding. H. Bhatia is supported by National Institutes of Health, Grant 1K08HL166962 and UC San Diego BEACON. This research was supported by contracts 75N92025D00022, 75N92020D00001, HHSN268201500003I, N01-HC-95159, 75N92025D00026, 75N92020D00005, N01-HC-95160, 75N92020D00002, N01-HC-95161, 75N92025D00024, 75N92020D00003, N01-HC-95162, 75N92025D00027, 75N92020D00006, N01-HC-95163, 75N92025D00025, 75N92020D00004, N01-HC-95164, 75N92025D00028, 75N92020D00007, N01-HC-95165, N01-HC-95166, N01-HC-95167, N01-HC-95168 and N01-HC-95169 from the National Heart, Lung, and Blood Institute, and by grants UL1-TR-000040, UL1-TR-001079, and UL1-TR-001420 from the National Center for Advancing Translational Sciences (NCATS). The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Apurva Khedagi:</strong> Writing – review &amp; editing, Writing – original draft, Conceptualization. <strong>Alexander C. Razavi:</strong> Writing – review &amp; editing, Methodology. <strong>Roger S. Blumenthal:</strong> Writing – review &amp; editing. <strong>Michael Tsai:</strong> Writing – review &amp; editing. <strong>Michael J. Blaha:</strong> Writing – review &amp; editing. <strong>Omar Dzaye:</strong> Writing – review &amp; editing. <strong>Harpreet S. Bhatia:</strong> Writing – review &amp; editing, Methodology, Formal analysis, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests:"
+        },
+        {
+          "type": "paragraph",
+          "html": "H. Bhatia is supported by National Institutes of Health, Grant 1K08HL166962 and UC San Diego BEACON. H. Bhatia reports consulting / advisory relationships with Arrowhead, Bayer, Kaneka, Merck, Novartis, and NewAmsterdam. If there are other authors, they declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Patel J, Pallazola VA, Dudum R, Greenland P, McEvoy JW, Blumenthal RS, Virani SS, Miedema MD, Shea S, Yeboah J, Abbate A, Hundley WG, Karger AB, Tsai MY, Sathiyakumar V, Ogunmoroti O, Cushman M, Savji N, Liu K, Nasir K, Blaha MJ, Martin SS, Al Rifai M. Assessment of coronary artery calcium scoring to guide statin therapy allocation according to risk-enhancing factors: the multi-ethnic study of atherosclerosis. JAMA Cardiol. 2021;6(10):1161. DOI: 10.1001/jamacardio.2021.2321. PMCID: PMC8281019. PMID: 34259820"
+    },
+    {
+      "text": "Blumenthal RS, Morris PB, Gaudino M, Johnson HM, Anderson TS, Bittner VA, Blankstein R, Brewer LC, Cho L, de Ferranti SD, Gianos E, Gluckman TJ, Gradney KF, Isiadinso I, Lloyd-Jones DM, Marrs JC, Martin SS, McLain KH, Mehta LS, Mora S, Mulugeta WM, Natarajan P, Navar AM, Orringer CE, Polonsky TS, Reynolds HR, Saseen JJ, Shapiro MD, Soffer DE, Tynes SA, Villavaso CD, Virani SS, Wilkins JT. ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA guideline on the management of dyslipidemia: a report of the American college of cardiology/American heart association joint committee on clinical practice guidelines. J Am Coll Cardiol. 2026;87(25):2624–2757. DOI: 10.1016/j.jacc.2025.11.016. PMID: 41824590"
+    },
+    {
+      "text": "Budoff MJ, Young R, Burke G, Jeffrey Carr J, Detrano RC, Folsom AR, Kronmal R, Lima JAC, Liu KJ, McClelland RL, Michos E, Post WS, Shea S, Watson KE, Wong ND. Ten-year association of coronary artery calcium with atherosclerotic cardiovascular disease (ASCVD) events: the multi-ethnic study of atherosclerosis (MESA). Eur Heart J. 2018;39(25):2401–2408. DOI: 10.1093/eurheartj/ehy217. PMCID: PMC6030975. PMID: 29688297"
+    },
+    {
+      "text": "Budoff MJ, Kinninger A, Gransar H, Achenbach S, Al-Mallah M, Bax JJ, Berman DS, Cademartiri F, Callister TQ, Chang HJ, Chow BJW, Cury RC, Feuchtner G, Hadamitzky M, Hausleiter J, Kaufmann PA, Leipsic J, Lin FY, Kim YJ, Marques H, Pontone G, Rubinshtein R, Shaw LJ, Villines TC, Min JK, CONFIRM Investigators. CONFIRM investigators. When does a calcium score equate to secondary prevention?: insights from the multinational CONFIRM registry. JACC Cardiovasc Imaging. 2023;16(9):1181–1189. DOI: 10.1016/j.jcmg.2023.03.008. PMID: 37227328"
+    },
+    {
+      "text": "Blaha MJ, Cainzos-Achirica M, Greenland P, McEvoy JW, Blankstein R, Budoff MJ, Dardari Z, Sibley CT, Burke GL, Kronmal RA, Szklo M, Blumenthal RS, Nasir K. Role of coronary artery calcium score of zero and other negative risk markers for cardiovascular disease: the multi-ethnic study of atherosclerosis (MESA). Circulation. 2016;133(9):849–858. DOI: 10.1161/CIRCULATIONAHA.115.018524. PMCID: PMC4775391. PMID: 26801055"
+    },
+    {
+      "text": "Dzaye O, Dardari ZA, Cainzos-Achirica M, Blankstein R, Agatston AS, Duebgen M, Yeboah J, Szklo M, Budoff MJ, Lima JAC, Blumenthal RS, Nasir K, Blaha MJ. Warranty period of a calcium score of zero: comprehensive analysis from MESA. JACC Cardiovasc Imaging. 2021;14(5):990–1002. DOI: 10.1016/j.jcmg.2020.06.048. PMCID: PMC8076346. PMID: 33129734"
+    },
+    {
+      "text": "Greco A, Finocchiaro S, Spagnolo M, Faro DC, Mauro MS, Raffo C, Sangiorgio G, Imbesi A, Laudani C, Mazzone PM, Ammirabile N, Giacoppo D, Landolina D, Capodanno D. Lipoprotein(a) as a pharmacological target: premises, promises, and prospects. Circulation. 2025;151(6):400–415. DOI: 10.1161/Circulationaha.124.069210. PMID: 39928714"
+    },
+    {
+      "text": "Reyes-Soffer G, Ginsberg HN, Berglund L, Duell PB, Heffron SP, Kamstrup PR, Lloyd-Jones DM, Marcovina SM, Yeang C, Koschinsky ML, American Heart Association Council on Arteriosclerosis, Thrombosis and Vascular Biology; Council on Cardiovascular Radiology and Intervention; and Council on Peripheral Vascular Disease. American heart association council on arteriosclerosis, thrombosis and vascular biology; council on cardiovascular radiology and intervention; and council on peripheral vascular disease. Lipoprotein(a): a genetically determined, causal, and prevalent risk factor for atherosclerotic cardiovascular disease: a scientific statement from the American heart association. Arter Thromb Vasc Biol. 2022;42(1):e48–e60. DOI: 10.1161/ATV.0000000000000147. PMCID: PMC9989949. PMID: 34647487"
+    },
+    {
+      "text": "Mehta A, Vasquez N, Ayers CR, Patel J, Hooda A, Khera A, Blumenthal RS, Shapiro MD, Rodriguez CJ, Tsai MY, Sperling LS, Virani SS, Blaha MJ, Joshi PH. Independent Association of lipoprotein(a) and coronary artery calcification with atherosclerotic cardiovascular risk. J Am Coll Cardiol. 2022;79(8):757–768. DOI: 10.1016/j.jacc.2021.11.058. PMCID: PMC10966924. PMID: 35210030"
+    },
+    {
+      "text": "Bhatia HS, Fan Y, Dharmavaram G, Razavi AC, Tsai MY, Ramsis M, Mahmud E, Wilkinson M, Taub P, Nasir K, Blaha MJ, Wong ND. Use of coronary artery calcium scoring in individuals with elevated lipoprotein(a): a multicohort study. J Am Coll Cardiol. 2026;87(26):2864–2872. DOI: 10.1016/j.jacc.2026.02.5067. PMCID: PMC13221166. PMID: 41837904"
+    },
+    {
+      "text": "Bild DE, Bluemke DA, Burke GL, Detrano R, Diez Roux AV, Folsom AR, Greenland P, Jacob DR, Kronmal R, Liu K, Nelson JC, O'Leary D, Saad MF, Shea S, Szklo M, Tracy RP. Multi-Ethnic Study of Atherosclerosis: objectives and design. Am J Epidemiol. 2002;156:871–881. DOI: 10.1093/aje/kwf113. PMID: 12397006"
+    },
+    {
+      "text": "Guan W, Cao J, Steffen BT, Post WS, Stein JH, Tattersall MC, Kaufman JD, McConnell JP, Hoefner DM, Warnick R, Tsai MY. Race is a key variable in assigning lipoprotein(a) cutoff values for coronary heart disease risk assessment: the multi-ethnic study of atherosclerosis. Arter Thromb Vasc Biol. 2015;35:996–1001. DOI: 10.1161/ATVBAHA.114.304785. PMCID: PMC4377643. PMID: 25810300"
+    },
+    {
+      "text": "Bhatia HS, Fan Y, Dharmavaram G, Razavi AC, Tsai MY, Ramsis M, Mahmud E, Wilkinson M, Taub P, Nasir K, Blaha MJ, Wong ND. Use of coronary artery calcium scoring in individuals with elevated lipoprotein(a): a multicohort study. JACC. 2026;87(20):2864–2872. DOI: 10.1016/j.jacc.2026.02.5067. PMCID: PMC13221166. PMID: 41837904"
+    },
+    {
+      "text": "Blumenthal RS, Morris PB, Gaudino M, Johnson HM, Anderson TS, Bittner VA, Blankstein R, Brewer LC, Cho L, de Ferranti SD, Gianos E, Gluckman TJ, Gradney KF, Isiadinso I, Lloyd-Jones DM, Marrs JC, Martin SS, McLain KH, Mehta LS, Mora S, Mulugeta WM, Natarajan P, Navar AM, Orringer CE, Polonsky TS, Reynolds HR, Saseen JJ, Shapiro MD, Soffer DE, Tynes SA, Villavaso CD, Virani SS, Wilkins JT. ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA guideline on the management of dyslipidemia: a report of the American college of cardiology/American heart association joint committee on clinical practice guidelines. J Am Coll Cardiol. 2026;87(2026):2624–2757. DOI: 10.1016/j.jacc.2025.11.016. PMID: 41824590"
+    },
+    {
+      "text": "Carr JJ, Nelson JC, Wong ND, McNitt-Gray M, Arad Y, Jacobs DR, Sidney S, Bild DE, Williams OD, Detrano RC. Calcified coronary artery plaque measurement with cardiac CT in population-based studies: standardized protocol of multi-ethnic study of atherosclerosis (MESA) and coronary artery risk development in young adults (CARDIA) study. Radiology. 2005;234:35–43. DOI: 10.1148/radiol.2341040439. PMID: 15618373"
+    },
+    {
+      "text": "Dzaye O, Razavi AC, Dardari ZA, Shaw LJ, Berman DS, Budoff MJ, Miedema MD, Nasir K, Rozanski A, Rumberger JA, Orringer CE, Smith SC, Blankstein R, Whelton SP, Mortensen MB, Blaha MJ. Modeling the recommended age for initiating coronary artery calcium testing among At-risk young adults. J Am Coll Cardiol. 2021;78(16):1573–1583. DOI: 10.1016/j.jacc.2021.08.019. PMCID: PMC9074911. PMID: 34649694"
+    },
+    {
+      "text": "Bild DE, Folsom AR, Lowe LP, Sidney S, Kiefe C, Westfall AO, Zheng ZJ, Rumberger J. Prevalence and correlates of coronary calcification in black and white young adults: the coronary artery risk development In young adults (CARDIA) study. Arter Thromb Vasc Biol. 2001;21:852–857. DOI: 10.1161/01.atv.21.5.852. PMID: 11348886"
+    },
+    {
+      "text": "Mahoney LT, Burns TL, Stanford W, Thompson BH, Witt JD, Rost CA, Lauer RM. Coronary risk factors measured in childhood and young adult life are associated with coronary artery calcification in young adults: the Muscatine study. J Am Coll Cardiol. 1996;27:277–284. DOI: 10.1016/0735-1097(95)00461-0. PMID: 8557894"
+    },
+    {
+      "text": "Cho JH, Lee DY, Lee ES, Kim J, Park SE, Park CY, Lee WY, Oh KW, Park SW, Rhee EJ. Increased risk of coronary artery calcification progression in subjects with high baseline Lp(a) levels: the Kangbuk samsung health study. Int J Cardiol. 2016;222:233–237. DOI: 10.1016/j.ijcard.2016.07.219. PMID: 27497100"
+    },
+    {
+      "text": "Wong ND, Fan W, Hu X, Ballantyne C, Hoogeveen R, Tsai MY, Browne A, Budoff MJ. Lipoprotein(a) and progression of coronary artery calcification in a pooled U.S. Cohort. JACC Cardiovasc Imaging. 2024;17(10):1265–1267. DOI: 10.1016/j.jcmg.2024.05.023. PMID: 39115504"
+    },
+    {
+      "text": "Ong KL, McClelland RL, Allison MA, Cushman M, Garg PK, Tsai MY, Rye KA, Tabet F. Lipoprotein (a) and coronary artery calcification: prospective study assessing interactions with other risk factors. Metab Clin Exp. 2021;116. DOI: 10.1016/j.metabol.2021.154706. PMCID: PMC7853621. PMID: 33421505"
+    },
+    {
+      "text": "Garg PK, Guan W, Karger AB, Steffen BT, Budoff M, Tsai MY. Lipoprotein (a) and risk for calcification of the coronary arteries, mitral valve, and thoracic aorta: the Multi-Ethnic Study of Atherosclerosis. J Cardiovasc Comput Tomogr. 2021;15(2):154–160. DOI: 10.1016/j.jcct.2020.06.002. PMCID: PMC7750253. PMID: 32620506"
+    },
+    {
+      "text": "Jackson CL, Garg PK, Guan W, Tsai MY, Criqui MH, Tsimikas S, Bhatia HS. Lipoprotein(a) and coronary artery calcium in comparison with other lipid biomarkers: the multi-ethnic study of atherosclerosis. J Clin Lipidol. 2023;17(4):538–548. DOI: 10.1016/j.jacl.2023.06.002. PMCID: PMC10691212. PMID: 37357049"
+    },
+    {
+      "text": "Rikhi R, Haidar A, Bhatia HS, Beam K, McParland J, Kazibwe R, Chevli P, Schaich CL, Sanghavi M, Shapiro MD. Association of lipoprotein(a) and diabetes in primary prevention of coronary heart disease: the multi-ethnic study of atherosclerosis (MESA). Atherosclerosis. 2025;404. DOI: 10.1016/j.atherosclerosis.2025.119179. PMID: 40179714"
+    },
+    {
+      "text": "Nurmohamed NS, Gaillard EL, Malkasian S, de Groot RJ, Ibrahim S, Bom MJ, Kaiser Y, Earls JP, Min JK, Kroon J, Planken RN, Danad I, van Rosendael AR, Choi AD, Stroes ESG, Knaapen P. Lipoprotein(a) and long-term plaque progression, low-density plaque, and pericoronary inflammation. JAMA Cardiol. 2024;9(9):826. DOI: 10.1001/jamacardio.2024.1874. PMCID: PMC11255968. PMID: 39018040"
+    },
+    {
+      "text": "Nezarat N, Budoff MJ, Luo Y, Darabian S, Nakanishi R, Li D, Sheidaee N, Kim M, Alani A, Matsumoto S, Rahmani S, Kanisawa M, Ceponiene I, Osawa K, Qi H, Hamal S, Kitslaar P, Broersen A, Flores F, Ipp E, Khazai B. Presence, characteristics, and volumes of coronary plaque determined by computed tomography angiography in young type 2 diabetes mellitus. Am J Cardiol. 2017;119(10):1566–1571. DOI: 10.1016/j.amjcard.2017.02.02. PMID: 28343599"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "7ab962da5a6cf2939b453eb5c23cec3f433328c7abc847aae40c882c225c9cfc"
+}

@@ -1,0 +1,122 @@
+{
+  "pmcid": "PMC13914445",
+  "pmid": "43248773",
+  "doi": "10.1016/j.ajpc.2026.101794",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914445/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Development and multinational validation of artificial intelligence-enabled ASCVD risk stratification using electrocardiograms",
+  "articleType": "Research Article",
+  "published": "2026-08-17",
+  "issueDate": "2027-01-01",
+  "pmcidVersion": "PMC13914445.1",
+  "year": "2026",
+  "volume": "31",
+  "issue": "",
+  "articleNumber": "101794",
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by-nc/4.0/This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+  "authors": [
+    {
+      "given": "Bruno",
+      "surname": "Batinica",
+      "display": "Bruno Batinica"
+    },
+    {
+      "given": "Evangelos K",
+      "surname": "Oikonomou",
+      "display": "Evangelos K Oikonomou"
+    },
+    {
+      "given": "Aline F",
+      "surname": "Pedroso",
+      "display": "Aline F Pedroso"
+    },
+    {
+      "given": "Arya",
+      "surname": "Aminorroaya",
+      "display": "Arya Aminorroaya"
+    },
+    {
+      "given": "Dhruva",
+      "surname": "Biswas",
+      "display": "Dhruva Biswas"
+    },
+    {
+      "given": "Sandhi M",
+      "surname": "Barreto",
+      "display": "Sandhi M Barreto"
+    },
+    {
+      "given": "Luisa C C",
+      "surname": "Brant",
+      "display": "Luisa C C Brant"
+    },
+    {
+      "given": "Antonio L P",
+      "surname": "Ribeiro",
+      "display": "Antonio L P Ribeiro"
+    },
+    {
+      "given": "Lovedeep S",
+      "surname": "Dhingra",
+      "display": "Lovedeep S Dhingra"
+    },
+    {
+      "given": "Rohan",
+      "surname": "Khera",
+      "display": "Rohan Khera"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Internal Medicine, Section of Cardiovascular Medicine, Yale School of Medicine, New Haven, CT, 06510, USA",
+    "bCardiovascular Data Science (CarDS) Lab, Yale School of Medicine, New Haven, CT, 06510, USA",
+    "cDepartment of Preventive Medicine, School of Medicine, Faculdade de Medicina, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+    "dDepartment of Internal Medicine, Faculdade de Medicina, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+    "eTelehealth Center and Cardiology Service, Hospital das Clínicas, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+    "fCenter for Outcomes Research and Evaluation (CORE), Yale New Haven Hospital, New Haven, CT, 06510, USA",
+    "gSection of Biomedical Informatics and Data Science, Yale School of Medicine, New Haven, CT, 06510, USA",
+    "hSection of Health Informatics, Department of Biostatistics, Yale School of Public Health, New Haven, CT, 06510, USA"
+  ],
+  "keywords": [
+    "Atherosclerotic cardiovascular disease",
+    "Risk prediction",
+    "Artificial intelligence",
+    "Electrocardiogram"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Aims:</strong> Despite the availability of clinical risk scores for atherosclerotic cardiovascular disease (ASCVD), their use is limited because the required predictor data are often missing. We developed and validated ECG-ASCVD, a scalable risk prediction paradigm that utilizes ECGs to target ASCVD risk factor assessment."
+    },
+    {
+      "html": "<strong>Methods:</strong> Adults aged 30–79 who had undergone a clinical ECG were identified in the Yale New Haven Health System (YNHHS) and a state death index. We developed ECG-ASCVD-12, ECG-ASCVD-IMAGE, and ECG-ASCVD-1 to predict time-to-ASCVD from 12-lead ECG signals, ECG images, and lead-1 signals, respectively. Model performance was assessed in held-out individuals without prior ASCVD and in two external prospective cohorts, ELSA-Brasil (ELSA) and the UK Biobank (UKB). We then simulated the deployment of ECG-ASCVD in a random sample of 100,000 adults at YNHHS."
+    },
+    {
+      "html": "<strong>Results:</strong> The development cohort included 363,788 individuals (median age, 57.1 [45.5–67.2] years; 52% women). The YNHHS, ELSA, and UKB test cohorts included 83,917, 10,934, and 54,166 individuals, respectively. ECG-ASCVD-12 demonstrated generalizable discrimination (C-index: 0.684 to 0.746) and remained independently associated with ASCVD (adjusted hazard ratio: 1.23–1.34 per SD) after adjusting for PREVENT scores (C-index: 0.696–0.782) across the validation cohorts. ECG-ASCVD-IMAGE performed similarly (C-index: 0.673–0.748) while ECG-ASCVD-1 had modestly lower performance (C-index: 0.671–0.735). Simulated deployment suggested that ECG-ASCVD could enable the detection of high ASCVD risk patients who lack the data required for PREVENT."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> We developed an ECG-ASCVD toolkit and validated it across diverse multinational cohorts. These results highlight the potential utility of resting ECG information for predicting ASCVD risk, enabling targeted screening."
+    },
+    {
+      "html": "<strong>Lay summary:</strong> Complete data to run clinical risk prediction equations for atherosclerotic cardiovascular disease are often missing in practice. We developed and made publicly available a series of models that can predict the risk of atherosclerotic cardiovascular disease using easily obtainable electrocardiograms (ECGs), including ECG printouts and the type of ECGs obtained by smartwatches."
+    },
+    {
+      "html": "<strong>Lay summary:</strong> 363,000 individuals were used for model development, and model performance was validated in 2 external cohorts where they demonstrated discriminative performance comparable to the PREVENT score."
+    },
+    {
+      "html": "<strong>Lay summary:</strong> If used as a targeted screening tool in a real-world hospital population, we estimate the models could identify roughly 9% of individuals with predicted ASCVD risk high enough to qualify for preventive therapy under current guidelines, but who have never been formally risk-assessed."
+    }
+  ],
+  "sections": [],
+  "references": [],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "91c33a31a70b5964db02b7e1ef76d6f49687614e12af0d1c739e62a1fc7c0b01",
+  "sourceXml": "data/sources/PMC13914445.xml",
+  "sourceXmlSha256": "eb2d4db7817e241933dd9e9e06b8fa24be19391503546ffef03b58420eedcb1c",
+  "sourceHtml": "data/fulltext/PMC13914445.html",
+  "sourceHtmlSha256": "a34a93de1db55e0062dbce699539db7df3157dd5f478e077cf8f91b13a3b44a4",
+  "originalPdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914445.1/PMC13914445.1.pdf",
+  "fullTextFormat": "source-html"
+}

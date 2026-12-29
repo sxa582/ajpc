@@ -1,0 +1,270 @@
+{
+  "pmcid": "PMC13914447",
+  "pmid": "43248798",
+  "doi": "10.1016/j.ajpc.2026.101797",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914447/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Real-world cardiovascular and safety outcomes associated with lipoprotein apheresis using the LIPOSORBER® LA-15 system in patients with atherosclerotic cardiovascular disease having elevated lipoprotein(a): A retrospective chart review study in the US",
+  "articleType": "Brief Report",
+  "published": "2026-08-22",
+  "issueDate": "2027-01-01",
+  "pmcidVersion": "PMC13914447.1",
+  "year": "2026",
+  "volume": "31",
+  "issue": "",
+  "articleNumber": "101797",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Patrick M.",
+      "surname": "Moriarty",
+      "display": "Patrick M. Moriarty"
+    },
+    {
+      "given": "Antonio B.",
+      "surname": "Fernandez",
+      "display": "Antonio B. Fernandez"
+    },
+    {
+      "given": "Stephanie J.",
+      "surname": "Saucier",
+      "display": "Stephanie J. Saucier"
+    },
+    {
+      "given": "Stephan P.",
+      "surname": "Babirak",
+      "display": "Stephan P. Babirak"
+    },
+    {
+      "given": "Archna",
+      "surname": "Bajaj",
+      "display": "Archna Bajaj"
+    },
+    {
+      "given": "David",
+      "surname": "Saxon",
+      "display": "David Saxon"
+    }
+  ],
+  "affiliations": [
+    "aThe University of Kansas Medical Center, Kansas City, Kansas, 66160, USA",
+    "bHartford HealthCare Heart & Vascular Institute at Hartford Hospital, Hartford, Connecticut, USA",
+    "cMetabolic Leader, LLC, PA, Scarborough, Maine, USA",
+    "dUniversity of Pennsylvania, Philadelphia, Pennsylvania, USA",
+    "eUniversity of Colorado School of Medicine, Anschutz Medical Campus, Aurora, Colorado, USA"
+  ],
+  "keywords": [
+    "Atherosclerotic cardiovascular disease",
+    "Cardiovascular events",
+    "Chart review",
+    "Lipoprotein(a)",
+    "Lipoprotein apheresis"
+  ],
+  "abstract": [],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Lipoprotein apheresis (LA) is currently the only Food and Drug Administration-approved therapy in the United States (US) for lipoprotein(a) (Lp[a]) lowering [1]. Until 2024, LA approval in the US was restricted to patients with familial hypercholesterolemia having elevated low-density lipoprotein cholesterol (LDL-C; ≥100 mg/dL) [1]. In January 2025, LA-15 system indications were expanded to include high-risk patients with coronary artery disease or peripheral artery disease (PAD) and either LDL-C ≥70 mg/dL or Lp(a) ≥60 mg/dL (≥130 nmol/L) despite maximal therapy."
+        },
+        {
+          "type": "paragraph",
+          "html": "Given the lack of real-world data on LA for atherosclerotic cardiovascular disease (ASCVD) associated with elevated Lp(a) in the US, this study aimed to describe cardiovascular outcomes and safety in patients with ASCVD having elevated Lp(a) levels (&gt;60 mg/dL; &gt;130 nmol/L) undergoing LA with the LA-15 system."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This retrospective, non-interventional, medical chart review study evaluated data of patients who underwent LA during 24 January 2012–02 January 2025 across 5 clinical sites in the US. Data were collected during 06 August 2023–15 January 2025. Index date was defined as the date of the first LA-15 session. The study was granted an exempt status by the Sterling Institutional Review Board (IRB). Patient informed consent was waived by IRB since data were collected anonymously."
+        },
+        {
+          "type": "paragraph",
+          "html": "Medical records of patients with an established ASCVD (≥1 record with ICD-9 CM code: 410−414 and 440, or ICD-10 CM code for ASCVD: I20−I25 and I70) who underwent LA-15 treatment, Lp(a) &gt;60 mg/dL despite being on maximal tolerable lipid-lowering drug therapy, and with pre-index and post-index periods each of 1–2 years were included."
+        },
+        {
+          "type": "paragraph",
+          "html": "The primary cardiovascular outcomes were reported at pre-index (Y − 1 and Y − 2) and post-index (Y + 1 and Y + 2) periods as frequency of major adverse cardiac events (MACE) and major adverse non-cardiac events (MANCE), along with incidence (event rate per 100 patient-month) and percentage reduction rates. Mean lipid levels for LDL-C, high-density lipoprotein cholesterol (HDL-C), and Lp(a) and percentage mean acute reduction from pre-LA to post-LA session were reported. The frequency and severity of adverse events (AEs) during post-index period were also reported."
+        },
+        {
+          "type": "paragraph",
+          "html": "Statistical analyses were performed using RStudio software package (version R-4.3.1). Poisson regression was used to compare pre-and post-index periods for MACE and MANCE. A sensitivity analysis was performed to assess the robustness of the findings by recalculating MACE and MANCE incidence rates after excluding the first 30, 90, and 180 days of post-index follow-up. Pre- and post-index rates were reported per 100 patient-months along with 95% confidence intervals (CI) and rate ratios (RR)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Mann-Whitney U test was used to compare pre- and post-LA mean lipid levels. Lp(a) measurements in nmol/L were converted into mg/dL using the conversion: 1 nmol/L of Lp(a) = 0.465 mg/dL of Lp(a)."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Data from medical charts of 60 patients were analyzed. Mean ± SD age of patients was 55.9 ± 10.5 years and 51.7% were male. At baseline, Lp(a) and LDL-C levels were 144.2 ± 84.7 mg/dL and 108.1 ± 69.5 mg/dL, respectively."
+        },
+        {
+          "type": "paragraph",
+          "html": "The total number of MACE events in the post-index period (n = 10) was lower compared to pre-index period (n = 41). Overall, 26 patients had a documented MACE before initiating LA (Fig. 1A). MACE incidence rate was significantly lower during the first year of LA treatment by 75.3% compared to the year before LA initiation (<em>p</em> &lt; 0.001) (Fig. 1B). Across two years of follow-up, MACE incidence rate was significantly lower in the post-index period than in the two years preceding LA initiation (0.77 [95% CI: 0.37–1.42] vs 2.85 [2.04–3.86]; RR: 0.27 (0.12–0.55); −72.9% reduction; <em>p</em> &lt; 0.001)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "(A) MACE and MANCE at pre-index and post-index periods of LA-15 treatment (B) MACE incidence rate at pre-index and post-index periods of LA-15 treatment (C) MANCE incidence rate at pre-index and post-index periods of LA-15 (D) Sensitivity analyses: MACE and MANCE event rates in the pre-index versus post-index periods (E) Lipid levels at post-index period of LA-15 treatment. Note: For Fig. 1B, 1C, P values for MACE: Y + 1 vs Y - 1, &lt;0.001; Y - 2 vs Y + 2, 0.083; Y + 1 &amp; Y + 2 vs Y - 1 &amp; Y - 2, &lt;0.001. P values for MANCE: Y + 1 vs Y - 1, &lt;0.001; Y - 2 vs Y + 2, 0.200; Y + 1 &amp; Y + 2 vs Y - 1 &amp; Y - 2, &lt;0.001. Patient-months data was derived as the product of the total number of patients and total months for which data were available in the respective year. The MACE/MANCE event incidence rates per 100 patient-month were calculated as: total number of events in the x<sup>th</sup> treatment year/patient-months in the corresponding x<sup>th</sup> treatment year*100. For Fig. 1E, values indicate mean ± SD with conventional units. For first LA, Y + 1, and Y + 2 interval mean levels represent time-averaged concentrations between LA treatments. The concentrations were measured immediately before or after LA treatment. <sup>a</sup>Poisson regression. <sup>b</sup>P value corresponds to the mean differences between pre-LA and post-LA. <sup>c</sup><em>P</em>&lt;0.05-statistically significant by Mann-Whitney U Test. The percentage mean acute reduction in lipid levels from baseline up to 2 years (year-wise) were calculated as: ([pre-LA levels – post LA levels]/[pre-LA levels])*100. The percentage mean reduction from the baseline in TAC for each year was calculated as: ([pre-LA levels – TAC]/[pre-LA levels])*100. CAVS, calcific aortic valve stenosis; CI, confidence interval; DVT, deep vein thrombosis; HDL-C, high-density lipoprotein cholesterol; LA, lipoprotein-apheresis; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); MACE, major adverse cardiac events; MANCE, major adverse non-cardiac events; MI, myocardial infarction; PM, patient-month; PCI, percutaneous coronary intervention; PE, pulmonary embolism; TAC, time averaged concentration; VT, venous thrombotic; Y, year.",
+          "src": "assets/pmc/PMC13914447/gr1.webp",
+          "alt": "Fig. 1 (A) MACE and MANCE at pre-index and post-index periods of LA-15 treatment (B) MACE incidence rate at pre-index and post-index periods of LA-15 treatment (C) MANCE incidence rate at pre-index and post-index periods of LA-15 (D) Sensitivity analyses: MACE and MANCE event rates in the pre-index versus post-index periods (E) Lipid levels at post-index period of LA-15 treatment.Note: For Fig. 1B, 1C, P values for MACE: Y + 1 vs Y - 1, <0.001; Y - 2 vs Y + 2, 0.083; Y + 1 & Y + 2 vs Y - 1 & Y - 2, <0.001. P values for MANCE: Y + 1 vs Y - 1, <0.001; Y - 2 vs Y + 2, 0.200; Y + 1 & Y + 2 vs Y - 1 & Y - 2, <0.001.Patient-months data was derived as the product of the total number of patients and total months for which data were available in the respective year. The MACE/MANCE event incidence rates per 100 patient-month were calculated as: total number of events in the xth treatment year/patient-months in the corresponding xth treatment year*100.For Fig. 1E, values indicate mean ± SD with conventional units. For first LA, Y + 1, and Y + 2 interval mean levels represent time-averaged concentrations between LA treatments. The concentrations were measured immediately before or after LA treatment.aPoisson regression.bP value corresponds to the mean differences between pre-LA and post-LA.cP<0.05-statistically significant by Mann-Whitney U Test.The percentage mean acute reduction in lipid levels from baseline up to 2 years (year-wise) were calculated as: ([pre-LA levels – post LA levels]/[pre-LA levels])*100.The percentage mean reduction from the baseline in TAC for each year was calculated as: ([pre-LA levels – TAC]/[pre-LA levels])*100.CAVS, calcific aortic valve stenosis; CI, confidence interval; DVT, deep vein thrombosis; HDL-C, high-density lipoprotein cholesterol; LA, lipoprotein-apheresis; LDL-C, low-density lipoprotein cholesterol; Lp(a), lipoprotein (a); MACE, major adverse cardiac events; MANCE, major adverse non-cardiac events; MI, myocardial infarction; PM, patient-month; PCI, percutaneous coronary intervention; PE, pulmonary embolism; TAC, time averaged concentration; VT, venous thrombotic; Y, year.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13914447.1/gr1.webp",
+          "assetETag": "\"0999eab7b27aa31ecd63b5faa4550557\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The total number of MANCE events in the post-index period (n = 1) was lower than the pre-index period (n = 22, Fig. 1A). No MANCE events were observed during the first year following LA initiation, compared to the prior year (Fig. 1C). Further, MANCE incidence rate was significantly lower during the first two years of LA treatment initiation versus the prior two years (0.08 [95% CI: 0.00–0.43] vs 1.53 [0.96–2.31]; RR: 0.05 (0.00–0.31); −95.0% reduction; <em>p</em> &lt; 0.001)."
+        },
+        {
+          "type": "paragraph",
+          "html": "In sensitivity analyses, the direction and magnitude of reduction of MACE and MANCE incidence rates remained consistent after excluding the first 30, 90, and 180 days of post-index follow-up (Fig. 1D)."
+        },
+        {
+          "type": "paragraph",
+          "html": "The absolute number of post-index cardiovascular events was small; estimates of event rates should therefore be interpreted cautiously. Lp(a) levels decreased acutely from 127.0 ± 42.1 mg/dL to 37.7 ± 10.7 mg/dL (pre-LA to post-LA; <em>p</em> &lt; 0.001) in the first year of LA treatment (−70.3%; Fig. 1E). Similarly, LDL-C levels decreased acutely from 97.8 ± 26.6 mg/dL to 28.2 ± 11.4 mg/dL (<em>p</em> &lt; 0.001; −71.2%). Results during Y + 2 were similar to those observed during Y + 1."
+        },
+        {
+          "type": "paragraph",
+          "html": "Overall, 28 patients (46.7%) had an AE. The most common AEs observed during the post-index period were nausea/vomiting (39.3%) and angina/chest pain (35.7%). Overall, 22 patients had grade 1 AEs, and 19 had higher grade AEs (grade 2, n = 13; grade 3, n = 6). No AEs led to documented treatment interruption, and no deaths were reported."
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The study results show that in patients with ASCVD undergoing LA, substantial acute reductions in both Lp(a) and LDL-C levels were observed along with lower MACE and MANCE incidence rates over two years of follow-up. LA was generally well tolerated, with no deaths reported."
+        },
+        {
+          "type": "paragraph",
+          "html": "The observed reductions in MACE and MANCE were generally consistent with those reported in previous observational studies [2,3]. Lp(a) levels were lowered by approximately 70%−72% and LDL-C levels by approximately 71%−72% in the first and second year after initiating LA. Our findings are consistent with a previous report demonstrating acute reductions in lipid levels following LA [4]. However, since LA produces simultaneous reductions in LDL-C, Lp(a), and other apoB-containing lipoproteins, the relative contribution of LDL-C versus Lp(a) lowering to the observed clinical outcomes cannot be determined. Beyond lipid lowering, LA may provide additional vascular benefits through reductions in vascular inflammatory markers, such as high-sensitivity C-reactive protein, and improved endothelial function and reduced blood viscosity [1,5], which could be explored in future studies."
+        },
+        {
+          "type": "paragraph",
+          "html": "No post-index MACE or MANCE events occurred within first 90 days following LA initiation, and reductions in event rates remained consistent after excluding the first 30, 90, and 180 days of post-index follow-up. These findings reduce concern regarding the influence of acute-phase bias on the observed pre-post comparison."
+        }
+      ]
+    },
+    {
+      "title": "Limitations",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The pre-post design of this study without a control group is inherently susceptible to immortal time and survivorship bias. Missing race/ethnicity data in about one-third of patients limit generalizability of the findings, given known ethnic variation in Lp(a) levels and risk. Further, conversion of Lp(a) levels available in nmol/L to mg/dL could have introduced some measurement imprecision, as ratio of mass/molecular weight of Lp(a) varies between individuals."
+        },
+        {
+          "type": "paragraph",
+          "html": "Additionally, since LA lowers multiple apoB-containing lipoproteins simultaneously, any observed associations with clinical outcomes cannot be attributed specifically to Lp(a) reduction alone. High pre-index baseline event rates could likely have led to intensive care at LA initiation, which in turn could have contributed to observed reductions in event rates. Future prospective studies with matched comparator analyses would help confirm these findings and better delineate the clinical contribution of specific lipid changes."
+        }
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Reductions in Lp(a) and LDL-C levels, along with lower observed MACE and MANCE incidence rates, were noted over two years in patients with ASCVD undergoing LA. These findings provide descriptive real-world evidence and should be interpreted as hypothesis-generating rather than definitive."
+        }
+      ]
+    },
+    {
+      "title": "Data statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The data generated and analyzed in this study are included within the article and are also available from the corresponding author upon reasonable request."
+        }
+      ]
+    },
+    {
+      "title": "Ethical review statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The study was granted an exempt status by the Sterling Institutional Review Board (IRB). Patient informed consent was waived by the IRB since data were collected anonymously."
+        }
+      ]
+    },
+    {
+      "title": "Author agreement statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "All authors have seen and approved the final version of the manuscript being submitted. They warrant that the article is the authors&#x27; original work, has not received prior publication, and is not under consideration for publication elsewhere."
+        }
+      ]
+    },
+    {
+      "title": "Funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The study was funded by Kaneka Medical America LLC. Study operations, including data collection, data management, and statistical analysis, were conducted by an independent contract research organization, Indegene Limited. The sponsor contributed to the study design and reviewed the manuscript for scientific accuracy. The investigators had full access to all study data and retained final responsibility for data interpretation and the decision to submit the manuscript for publication."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Patrick M. Moriarty:</strong> Writing – review &amp; editing, Writing – original draft, Visualization, Validation, Supervision, Project administration, Methodology, Investigation, Formal analysis, Data curation, Conceptualization. <strong>Antonio B. Fernandez:</strong> Writing – review &amp; editing, Validation, Supervision, Project administration, Methodology, Investigation, Formal analysis. <strong>Stephanie J. Saucier:</strong> Writing – review &amp; editing, Project administration, Methodology, Investigation, Formal analysis. <strong>Stephan P. Babirak:</strong> Writing – review &amp; editing, Validation, Supervision, Project administration, Methodology, Investigation, Formal analysis. <strong>Archna Bajaj:</strong> Writing – review &amp; editing, Validation, Supervision, Project administration, Methodology, Investigation, Formal analysis. <strong>David Saxon:</strong> Writing – review &amp; editing, Writing – original draft, Visualization, Validation, Supervision, Resources, Project administration, Methodology, Investigation, Formal analysis, Data curation, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests: Patrick M. Moriarty reports participation in research projects from Regeneron, Amgen, Esperion, Kaneka, Novartis, Ionis, FH Foundation, Aegerion, Merck, Arrowhead, and AstraZeneca; being a consultant for Regeneron, Amgen, Esperion, and Kaneka; and an advisory board member for Novartis. Antonio B. Fernandez received speaking honoraria and has served as a consultant to Kaneka Medical. Stephan P. Babirak reports being a speaker for Novo Nordisk, AbbVie, and Boehringer Ingelheim and a consultant for Ionis. Stephanie J. Saucier, Archna Bajaj, and David Saxon declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Gianos E, Duell PB, Toth PP, Moriarty PM, Thompson GR, Brinton EA, Hudgins LC, Nametka M, Byrne KH, Raghuveer G, Nedungadi P, Sperling LS, American Heart Association Council on Arteriosclerosis, Thrombosis and Vascular Biology; Council on Cardiovascular and Stroke Nursing; Council on Clinical Cardiology; Council on Lifelong Congenital Heart Disease and Heart Health in the Young; and Council on Peripheral Vascular Disease. Lipoprotein apheresis: utility, outcomes, and implementation in clinical practice: a scientific statement from the American Heart Association. Arter Thromb Vasc Biol. 2024;44:e304–e321. DOI: 10.1161/ATV.0000000000000177. PMID: 39370995"
+    },
+    {
+      "text": "Roeseler E, Julius U, Heigl F, Spitthoever R, Heutling D, Breitenberger P, Leebmann J, Lehmacher W, Kamstrup PR, Nordestgaard BG, Maerz W, Noureen A, Schmidt K, Kronenberg F, Heibges A, Klingel R, Pro(a)LiFe-Study Group. Lipoprotein apheresis for Lipoprotein(a)-associated cardiovascular disease. Arter Thromb Vasc Biol. 2016;36:2019–2027. DOI: 10.1161/ATVBAHA.116.307983. PMID: 27417585"
+    },
+    {
+      "text": "Schettler VJJ, Selke N, Jenke S, Zimmermann T, Schlieper G, Bernhardt W, Heigl F, Grützmacher P, Löhlein I, Klingel R, Hohenstein B, Ramlow W, Vogt A, Julius U, Scientific Board of GLAR for the German Apheresis Working Group. The German Lipoprotein Apheresis Registry-summary of the eleventh annual report. Atherosclerosis. 2024;398. DOI: 10.1016/j.atherosclerosis.2024.118601. PMID: 39342791"
+    },
+    {
+      "text": "Moriarty PM, Gray JV, Gorby LK. Lipoprotein apheresis for lipoprotein(a) and cardiovascular disease. J Clin Lipidol. 2019;13:894–900. DOI: 10.1016/j.jacl.2019.09.010. PMID: 31753721"
+    },
+    {
+      "text": "Moriarty PM, Gibson CA, Shih J, Matias MS. C-reactive protein and other markers of inflammation among patients undergoing HELP LDL apheresis. Atherosclerosis. 2001;158:495–498. DOI: 10.1016/S0021-9150(01)00633-5. PMID: 11583732"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "8c83a11082978cb9f7e9225f08c6fc5cd1d31accbe3e4f75d84a57875c2800db"
+}
