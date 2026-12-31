@@ -1,0 +1,446 @@
+{
+  "pmcid": "PMC13920649",
+  "pmid": "",
+  "doi": "10.1016/j.ajpc.2026.102562",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13920649/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Perceived value of antihypertensives for dementia, heart disease, or death: a randomized experiment",
+  "articleType": "Research Article",
+  "published": "2026-10-13",
+  "issueDate": "2027-02-01",
+  "pmcidVersion": "PMC13920649.1",
+  "year": "2026",
+  "volume": "32",
+  "issue": "",
+  "articleNumber": "102562",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "The Authors",
+  "permissionNotices": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Alexander",
+      "surname": "Chaitoff",
+      "display": "Alexander Chaitoff"
+    },
+    {
+      "given": "Ciaran",
+      "surname": "Kohli-Lynch",
+      "display": "Ciaran Kohli-Lynch"
+    },
+    {
+      "given": "Kenzie A",
+      "surname": "Cameron",
+      "display": "Kenzie A Cameron"
+    },
+    {
+      "given": "Donovan T.",
+      "surname": "Maust",
+      "display": "Donovan T. Maust"
+    },
+    {
+      "given": "Kenneth M",
+      "surname": "Langa",
+      "display": "Kenneth M Langa"
+    },
+    {
+      "given": "Deborah A",
+      "surname": "Levine",
+      "display": "Deborah A Levine"
+    },
+    {
+      "given": "John T",
+      "surname": "Wilkins",
+      "display": "John T Wilkins"
+    },
+    {
+      "given": "Mercedes R.",
+      "surname": "Carnethon",
+      "display": "Mercedes R. Carnethon"
+    },
+    {
+      "given": "Alexander R",
+      "surname": "Zheutlin",
+      "display": "Alexander R Zheutlin"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Internal Medicine, University of Michigan Medical School, Ann Arbor, MI, USA",
+    "bCenter for Clinical Management Research, VA Ann Arbor Healthcare System, Ann Arbor, MI, USA",
+    "cDepartment of Preventive Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA",
+    "dDivision of General Internal Medicine, Department of Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA",
+    "eDepartment of Psychiatry, University of Michigan Medical School, Ann Arbor, MI, USA",
+    "fSurvey Research Center, Institute for Social Research, University of Michigan, Ann Arbor, MI, USA",
+    "gDivision of Cardiology, Department of Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA",
+    "hFredrik Meijer Heart and Vascular Institute, Corewell Health West, Grand Rapids, MI, USA"
+  ],
+  "keywords": [
+    "Hypertension",
+    "Dementia",
+    "Communication",
+    "Behavioral science"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Many eligible patients elect not to use antihypertensive medications. It is unclear if highlighting certain disease-specific benefits could elicit a stronger desire to take antihypertensive medication and thus offer a low-touch method to increase medication use. We tested the hypothesis that framing the benefits of antihypertensives to prevent specific pathology, such as dementia, would affect how patients value antihypertensive medication."
+    },
+    {
+      "html": "<strong>Methods:</strong> We conducted a randomized, web-based experiment among census-matched participants from the United States ≥50 years of age via CloudResearch Prime Panels. Participants were randomized 1:1:1:1 to one of four framing vignettes describing a clinician’s recommendation to start antihypertensive therapy emphasizing prevention of (1) dementia, (2) cardiovascular disease (CVD), (3) death, or (4) all three combined. The primary outcome was self-reported monthly willingness to pay (WTP) out-of-pocket for the medication. Secondary outcomes included WTP as a proportion of income, total perceived value, intention to discuss hypertension with a clinician, and WTP among subgroups of participants."
+    },
+    {
+      "html": "<strong>Results:</strong> Of the 1045 randomized participants, 907 responses met quality metrics and were included in the final sample. Mean participant age was 63.6 (standard deviation [SD]=9.6) years; 53.4% were women. The proportion of adults willing to pay &gt;$0 exceeded 85% in all arms. Across arms, median monthly WTP out-of-pocket was $20 (interquartile range 10–50) with no significant differences by framing (p = 0.79) or in subgroups."
+    },
+    {
+      "html": "<strong>Conclusion:</strong> Framing antihypertensive medication benefits around prevention of dementia, CVD, death, or their combination did not impact financial value assigned to antihypertensive treatment."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Hypertension affects over 115 million adults in the United States (US) and contributes to both cardiovascular and cerebrovascular diseases, including dementia [1] Despite the availability of generic, affordable antihypertensives, a minority of patients achieve optimal blood pressure (BP) control [2] This is partly because most adults with hypertension underestimate both the long-term consequences of elevated BP and the importance of antihypertensive medications in lowering the risk of those consequences [3]"
+        },
+        {
+          "type": "paragraph",
+          "html": "It is unclear if framing antihypertensive medication’s benefits around specific disease prevention could increase patients’ desire to use them. One of several reasons to believe disease-specific framing may elicit different willingness to use medications is a behavioral economics phenomenon identified as the dread effect. The dread effect demonstrates that when people highly fear a particular outcome, they assign a higher relative value to products that can prevent that outcome from occurring [4] In healthcare, this translates to a fear premium; individuals are willing to pay significantly more for certain interventions based on the expected avoidance of certain diseases but not others, such as paying more for cancer screening in anticipation of avoiding cancer-related death as opposed to preventive measures to avoid trauma-related vehicular injuries [5,6]"
+        },
+        {
+          "type": "paragraph",
+          "html": "Previous work has shown that dementia is a particularly dreaded diagnosis, perhaps even more so than cardiovascular diseases (CVD) [7,8] Elevated BP is a central risk factor for dementia, and BP-lowering has a class 1A recommendation to prevent cognitive decline and dementia in the latest guidelines [1,9,10] Yet, CVD risk-reduction remains the dominant rationale for treating high BP, and dementia has not historically been used to counsel about the importance of controlling cardiometabolic risk factors [11] Despite being rooted in behavioral science theory, it is unclear whether framing the benefits of antihypertensive medications around preventing more feared outcomes of hypertension, such as dementia or even death, might increase patients’ perceived value of antihypertensive medications, and thus potentially increase willingness to use them. To assess this, we conducted a randomized experiment to test the hypothesis that framing antihypertensive benefits around highly feared outcomes, especially dementia, would increase the perceived value of treatment relative to a CVD-centered frame."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Sample",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We recruited adults ≥50 years from the United States using CloudResearch’s Prime Panels. Prime Panels is an online aggregation of market research panels that performs favorably when compared with alternative online samples with regard to data quality and reliability [12,13] We chose to limit participation to middle-aged and older adults as it represents the approximate average age of hypertension diagnosis and because the disease becomes more prevalent in older age [14,15] We applied census-derived recruitment quotas to ensure diverse demographic representation with regard to age, sex, race, and ethnicity."
+        }
+      ]
+    },
+    {
+      "title": "Overview of survey instrument",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Participants were surveyed using an instrument programmed on the Qualtrics platform (Supplement 1). All participants provided information about their demographic characteristics and were subsequently randomized 1:1:1:1 to four experimental arms (the exposure). Participants were then asked to report their willingness-to-pay (WTP) for the medication described in each experimental arm (the outcome) and provide more information about their family and personal health history. Importantly, we included two scales about how much participants felt a dementia and CVD diagnosis would impact their lives (separate 1–10 scales with 10 being labeled “severely impact life”), which we conceptually linked with how much participants might dread each diagnosis. We also asked about how likely participants felt they were to be diagnosed with dementia or CVD (respective 5-point Likert-type items from extremely likely [including already having the disease] to extremely unlikely)."
+        },
+        {
+          "type": "paragraph",
+          "html": "A team of general internists, cardiologists, geriatric psychiatrists, and survey researchers developed the survey instrument. Data quality was managed using CloudResearch Sentry, a pre-survey tool that analyzes digital footprints and behavioral metrics to filter out automated agents and click-farm participants before they can access the survey; participant privacy is maintained as these technical diagnostics are not exposed to the investigators. Recaptcha technology and a quality control question were additionally used for filtering to ensure higher quality responses. Before deployment, the survey instrument was piloted with 50 participants recruited from Prime Panels. Among pilot participants, 98% reported each section of the survey was understandable; the survey took an average of 10.3 min to complete. These participants were removed from the sampling pool and could not join the formal experiment to avoid contamination."
+        }
+      ]
+    },
+    {
+      "title": "Exposure",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We provided participants with a clinical vignette about a new diagnosis of high blood pressure and subsequent treatment recommendations by their primary care clinician. Participants were then randomized to one of four experimental arms that differed by the disease whose likelihood would be reduced by using antihypertensive medication: 1) dementia, 2) CVD (including heart attack, stroke, and heart failure), 3) death, or 4) a combination (i.e., dementia, CVD, and death). The magnitude of risk reduction presented was bounded by estimates from empirical studies, but specific point estimates were chosen to remove any potential left-digit bias (i.e., estimates were all between 10% and 19%) [9,16]"
+        }
+      ]
+    },
+    {
+      "title": "Outcomes",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The primary outcome was an unbounded stated monthly WTP out-of-pocket (OOP) for an antihypertensive medication. Past work has shown that economic preferences serve as a proxy for real-world behavior [17] Specifically, while stated WTP is often higher than actual WTP, intentions to spend have been correlated with realized behavior [18] That is, though the exact amount people spend in reality can differ from what they report they would spend in a survey, those who state they would spend more for an item are expected to actually be willing to spend more for said item when confronted with the opportunity [19]"
+        },
+        {
+          "type": "paragraph",
+          "html": "We also included several secondary outcomes. These outcomes included: 1) WTP OOP as a percent of self-reported income, 2) perceived total monthly worth of the medication (regardless of payor), 3) the proportion of participants indicating they would pay any amount for the medication (i.e., &gt;$0), and 4) the proportion of participants who reported the information about antihypertensive medication had made them very likely to talk with their clinician about blood pressure at their next visit."
+        }
+      ]
+    },
+    {
+      "title": "Analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We described the sample stratified by experimental arm and used one-way Analysis of Variance (ANOVA) and chi-square tests to assess for differences. We then assessed two of our underlying hypotheses, which were: 1) participants would anticipate dementia having a greater life impact than CVD (i.e., dread it more) and 2) greater perceived impact of hypertension-related diseases would be associated with higher WTP for antihypertensive medications to prevent them. To test the first hypothesis, we compared the proportion of participants who indicated that the disease would severely impact their life (10 on the 1–10 scales) for dementia versus CVD using a chi-squared test. To test the second hypothesis, we conducted subgroup analyses among participants in the dementia and CVD arms, using Wilcoxon rank-sum tests to compare median OOP WTP between those reporting severe perceived impact (score = 10) and less severe impact (score &lt; 10)."
+        },
+        {
+          "type": "paragraph",
+          "html": "We next used the Kruskal-Wallis and chi-square tests to assess our hypothesis that our primary and secondary outcomes differed across our experimental arms. A sample size of ∼880 was chosen based on resource constraints, with participants being paid on average $2.50 to complete the survey. Anticipating a baseline mean WTP OOP valuation anchored to average Medicare monthly co-pays for a medication across formulary tiers (∼$20) and applying an assumed Coefficient of Variation of 1.0,[20,21] this sample size would yield approximately 80% statistical power to detect a small, standardized effect size (f = ∼0.120, or ∼$5) at a 0.05 significance level."
+        },
+        {
+          "type": "paragraph",
+          "html": "We then used Kruskal-Wallis tests to assess differences in our primary outcome among certain a priori subgroups: 1) those indicating being very confident about their response, which has previously been better associated with predicting actual behavior,[22] 2) caregivers to individuals with dementia, 3) caregivers to individuals with CVD, 4) those reporting a family history of dementia, and 5) those reporting a family history of CVD. We additionally explored our primary outcome among exploratory subgroups selected post hoc: 1) those indicating they would pay &lt;$100 and 2) those without a history of hypertension. As an additional post hoc quality check, we also described the median WTP OOP among those who took &gt;5 min to complete the survey to limit analysis to respondents most likely to have been carefully considering each question. Finally, to account for potential chance imbalances in baseline characteristics and to improve the precision of our treatment effect estimates, we ran a multivariable linear regression model assessing for the association between experimental arm and WTP OOP [23] This model adjusted for age, sex, race, ethnicity, education level, household income, history of hypertension, family history of dementia, family history of CVD, smoking status, alcohol use, history of diabetes, history of hyperlipidemia, and whether the participant reported using at least one prescription medication."
+        },
+        {
+          "type": "paragraph",
+          "html": "Analyses were conducted in R version 4.2.2 (<a href=\"https://cran.r-project.org/\">https://cran.r-project.org/</a>). The study was deemed exempt by the Northwestern University Institutional Review Board."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Of the 1086 participants who entered the survey, 1045 were randomized. After randomization, 138 (13.2%) were excluded for quality, yielding a final sample of 907 participants (Fig.1). The sample had a mean age of 63.6 (SD 9.6), was 53.4% (n=484) female, and was 69.6% (n=631) non-Hispanic White. The majority of the sample had a previous diagnosis of hypertension (63.0%, n=571) and used at least one prescription medication (73.3%, n=665). There were no significant differences in demographic characteristics across experimental arms (Table 1)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "CONSORT diagram.",
+          "src": "assets/pmc/PMC13920649/gr1.webp",
+          "alt": "Fig. 1 CONSORT diagram.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920649.1/gr1.webp",
+          "assetETag": "\"ffdae1997d456703b9febba88402739f\""
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Sample demographics by experimental arm.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"1\" rowspan=\"1\">Dementia</th><th colspan=\"1\" rowspan=\"1\">CVD</th><th colspan=\"1\" rowspan=\"1\">Combined</th><th colspan=\"1\" rowspan=\"1\">Mortality</th><th colspan=\"1\" rowspan=\"1\">p</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Characteristic, n (%)</td><td colspan=\"1\" rowspan=\"1\">216</td><td colspan=\"1\" rowspan=\"1\">222</td><td colspan=\"1\" rowspan=\"1\">235</td><td colspan=\"1\" rowspan=\"1\">234</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Age, mean (SD)</td><td colspan=\"1\" rowspan=\"1\">63.47 (9.90)</td><td colspan=\"1\" rowspan=\"1\">64.43 (9.36)</td><td colspan=\"1\" rowspan=\"1\">63.42 (9.82)</td><td colspan=\"1\" rowspan=\"1\">63.20 (9.45)</td><td colspan=\"1\" rowspan=\"1\">0.538</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Sex</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.793</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Female</td><td colspan=\"1\" rowspan=\"1\">118 (54.6)</td><td colspan=\"1\" rowspan=\"1\">114 (51.4)</td><td colspan=\"1\" rowspan=\"1\">130 (55.3)</td><td colspan=\"1\" rowspan=\"1\">122 (52.1)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Male</td><td colspan=\"1\" rowspan=\"1\">97 (44.9)</td><td colspan=\"1\" rowspan=\"1\">107 (48.2)</td><td colspan=\"1\" rowspan=\"1\">105 (44.7)</td><td colspan=\"1\" rowspan=\"1\">112 (47.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Non-binary / other gender</td><td colspan=\"1\" rowspan=\"1\">1 (0.5)</td><td colspan=\"1\" rowspan=\"1\">1 (0.5)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Race</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.186</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Asian</td><td colspan=\"1\" rowspan=\"1\">13 (6.0)</td><td colspan=\"1\" rowspan=\"1\">11 (5.0)</td><td colspan=\"1\" rowspan=\"1\">11 (4.7)</td><td colspan=\"1\" rowspan=\"1\">5 (2.1)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Black or African American</td><td colspan=\"1\" rowspan=\"1\">21 (9.7)</td><td colspan=\"1\" rowspan=\"1\">20 (9.0)</td><td colspan=\"1\" rowspan=\"1\">32 (13.6)</td><td colspan=\"1\" rowspan=\"1\">35 (15.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Other Race - Including Multi-Racial</td><td colspan=\"1\" rowspan=\"1\">7 (3.2)</td><td colspan=\"1\" rowspan=\"1\">11 (5.0)</td><td colspan=\"1\" rowspan=\"1\">9 (3.8)</td><td colspan=\"1\" rowspan=\"1\">4 (1.7)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Prefer not to say</td><td colspan=\"1\" rowspan=\"1\">1 (0.5)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">White or Caucasian</td><td colspan=\"1\" rowspan=\"1\">174 (80.6)</td><td colspan=\"1\" rowspan=\"1\">180 (81.1)</td><td colspan=\"1\" rowspan=\"1\">183 (77.9)</td><td colspan=\"1\" rowspan=\"1\">190 (81.2)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Hispanic</td><td colspan=\"1\" rowspan=\"1\">26 (12.0)</td><td colspan=\"1\" rowspan=\"1\">26 (11.7)</td><td colspan=\"1\" rowspan=\"1\">25 (10.6)</td><td colspan=\"1\" rowspan=\"1\">21 (9.0)</td><td colspan=\"1\" rowspan=\"1\">0.717</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Education</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.236</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Associates or technical degree</td><td colspan=\"1\" rowspan=\"1\">35 (16.2)</td><td colspan=\"1\" rowspan=\"1\">29 (13.1)</td><td colspan=\"1\" rowspan=\"1\">33 (14.0)</td><td colspan=\"1\" rowspan=\"1\">41 (17.5)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Bachelor’s degree</td><td colspan=\"1\" rowspan=\"1\">49 (22.7)</td><td colspan=\"1\" rowspan=\"1\">59 (26.6)</td><td colspan=\"1\" rowspan=\"1\">58 (24.7)</td><td colspan=\"1\" rowspan=\"1\">53 (22.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Graduate or professional degree</td><td colspan=\"1\" rowspan=\"1\">24 (11.1)</td><td colspan=\"1\" rowspan=\"1\">33 (14.9)</td><td colspan=\"1\" rowspan=\"1\">20 (8.5)</td><td colspan=\"1\" rowspan=\"1\">19 (8.1)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">High school diploma or GED</td><td colspan=\"1\" rowspan=\"1\">53 (24.5)</td><td colspan=\"1\" rowspan=\"1\">46 (20.7)</td><td colspan=\"1\" rowspan=\"1\">52 (22.1)</td><td colspan=\"1\" rowspan=\"1\">65 (27.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Some college, but no degree</td><td colspan=\"1\" rowspan=\"1\">46 (21.3)</td><td colspan=\"1\" rowspan=\"1\">50 (22.5)</td><td colspan=\"1\" rowspan=\"1\">68 (28.9)</td><td colspan=\"1\" rowspan=\"1\">50 (21.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Some high school or less</td><td colspan=\"1\" rowspan=\"1\">9 (4.2)</td><td colspan=\"1\" rowspan=\"1\">5 (2.3)</td><td colspan=\"1\" rowspan=\"1\">4 (1.7)</td><td colspan=\"1\" rowspan=\"1\">6 (2.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Household Income</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.469</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Less than $25,000</td><td colspan=\"1\" rowspan=\"1\">57 (26.4)</td><td colspan=\"1\" rowspan=\"1\">55 (24.8)</td><td colspan=\"1\" rowspan=\"1\">42 (17.9)</td><td colspan=\"1\" rowspan=\"1\">50 (21.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">$25,000-$49,999</td><td colspan=\"1\" rowspan=\"1\">49 (22.7)</td><td colspan=\"1\" rowspan=\"1\">53 (23.9)</td><td colspan=\"1\" rowspan=\"1\">75 (31.9)</td><td colspan=\"1\" rowspan=\"1\">62 (26.5)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">$50,000-$74,999</td><td colspan=\"1\" rowspan=\"1\">48 (22.2)</td><td colspan=\"1\" rowspan=\"1\">43 (19.4)</td><td colspan=\"1\" rowspan=\"1\">37 (15.7)</td><td colspan=\"1\" rowspan=\"1\">44 (18.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">$75,000-$99,999</td><td colspan=\"1\" rowspan=\"1\">27 (12.5)</td><td colspan=\"1\" rowspan=\"1\">28 (12.6)</td><td colspan=\"1\" rowspan=\"1\">33 (14.0)</td><td colspan=\"1\" rowspan=\"1\">36 (15.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">$100,000-$149,999</td><td colspan=\"1\" rowspan=\"1\">18 (8.3)</td><td colspan=\"1\" rowspan=\"1\">28 (12.6)</td><td colspan=\"1\" rowspan=\"1\">31 (13.2)</td><td colspan=\"1\" rowspan=\"1\">21 (9.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">$150,000 or more</td><td colspan=\"1\" rowspan=\"1\">14 (6.5)</td><td colspan=\"1\" rowspan=\"1\">12 (5.4)</td><td colspan=\"1\" rowspan=\"1\">15 (6.4)</td><td colspan=\"1\" rowspan=\"1\">16 (6.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Prefer not to say</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\">5 (2.1)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Smoking status</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.949</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Currently smoking cigarettes</td><td colspan=\"1\" rowspan=\"1\">48 (22.2)</td><td colspan=\"1\" rowspan=\"1\">52 (23.4)</td><td colspan=\"1\" rowspan=\"1\">50 (21.3)</td><td colspan=\"1\" rowspan=\"1\">56 (23.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Formerly smoked cigarettes</td><td colspan=\"1\" rowspan=\"1\">67 (31.0)</td><td colspan=\"1\" rowspan=\"1\">67 (30.2)</td><td colspan=\"1\" rowspan=\"1\">76 (32.3)</td><td colspan=\"1\" rowspan=\"1\">79 (33.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Never smoked cigarettes</td><td colspan=\"1\" rowspan=\"1\">101 (46.8)</td><td colspan=\"1\" rowspan=\"1\">103 (46.4)</td><td colspan=\"1\" rowspan=\"1\">109 (46.4)</td><td colspan=\"1\" rowspan=\"1\">99 (42.3)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Number of alcoholic drinks per week, mean (SD)</td><td colspan=\"1\" rowspan=\"1\">2.81 (6.15)</td><td colspan=\"1\" rowspan=\"1\">2.37 (5.10)</td><td colspan=\"1\" rowspan=\"1\">2.31 (4.87)</td><td colspan=\"1\" rowspan=\"1\">3.06 (6.80)</td><td colspan=\"1\" rowspan=\"1\">0.446</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Told have hypertension</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.896</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">76 (35.2)</td><td colspan=\"1\" rowspan=\"1\">78 (35.1)</td><td colspan=\"1\" rowspan=\"1\">84 (35.7)</td><td colspan=\"1\" rowspan=\"1\">81 (34.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">136 (63.0)</td><td colspan=\"1\" rowspan=\"1\">139 (62.6)</td><td colspan=\"1\" rowspan=\"1\">145 (61.7)</td><td colspan=\"1\" rowspan=\"1\">151 (64.5)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">4 (1.9)</td><td colspan=\"1\" rowspan=\"1\">5 (2.3)</td><td colspan=\"1\" rowspan=\"1\">6 (2.6)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Told have cognitive impairment</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.163</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">206 (95.4)</td><td colspan=\"1\" rowspan=\"1\">216 (97.3)</td><td colspan=\"1\" rowspan=\"1\">226 (96.2)</td><td colspan=\"1\" rowspan=\"1\">229 (97.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">7 (3.2)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\">8 (3.4)</td><td colspan=\"1\" rowspan=\"1\">5 (2.1)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">4 (1.8)</td><td colspan=\"1\" rowspan=\"1\">1 (0.4)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Told have cardiovascular disease</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.06</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">165 (76.4)</td><td colspan=\"1\" rowspan=\"1\">192 (86.5)</td><td colspan=\"1\" rowspan=\"1\">198 (84.3)</td><td colspan=\"1\" rowspan=\"1\">197 (84.2)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">50 (23.1)</td><td colspan=\"1\" rowspan=\"1\">27 (12.2)</td><td colspan=\"1\" rowspan=\"1\">35 (14.9)</td><td colspan=\"1\" rowspan=\"1\">36 (15.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">1 (0.5)</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\">1 (0.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Told have diabetes</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.877</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">149 (69.0)</td><td colspan=\"1\" rowspan=\"1\">156 (70.3)</td><td colspan=\"1\" rowspan=\"1\">165 (70.2)</td><td colspan=\"1\" rowspan=\"1\">163 (69.7)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">63 (29.2)</td><td colspan=\"1\" rowspan=\"1\">63 (28.4)</td><td colspan=\"1\" rowspan=\"1\">69 (29.4)</td><td colspan=\"1\" rowspan=\"1\">69 (29.5)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">4 (1.9)</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">1 (0.4)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Told have elevated cholesterol</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.581</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">96 (44.4)</td><td colspan=\"1\" rowspan=\"1\">104 (46.8)</td><td colspan=\"1\" rowspan=\"1\">103 (43.8)</td><td colspan=\"1\" rowspan=\"1\">123 (52.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">117 (54.2)</td><td colspan=\"1\" rowspan=\"1\">116 (52.3)</td><td colspan=\"1\" rowspan=\"1\">129 (54.9)</td><td colspan=\"1\" rowspan=\"1\">108 (46.2)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">3 (1.4)</td><td colspan=\"1\" rowspan=\"1\">2 (0.9)</td><td colspan=\"1\" rowspan=\"1\">3 (1.3)</td><td colspan=\"1\" rowspan=\"1\">3 (1.3)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Use at least one prescription medication</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">0.759</td></tr><tr><td colspan=\"1\" rowspan=\"1\">No</td><td colspan=\"1\" rowspan=\"1\">56 (25.9)</td><td colspan=\"1\" rowspan=\"1\">57 (25.7)</td><td colspan=\"1\" rowspan=\"1\">63 (26.8)</td><td colspan=\"1\" rowspan=\"1\">65 (27.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">160 (74.1)</td><td colspan=\"1\" rowspan=\"1\">164 (73.9)</td><td colspan=\"1\" rowspan=\"1\">172 (73.2)</td><td colspan=\"1\" rowspan=\"1\">169 (72.2)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Don&#x27;t know/unsure</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">1 (0.5)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\"></td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "Participants indicated being willing to pay a median of $20 (interquartile range $10-$50) for the antihypertensives described, which did not differ by experimental arm (Fig. 2). Regarding which outcomes produced more “dread,” a greater proportion of participants indicated that dementia (63.4%, n=575) would severely impact their life than would CVD (49.1%, n=445, p&lt;0.001). However, more participants reported having or being at least somewhat likely to develop CVD (48.1%, n=437) than having or being at least somewhat likely to develop dementia (29.1%, n=264, p&lt;0.001). Assessing our second hypothesis – that dreading the consequence of hypertension would affect WTP, median WTP remained identical at $20 per month in both the dementia and CVD arms among participants who anticipated a severe impact from the diagnosis and those who did not (p=0.91 for those randomized dementia; p=0.53 for those randomized to CVD). Despite these consistent medians, participants reporting an anticipated severe impact from either dementia or CVD exhibited substantially higher variance in their valuations (IQR $40 and $45, respectively) compared to those reporting less severe impacts (IQR $26 and $31, respectively)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 2",
+          "caption": "Density plot of average willingness-to-pay out-of-pocket by experimental arm.",
+          "src": "assets/pmc/PMC13920649/gr2.webp",
+          "alt": "Fig. 2 Density plot of average willingness-to-pay out-of-pocket by experimental arm.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920649.1/gr2.webp",
+          "assetETag": "\"df7c9e17992ee148e0ef6b59e6bfd382\""
+        },
+        {
+          "type": "paragraph",
+          "html": "Most participants reported they would pay ≥$1 for the medication (88.5%, n=803). There was no difference between any secondary outcome or subgroup analysis by experimental arm (Table 2). Further, in our multivariable linear regression model, we did not find evidence that WTP OOP differed by experimental arm. Specifically, compared to the combined arm, there were no significant differences in stated valuation for the CVD arm (β= -$1.0, 95%CI -36-34, p = 0.95), the dementia arm (β= $3.9, 95%CI -32-40, p=0.83), or the mortality arm (β= $11, 95%CI -23-46, p = 0.54)."
+        },
+        {
+          "type": "table",
+          "label": "Table 2",
+          "caption": "Average willingness-to-pay for antihypertensive medication by experimental arm including secondary analyses.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"5\" rowspan=\"1\">Experimental Arm</th></tr><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"1\" rowspan=\"1\"><em>Dementia Messaging</em></th><th colspan=\"1\" rowspan=\"1\"><em>CVD Messaging</em></th><th colspan=\"1\" rowspan=\"1\"><em>Mortality Messaging</em></th><th colspan=\"1\" rowspan=\"1\"><em>Combined Messaging</em></th><th colspan=\"1\" rowspan=\"1\">P</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Primary Analysis <em>Willingness-To-Pay OOP, Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">20 (10–40)</td><td colspan=\"1\" rowspan=\"1\">20 (8–49)</td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">0.790</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Secondary Analyses <em>(1) Willingness-To-Pay, Total Cost, Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">30 (15–50)</td><td colspan=\"1\" rowspan=\"1\">30 (13–50)</td><td colspan=\"1\" rowspan=\"1\">30 (12–59)</td><td colspan=\"1\" rowspan=\"1\">30 (15–50)</td><td colspan=\"1\" rowspan=\"1\">0.852</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(2) Willingness-To-Pay OOP, Among Those Confident Only (n= 517), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">20 (10–40)</td><td colspan=\"1\" rowspan=\"1\">18 (5–46)</td><td colspan=\"1\" rowspan=\"1\">20 (10–39)</td><td colspan=\"1\" rowspan=\"1\">15 (6–38)</td><td colspan=\"1\" rowspan=\"1\">0.531</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(3) Willingness-To-Pay OOP, Among Those Willing to Spend &lt;$100 (n=857), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">20 (10–35)</td><td colspan=\"1\" rowspan=\"1\">20 (5–40)</td><td colspan=\"1\" rowspan=\"1\">20 (10–40)</td><td colspan=\"1\" rowspan=\"1\">20 (10–40)</td><td colspan=\"1\" rowspan=\"1\">0.915</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(4) Willingness-To-Pay OOP As Percent of Income, Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">0.04 (0.02–0.1)</td><td colspan=\"1\" rowspan=\"1\">0.04 (0.01–0.1)</td><td colspan=\"1\" rowspan=\"1\">0.04 (0.02–0.1)</td><td colspan=\"1\" rowspan=\"1\">0.04 (0.02–0.1)</td><td colspan=\"1\" rowspan=\"1\">0.362</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(5) Willingness-To-Pay OOP Among Dementia Caregivers (n=197), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">25 (10–63)</td><td colspan=\"1\" rowspan=\"1\">20 (4–30)</td><td colspan=\"1\" rowspan=\"1\">25 (10–48)</td><td colspan=\"1\" rowspan=\"1\">25 (6–50)</td><td colspan=\"1\" rowspan=\"1\">0.754</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(6) Willingness-To-Pay OOP Among CVD Caregivers (n=204), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">25 (13–50)</td><td colspan=\"1\" rowspan=\"1\">20 (9–40)</td><td colspan=\"1\" rowspan=\"1\">25 (10–50)</td><td colspan=\"1\" rowspan=\"1\">25 (10–40)</td><td colspan=\"1\" rowspan=\"1\">0.708</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(7) Willingness-To-Pay OOP Among Those with Family History of Dementia (n=380), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">25 (10–45)</td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">20 (10–40)</td><td colspan=\"1\" rowspan=\"1\">25 (10–50)</td><td colspan=\"1\" rowspan=\"1\">0.382</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(8) Willingness-To-Pay OOP Among Those with Family History of CVD (n=561), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">20 (8–40)</td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">20 (10–50)</td><td colspan=\"1\" rowspan=\"1\">0.953</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(9) Willingness-To-Pay OOP Among Those without a History of Hypertension (n=319), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">25 (10–43)</td><td colspan=\"1\" rowspan=\"1\">25 (10–49)</td><td colspan=\"1\" rowspan=\"1\">25 (10–50)</td><td colspan=\"1\" rowspan=\"1\">23 (10–50)</td><td colspan=\"1\" rowspan=\"1\">0.978</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(10) Willing To Pay Some Amount, Yes (%)</em></td><td colspan=\"1\" rowspan=\"1\">194 (89.9)</td><td colspan=\"1\" rowspan=\"1\">190 (85.6)</td><td colspan=\"1\" rowspan=\"1\">210 (89.7)</td><td colspan=\"1\" rowspan=\"1\">209 (88.9)</td><td colspan=\"1\" rowspan=\"1\">0.453</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(11) Willingness-To-Pay OOP Among Those Willing to Pay Some Amount (n=803), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">25 (10–50)</td><td colspan=\"1\" rowspan=\"1\">26 (10–50)</td><td colspan=\"1\" rowspan=\"1\">27 (10–50)</td><td colspan=\"1\" rowspan=\"1\">28 (10–50)</td><td colspan=\"1\" rowspan=\"1\">0.991</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(12) Very Likely to Talk to Clinician About Hypertension at Next Visit, Yes (%)</em></td><td colspan=\"1\" rowspan=\"1\">86 (39.8)</td><td colspan=\"1\" rowspan=\"1\">85 (38.2)</td><td colspan=\"1\" rowspan=\"1\">106 (45.2)</td><td colspan=\"1\" rowspan=\"1\">92 (39.1)</td><td colspan=\"1\" rowspan=\"1\">0.409</td></tr><tr><td colspan=\"1\" rowspan=\"1\"><em>(13) Willingness-To-Pay OOP Among Those Taking &gt;5 Minutes to Complete the Survey (n=711), Median (IQR)</em></td><td colspan=\"1\" rowspan=\"1\">20 (10–43)</td><td colspan=\"1\" rowspan=\"1\">20 (9–61)</td><td colspan=\"1\" rowspan=\"1\">23 (10–40)</td><td colspan=\"1\" rowspan=\"1\">20 (9–35)</td><td colspan=\"1\" rowspan=\"1\">0.866</td></tr></table>"
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Framing antihypertensive benefits around prevention of dementia, CVD, death, or all three did not impact participants&#x27; financial valuation of antihypertensive medication. This was consistent across secondary analyses and subgroups, including participants who may be more prone to disease-specific framing, such as those with family histories of or caregiving experience with dementia or CVD. Notably, participants still valued antihypertensives at over 10 times the national average OOP expenditure (estimated at approximately $2 per fill) [24]"
+        },
+        {
+          "type": "paragraph",
+          "html": "Though stated WTP did not differ, our first underlying hypothesis that dementia is dreaded over CVD was consistent with participants’ perception of how much the diagnosis would impact life. However, participants also perceived themselves as significantly less susceptible to dementia compared with CVD – potentially negating a higher financial valuation we hypothesized. Health communication theory suggests that both perceived severity and susceptibility are necessary to motivate behavior change [25,26] From the perspective of construal level theory, dementia may remain a psychologically distant threat that participants view in abstract terms rather than as a concrete personal risk [27] Gaining benefits from disease-specific framing may require coupling information about dreaded diagnoses with personalized risk information."
+        },
+        {
+          "type": "paragraph",
+          "html": "We found no evidence to support our second hypothesis that those who have higher levels of dread about a particular disease would pay more for a medication that could prevent that disease. There are several reasons our findings differ from some other literature [28] Antihypertensive medications may not be perceived as offering sufficient risk reduction to affect valuation regardless of dread. Many individuals who qualify for preventative cardiovascular medications report not wanting to use them in part because they perceive the benefits to be too little [[29], [30], [31]] It could also be that dread drives how much somebody is willing to pay for products that operate in the background to prevent rare events, like insurance does, but not for preventative medications that must be used daily and could remind one of the potential for a dreaded outcome [32] If this were the case, it is possible framing antihypertensives around dementia could plausibly decrease use to avoid psychological discomfort. It may also be that there is a heterogeneous association between disease framing and WTP that we were not powered to fully explore. Notably, participants who reported that dementia or CVD would severely impact their lives exhibited substantially higher variance in their stated WTP OOP compared to those reporting less severe impacts. This variation could suggest that dread might drive a subset of highly affected individuals to report much higher valuations while not affecting average valuations."
+        },
+        {
+          "type": "paragraph",
+          "html": "Despite those findings, it was plausible that disease-specific framing might still affect valuations via a mechanism other than dread; however, we found no difference between disease-specific framing and WTP. There are several potential explanations for our null experimental findings. Participants placed relatively high value on antihypertensive medications in all arms, and our findings could be the result of a ceiling effect [33] Alternatively, given that most participants in our survey were using medications, they may have been subject to anchoring on their current medication use and spending [34] If participants think about the price they usually pay for medications each month when considering how much they would value a new one, then disease-specific framing may have limited potential to significantly alter how much they would pay for new preventative medications. It is also possible that our null experimental findings were a function of how we operationalized our outcome. Specifically, we used an unbounded WTP design rather than anchoring participants to predefined ranges. This can introduce greater variation and reduce power to detect modest effects. However, our findings were consistent in sensitivity analyses limited to those willing to spend &lt;$100, which greatly reduced variance and supports the robustness of the overall null finding."
+        },
+        {
+          "type": "paragraph",
+          "html": "Notably, patients reported being willing to spend much more than most generic antihypertensive medications cost. Past work has shown that stated WTP can be approximately 1.4 to 3 times higher than actual WTP [35,36] Even if this is the case and participants were more likely to be willing to pay ~$6 per month ($20 divided by 3), it would still be much more than the average patient generally pays for an antihypertensive medication each month. This valuation-expenditure gap suggests that, for many, non-use or non-adherence may not be driven by a lack of perceived value of antihypertensives, at least when they are framed around disease benefits as done in this experiment. Instead, other barriers may dissuade patients from persistently using antihypertensive medications. Even when medications are free, many people report disutility associated with taking a daily medication, which can be impacted by factors such as difficulty obtaining medication, the cognitive burden of needing to remember to take a pill, or as a reaction against seeing oneself in the sick role [37]"
+        },
+        {
+          "type": "paragraph",
+          "html": "This study has limitations. Most notably, we used an online sample. Though this may reflect a non-generalizable population, our study sample was demographically similar to adults in the US. Importantly, while the absolute values of our WTP estimates should be interpreted with caution, there is less reason to believe the relationship between the outcome and experimental arm is modified by the use of an online sampling forum. Specifically, past work has shown effect sizes across experimental arms obtained in convenience samples reliably align with those found in nationally representative samples [38] Still, online survey panels carry inherent risks regarding respondent engagement and data quality. Our implementation of multi-stage technical screening, consistent findings among high-duration completers (&gt;5 min), and statistically significant differentiation in disease severity perceptions indicate that low-effort responding is less likely to account for our null results. Additionally, we limited our sample to adults ≥ 50 years, so our results may not generalize to younger adults. Furthermore, most participants in our sample reported having a diagnosis of hypertension. These participants may have been exposed to information about antihypertensives previously, which may have biased our results to the null. Though our results were consistent in subgroups, including those who did not report a history of hypertension, these may have been underpowered to detect differences. Finally, while this experiment provides preliminary results about a potential low-touch messaging strategy, WTP OOP is a surrogate outcome most plausibly related to the decision to start medication – future work is still warranted to assess how messaging affects antihypertensive medication use at the starting and maintenance phases."
+        },
+        {
+          "type": "paragraph",
+          "html": "Limitations notwithstanding, we did not find evidence that simply mentioning dementia or death when discussing antihypertensive medication increases valuations. Additional work will be needed to understand if reframing BP control as an issue related to dementia risk, as has been discussed by organizations like the American Heart Association and Alzheimer’s Association, can influence patients. Importantly, most participants ascribed substantial value to antihypertensive therapy, suggesting that improving information transfer and reducing non-financial barriers to antihypertensive use may be helpful for improving use and adherence."
+        },
+        {
+          "type": "figure",
+          "label": "",
+          "caption": "Central illustration.",
+          "src": "assets/pmc/PMC13920649/gr3.webp",
+          "alt": "Central illustration.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920649.1/gr3.webp",
+          "assetETag": "\"0c4db2dac53526f47b3f427af86136a4\""
+        }
+      ]
+    },
+    {
+      "title": "General disclosures",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The views expressed in this article are those of the authors and do not necessarily reflect the position or policy of the Department of Veterans Affairs or the United States government."
+        },
+        {
+          "type": "paragraph",
+          "html": "Dr. Chaitoff reports serving as a consultant for Alosa Health and AristaMD. These affiliations are unrelated to the current project. Dr. Maust is an advisor to and has received stock from Predictably Human. This is unrelated to the current project."
+        }
+      ]
+    },
+    {
+      "title": "Funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Work was supported by the Center to Accelerate Population Research in Alzheimer’s (CAPRA) at the University of Michigan. The funder had no role in the conduct of the study."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Alexander Chaitoff:</strong> Writing – review &amp; editing, Writing – original draft, Methodology, Investigation, Formal analysis, Data curation, Conceptualization. <strong>Ciaran Kohli-Lynch:</strong> Writing – review &amp; editing, Writing – original draft, Supervision, Methodology, Investigation. <strong>Kenzie A Cameron:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>Donovan T. Maust:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>Kenneth M Langa:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>Deborah A Levine:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>John T Wilkins:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>Mercedes R. Carnethon:</strong> Writing – review &amp; editing, Methodology, Investigation. <strong>Alexander R Zheutlin:</strong> Writing – review &amp; editing, Supervision, Methodology, Investigation, Data curation, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The views expressed in this article are those of the authors and do not necessarily reflect the position or policy of the Department of Veterans Affairs or the United States government. Dr. Chaitoff reports serving as a consultant for Alosa Health and AristaMD. These affiliations are unrelated to the current project. Dr. Maust is an advisor to and has received stock from Predictably Human. This is unrelated to the current project."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Writing Committee Members*, Jones DW, Ferdinand KC, Taler SJ, Johnson HM, Shimbo D, Abdalla M, Altieri MM, Bansal N, Bello NA, Bress AP, Carter J, Cohen JB, Collins KJ, Commodore-Mensah Y, Davis LL, Egan B, Khan SS, Lloyd-Jones DM, Melnyk BM, Mistry EA, Ogunniyi MO, Schott SL, Smith SC, Talbot AW, Vongpatanasin W, Watson KE, Whelton PK, Williamson JD. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the prevention, detection, evaluation and management of high blood pressure in adults: a report of the american college of cardiology/american heart association joint committee on clinical practice guidelines. Circulation. 2025;152(11):e114–e218. DOI: 10.1161/CIR.0000000000001356. PMID: 40811497"
+    },
+    {
+      "text": "Muntner P, Miles MA, Jaeger BC, Hannon Iii L, Hardy ST, Ostchega Y, Wozniak G, Schwartz JE. Blood pressure control among US adults, 2009 to 2012 through 2017 to 2020. Hypertens Dallas Tex 1979. 2022;79(9):1971–1980. DOI: 10.1161/HYPERTENSIONAHA.122.19222. PMCID: PMC9370255. PMID: 35616029"
+    },
+    {
+      "text": "Choudhry NK, Kronish IM, Vongpatanasin W, Ferdinand KC, Pavlik VN, Egan BM, Schoenthaler A, Houston Miller N, Hyman DJ, American Heart Association Council on Hypertension; Council on Cardiovascular and Stroke Nursing; and Council on Clinical Cardiology. Medication adherence and blood pressure control: A scientific statement from the american heart association. Hypertens Dallas Tex 1979. 2022;79(1):e1–e14. DOI: 10.1161/HYP.0000000000000203. PMCID: PMC11485247. PMID: 34615363"
+    },
+    {
+      "text": "Dawson C, Johnson SGB. Asymmetric anticipatory emotions and economic preferences: dread, savoring, risk, and time. Cogn Sci. 2026;50(1). DOI: 10.1111/cogs.70160. PMCID: PMC12818390. PMID: 41557469"
+    },
+    {
+      "text": "Magat W.A., Viscusi W.K., Huber J. A reference lottery metric for valuing health. Manag Sci. 1996;42(8):1118–1130."
+    },
+    {
+      "text": "Slovic P. Perception of risk. Science. 1987;236(4799):280–285. DOI: 10.1126/science.3563507. PMID: 3563507"
+    },
+    {
+      "text": "Neumann PJ, Cohen JT, Hammitt JK, Concannon TW, Auerbach HR, Fang C, Kent DM. Willingness-to-pay for predictive tests with no immediate treatment implications: a survey of US residents. Health Econ. 2012;21(3):238–251. DOI: 10.1002/hec.1704. PMID: 22271512"
+    },
+    {
+      "text": "Cutler SJ. Worries about getting Alzheimer’s. Am J Alzheimers Dis Other Demen. 2015;30(6):591–598. DOI: 10.1177/1533317514568889. PMCID: PMC10852650. PMID: 25657292"
+    },
+    {
+      "text": "SPRINT MIND Investigators for the SPRINT Research Group, Williamson JD, Pajewski NM, Auchus AP, Bryan RN, Chelune G, Cheung AK, Cleveland ML, Coker LH, Crowe MG, Cushman WC, Cutler JA, Davatzikos C, Desiderio L, Erus G, Fine LJ, Gaussoin SA, Harris D, Hsieh MK, Johnson KC, Kimmel PL, Tamura MK, Launer LJ, Lerner AJ, Lewis CE, Martindale-Adams J, Moy CS, Nasrallah IM, Nichols LO, Oparil S, Ogrocki PK, Rahman M, Rapp SR, Reboussin DM, Rocco MV, Sachs BC, Sink KM, Still CH, Supiano MA, Snyder JK, Wadley VG, Walker J, Weiner DE, Whelton PK, Wilson VM, Woolard N, Wright JT, Wright CB. effect of intensive vs standard blood pressure control on probable dementia: A randomized clinical trial. JAMA. 2019;321(6):553. DOI: 10.1001/jama.2018.21442. PMCID: PMC6439590. PMID: 30688979"
+    },
+    {
+      "text": "Baker LD, Espeland MA, Whitmer RA, Snyder HM, Leng X, Lovato L, Papp KV, Yu M, Kivipelto M, Alexander AS, Antkowiak S, Cleveland M, Day C, Elbein R, Tomaszewski Farias S, Felton D, Garcia KR, Gitelman DR, Graef S, Howard M, Katula J, Lambert K, Matongo O, McDonald AM, Pavlik V, Raman R, Salloway S, Tangney C, Ventrelle J, Wilmoth S, Willliams BJ, Wing R, Woolard N, Carrillo MC. Structured vs self-guided multidomain lifestyle interventions for global cognitive function: the US pointer randomized clinical trial. JAMA. 2025;334:681. DOI: 10.1001/jama.2025.12923. PMCID: PMC12305445. PMID: 40720610"
+    },
+    {
+      "text": "Godbee K, Gunn J, Lautenschlager NT, Curran E, Palmer VJ. Implementing dementia risk reduction in primary care: a preliminary conceptual model based on a scoping review of practitioners’ views. Prim Health Care Res Dev. 2019;20. DOI: 10.1017/S1463423619000744. PMCID: PMC6842648. PMID: 31640836"
+    },
+    {
+      "text": "Peer E, Rothschild D, Gordon A, Evernden Z, Damer E. Data quality of platforms and panels for online behavioral research. Behav Res Methods. 2022;54(4):1643–1662. DOI: 10.3758/s13428-021-01694-3. PMCID: PMC8480459. PMID: 34590289"
+    },
+    {
+      "text": "Hauser DJ, Moss AJ, Rosenzweig C, Jaffe SN, Robinson J, Litman L. Evaluating cloudresearch’s approved group as a solution for problematic data quality on MTurk. Behav Res Methods. 2023;55(8):3953–3964. DOI: 10.3758/s13428-022-01999-x. PMCID: PMC10700412. PMID: 36326997"
+    },
+    {
+      "text": "Huang X, Lee K, Wang MC, Shah NS, Khan SS. Age at diagnosis of hypertension by race and ethnicity in the US from 2011 to 2020. JAMA Cardiol. 2022;7(9):986. DOI: 10.1001/jamacardio.2022.2345. PMCID: PMC9350838. PMID: 35921097"
+    },
+    {
+      "text": "Chaitoff A, Zheutlin AR. Epidemiology of hypertension in older adults. Clin Geriatr Med. 2024;40(4):515–528. DOI: 10.1016/j.cger.2024.04.007. PMID: 39349028"
+    },
+    {
+      "text": "Ettehad D, Emdin CA, Kiran A, Anderson SG, Callender T, Emberson J, Chalmers J, Rodgers A, Rahimi K. Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. Lancet Lond Engl. 2016;387(10022):957–967. DOI: 10.1016/S0140-6736(15)01225-8. PMID: 26724178"
+    },
+    {
+      "text": "Dohmen T., Falk A., Huffman D., Sunde U., Schupp J., Wagner G.G. Individual risk attitudes: measurement, determinants, and behavioral consequences. J Eur Econ Assoc. 2011;9(3):522–550."
+    },
+    {
+      "text": "Ajzen I, Brown TC, Carvajal F. Explaining the discrepancy between intentions and actions: the case of hypothetical bias in contingent valuation. Pers Soc Psychol Bull. 2004;30(9):1108–1121. DOI: 10.1177/0146167204264079. PMID: 15359015"
+    },
+    {
+      "text": "List J.A., Gallet C.A. What experimental protocol influence disparities between actual and hypothetical stated values?. Environ Resour Econ. 2001;20(3):241–254. DOI: 10.1023/A:1012791822804"
+    },
+    {
+      "text": "Briggs AH, Gray AM. Power and sample size calculations for stochastic cost-effectiveness analysis. Med Decis Mak Int J Soc Med Decis Mak. 1998;18(2 Suppl):S81–S92. DOI: 10.1177/0272989×98018002S10. PMID: 9566469"
+    },
+    {
+      "text": "kffjuliettec. Medicare Part D: a first look at medicare prescription drug plans in 2022. KFF. November 2, 2021. Accessed September 22, 2026. https://www.kff.org/medicare/medicare-part-d-a-first-look-at-medicare-prescription-drug-plans-in-2022/."
+    },
+    {
+      "text": "Blumenschein K, Johannesson M, Yokoyama KK, Freeman PR. Hypothetical versus real willingness to pay in the health care sector: results from a field experiment. J Health Econ. 2001;20(3):441–457. DOI: 10.1016/s0167-6296(01)00075-3. PMID: 11373840"
+    },
+    {
+      "text": "Pocock SJ, Assmann SE, Enos LE, Kasten LE. Subgroup analysis, covariate adjustment and baseline comparisons in clinical trial reporting: current practice and problems. Stat Med. 2002;21(19):2917–2930. DOI: 10.1002/sim.1296. PMID: 12325108"
+    },
+    {
+      "text": "Johansen ME, Byrd JB. Total and out-of-pocket expenditures on antihypertensive medications in the United States, 2007–2019. Hypertension. 2021;78(5):1662–1664. DOI: 10.1161/HYPERTENSIONAHA.121.18116. PMID: 34601971"
+    },
+    {
+      "text": "Witte K. Putting the fear back into fear appeals: the extended parallel process model. Commun Monogr. 1992;59(4):329–349. DOI: 10.1080/03637759209376276"
+    },
+    {
+      "text": "Witte K. Fear control and danger control: A test of the extended parallel process model (EPPM). Commun Monogr. 1994;61(2):113–134. DOI: 10.1080/03637759409376328"
+    },
+    {
+      "text": "Trope Y, Liberman N. Construal-level theory of psychological distance. Psychol Rev. 2010;117(2):440–463. DOI: 10.1037/a0018963. PMCID: PMC3152826. PMID: 20438233"
+    },
+    {
+      "text": "Sunstein C. Bad deaths. J Risk Uncertain. 1997;14(3):259–282."
+    },
+    {
+      "text": "Albarqouni L, Doust J, Glasziou P. Patient preferences for cardiovascular preventive medication: a systematic review. Heart Br Card Soc. 2017;103(20):1578–1586. DOI: 10.1136/heartjnl-2017-311244. PMID: 28501795"
+    },
+    {
+      "text": "Chaitoff A, Sussman JB, Martinez KA, Zheutlin AR. Population prevalence of suboptimal statin use: considering guidelines and patient preference. Am J Prev Cardiol. 2026;25. DOI: 10.1016/j.ajpc.2026.101447. PMCID: PMC12946942. PMID: 41767455"
+    },
+    {
+      "text": "Brodney S, Valentine KD, Sepucha K, Fowler FJ, Barry MJ. Patient preference distribution for use of Statin Therapy. JAMA Netw Open. 2021;4(3). DOI: 10.1001/jamanetworkopen.2021.0661. PMCID: PMC7961307. PMID: 33720368"
+    },
+    {
+      "text": "Scotton C.R., Taylor L.O. Valuing risk reductions: incorporating risk heterogeneity into a revealed preference framework. Resour Energy Econ. 2011;33(2):381–397."
+    },
+    {
+      "text": "Gafni A. Willingness to pay in the context of an economic evaluation of healthcare programs: theory and practice. Am J Manag Care. 1997;3. PMID: 10180338"
+    },
+    {
+      "text": "Thaler R.H. Mental accounting matters. J Behav Decis Mak. 1999;12(3):183–206. DOI: 10.1002/(SICI)1099-0771(199909)12:3<183::AID-DM318>3.0.CO;2-F"
+    },
+    {
+      "text": "Kanya L, Sanghera S, Lewin A, Fox-Rushby J. The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence. Soc Sci Med. 2019;232:238–261. DOI: 10.1016/j.socscimed.2019.04.015. PMID: 31108330"
+    },
+    {
+      "text": "Murphy J.J., Allen P.G., Stevens T.H., Weatherhead D. A meta-analysis of hypothetical bias in stated preference valuation. Environ Resour Econ. 2005;30(3):313–325. DOI: 10.1007/s10640-004-3332-z"
+    },
+    {
+      "text": "Chaitoff A, Lauffenburger JC, Haff N, Jungo KT, Choudhry NK. Quantifying pill disutility associated with starting versus continuing cardioprotective medication: A randomized experiment. Circ Cardiovasc Qual Outcomes. 2024;17(11). DOI: 10.1161/CIRCOUTCOMES.124.011069. PMID: 39561236"
+    },
+    {
+      "text": "Coppock A, Leeper TJ, Mullinix KJ. Generalizability of heterogeneous treatment effect estimates across samples. Proc Natl Acad Sci U S A. 2018;115(49):12441–12446. DOI: 10.1073/pnas.1808083115. PMCID: PMC6298071. PMID: 30446611"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "2a24aff0b12b0e2ac122a48541495f4c1a500271d6eae20db22159a5cf178227"
+}

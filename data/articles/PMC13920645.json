@@ -1,0 +1,549 @@
+{
+  "pmcid": "PMC13920645",
+  "pmid": "",
+  "doi": "10.1016/j.ajpc.2026.102577",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13920645/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with atherosclerotic cardiovascular disease: an active-comparator new-user study",
+  "articleType": "Research Article",
+  "published": "2026-11-05",
+  "issueDate": "2027-02-01",
+  "pmcidVersion": "PMC13920645.1",
+  "year": "2026",
+  "volume": "32",
+  "issue": "",
+  "articleNumber": "102577",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Nihar",
+      "surname": "Desai",
+      "display": "Nihar Desai"
+    },
+    {
+      "given": "Ran",
+      "surname": "Jin",
+      "display": "Ran Jin"
+    },
+    {
+      "given": "Kathleen",
+      "surname": "Hurwitz",
+      "display": "Kathleen Hurwitz"
+    },
+    {
+      "given": "Nafeesa N.",
+      "surname": "Dhalwani",
+      "display": "Nafeesa N. Dhalwani"
+    },
+    {
+      "given": "Nuvan",
+      "surname": "Rathnayaka",
+      "display": "Nuvan Rathnayaka"
+    },
+    {
+      "given": "Shia T.",
+      "surname": "Kent",
+      "display": "Shia T. Kent"
+    },
+    {
+      "given": "Neil A.",
+      "surname": "Accortt",
+      "display": "Neil A. Accortt"
+    },
+    {
+      "given": "Timothy L.",
+      "surname": "Lash",
+      "display": "Timothy L. Lash"
+    },
+    {
+      "given": "Paul",
+      "surname": "Muntner",
+      "display": "Paul Muntner"
+    },
+    {
+      "given": "Chris P.",
+      "surname": "Gale",
+      "display": "Chris P. Gale"
+    },
+    {
+      "given": "Ann Marie",
+      "surname": "Navar",
+      "display": "Ann Marie Navar"
+    },
+    {
+      "given": "M. Alan",
+      "surname": "Brookhart",
+      "display": "M. Alan Brookhart"
+    }
+  ],
+  "affiliations": [
+    "aSection of Cardiovascular Medicine, Yale School of Medicine, Yale University, New Haven, CT, USA",
+    "bCenter for Observational Research, Amgen Inc., Thousand Oaks, CA, USA",
+    "cHeadwater Science, Durham, NC, USA",
+    "dDepartment of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, GA, USA",
+    "ePerisphere Real World Evidence, Austin, TX, USA",
+    "fLeeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds, Leeds, UK",
+    "gDivision of Cardiology, Department of Internal Medicine, University of Texas Southwestern Medical Center, Dallas, TX, USA",
+    "hDepartment of Population Health Sciences, Duke University, Durham, NC, USA"
+  ],
+  "keywords": [
+    "Atherosclerotic cardiovascular disease",
+    "Comparative effectiveness",
+    "Evolocumab",
+    "Ezetimibe",
+    "Myocardial infarction",
+    "Real-world evidence",
+    "Target trial emulation"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Evolocumab and ezetimibe are both guideline-recommended options for patients unable to reach LDL-C goals on statin therapy. While both have been shown to lower cardiovascular risk, head-to-head outcomes data are lacking."
+    },
+    {
+      "html": "<strong>Methods:</strong> We conducted an active-comparator, new-user cohort, target trial emulation study using the U.S. Komodo Health Healthcare Map® database among patients with ASCVD and any prior statin use who initiated evolocumab or ezetimibe during 2017–2024. Follow-up continued through June 2026. Using inverse probability weighting for treatment and informative censoring, we estimated the 4-year cumulative risks of fatal or nonfatal MI for each treatment group and compared hazards using a hazard ratio (HR) estimator that incorporated baseline LDL-C, where available, and accounted for missing baseline LDL-C, where not available."
+    },
+    {
+      "html": "<strong>Results:</strong> The cohort included 64,421 evolocumab initiators and 479,682 ezetimibe initiators. After weighting, all baseline covariates were balanced (standardized mean differences &lt;0.1). Among patients with available baseline LDL-C (41.4% of the cohort), weighted 4-year cumulative risk of fatal or nonfatal MI was 5.88% (95% CI: 4.77% – 7.00%) with evolocumab and 7.76% (95% CI: 7.31% – 8.20%) with ezetimibe. In the full study cohort, evolocumab initiation was associated with a lower rate of fatal or nonfatal MI than ezetimibe initiation (HR = 0.80; 95% CI: 0.70 – 0.91)."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> In this large, real-world comparative effectiveness study, initiating evolocumab, as compared with ezetimibe, was associated with a 20% lower rate of fatal and nonfatal MI over 4 years. These findings may inform the clinical selection of non-statin therapies when LDL-C goals are not achieved with statin therapy alone."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Low-density lipoprotein cholesterol (LDL-C) is a causal, modifiable risk factor for atherosclerotic cardiovascular disease (ASCVD), and greater absolute reductions in LDL-C produce proportionally greater reductions in major vascular events. In a meta-analysis of 27 statin trials, each 1.0-mmol/L reduction in LDL-C was associated with a 21% risk reduction in major vascular events [1]. Nevertheless, a nationally representative NHANES analysis showed that 65.2% of statin-treated US adults with coronary artery disease had LDL-C levels ≥70 mg/dL [2]. Additional non-statin therapy is therefore often needed when LDL-C remains above guideline-recommended goals despite optimal statin therapy."
+        },
+        {
+          "type": "paragraph",
+          "html": "The 2026 ACC/AHA/Multisociety Guideline on the Management of Dyslipidemia recommends LDL-C goal-directed selection of lipid-lowering therapies [3]. For secondary prevention in adults with clinical ASCVD whose LDL-C remains above goal despite maximally tolerated statin therapy, ezetimibe and proprotein convertase subtilisin/kexin type 9 (PCSK9) monoclonal antibodies are both guideline-supported options, with selection guided by the additional LDL-C reduction needed and patient characteristics and preferences. This framework increases the need for direct comparative evidence to inform non-statin treatment selection when both therapies are clinically appropriate."
+        },
+        {
+          "type": "paragraph",
+          "html": "Randomized trials have established the cardiovascular outcomes benefit of adding either evolocumab or ezetimibe on background statin therapy [[4], [5], [6]]. Recent VESALIUS-CV findings extended cardiovascular outcomes evidence for evolocumab to high-risk patients without a prior myocardial infarction (MI) or stroke, broadening the evidence to first event prevention [6]. While no trials have compared cardiovascular outcomes of evolocumab and ezetimibe directly, LDL-C lowering efficacy has been assessed, with substantially greater LDL-C reduction demonstrated among patients treated with evolocumab than with ezetimibe [[7], [8], [9], [10]]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Well-designed real-world studies can complement trial evidence by assessing treatment effectiveness in routine clinical care. Such comparisons require careful attention to confounding by indication and incomplete capture of clinically important factors, including baseline LDL-C. We therefore conducted an active-comparator, new-user study emulating a target trial, using a prespecified staged framework, to compare the real-world effectiveness of evolocumab versus ezetimibe in patients with ASCVD in routine clinical care."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Study design",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Among patients with ASCVD and any prior statin use, we conducted an active-comparator, new-user cohort study emulating a target trial [11] (Table 1) to compare patients who initiated evolocumab to those who initiated ezetimibe (Fig. 1). We utilized a staged framework [12] to strengthen study validity (Supplemental Fig. 1). Briefly, the stepwise process included: assessment of sample-size and follow-up feasibility; measurement of covariate balance between treatment groups before and after inverse probability treatment (IPT) weighting; and assessment of potential residual systematic bias in a prespecified negative control outcome (NCO) analysis [13]. Results of these prespecified analyses were reviewed by independent scientists external to the study team, who recommended whether to proceed with the comparative MI outcome analysis."
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Methodological framing of target trial emulation<strong>.</strong>",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"><strong>Component</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Target trial</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Observational emulation with Komodo Health Healthcare Map</strong>®</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Eligibility criteria</td><td colspan=\"1\" rowspan=\"1\">Adults aged ≥18 years with a history of ASCVD and any prior statin use, enrolled between January 1, 2017 and December 31, 2024.Exclusions: Individuals with prior use of ezetimibe, evolocumab, another PCSK9 inhibitor, or bempedoic acid.</td><td colspan=\"1\" rowspan=\"1\">Same as target trial with the following additional data requirements:≥365 days of continuous medical and pharmacy enrollment prior to indexComplete data on age, sex, geographic region, and insurance type.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Treatment strategies</td><td colspan=\"1\" rowspan=\"1\">Initiate evolocumab and continue on it for the entire follow-up periodInitiate ezetimibe and continue on it for the entire follow-up periodUnder both strategies, individuals may not initiate comparator medication or any other lipid-lowering therapy (including another PCSK9 inhibitor, bempedoic acid, and ezetimibe) and they must continue their baseline statin status (i.e., statin users continue on statins, and non-users do not start statins).All other care is at the clinician’s discretion.</td><td colspan=\"1\" rowspan=\"1\">Same as target trial with initiation defined as the first dispensing of the index medication and continuation defined as no gap in days’ supply of index medication ≥45 days.Deviation from assigned treatment strategy defined as discontinuation of index medication, initiation of comparator medication or another lipid-lowering therapy, and discontinuation of statin therapy (for baseline statin users) or initiation of statin therapy (for baseline statin non-users).</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Assignment procedures</td><td colspan=\"1\" rowspan=\"1\">Randomization without blinding.</td><td colspan=\"1\" rowspan=\"1\">Eligible individuals were assigned to the treatment strategy that matched the medication dispensed at index.Randomization was emulated by inverse probability of treatment (IPT) weighting on baseline covariates (See Supplemental Table 3)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Follow-up</td><td colspan=\"1\" rowspan=\"1\">Follow-up starts at treatment assignment and ends at the earliest of occurrence of outcome, death, loss to follow-up, or 48 months of follow-up.</td><td colspan=\"1\" rowspan=\"1\">Follow-up started the day after initiation of index medication and ended at the earliest of occurrence of outcome, death, loss to follow-up (disenrollment), 48 months of follow-up, or end of data (June 30, 2026).</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Outcome(s)</td><td colspan=\"1\" rowspan=\"1\">First fatal or nonfatal myocardial infarction (MI) within 48 months.</td><td colspan=\"1\" rowspan=\"1\">Nonfatal MI was defined as ICD-10-CM I21.x or I22.x on an inpatient encounter claim [14].Fatal MI was defined using a validated claims-based algorithm applied to deceased individuals [15].</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Causal contrast(s)</td><td colspan=\"1\" rowspan=\"1\">Per-protocol effect of initiating and staying on evolocumab as compared to ezetimibe with baseline statin status maintained.Effect measures include hazard ratio (HR) over 48 months and 48-month cumulative risk of MI by treatment strategy with death from causes other than MI treated as a competing event.</td><td colspan=\"1\" rowspan=\"1\">Same as target trial; estimated by censoring patients at deviation from assigned treatment strategy and applying inverse probability of censoring (IPC) weights.Effect measures included marginal HR from the calibrated estimator and weighted 48-month cumulative risks among complete-LDL-C and incomplete-LDL-C cohorts (defined according to availability of baseline LDL-C).</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Identifying assumptions</td><td colspan=\"1\" rowspan=\"1\">Randomization implies full exchangeability at index.Per-protocol effect requires exchangeability for censoring due to deviation from assigned treatment strategy and loss to follow-up.Positivity and consistency are also required.</td><td colspan=\"1\" rowspan=\"1\">Exchangeability for treatment assignment conditional on baseline covariates listed above.Exchangeability for deviation from assigned treatment strategy and loss to follow-up conditional on baseline and time-varying covariates.Positivity as assessed by examination of propensity score and weight distributions.Consistency is supported by explicit definitions of initiation, discontinuation, and deviations.Bias from omitting LDL-C among complete-LDL-C cohort, reweighted to the incomplete-LDL-C cohort covariate distribution, equals that bias among incomplete-LDL-C cohort.</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Data analysis plan</td><td colspan=\"1\" rowspan=\"1\">IPC-weighted Cox proportional hazards regression.Weighted cumulative incidence with non-MI death as a competing event.</td><td colspan=\"1\" rowspan=\"1\">IPT- and IPC-weighted Cox proportional hazards regression; IPT and IPC weights estimated from multivariable logistic regression and Cox regression with a Breslow baseline hazard, respectively.Missing baseline LDL-C was handled using a calibrated estimator in which complete-LDL-C cohort and calibrated incomplete-LDL-C cohort log HRs were combined with weights proportional to cohort size to obtain a marginal HR.Weighted cumulative incidence with non-MI death as a competing event.</td></tr></table>"
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Study design schema.",
+          "src": "assets/pmc/PMC13920645/gr1.webp",
+          "alt": "Fig. 1 Study design schema.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920645.1/gr1.webp",
+          "assetETag": "\"634144357740bdd12eb6490b89a6c883\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The study was reported in accordance with the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guideline [16]. The study protocol was registered in the HMA-EMA Catalogues of real-world data sources and studies (EUPAS1000000522) before data analyses were performed."
+        }
+      ]
+    },
+    {
+      "title": "Data source",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We used de-identified data from the Komodo Health Healthcare Map® database (Komodo Health, Inc., New York, NY). This comprehensive, nationally representative database contains longitudinal medical and pharmacy claims, enrollment information, mortality data, and linked laboratory data, characterizing patient health status and health service use for &gt;330 million individuals with commercial, Medicare, and Medicaid coverage across the US from January 2016 through June 2026 [[17], [18]]. The Advarra Institutional Review Board determined that this secondary, retrospective analysis of de-identified data was exempt from institutional review board oversight; informed consent was not required."
+        }
+      ]
+    },
+    {
+      "title": "Study population and cohort definition",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Eligible patients met the following criteria (Fig. 2): 1) had their first observed dispensing of evolocumab or ezetimibe between January 1, 2017, and December 31, 2024, with the dispensing date defined as the index date (treatment initiation), 2) were at least 18 years of age at index date, 3) had continuous medical and pharmacy enrollment for the 365 days before the index date, 4) had a documented history of ASCVD (see definition in Supplemental Table 1), and 5) had any recorded statin use at any time before or on the index date. To implement the new-user design, we excluded patients with any observed use of ezetimibe, evolocumab, any other PCSK9 inhibitor, or bempedoic acid before the index date. We also excluded patients who initiated more than one non-statin therapy of interest (PCSK9 inhibitors, bempedoic acid, or ezetimibe) on the index date, or were missing age, sex, geographic region, or insurance type data."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 2",
+          "caption": "Study population flow diagram and cohort selection.",
+          "src": "assets/pmc/PMC13920645/gr2.webp",
+          "alt": "Fig. 2 Study population flow diagram and cohort selection.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920645.1/gr2.webp",
+          "assetETag": "\"efd619e802b0b642b0129d8f3cd9351a\""
+        },
+        {
+          "type": "paragraph",
+          "html": "Follow-up for patients in both the evolocumab and ezetimibe groups began on the day after the index date and continued for up to 48 months until the earliest occurrence of the study outcome; discontinuation of the index treatment (defined as a gap of ≥45 days after the end of supplied therapy); initiation of the comparator or another non-statin lipid-lowering therapy (e.g., PCSK9 inhibitor, bempedoic acid, or ezetimibe); a change in index statin use (i.e. a statin user at index discontinued treatment, or statin non-user initiated treatment); insurance disenrollment; death; or end of data (June 2026). A 45-day allowable gap was prespecified to define discontinuation of the index treatment, consistent with prior claims-based studies of persistence and adherence to ezetimibe and PCSK9 inhibitor therapies [19,20]."
+        }
+      ]
+    },
+    {
+      "title": "Primary outcome",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The primary outcome was the first observed fatal or nonfatal MI during follow-up. Nonfatal MI was identified from inpatient claims using International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10-CM) diagnosis codes I21.x and I22.x, consistent with the Food and Drug Administration (FDA) Sentinel acute MI code set [14]. Fatal MI was classified among decedents using a validated claims-based algorithm [15]."
+        }
+      ]
+    },
+    {
+      "title": "Negative control outcomes",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Prespecified NCOs (definitions in Supplemental Table 2) evaluated the potential for residual confounding related to frailty (decubitus ulcer and fragility fracture) and healthcare seeking behavior (influenza vaccination, herpes zoster vaccination, and colon cancer screening), under the assumption that these outcomes were not causally affected by the treatment under study but could share sources of bias with the primary outcome. An early MI event occurring within 90 days after treatment initiation was also selected as an NCO to indicate any residual bias related to disease severity, because evidence from IMPROVE-IT [4], FOURIER [5], and ODYSSEY [21,22] trials showed no measurable benefit of evolocumab or ezetimibe on MI outcome within this early time period."
+        }
+      ]
+    },
+    {
+      "title": "Covariate assessment",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Baseline covariates were identified using all available data up to and including the index date unless specified otherwise (definitions provided in Supplemental Table 3). Covariates included patient socio-demographic characteristics, comorbid conditions, clinical characteristics, and history of medication use. Clinical characteristics included, but were not limited to, type of and time since most recent ASCVD diagnosis or procedure, history of acute ASCVD events in the past year, history of MI, LDL-C testing history and the most recent value (where available), and history of familial hypercholesterolemia. History of medication use included statin use at index, history and intensity of statin use in the past 365 days, and use of medications for diabetes, hypertension, or weight loss in the past 365 days. All covariates were identified using case ascertainment algorithms utilizing combinations of relevant inpatient and outpatient ICD-9/10-CM diagnosis codes, ICD-9/10 Procedure Coding System (ICD-9/10-PCS), Current Procedural Terminology, 4<sup>th</sup> edition (CPT-4), or Healthcare Common Procedure Coding System (HCPCS) procedure codes, and/or National Drug Code (NDC) medication codes."
+        }
+      ]
+    },
+    {
+      "title": "Statistical analyses",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Patient baseline demographic, clinical, and medication characteristics were summarized separately for the evolocumab and ezetimibe cohorts, overall and stratified by baseline LDL-C availability. Continuous variables were summarized using the median (25th, 75th percentiles), and categorical variables as the number and proportion in each category. Covariate balance between treatment cohorts before and after applying Inverse Probability of Treatment (IPT) weights was assessed using standardized mean differences (SMD), with absolute values &lt;0.1 indicative of adequate balance [23]. Distributions of propensity scores and weights were examined to identify positivity violations and extreme weights (Supplemental Fig. 2). Treatment weights were normalized to the study population; no stabilization procedure was applied to the censoring weights. Before proceeding to the final analysis, combined IPT and IPC weights were examined and patients with extreme weights were trimmed."
+        },
+        {
+          "type": "paragraph",
+          "html": "The primary analysis estimated a per-protocol comparison of initiating and remaining on evolocumab versus initiating and remaining on ezetimibe while maintaining the statin-use status at index throughout follow-up. We estimated the hazard ratio (HR) comparing patients initiating evolocumab with those initiating ezetimibe for each NCO and the primary outcome of fatal or nonfatal MI. Baseline confounding was addressed using IPT weights estimated from multivariable logistic regression models including the prespecified baseline covariates, with each patient’s weight calculated as the inverse of the estimated probability of initiating the treatment received. Potentially informative censoring was addressed using inverse probability of censoring (IPC) weights estimated from Cox regression models for time to censoring that included the same prespecified baseline covariates and time-varying use of medication for diabetes, hypertension, and weight loss (Supplemental Table 3). Each patient’s analysis weight was calculated as the product of the IPT and IPC weights. Death from any cause was treated as a competing event, except for the MI and early-MI outcomes, for which non-MI death was treated as the competing event."
+        },
+        {
+          "type": "paragraph",
+          "html": "Baseline LDL-C is a strong confounder of the relation between treatment initiation and MI and a predictor of treatment changes that may generate informative censoring. To address confounding by baseline LDL-C despite incomplete availability of these results in the database while retaining the full study cohort, we used a calibrated estimator evaluated on the log hazard-ratio scale that retained patients with and without an observed baseline LDL-C value. In brief, the estimator used patients with a baseline LDL-C result (complete-LDL-C cohort) to estimate bias introduced by omitting LDL-C and applied this correction to the estimate among patients with missing baseline LDL-C (incomplete-LDL-C cohort) [24]. The bias-adjusted estimate from the incomplete-LDL-C cohort and the fully adjusted estimate from the complete-LDL-C cohort were then combined on the log scale using cohort-size proportion weights and exponentiated to yield an overall HR. Standard errors were obtained by nonparametric bootstrap with 250 replicates of the full estimation pipeline with Wald 95% confidence intervals (CI) constructed on the log scale and back-transformed [25,26]. A detailed description of the estimator, including identification assumptions and nuisance-model specification, is provided in the Supplemental Methods. Validation of this calibrated estimator, a simulation study, and comparison with conventional approaches (e.g., inverse probability of missingness-weighted estimates, multiple imputation) are provided as an Appendix. For example, multiple imputation was not used because no prespecified imputation strategy was available that jointly accommodated the treatment model, the time-to-event outcome model, and the LDL-C-dependent censoring model used to construct the inverse probability of censoring weights; results from such an analysis would depend strongly on the selected imputation model."
+        },
+        {
+          "type": "paragraph",
+          "html": "A prespecified sensitivity analysis was conducted in which patients continued to be followed regardless of whether background statin therapy was changed (i.e., initiated or discontinued) during follow-up, while the index-treatment discontinuation and switching rules were retained. In addition, a prespecified subgroup analysis was conducted restricting to patients receiving statin therapy at index, with follow-up ending at statin discontinuation, to evaluate outcome in a population more closely representing an add-on-treatment setting."
+        },
+        {
+          "type": "paragraph",
+          "html": "All analyses were conducted in R (version 4.3.3) [27] using the causal Risk package version 0.41.0 [28]."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Baseline characteristics of the study population",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Among 544,103 eligible patients with ASCVD, 64,421 initiated evolocumab and 479,682 initiated ezetimibe. Before weighting, compared with patients initiating ezetimibe, patients initiating evolocumab were younger (median, 65 years vs. 67 years) and were more likely to have commercial insurance (36% vs. 28%). They also had a more recent ASCVD diagnosis or procedure (61% vs. 47% within one month before index date) and were less likely to use a statin at index date (55% vs. 76%) or to have used a high-intensity statin during the prior 12 months (52% vs. 69%) (Table 2)."
+        },
+        {
+          "type": "table",
+          "label": "Table 2",
+          "caption": "Selected baseline characteristics of patients before weighting, by treatment group.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"><strong>Characteristic</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Evolocumab (N</strong> <strong>=</strong> <strong>64,421)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Ezetimibe (N</strong> <strong>=</strong> <strong>479,682)</strong></th></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Age at index</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Median (25th, 75th percentile), years</td><td colspan=\"1\" rowspan=\"1\">65 (58, 72)</td><td colspan=\"1\" rowspan=\"1\">67 (60, 74)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Sex</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Female</td><td colspan=\"1\" rowspan=\"1\">26,040 (40%)</td><td colspan=\"1\" rowspan=\"1\">192,121 (40%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Male</td><td colspan=\"1\" rowspan=\"1\">38,381 (60%)</td><td colspan=\"1\" rowspan=\"1\">287,561 (60%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Geographic region</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Midwest</td><td colspan=\"1\" rowspan=\"1\">14,853 (23%)</td><td colspan=\"1\" rowspan=\"1\">110,597 (23%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Northeast</td><td colspan=\"1\" rowspan=\"1\">12,734 (20%)</td><td colspan=\"1\" rowspan=\"1\">116,139 (24%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">South</td><td colspan=\"1\" rowspan=\"1\">27,521 (43%)</td><td colspan=\"1\" rowspan=\"1\">187,607 (39%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">West</td><td colspan=\"1\" rowspan=\"1\">9313 (14%)</td><td colspan=\"1\" rowspan=\"1\">65,339 (14%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Insurance type</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Commercial</td><td colspan=\"1\" rowspan=\"1\">23,174 (36%)</td><td colspan=\"1\" rowspan=\"1\">136,365 (28%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Medicaid</td><td colspan=\"1\" rowspan=\"1\">5702 (9%)</td><td colspan=\"1\" rowspan=\"1\">54,534 (11%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Medicare</td><td colspan=\"1\" rowspan=\"1\">35,545 (55%)</td><td colspan=\"1\" rowspan=\"1\">288,783 (60%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Charlson Comorbidity Index</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">None</td><td colspan=\"1\" rowspan=\"1\">2674 (4%)</td><td colspan=\"1\" rowspan=\"1\">20,154 (4%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Mild</td><td colspan=\"1\" rowspan=\"1\">14,784 (23%)</td><td colspan=\"1\" rowspan=\"1\">109,879 (23%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Moderate</td><td colspan=\"1\" rowspan=\"1\">15,705 (24%)</td><td colspan=\"1\" rowspan=\"1\">115,557 (24%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">High</td><td colspan=\"1\" rowspan=\"1\">31,258 (49%)</td><td colspan=\"1\" rowspan=\"1\">234,092 (49%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Type of most recent ASCVD diagnosis or procedure (all available lookback)</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Coronary revascularization</td><td colspan=\"1\" rowspan=\"1\">11,553 (18%)</td><td colspan=\"1\" rowspan=\"1\">71,925 (15%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Ischemic stroke</td><td colspan=\"1\" rowspan=\"1\">1619 (3%)</td><td colspan=\"1\" rowspan=\"1\">15,927 (3%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Myocardial infarction</td><td colspan=\"1\" rowspan=\"1\">7447 (12%)</td><td colspan=\"1\" rowspan=\"1\">61,461 (13%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Ischemic heart disease (other)</td><td colspan=\"1\" rowspan=\"1\">35,066 (54%)</td><td colspan=\"1\" rowspan=\"1\">258,700 (54%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Peripheral artery disease</td><td colspan=\"1\" rowspan=\"1\">2629 (4%)</td><td colspan=\"1\" rowspan=\"1\">26,899 (6%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stable angina</td><td colspan=\"1\" rowspan=\"1\">4986 (8%)</td><td colspan=\"1\" rowspan=\"1\">37,475 (8%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Unstable angina</td><td colspan=\"1\" rowspan=\"1\">1121 (2%)</td><td colspan=\"1\" rowspan=\"1\">7295 (2%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Time since most recent ASCVD diagnosis or procedure (all available lookback)</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">&lt;1 month</td><td colspan=\"1\" rowspan=\"1\">39,504 (61%)</td><td colspan=\"1\" rowspan=\"1\">224,270 (47%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">1 to 6 months</td><td colspan=\"1\" rowspan=\"1\">17,774 (28%)</td><td colspan=\"1\" rowspan=\"1\">164,197 (34%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">7 to 12 months</td><td colspan=\"1\" rowspan=\"1\">2952 (5%)</td><td colspan=\"1\" rowspan=\"1\">39,439 (8%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">&gt;12 months</td><td colspan=\"1\" rowspan=\"1\">4191 (7%)</td><td colspan=\"1\" rowspan=\"1\">51,776 (11%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>History of acute ASCVD event (past 12 months)</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Ischemic stroke, myocardial infarction, or unstable angina</td><td colspan=\"1\" rowspan=\"1\">17,357 (27%)</td><td colspan=\"1\" rowspan=\"1\">113,582 (24%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>History of myocardial infarction (all available data)</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">History of myocardial infarction</td><td colspan=\"1\" rowspan=\"1\">26,722 (41%)</td><td colspan=\"1\" rowspan=\"1\">188,166 (39%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Most recent LDL-C result within 12 months before index</strong>⁎</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Median (25th, 75th percentile), mg/dL</td><td colspan=\"1\" rowspan=\"1\">114 (85, 150)</td><td colspan=\"1\" rowspan=\"1\">99 (81, 127)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Intensity of most recent prior statin use (past 12 months)</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">No use of statins</td><td colspan=\"1\" rowspan=\"1\">10,573 (16%)</td><td colspan=\"1\" rowspan=\"1\">35,584 (7%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Any use of low-intensity statin</td><td colspan=\"1\" rowspan=\"1\">3036 (5%)</td><td colspan=\"1\" rowspan=\"1\">14,798 (3%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Any use of moderate-intensity statin</td><td colspan=\"1\" rowspan=\"1\">17,306 (27%)</td><td colspan=\"1\" rowspan=\"1\">100,058 (21%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Any use of high-intensity statin</td><td colspan=\"1\" rowspan=\"1\">33,506 (52%)</td><td colspan=\"1\" rowspan=\"1\">329,242 (69%)</td></tr><tr><td colspan=\"3\" rowspan=\"1\"><strong>Statin use at index</strong></td></tr><tr><td colspan=\"1\" rowspan=\"1\">On statins (any intensity)</td><td colspan=\"1\" rowspan=\"1\">35,688 (55%)</td><td colspan=\"1\" rowspan=\"1\">365,630 (76%)</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "Baseline LDL-C was available for 41.4% of patients (complete-LDL-C cohort) and unavailable for 58.6% (incomplete-LDL-C cohort). Median (25<sup>th</sup>, 75<sup>th</sup> percentile) baseline LDL-C was 114 (85, 150) mg/dL among patients initiating evolocumab and 99 (81, 127) mg/dL among patients initiating ezetimibe; 3667 (14%) and 22,154 (11%), respectively, had a baseline LDL-C below 70 mg/dL. Before weighting, between-treatment-group differences in all measured baseline characteristics were generally similar across the complete- and incomplete-LDL-C cohorts and consistent with those observed in the overall cohort, including differences in age, insurance type, recency of ASCVD diagnosis or procedure, and statin use (Supplemental Table 4). After weighting, balance was achieved across all measured baseline characteristics in both the complete- and incomplete-LDL-C cohorts (all SMDs &lt;0.1, Supplemental Fig. 3)."
+        }
+      ]
+    },
+    {
+      "title": "Negative control outcome analyses",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Of the six NCOs across three domains of confounding, five had 95% CIs that included the null; although herpes zoster vaccination showed a non-null association (HR, 1.16; 95% CI, 1.03–1.30), there was no consistent directional pattern across outcomes in this domain of healthcare-seeking behavior (colon cancer screening, HR, 1.00; 95% CI, 0.94–1.07; influenza vaccination, HR, 0.99; 95% CI, 0.96–1.03). Independent reviewers considered the findings not suggestive of substantial residual systematic bias and recommended proceeding with the comparative MI analysis (Supplemental Fig. 4)."
+        }
+      ]
+    },
+    {
+      "title": "Comparative MI outcome analyses",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "During up to 4 years of follow-up, there were 1129 fatal or nonfatal MI events among the evolocumab initiators and 10,306 among the ezetimibe initiators. Median follow-up was 4.3 months (Q1–Q3, 2.4–10.5) and 5.8 months (Q1–Q3, 2.9–14.6), respectively. The numbers and proportions of patients by reason for end of follow-up in each treatment group are shown in Supplemental Table 5."
+        },
+        {
+          "type": "paragraph",
+          "html": "In the complete-LDL-C cohort, the weighted cumulative risk of fatal or nonfatal MI at 48 months was 5.88% (95% CI: 4.77%–7.00%) among patients initiating evolocumab and 7.76% (95% CI: 7.31%–8.20%) among patients initiating ezetimibe (Fig. 3A). In the incomplete-LDL-C cohort, the corresponding cumulative risks were 5.65% (95% CI: 4.83%–6.47%) and 7.06% (95% CI: 6.70%–7.42%), respectively (Fig. 3B). The HR estimate for the overall study cohort, combining the fully adjusted estimate in the complete-LDL-C cohort and the estimate calibrated for missing LDL-C in the incomplete-LDL-C cohort, yielded an HR of 0.80 (95% CI: 0.70–0.91) (Fig. 4A). Uncalibrated HR estimates in the incomplete LDL-C cohort are presented in Supplemental Table 6."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 3",
+          "caption": "Cumulative risk of fatal or nonfatal MI comparing patients initiating evolocumab to those initiating ezetimibe. A. Complete-LDL-C cohort (N = 225,048). B. Incomplete-LDL-C cohort (N = 319,055). CI, confidence interval; LDL-C, low-density lipoprotein cholesterol; MI, myocardial infarction.",
+          "src": "assets/pmc/PMC13920645/gr3.webp",
+          "alt": "Fig. 3 Cumulative risk of fatal or nonfatal MI comparing patients initiating evolocumab to those initiating ezetimibe. A. Complete-LDL-C cohort (N = 225,048). B. Incomplete-LDL-C cohort (N = 319,055). CI, confidence interval; LDL-C, low-density lipoprotein cholesterol; MI, myocardial infarction.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920645.1/gr3.webp",
+          "assetETag": "\"fa82ba22732f23a14a4970bbdc910bdd\""
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 4",
+          "caption": "Hazard ratios for fatal or nonfatal myocardial infarction comparing evolocumab with ezetimibe, by baseline LDL-C availability and calibration. A. Primary analysis: follow-up ended when background statin use changed. B. Sensitivity analysis: patients continued to be followed regardless of changes in background statin. N = 1 patient and N = 2 patients were excluded in the primary and sensitivity analysis, respectively, due to extreme IPTCW weights. CI, confidence interval; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol.",
+          "src": "assets/pmc/PMC13920645/gr4.webp",
+          "alt": "Fig. 4 Hazard ratios for fatal or nonfatal myocardial infarction comparing evolocumab with ezetimibe, by baseline LDL-C availability and calibration. A. Primary analysis: follow-up ended when background statin use changed. B. Sensitivity analysis: patients continued to be followed regardless of changes in background statin. N = 1 patient and N = 2 patients were excluded in the primary and sensitivity analysis, respectively, due to extreme IPTCW weights. CI, confidence interval; HR, hazard ratio; LDL-C, low-density lipoprotein cholesterol.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920645.1/gr4.webp",
+          "assetETag": "\"f25663619564fb539edbc7de0aec83cb\""
+        }
+      ]
+    },
+    {
+      "title": "Sensitivity analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In the prespecified sensitivity analysis, in which patients continued to be followed regardless of changes in background statin use, those initiating evolocumab as compared to initiating ezetimibe had a similarly lower hazard of fatal or nonfatal MI (HR, 0.79; 95% CI: 0.72–0.87) (Fig. 4B)."
+        }
+      ]
+    },
+    {
+      "title": "Subgroup analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In the prespecified subgroup analysis, restricting the study population to only those receiving statin therapy at index, patients initiating evolocumab (N = 35,688) as compared to initiating ezetimibe (N = 365,630) had a lower hazard of fatal or nonfatal MI (HR, 0.63; 95% CI: 0.54–0.75) (Supplemental Fig. 5)."
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In this large active-comparator, new-user, target trial emulation study of 544,103 adults with ASCVD and any prior statin use, initiation of evolocumab, compared with initiation of ezetimibe, was associated with a 20% lower rate of fatal or nonfatal MI over a 4-year follow-up period when patients remained on initiated therapy and maintained the statin-use status at index throughout follow-up. Findings were directionally consistent in a prespecified sensitivity analysis in which patients continued to be followed regardless of changes in statin-use status during follow-up and in a prespecified subgroup restricted to patients receiving statin at index, with follow-up ending at statin discontinuation."
+        },
+        {
+          "type": "paragraph",
+          "html": "Prior randomized trials directly comparing evolocumab to ezetimibe have evaluated LDL-C lowering efficacy, with significantly greater LDL-C reductions demonstrated in patients treated with evolocumab (53%–65%) than with ezetimibe (17%–24%) [[7], [8], [9]]. However, these trials were neither large enough nor long enough to evaluate cardiovascular outcomes. In the cardiovascular outcomes trials FOURIER and VESALIUS-CV over median follow-up periods of 2.2 years and 4.6 years, respectively, evolocumab compared with placebo reduced the risk of MI by 27% and 36%, respectively [5,6]. In the ODYSSEY OUTCOMES trial, alirocumab, another PCSK9 inhibitor reduced the risk of nonfatal MI or death from coronary heart disease by 12% compared with placebo over a median follow-up period of 2.8 years [21]. In IMPROVE-IT, ezetimibe added to simvastatin lowered the MI risk by 13% compared with simvastatin alone over a median follow-up of 6 years [4]. While the larger relative benefit seen with evolocumab is consistent with its greater absolute and relative LDL-C lowering versus that seen with ezetimibe, this cannot directly quantify the expected head-to-head effect because the characteristics of the enrolled populations, background therapies, follow-up durations, and endpoint definitions differed."
+        },
+        {
+          "type": "paragraph",
+          "html": "There are limited real-world studies that have evaluated cardiovascular outcomes among patients receiving evolocumab compared to ezetimibe. Sghayyer et al., among patients with a history of an acute MI, conducted a retrospective cohort study using a US electronic health record (EHR)-based data platform, and found that the 3-year incidence of 3-point MACE (defined as all-cause mortality, acute MI, and stroke) was lower in 4593 patients receiving a PCSK9 inhibitor plus a statin (10.1%) than in 45,896 patients receiving ezetimibe plus a statin (17.7%; HR, 0.57, 95% CI: 0.43–0.74) [29]. In our study, we selected fatal or nonfatal MI as the primary outcome to focus on coronary events. Although Sghayyer et al.’s estimate is similar to the 37% lower MI rate observed in our subgroup analysis of patients receiving statin therapy at index, the estimates are not directly comparable because the studies differed in population, control of confounding, outcome, and follow-up."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our observed 20% lower hazard of fatal or nonfatal MI for up to 4 years of follow-up among patients initiating evolocumab as compared to ezetimibe was directionally consistent with the relative MI effects reported separately in FOURIER and IMPROVE-IT [4,5], although differences in trial populations, comparators, and follow-up preclude direct cross-trial comparison. Importantly, our calibrated approach yielded an overall HR (0.80) by combining the bias-adjusted estimate from the incomplete-LDL-C cohort (HR, 0.79) with the fully adjusted estimate from the complete-LDL-C cohort (HR, 0.81). The change in the HR from before to after calibration in the incomplete-LDL-C cohort (Supplemental Table 6) confirms the importance of accounting for missing baseline LDL-C in comparative analyses to obtain a valid overall HR estimate. The close agreement between the fully adjusted estimate in the complete-LDL-C cohort and the calibrated estimate in the incomplete-LDL-C cohort further supports the robustness of the overall finding. Our prespecified sensitivity analysis, in which patients continued to be followed regardless of changes in background statin use, outcome estimates yielded a nearly identical estimate (HR, 0.79; 95% CI, 0.72–0.87) to those obtained in our primary analysis (HR, 0.80; 95% CI, 0.70–0.91), supporting the consistency of our observed associations. Our study population was heterogeneous with respect to background statin treatment, and use of statins at index was more common in patients initiating ezetimibe compared to those initiating evolocumab. The subgroup analysis restricted to patients receiving statin at index more closely reflects an add-on-therapy setting, and the findings (HR, 0.63; 95% CI, 0.54–0.75) were consistent with and numerically stronger than those in the overall cohort."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our findings may provide useful context for future treatment decisions. In the complete-baseline-LDL-C cohort, the approximately 2-percentage-point difference in weighted cumulative risk of MI corresponded to an estimated number needed to treat of 50 over 48 months to prevent one MI event, assuming a causal interpretation of the observed association. With an estimated annual incidence of 605,000 new and 200,000 recurrent MI events among US adults [30], the relative reduction in MI risk observed in this study could potentially contribute to reductions in the morbidity, mortality, and healthcare burden associated with MI."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our interpretation of results is supported by several key strengths. In the largest real-world comparative study of PCSK9 inhibitors conducted to date, we compared 64,421 patients who initiated evolocumab to 479,682 patients who initiated ezetimibe. Our robust study design and analytic approach reduced potential biases that typically threaten validity of real-world studies. For example, the active comparator, new-user real-world study design emulates a randomized trial in that the start of follow-up is aligned with treatment initiation, which establishes a clear temporal sequence between exposure and outcome among all patients newly initiating treatment with either evolocumab or ezetimibe. Our use of IPT weights balanced treatment cohorts on measured baseline patient characteristics including cardiovascular history, background statin use and intensity, and baseline LDL-C when available, as well as reduced bias related to the initial treatment decision. The IPC weights addressed potentially informative changes in treatment and background statin therapy. The use of NCOs addressed potential biases due to unmeasured confounders. Our staged framework, including review by two study-independent scientists, further ensured methodological robustness by setting thresholds <em>a priori</em> for cohort comparability before subsequent analyses could be conducted."
+        },
+        {
+          "type": "paragraph",
+          "html": "An additional and unique strength was our use of a novel calibrated hazard ratio estimator that mitigated potential bias due to missing baseline LDL-C values. Restricting analyses to the 41.4% of patients who had an eligible LDL-C result at baseline would have excluded more than half of the study population and would likely have limited study validity and generalizability. Omitting LDL-C from all models would have ignored an important determinant of both treatment choice and MI risk. Our ability to retain the full analytic cohort by using complete-LDL-C cases re-weighted to the covariate distribution of incomplete-LDL-C cases allowed us to estimate and then correct for the bias associated with omitting LDL-C."
+        },
+        {
+          "type": "paragraph",
+          "html": "There are certain limitations based on the use of claims data that must be considered. First, claims data do not fully capture statin intolerance, payer denials, provider specialty, prior failure to achieve LDL-C goals, or other factors that may determine treatment selection or MI risk, such as patient preference, socioeconomic circumstances and diet. We conducted NCO analyses to detect potential residual bias related to disease severity, frailty, healthcare-seeking behavior or access to care, and results suggested no substantial systematic bias. However, our preselected NCOs may not have covered all relevant confounders influencing the treatment selection and MI risk association. Second, pharmacy claims indicate medication dispensing but do not confirm whether the patient took the medication as prescribed. Third, nonfatal MI was identified from inpatient diagnosis codes and fatal MI from a claims-based mortality algorithm. Our definition of nonfatal MI is closely aligned with the FDA Sentinel definition which has been validated with a specificity of &gt;98% [19]. Our mortality algorithm, developed and validated against adjudicated outcomes from the REGARDS study, demonstrated high specificity (97%) for fatal MI in claims data [27]. Lastly, bempedoic acid is another guideline recommended non-statin option for ASCVD patients requiring additional LDL-C lowering after statins [3] but was not assessed in the study due to limited sample size and follow-up."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In our large, retrospective, active-comparator, new-user cohort study among 544,103 patients with ASCVD in routine US care, we found that initiating evolocumab compared to initiating ezetimibe was associated with a 20% lower rate of fatal or nonfatal MI for up to 4 years of follow-up. These findings provide direct real-world evidence of the comparative effectiveness of evolocumab and ezetimibe that adds substantially to evidence from randomized trials. These findings may help inform clinical selection of add-on non-statin therapy in patients with ASCVD who do not reach lipid goals after statin therapy."
+        },
+        {
+          "type": "paragraph",
+          "html": "Central Illustration"
+        },
+        {
+          "type": "figure",
+          "label": "",
+          "caption": "",
+          "src": "assets/pmc/PMC13920645/gr5.webp",
+          "alt": "",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13920645.1/gr5.webp",
+          "assetETag": "\"2d5d51ae124be7234fdf5b91e0ff3f0c\""
+        }
+      ]
+    },
+    {
+      "title": "Data sharing",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The data supporting this study were obtained from Komodo Health’s Healthcare Map® under a data-use agreement. Because the data are proprietary and subject to licensing restrictions, they are not publicly available and cannot be shared by the authors."
+        }
+      ]
+    },
+    {
+      "title": "Source of funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This study was funded by Amgen Inc. Medical writing support was funded by Amgen, Inc. Role of the Funder/Sponsor: This study and article were funded by Amgen Inc. Employees of Amgen Inc. were involved in the study design, the collection, analysis, and interpretation of data, the review of the article, and the decision to submit for publication."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Nihar Desai:</strong> Writing – review &amp; editing, Writing – original draft, Methodology, Investigation, Conceptualization. <strong>Ran Jin:</strong> Writing – review &amp; editing, Writing – original draft, Methodology, Investigation, Conceptualization. <strong>Kathleen Hurwitz:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Nafeesa N. Dhalwani:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Nuvan Rathnayaka:</strong> Writing – review &amp; editing, Methodology, Investigation, Formal analysis, Conceptualization. <strong>Shia T. Kent:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Neil A. Accortt:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Timothy L. Lash:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Paul Muntner:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Chris P. Gale:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>Ann Marie Navar:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization. <strong>M. Alan Brookhart:</strong> Writing – review &amp; editing, Methodology, Investigation, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests:"
+        },
+        {
+          "type": "paragraph",
+          "html": "Nihar Desai reports article publishing charge was paid by Amgen Inc. Ran Jin reports article publishing charge was paid by Amgen Inc. Kathleen Hurwitz reports article publishing charge was paid by Amgen Inc. Nafeesa N. Dhalwani reports article publishing charge was paid by Amgen Inc. Nuvan Rathnayaka reports article publishing charge was paid by Amgen Inc. Shia T. Kent reports article publishing charge was paid by Amgen Inc. Neil Accortt reports article publishing charge was paid by Amgen Inc. Timothy L. Lash reports article publishing charge was paid by Amgen Inc. Paul Muntner reports article publishing charge was paid by Amgen Inc. Chris P. Gale reports article publishing charge was paid by Amgen Inc. Ann Marie Navar reports article publishing charge was paid by Amgen Inc. M. Alan Brookhart reports article publishing charge was paid by Amgen Inc. Nihar Desai reports a relationship with Centers for Medicare and Medicaid Services that includes: non-financial support. Nihar Desai reports a relationship with Amgen that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Arrowhead that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Astra Zeneca that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Bayer that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Boehringer Ingelheim that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with BridgeBio that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Bristol Myers Squibb that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with CSL Behring that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with CSL Vifor that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Cytokinetics that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Eli Lilly that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Merck that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Milestone that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with New Amsterdam that includes: consulting or advisory and funding grants. Nihar Desai reports a relationship with Novartis that includes: consulting or advisory and funding grants. Ran Jin reports a relationship with Amgen Inc that includes: employment and equity or stocks. Kathleen Hurwitz reports a relationship with Headwater Science that includes: employment and equity or stocks. Nafeesa N. Dhalwani reports a relationship with Amgen Inc that includes: employment and equity or stocks. Nuvan Rathnayaka reports a relationship with Headwater Science that includes: employment and equity or stocks. Shia T. Kent reports a relationship with Amgen Inc that includes: employment and equity or stocks. Neil Accortt reports a relationship with Amgen Inc that includes: employment and equity or stocks. Timothy L. Lash reports a relationship with Amgen Inc that includes: consulting or advisory and travel reimbursement. Timothy L. Lash reports a relationship with Merck Inc that includes: consulting or advisory and travel reimbursement. Paul Muntner reports a relationship with Perisphere Real World Evidence, LLC that includes: employment. Paul Muntner reports a relationship with Amgen Inc that includes: funding grants. Paul Muntner reports a relationship with Novartis that includes: funding grants. Paul Muntner reports a relationship with Merck that includes: funding grants. Paul Muntner reports a relationship with Alnylam that includes: funding grants. Paul Muntner reports a relationship with FORM Health that includes: funding grants. Chris P. Gale reports a relationship with British Heart Foundation that includes: funding grants. Chris P. Gale reports a relationship with National Institute for Health Research that includes: funding grants. Chris P. Gale reports a relationship with European Society of Cardiology that includes: funding grants. Chris P. Gale reports a relationship with Horizon 2020 that includes: funding grants. Chris P. Gale reports a relationship with European Union IHI that includes: funding grants. Chris P. Gale reports a relationship with AstraZeneca that includes: board membership, consulting or advisory, speaking and lecture fees, and travel reimbursement. Chris P. Gale reports a relationship with Amgen that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Bayer that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Boston Scientific that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Bristol Myers Squibb that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Berlin-Chemie that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Boehringer Ingelheim that includes: board membership, consulting or advisory, and speaking and lecture fees. Chris P. Gale reports a relationship with Chiesi that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Daiichi Sankyo that includes: speaking and lecture fees. Chris P. Gale reports a relationship with GSK that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Menarini that includes: speaking and lecture fees. Chris P. Gale reports a relationship with Merck &amp; Co. that includes: board membership, consulting or advisory, and speaking and lecture fees. Chris P. Gale reports a relationship with Novartis that includes: board membership, consulting or advisory, and speaking and lecture fees. Chris P. Gale reports a relationship with iRhythm that includes: board membership, consulting or advisory, and speaking and lecture fees. Chris P. Gale reports a relationship with Zoll that includes: board membership and consulting or advisory. Chris P. Gale reports a relationship with CardioMatics that includes: equity or stocks. Ann Marie Navar reports a relationship with Amgen Inc that includes: funding grants. Ann Marie Navar reports a relationship with Arrowhead that includes: consulting or advisory and funding grants. Ann Marie Navar reports a relationship with Eli Lilly that includes: consulting or advisory. Ann Marie Navar reports a relationship with Merck that includes: consulting or advisory. Ann Marie Navar reports a relationship with New Amsterdam that includes: consulting or advisory. Ann Marie Navar reports a relationship with Novartis that includes: consulting or advisory. Ann Marie Navar reports a relationship with Genentech that includes: consulting or advisory. Ann Marie Navar reports a relationship with Novo Nordisk that includes: consulting or advisory. M. Alan Brookhart reports a relationship with Headwater Science that includes: employment. M. Alan Brookhart reports a relationship with AbbVie that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Accompany Health that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with American Academy of Allergy, Asthma, &amp; Immunology that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Amgen Inc. that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Brigham and Women’s Hospital that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Gilead Sciences that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Kite that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Merck that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with The National Institute of Diabetes and Digestive and Kidney Diseases that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Regeneron Pharmaceuticals that includes: board membership and consulting or advisory. M. Alan Brookhart reports a relationship with Accompany Health that includes: equity or stocks. M. Alan Brookhart reports a relationship with VitriVax that includes: equity or stocks. If there are other authors, they declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Cholesterol Treatment Trialists' (CTT) Collaborators, Mihaylova B, Emberson J, Blackwell L, Keech A, Simes J, Barnes EH, Voysey M, Gray A, Collins R, Baigent C. The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials. Lancet. 2012;380(9841):581–590. DOI: 10.1016/s0140-6736(12)60367-5. PMCID: PMC3437972. PMID: 22607822"
+    },
+    {
+      "text": "Aggarwal R, Chiu N, Libby P, Boden WE, Bhatt DL. Low-density lipoprotein cholesterol levels in adults with coronary artery disease in the US, January 2015 to March 2020. JAMA. 2023;330(1):80. DOI: 10.1001/jama.2023.8646. PMCID: PMC10318472. PMID: 37395777"
+    },
+    {
+      "text": "Blumenthal RS, Morris PB, Gaudino M, Johnson HM, Anderson TS, Bittner VA, Blankstein R, Brewer LC, Cho L, de Ferranti SD, Gianos E, Gluckman TJ, Gradney KF, Isiadinso I, Lloyd-Jones DM, Marrs JC, Martin SS, McLain KH, Mehta LS, Mora S, Mulugeta WM, Natarajan P, Navar AM, Orringer CE, Polonsky TS, Reynolds HR, Saseen JJ, Shapiro MD, Soffer DE, Tynes SA, Villavaso CD, Virani SS, Wilkins JT. 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA guideline on the management of dyslipidemia. J Am Coll Cardiol. 2026;87(19):2624–2757. DOI: 10.1016/j.jacc.2025.11.016. PMID: 41824590"
+    },
+    {
+      "text": "Cannon CP, Blazing MA, Giugliano RP, McCagg A, White JA, Theroux P, Darius H, Lewis BS, Ophuis TO, Jukema JW, De Ferrari GM, Ruzyllo W, De Lucca P, Im K, Bohula EA, Reist C, Wiviott SD, Tershakovec AM, Musliner TA, Braunwald E, Califf RM, IMPROVE-IT Investigators. Ezetimibe added to statin therapy after acute coronary syndromes. N Engl J Med. 2015;372(25):2387–2397. DOI: 10.1056/NEJMoa1410489. PMID: 26039521"
+    },
+    {
+      "text": "Sabatine MS, Giugliano RP, Keech AC, Honarpour N, Wiviott SD, Murphy SA, Kuder JF, Wang H, Liu T, Wasserman SM, Sever PS, Pedersen TR, FOURIER Steering Committee and Investigators. Evolocumab and clinical outcomes in patients with cardiovascular disease. N Engl J Med. 2017;376(18):1713–1722. DOI: 10.1056/NEJMoa1615664. PMID: 28304224"
+    },
+    {
+      "text": "Bohula EA, Marston NA, Bhatia AK, De Ferrari GM, Leiter LA, Nicolau JC, Park JG, Kuder JF, Murphy SA, Walsh E, Wang H, Blaha V, Budaj A, Cornel JH, Goudev A, Kiss RG, Lorenzatti AJ, Parkhomenko A, Cyrille M, Paiva da Silva Lima G, Ohman EM, Giugliano RP, Sabatine MS, VESALIUS-CV Investigators. Evolocumab in patients without a previous myocardial infarction or stroke. N Engl J Med. 2026;394(2):117–127. DOI: 10.1056/nejmoa2514428. PMID: 41211925"
+    },
+    {
+      "text": "Robinson JG, Nedergaard BS, Rogers WJ, Fialkow J, Neutel JM, Ramstad D, Somaratne R, Legg JC, Nelson P, Scott R, Wasserman SM, Weiss R, LAPLACE-2 Investigators. Effect of evolocumab or ezetimibe added to moderate- or high-intensity statin therapy on LDL-C lowering in patients with hypercholesterolemia: the LAPLACE-2 randomized clinical trial. JAMA. 2014;311(18):1870. DOI: 10.1001/jama.2014.4030. PMID: 24825642"
+    },
+    {
+      "text": "Stroes E, Colquhoun D, Sullivan D, Civeira F, Rosenson RS, Watts GF, Bruckert E, Cho L, Dent R, Knusel B, Xue A, Scott R, Wasserman SM, Rocco M, GAUSS-2 Investigators. Anti-PCSK9 antibody effectively lowers cholesterol in patients with statin intolerance: the GAUSS-2 randomized, placebo-controlled phase 3 clinical trial of evolocumab. J Am Coll Cardiol. 2014;63(23):2541–2548. DOI: 10.1016/j.jacc.2014.03.019. PMID: 24694531"
+    },
+    {
+      "text": "Nissen SE, Stroes E, Dent-Acosta RE, Rosenson RS, Lehman SJ, Sattar N, Preiss D, Bruckert E, Ceška R, Lepor N, Ballantyne CM, Gouni-Berthold I, Elliott M, Brennan DM, Wasserman SM, Somaratne R, Scott R, Stein EA, GAUSS-3 Investigators. Efficacy and tolerability of evolocumab vs ezetimibe in patients with muscle-related statin intolerance: the GAUSS-3 randomized clinical trial. JAMA. 2016;315(15):1580. DOI: 10.1001/jama.2016.3608. PMID: 27039291"
+    },
+    {
+      "text": "Koren MJ, Jones PH, Robinson JG, Sullivan D, Cho L, Hucko T, Lopez JAG, Fleishman AN, Somaratne R, Stroes E. A comparison of ezetimibe and evolocumab for atherogenic lipid reduction in four patient populations: a pooled efficacy and safety analysis of three phase 3 studies. Cardiol Ther. 2020;9(2):447–465. DOI: 10.1007/s40119-020-00181-8. PMCID: PMC7584715. PMID: 32564340"
+    },
+    {
+      "text": "Cashin AG, Hansford HJ, Hernán MA, Swanson SA, Lee H, Jones MD, Dahabreh IJ, Dickerman BA, Egger M, Garcia-Albeniz X, Golub RM, Islam N, Lodi S, Moreno-Betancur M, Pearson SA, Schneeweiss S, Sharp MK, Sterne JAC, Stuart EA, McAuley JH. Transparent reporting of observational studies emulating a target trial-the TARGET statement. JAMA. 2025;334(12):1084. DOI: 10.1001/jama.2025.13350. PMCID: PMC13084563. PMID: 40899949"
+    },
+    {
+      "text": "Muntner P, Hernandez RK, Kent ST, Browning JE, Gilbertson DT, Hurwitz KE, Jick SS, Lai EC, Lash TL, Monda KL, Rothman KJ, Bradbury BD, Brookhart MA. Staging and clean room: constructs designed to facilitate transparency and reduce bias in comparative analyses of real-world data. Pharmacoepidemiol Drug Saf. 2024;33(3). DOI: 10.1002/pds.5770. PMID: 38419140"
+    },
+    {
+      "text": "Lipsitch M, Tchetgen Tchetgen E, Cohen T. Negative controls: a tool for detecting confounding and bias in observational studies. Epidemiology. 2010;21(3):383–388. DOI: 10.1097/EDE.0b013e3181d61eeb. PMCID: PMC3053408. PMID: 20335814"
+    },
+    {
+      "text": "Bush M, Stürmer T, Stearns SC, Simpson RJ, Brookhart MA, Rosamond W, Kucharska-Newton AM. Position matters: validation of medicare hospital claims for myocardial infarction against medical record review in the atherosclerosis risk in communities study. Pharmacoepidemiol Drug Saf. 2018;27(10):1085–1091. DOI: 10.1002/pds.4396. PMCID: PMC6233317. PMID: 29405474"
+    },
+    {
+      "text": "Xie F, Colantonio LD, Curtis JR, Kilgore ML, Levitan EB, Monda KL, Safford MM, Taylor B, Woodward M, Muntner P. Development of algorithms for identifying fatal cardiovascular disease in Medicare claims. Pharmacoepidemiol Drug Saf. 2018;27(7):740–750. DOI: 10.1002/pds.4421. PMCID: PMC7050209. PMID: 29537120"
+    },
+    {
+      "text": "von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP, STROBE Initiative. The strengthening the reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. J Clin Epidemiol. 2008;61(4):344–349. DOI: 10.1016/j.jclinepi.2007.11.008. PMID: 18313558"
+    },
+    {
+      "text": "Komodo Health. 2026."
+    },
+    {
+      "text": "Chaiyakunapruk N, Tan X, Liang Y, Guevarra M, Xie L, Cheng AYY. Real-world effectiveness of adding newer generation GLP-1RA to SGLT2i in type 2 diabetes. Cardiovasc Diabetol. 2025;24(1):177. DOI: 10.1186/s12933-025-02737-1. PMCID: PMC12023599. PMID: 40275332"
+    },
+    {
+      "text": "Samnaliev M, Khan I, Potukuchi P, Lee K, Garon G, Nicholls C. Treatment adherence, persistence, and effectiveness of fixed dose combination versus free combination therapy of rosuvastatin–ezetimibe as a lipid-lowering therapy. Front Cardiovasc Med. 2025;12. DOI: 10.3389/fcvm.2025.1461416. PMCID: PMC12123881. PMID: 40454236"
+    },
+    {
+      "text": "Muntner P, Ghazi L, Jones J, Dhalwani N, Poudel B, Wen Y, Chen L, Wang Z, Bittner V, Kalich B, Farkouh ME, Woodward M, Colantonio LD, Rosenson RS. Persistence and adherence to PCSK9 inhibitor monoclonal antibodies versus ezetimibe in real-world settings. Adv Ther. 2024;41:2399–2413. DOI: 10.1007/s12325-024-02868-z. PMCID: PMC11133193. PMID: 38691317"
+    },
+    {
+      "text": "Schwartz GG, Steg PG, Szarek M, Bhatt DL, Bittner VA, Diaz R, Edelberg JM, Goodman SG, Hanotin C, Harrington RA, Jukema JW, Lecorps G, Mahaffey KW, Moryusef A, Pordy R, Quintero K, Roe MT, Sasiela WJ, Tamby JF, Tricoci P, White HD, Zeiher AM, ODYSSEY OUTCOMES Committees and Investigators. Alirocumab and cardiovascular outcomes after acute coronary syndrome. N Engl J Med. 2018;379:2097–2107. DOI: 10.1056/NEJMoa1801174. PMID: 30403574"
+    },
+    {
+      "text": "White HD, Steg PG, Szarek M, Bhatt DL, Bittner VA, Diaz R, Edelberg JM, Erglis A, Goodman SG, Hanotin C, Harrington RA, Jukema JW, Lopes RD, Mahaffey KW, Moryusef A, Pordy R, Roe MT, Sritara P, Tricoci P, Zeiher AM, Schwartz GG, ODYSSEY OUTCOMES Investigators. Effects of alirocumab on types of myocardial infarction: insights from the ODYSSEY OUTCOMES trial. Eur Heart J. 2019;40:2801–2809. DOI: 10.1093/eurheartj/ehz299. PMCID: PMC6736383. PMID: 31121022"
+    },
+    {
+      "text": "Austin PC, Stuart EA. Moving towards best practice when using inverse probability of treatment weighting (IPTW) using the propensity score to estimate causal treatment effects in observational studies. Stat Med. 2015;34(28):3661–3679. DOI: 10.1002/sim.6607. PMCID: PMC4626409. PMID: 26238958"
+    },
+    {
+      "text": "Sato T, Matsuyama Y. Marginal structural models as a tool for standardization. Epidemiology. 2003;14(6):680–686. DOI: 10.1097/01.EDE.0000081989.82616.7d. PMID: 14569183"
+    },
+    {
+      "text": "Davison A.C., Hinkley D.V. Bootstrap methods and their application. 2013."
+    },
+    {
+      "text": "Xu L., Gotwalt C., Hong Y., King C.B., Meeker W.Q. Applications of the fractional-random-weight bootstrap. Am Stat. 2020;74(4):345–358. DOI: 10.1080/00031305.2020.1731599"
+    },
+    {
+      "text": "R Core Team. R: a language and environment for statistical computing. R foundation for statistical computing. 2021."
+    },
+    {
+      "text": "Brookhart M., Breskin A., Eledath B. CausalRisk: tools for estimating and plotting cumulative risk functions. 2026."
+    },
+    {
+      "text": "Sghayyer M., Saleem D., Abu Daya H. PCSK-9 inhibitors vs. ezetimibe for secondary prevention: utilization disparities and clinical outcomes. Eur Heart J. 2025;46(Supplement_1). DOI: 10.1093/eurheartj/ehaf784.1792"
+    },
+    {
+      "text": "Tsao CW, Aday AW, Almarzooq ZI, Anderson CAM, Arora P, Avery CL, Baker-Smith CM, Beaton AZ, Boehme AK, Buxton AE, Commodore-Mensah Y, Elkind MSV, Evenson KR, Eze-Nliam C, Fugar S, Generoso G, Heard DG, Hiremath S, Ho JE, Kalani R, Kazi DS, Ko D, Levine DA, Liu J, Ma J, Magnani JW, Michos ED, Mussolino ME, Navaneethan SD, Parikh NI, Poudel R, Rezk-Hanna M, Roth GA, Shah NS, St-Onge MP, Thacker EL, Virani SS, Voeks JH, Wang NY, Wong ND, Wong SS, Yaffe K, Martin SS, American Heart Association Council on Epidemiology and Prevention Statistics Committee and Stroke Statistics Subcommittee. Heart disease and stroke statistics-2023 update: a report from the American heart association. Circulation. 2023;147(8):e93–621. DOI: 10.1161/CIR.0000000000001123. PMCID: PMC12135016. PMID: 36695182"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "93f0bb5415f5f116fab45886018a636207d4d5e1213e209dacbd0c2878d5700b"
+}
