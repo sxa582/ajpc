@@ -1702,7 +1702,13 @@
       "sourceHash": "7ab962da5a6cf2939b453eb5c23cec3f433328c7abc847aae40c882c225c9cfc",
       "month": "2026-12",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The narration asks when a first scan would be “likely” to detect calcium, which can imply a greater-than-even chance. The study modeled ages at 20% and 25% detection yields. State those thresholds directly.; Both the summary and narration should specify that the nonsignificant result was for the multiplicative interaction between sex and lipoprotein(a) for baseline CAC prevalence. The study did not establish that there was no interaction on other scales or for other outcomes.",
+      "usageSettled": true,
+      "usageUsd": 0.056428,
+      "inputTokens": 16779,
+      "outputTokens": 2287
     }
   ]
 }
