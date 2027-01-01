@@ -2295,5 +2295,127 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914441": {
+    "sourceHash": "10cd3a54a5a5b7fc79a1592033051b457947cb455485fd7ad258b3032c88a4e7",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:30:01.755252+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:30:01.755266+00:00",
+    "transcript": "data/transcripts/PMC13914441-10cd3a54a5a5b7fc-af0cab89.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In a single-center observational study of 1,107 patients referred for clinically indicated coronary CT angiography, higher Dr. Noon retinal AI scores were associated with more coronary calcium, higher CAD-RADS categories, and greater plaque burden. For any coronary atherosclerosis on angiography, classifying moderate or high retinal scores as positive yielded 92.1% sensitivity but only 26.5% specificity; the negative predictive value was 65.2%. The high sensitivity should be interpreted in light of how few patients were classified as low risk. Adding the retinal score to a clinical model produced a small, statistically nonsignificant improvement in discrimination (p=0.095). Incomplete laboratory data leave room for residual confounding, and the selected referral cohort limits generalizability to screening populations. The cross-sectional findings support further evaluation as a complement to clinical risk assessment but do not establish prognostic value or show that the score can guide imaging decisions.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today's paper is titled Retinal AI biomarker and cross-sectional association with CCTA-defined coronary atherosclerosis, by Stella-Lida Papadopoulou and colleagues. The study asked whether an artificial intelligence score from retinal photographs reflects coronary plaque seen on computed tomography angiography, and whether it adds information beyond clinical risk factors.\n\nThe researchers prospectively recruited patients at one imaging center in Greece. The analysis included one thousand one hundred seven people referred for clinically indicated scans, either for atypical chest pain or for assessment because they had multiple cardiovascular risk factors. Retinal photographs were taken just before the scan. The specialist interpreting the scans did not know the retinal scores.\n\nHigher retinal scores were associated with more coronary calcium, higher categories on the coronary imaging reporting scale known as CAD RADS, and greater plaque burden. The primary outcome was any coronary atherosclerosis on angiography, defined as a CAD RADS category above zero. For detection, the researchers treated moderate or high retinal risk as a positive result, starting at zero point three zero nine three on a zero to one scale. Sensitivity was ninety-two point one percent, but specificity was only twenty-six point five percent. The negative predictive value was sixty-five point two percent. Few patients were classified as low risk, which helps explain the high sensitivity.\n\nFor significant narrowing, defined as CAD RADS of three or higher, the negative predictive value was ninety-eight point one percent. But significant narrowing was uncommon, which may partly explain that result. Three of the one hundred sixty-one patients classified as low retinal risk still had significant narrowing.\n\nFor the primary outcome, the clinical model alone had an area under the curve of zero point seven seven nine. Adding the retinal score produced a small improvement in discrimination that was not statistically significant. A separate measure, continuous net reclassification improvement, was zero point one eight, but the authors caution that it can overstate clinical usefulness.\n\nIn an exploratory analysis, four hundred two of the five hundred twenty-nine participants with no coronary calcium had moderate or high retinal risk. Of those four hundred two, one hundred thirteen had atherosclerosis on angiography. That finding does not establish that the score should be used to select patients without coronary calcium for angiography.\n\nBecause this was a single-center referral cohort, the results may not apply to general screening. Missing laboratory data leave room for residual confounding, and the cross-sectional analysis cannot tell us whether the score predicts future events. The findings support studying retinal imaging as a possible complement to clinical risk assessment, not as a replacement. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a single-center, cross-sectional analysis of patients already referred for clinically indicated angiography, not an unselected screening population. It cannot establish prognostic value or whether score-guided imaging would improve care or outcomes. Several laboratory measures were unavailable for many participants and were not included in the primary adjusted analyses, leaving potential residual confounding. Most participants were classified as moderate or high retinal risk, which may help explain the high sensitivity. The high negative predictive value for significant stenosis may partly reflect its low prevalence. Continuous net reclassification improvement can overstate clinical usefulness, and the zero-calcium subgroup finding was exploratory. Five authors reported employment by Mediwhale, the developer of the retinal AI system.",
+    "claims": [
+      {
+        "claim": "The final cohort included 1,107 participants with a retinal score, coronary calcium data, and coronary CT angiography data.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "The final study population included 1107 individuals (mean age 54±9 years old, 66% male) with Dr. Noon score, CAC and CCTA imaging data available."
+      },
+      {
+        "claim": "Higher retinal scores were associated with more coronary calcium, higher CAD-RADS categories, and greater plaque burden.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "Higher retinal scores were associated with higher CAC, CAD-RADS, and plaque burden categories"
+      },
+      {
+        "claim": "For any coronary atherosclerosis on angiography, the retinal classification had 92.1% sensitivity, 26.5% specificity, and 65.2% negative predictive value.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "For detection of CCTA-defined atherosclerosis (CAD-RADS>0), Dr. Noon score demonstrated sensitivity 92.1%, specificity 26.5%, PPV 69.3%, NPV 65.2%."
+      },
+      {
+        "claim": "The negative predictive value for significant stenosis, defined as CAD-RADS ≥3, was 98.1%, which may partly reflect low disease prevalence.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "the very high NPV for CAD-RADS≥3 (98.1%) may be partly driven by low prevalence of disease"
+      },
+      {
+        "claim": "Three of 161 participants classified as low retinal risk had significant stenosis.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "Among the retinal low risk patients (n=161) who might have been missed if deferred from further imaging in a theoretical triage strategy, there were 55 CADRADS>0 patients, 15 PB≥2 patients and 3 CADRADS≥3 patients."
+      },
+      {
+        "claim": "For CAD-RADS >0, the clinical model had an AUC of 0.779. Adding the retinal score did not significantly improve discrimination (p=0.095); continuous net reclassification improvement was 0.18.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "For the primary outcome of CAD-RADS>0, the clinical model demonstrated good discrimination (AUC=0.779; 95%CI 0.752–0.806), Fig. 1E. Addition of continuous Dr. Noon score resulted in a small increase in discrimination, which did not reach statistical significance (DeLong p=0.095). Compared with the clinical model alone, the combined Dr. Noon model achieved a continuous NRI of 0.18 (95%CI 0.06–0.30)"
+      },
+      {
+        "claim": "In the exploratory zero-calcium subgroup, 402 of 529 participants had moderate or high retinal risk, and 113 of those 402 had atherosclerosis on angiography.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "Among 529 participants with CAC=0, 402 were classified as moderate or high risk by retinal score, and 113 of these had atherosclerosis on CCTA."
+      },
+      {
+        "claim": "The moderate retinal risk category began at 0.3093 on the model's native zero-to-one scale.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "High risk corresponds to a score above 0.4074 and moderate risk to 0.3093–0.4074 on the native 0 to 1 scale"
+      }
+    ],
+    "pmcid": "PMC13914441",
+    "doi": "10.1016/j.ajpc.2026.101803",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13914447": {
+    "sourceHash": "8c83a11082978cb9f7e9225f08c6fc5cd1d31accbe3e4f75d84a57875c2800db",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:32:47.633738+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:32:47.633752+00:00",
+    "transcript": "data/transcripts/PMC13914447-8c83a11082978cb9-4e54f0ae.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "A retrospective chart review at five US sites followed 60 patients with atherosclerotic cardiovascular disease and elevated lipoprotein(a) despite maximally tolerated lipid-lowering drug therapy. In the two years after LA-15 lipoprotein apheresis began versus the two years before, major adverse cardiac event rates were 0.77 versus 2.85 per 100 patient-months, and major adverse non-cardiac event rates were 0.08 versus 1.53. In year one, mean lipoprotein(a) and LDL cholesterol fell about 70% and 71%, respectively, immediately after sessions. Twenty-eight patients had an adverse event; none led to a documented treatment interruption, and no deaths were reported. Few events occurred after treatment began. Without a control group, survival-related biases and intensified care could partly explain the lower rates. The study cannot establish causation or isolate the contribution of lipoprotein(a) lowering. Missing race and ethnicity data limit generalizability, and unit conversion may have introduced measurement imprecision.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. The paper is titled “Real-world cardiovascular and safety outcomes associated with lipoprotein apheresis using the LIPOSORBER L A fifteen system in patients with atherosclerotic cardiovascular disease having elevated lipoprotein a: A retrospective chart review study in the U S,” by Patrick M. Moriarty and colleagues.\n\nThe researchers asked what happened to cardiovascular event rates and lipid levels after patients started apheresis, and what adverse events were documented. They reviewed charts for sixty patients from five U S sites. Patients had established atherosclerotic cardiovascular disease and lipoprotein a levels above sixty milligrams per deciliter despite the most intensive lipid lowering drug therapy they could tolerate. The study compared the same cohort before and after treatment began, without a separate control group.\n\nThe primary outcomes were major adverse cardiac events and major adverse noncardiac events. Across the two years before treatment and the two years after it began, cardiac events fell from forty one to ten, and the rate went from two point eight five to zero point seven seven events per one hundred patient months. Noncardiac events fell from twenty two to one, with rates going from one point five three to zero point zero eight per one hundred patient months. Both pooled comparisons were statistically significant. But for either outcome, the comparison of the second year after initiation with the second year before initiation was not statistically significant. The overall pattern was similar when researchers excluded the first thirty, ninety, or one hundred eighty days after treatment began.\n\nIn the first treatment year, mean lipoprotein a fell about seventy percent immediately after sessions, and mean L D L cholesterol fell about seventy one percent. Those were acute changes, not average reductions between sessions. Twenty eight of sixty patients had an adverse event, and six had a grade three event. No adverse event led to a documented treatment interruption, and no deaths were reported.\n\nFew events occurred after initiation, making the rate estimates uncertain. The before and after design is vulnerable to biases related to survival, and more intensive care around the start of treatment could have contributed to lower event rates. Missing race and ethnicity data limit generalizability, and converting lipoprotein a measurements between units may have introduced imprecision. Because apheresis lowered both lipoprotein a and L D L cholesterol, the study cannot tell how much either change contributed to the observed event rates.\n\nThe findings describe what was observed in this group in U S practice, but they do not establish that apheresis prevented events. For the full results and study methods, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This small retrospective before-and-after study lacked a control group and was susceptible to immortal time and survivorship bias. High event rates before apheresis may have prompted more intensive care at initiation, which could have contributed to lower subsequent rates. Few events after initiation limit precision. Race and ethnicity data were missing for about one-third of patients, limiting generalizability, and converting lipoprotein(a) values from nmol/L to mg/dL may have introduced measurement imprecision. Apheresis lowers several lipoproteins at once, so the study cannot attribute the observed event-rate differences specifically to lipoprotein(a) lowering.",
+    "claims": [
+      {
+        "claim": "The study was a retrospective, non-interventional chart review at five US sites.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "This retrospective, non-interventional, medical chart review study evaluated data of patients who underwent LA during 24 January 2012–02 January 2025 across 5 clinical sites in the US."
+      },
+      {
+        "claim": "The pooled two-year major adverse cardiac event rate was lower after initiation than before: 0.77 versus 2.85 per 100 patient-months.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Across two years of follow-up, MACE incidence rate was significantly lower in the post-index period than in the two years preceding LA initiation (0.77 [95% CI: 0.37–1.42] vs 2.85 [2.04–3.86]; RR: 0.27 (0.12–0.55); −72.9% reduction; p < 0.001)."
+      },
+      {
+        "claim": "The pooled two-year major adverse non-cardiac event rate was lower after initiation than before: 0.08 versus 1.53 per 100 patient-months.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Further, MANCE incidence rate was significantly lower during the first two years of LA treatment initiation versus the prior two years (0.08 [95% CI: 0.00–0.43] vs 1.53 [0.96–2.31]; RR: 0.05 (0.00–0.31); −95.0% reduction; p < 0.001)."
+      },
+      {
+        "claim": "Neither event-rate comparison between the second year before and the second year after initiation was statistically significant.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "P values for MACE: Y + 1 vs Y - 1, <0.001; Y - 2 vs Y + 2, 0.083; Y + 1 & Y + 2 vs Y - 1 & Y - 2, <0.001. P values for MANCE: Y + 1 vs Y - 1, <0.001; Y - 2 vs Y + 2, 0.200; Y + 1 & Y + 2 vs Y - 1 & Y - 2, <0.001."
+      },
+      {
+        "claim": "Event-rate reductions were similar after excluding the first 30, 90, or 180 days of follow-up.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "In sensitivity analyses, the direction and magnitude of reduction of MACE and MANCE incidence rates remained consistent after excluding the first 30, 90, and 180 days of post-index follow-up (Fig. 1D)."
+      },
+      {
+        "claim": "In the first treatment year, mean lipoprotein(a) and LDL cholesterol fell acutely by 70.3% and 71.2%, respectively.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Lp(a) levels decreased acutely from 127.0 ± 42.1 mg/dL to 37.7 ± 10.7 mg/dL (pre-LA to post-LA; p < 0.001) in the first year of LA treatment (−70.3%; Fig. 1E). Similarly, LDL-C levels decreased acutely from 97.8 ± 26.6 mg/dL to 28.2 ± 11.4 mg/dL ( p < 0.001; −71.2%)."
+      },
+      {
+        "claim": "Twenty-eight patients had an adverse event, six had a grade 3 event, and no treatment interruptions due to adverse events or deaths were reported.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Overall, 28 patients (46.7%) had an AE. The most common AEs observed during the post-index period were nausea/vomiting (39.3%) and angina/chest pain (35.7%). Overall, 22 patients had grade 1 AEs, and 19 had higher grade AEs (grade 2, n = 13; grade 3, n = 6). No AEs led to documented treatment interruption, and no deaths were reported."
+      },
+      {
+        "claim": "The findings are descriptive and hypothesis-generating, not definitive evidence of a treatment effect.",
+        "sourceSection": "section-6",
+        "evidenceQuote": "These findings provide descriptive real-world evidence and should be interpreted as hypothesis-generating rather than definitive."
+      }
+    ],
+    "pmcid": "PMC13914447",
+    "doi": "10.1016/j.ajpc.2026.101797",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
