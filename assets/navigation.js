@@ -8,7 +8,7 @@
   });
   // Keep previously generated article and ASPC abstract pages consistent until they are rebuilt.
   document.querySelectorAll('.nav-inner a[href$="videos.html"], footer a[href$="videos.html"]').forEach(link => {
-    if (/^video explainers$/i.test(link.textContent.trim())) link.textContent = 'Research Explainers';
+    if (/^video explainers$/i.test((link.textContent || '').trim())) link.textContent = 'Research Explainers';
   });
   const nav = document.querySelector('.nav-inner');
   const wrap = nav?.closest('.nav-wrap');
