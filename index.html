@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css?v=redesign-1" />
-  <link rel="stylesheet" href="assets/editorial.css?v=reader-tools-1" />
+  <link rel="stylesheet" href="assets/editorial.css?v=issue-selector-1" />
   <meta property="og:title" content="AJPC | American Journal of Preventive Cardiology" />
   <meta property="og:description" content="American Journal of Preventive Cardiology native open-access article reader." />
   <meta property="og:type" content="website" />
@@ -64,26 +64,24 @@
 
   <main id="main"><noscript><div class="container"><p>This library uses JavaScript to load articles and search. You can also <a href="https://www.sciencedirect.com/journal/american-journal-of-preventive-cardiology">browse AJPC on the publisher’s site</a>.</p></div></noscript>
     <section class="issue-hero" aria-labelledby="issueHeroTitle"><div class="container issue-hero-inner">
-      <div class="issue-hero-copy"><p class="issue-dateline"><span>Current issue</span><span id="heroIssueDate">Latest issue</span></p>
+      <div class="issue-hero-copy"><p class="issue-dateline"><span id="heroIssueLabel">Current issue</span><span id="heroIssueDate">Latest issue</span></p>
       <h1 id="issueHeroTitle">Research for cardiovascular prevention.</h1>
       <p class="issue-hero-subtitle">Original research, reviews and expert perspectives to advance the prevention of cardiovascular disease.</p></div>
       <img class="hero-heart" src="assets/heart-line-art.svg" width="300" height="330" alt="" aria-hidden="true" />
     </div></section>
     <section class="latest-section" id="current-issue" aria-labelledby="currentIssueHeading">
       <div class="container issue-layout">
-        <div class="issue-content"><div class="editorial-heading"><h2 id="currentIssueHeading">Current issue</h2><p class="sr-only" id="currentIssueLabel">Current issue</p></div>
-          <div class="issue-type-filters" id="issueTypeFilters" role="group" aria-label="Filter current issue by article type"></div>
+        <div class="issue-content"><div class="editorial-heading"><h2 id="currentIssueHeading">Journal issues</h2></div>
+          <div class="issue-volume-filters" id="issueVolumeFilters" role="group" aria-label="Select journal issue"></div>
+          <p class="issue-selected-label" id="currentIssueLabel" aria-live="polite">Current issue</p>
+          <div class="issue-type-filters" id="issueTypeFilters" role="group" aria-label="Filter selected issue by article type"></div>
           <div class="issue-browse-tools"><label for="issueTopicFilter">Browse by topic</label><select id="issueTopicFilter"><option value="">All topics</option></select><p id="issueResultCount" role="status"></p></div>
           <div class="theme-groups editorial-article-list" id="currentIssueThemes"><p class="feed-status">Loading current issue papers…</p></div>
           <button class="btn btn-outline issue-show-all" id="showIssueArticles" type="button" aria-controls="currentIssueThemes" aria-expanded="false" hidden>Show all research articles</button>
         </div>
         <aside class="issue-sidebar" aria-label="Journal messages, audio, video, and updates">
-          <figure class="editorial-panel journal-cover-panel">
-            <a class="journal-cover-image" href="assets/ajpc-volume-29-cover.png" target="_blank" rel="noopener noreferrer" aria-label="View the October 2026 journal cover at full size"><img src="assets/ajpc-volume-29-cover.png" alt="American Journal of Preventive Cardiology cover, October 2026, Volume 29" width="576" height="768" decoding="async" /></a>
-            <figcaption><div class="kicker">Previous issue cover</div><h2>October 2026</h2><p>Volume 29</p><a class="panel-link" href="index.html?volume=29#library">Browse the October issue <span aria-hidden="true">→</span></a></figcaption>
-          </figure>
           <details class="editorial-panel editor-message-panel" id="editorMessage">
-            <summary><span class="editor-message-heading">Message from the Editor-in-Chief</span><span class="editor-message-name">Khurram Nasir, MD, MSc, MPH</span><span class="editor-message-toggle"><span class="editor-message-label-closed">Read message</span><span class="editor-message-label-open">Close message</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+            <summary class="editor-message-summary"><img class="editor-message-cover" src="assets/ajpc-volume-29-cover.png" alt="American Journal of Preventive Cardiology journal cover" width="576" height="768" decoding="async" /><span class="editor-message-summary-copy"><span class="editor-message-heading">Message from the Editor-in-Chief</span><span class="editor-message-name">Khurram Nasir, MD, MSc, MPH</span><span class="editor-message-toggle"><span class="editor-message-label-closed">Read message</span><span class="editor-message-label-open">Close message</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></span></summary>
             <div class="editor-message-body">
               <p>The <em>American Journal of Preventive Cardiology</em> is committed to advancing the science and practice of cardiovascular prevention. Our goal is to provide a trusted home for rigorous, clinically meaningful, and forward-looking research that improves how cardiovascular disease is predicted, prevented, and treated. As prevention continues to evolve, AJPC aims to bring together investigators, clinicians, educators, and emerging voices across disciplines. We welcome work spanning traditional risk factors, cardiometabolic health, imaging, digital health, artificial intelligence, implementation science, health equity, environmental determinants of cardiovascular health, and new approaches to translating evidence into practice.</p>
               <p>Beyond publishing high-quality research, AJPC seeks to foster discussion, highlight the people and ideas shaping our field, and help translate new discoveries into better cardiovascular health for patients and communities.</p>
@@ -208,7 +206,7 @@
   <script src="assets/article-utils.js?v=reader-tools-1" defer></script>
   <script src="assets/audio-state.js?v=reader-tools-1" defer></script>
   <script src="assets/audio-player.js?v=reader-tools-1" defer></script>
-  <script src="assets/site.js?v=reader-tools-1" defer></script>
+  <script src="assets/site.js?v=issue-selector-1" defer></script>
   <script src="assets/navigation.js?v=press-links-2" defer></script>
   <script src="assets/sidebar.js?v=editor-message-1" defer></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

@@ -149,6 +149,21 @@ class GenerationBudgetTests(unittest.TestCase):
             self.assertEqual(len(json.loads((self.root/generation.STATE_PATH).read_text())['reservations']),2)
             self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
 
+    def test_legacy_independent_review_rejection_is_retried_once_automatically(self):
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            generation.prepare(self.root, self.config, self.batch, 'PMC1')
+            state = json.loads((self.root / generation.STATE_PATH).read_text())
+            state['reservations'][0].update(status='failed', usageSettled=True, usageUsd=.01,
+                failureDetail='Independent source check did not approve the briefing: previously rejected')
+            (self.root / generation.STATE_PATH).write_text(json.dumps(state))
+            result = generation.prepare(self.root, self.config, self.batch)
+            self.assertIn('PMC1', [item['pmcid'] for item in result['items']])
+            state = json.loads((self.root / generation.STATE_PATH).read_text())
+            next_attempt = next(item for item in state['reservations'] if item['pmcid']=='PMC1' and item['status']=='reserved')
+            next_attempt.update(status='failed', usageSettled=True, usageUsd=.01, failureDetail='Narration failed')
+            (self.root / generation.STATE_PATH).write_text(json.dumps(state))
+            self.assertNotIn('PMC1', [item['pmcid'] for item in generation.prepare(self.root, self.config, self.batch)['items']])
+
     def test_supplied_podcast_is_never_replaced_by_a_manual_backfill(self):
         (self.root/'data/podcasts.json').write_text(json.dumps({'PMC1':{'audio':'supplied.mp3'}}))
         with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
@@ -236,6 +251,9 @@ class GenerationBudgetTests(unittest.TestCase):
         self.assertTrue((self.root / episode['audio']).exists())
         self.assertTrue((self.root / episode['transcript']).exists())
         self.assertEqual(json.loads((self.root / generation.STATE_PATH).read_text())['reservations'][0]['status'], 'published')
+        summary = json.loads((self.root / 'data/summaries.json').read_text())[item['pmcid']]
+        self.assertNotIn('independent-source-check', summary['checks'])
+        self.assertIn('exact-source-evidence', summary['checks'])
 
     def test_failed_metadata_publication_rolls_back_episode_and_new_files(self):
         result, item = self.run_mock_generation(fail_metadata=True)
@@ -258,9 +276,34 @@ class UsageTests(unittest.TestCase):
         meter.record(SimpleNamespace(input_tokens=1000,output_tokens=500))
         self.assertEqual(str(meter.usd),'0.007')
         self.assertFalse(meter.pending)
-        meter.begin()
-        with self.assertRaises(ValueError):meter.record(None)
-        self.assertTrue(meter.pending)
+        with self.assertRaisesRegex(ValueError, 'only one'):
+            meter.begin()
+        uncertain = generation.UsageMeter()
+        uncertain.begin()
+        with self.assertRaises(ValueError): uncertain.record(None)
+        self.assertTrue(uncertain.pending)
+
+    def test_draft_generation_uses_one_model_request_and_keeps_evidence_validation(self):
+        article = ContentTests().article()
+        article['authors'] = [{'display': 'Jane Smith'}]
+        intro = content.OPENING + ' ' + content.DISCLOSURE + ' We discuss A study by Jane Smith. '
+        script = intro + 'Evidence ' * (470 - len(intro.split()) - len(content.CLOSING.split())) + content.CLOSING
+        draft = {'summary': 'Summary ' * 60, 'script': script, 'limitations': 'Observational data.',
+                 'claims': [{'claim':'Source finding', 'sourceSection':'section-1', 'evidenceQuote':article['sections'][0]['blocks'][0]['text']}] * 3}
+        config = json.loads((ROOT / 'config/podcasts.json').read_text())
+        client = Mock()
+        client.responses.create.return_value = SimpleNamespace(status='completed', output_text=json.dumps(draft),
+            usage=SimpleNamespace(input_tokens=1000, output_tokens=500))
+        meter = generation.UsageMeter()
+        with patch.dict(os.environ, {'RUNNER_TEMP': ''}):
+            result = generation.create_draft(client, article, config, meter)
+        self.assertEqual(result['script'], script)
+        self.assertEqual(meter.requests, 1)
+        client.responses.create.assert_called_once()
+        draft['claims'][0]['evidenceQuote'] = 'This quote does not exist in the source article.'
+        client.responses.create.return_value.output_text = json.dumps(draft)
+        with patch.dict(os.environ, {'RUNNER_TEMP': ''}), self.assertRaisesRegex(ValueError, 'exact supporting quote'):
+            generation.create_draft(client, article, config, generation.UsageMeter())
 
 
 class RevisionInputTests(unittest.TestCase):

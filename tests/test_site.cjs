@@ -14,7 +14,7 @@ async function page(hash = '', options = {}) {
     },
     appendChild() {}, scrollIntoView(options) { this.scrollOptions = options; }, insertAdjacentHTML(position, html) { this.innerHTML += html; } });
   const ids = Object.fromEntries(['currentIssueThemes', 'currentIssueLabel', 'libraryGrid', 'libraryCount',
-    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate', 'showIssueArticles', 'currentIssueHeading'].map(id => [id, element()]));
+    'librarySearch', 'topicFilter', 'volumeFilter', 'yearFilter', 'mediaFilter', 'sortOrder', 'loadMoreArticles', 'libraryRange', 'libraryPaging', 'resetFilters', 'globalSearch', 'globalSearchInput', 'library', 'libraryStatus', 'issueVolumeFilters', 'issueTypeFilters', 'issueTopicFilter', 'issueResultCount', 'heroIssueDate', 'heroIssueLabel', 'showIssueArticles', 'currentIssueHeading'].map(id => [id, element()]));
   const nav = element();
   const topic = element();
   topic.dataset = { topic: 'Lipids & Atherosclerosis' };
@@ -31,7 +31,7 @@ async function page(hash = '', options = {}) {
     { pmcid: 'PMC1', title: 'Current lipid research', volume: '30', theme: 'Lipids & Atherosclerosis' },
     { pmcid: 'PMC2', title: 'Future diabetes research', volume: '31', theme: 'Obesity & Metabolism' },
   ];
-  const data = { articles, currentVolume: '30', currentIssueDate: '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
+  const data = { articles, currentVolume: options.currentVolume || '30', currentIssueDate: options.currentIssueDate || '2026-12-01', forthcomingVolumes: ['31'], generatedAt: '2026-12-05T16:34:00Z' };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/site.js'), 'utf8'), {
     document, window, Intl, Date, URLSearchParams, console: { ...console, error() {} },
     fetch: async url => ({ ok: !options.failIndex || url.includes('podcasts'), status: 503, json: async () => url.includes('podcasts') ? (options.podcasts || {}) : data }),
@@ -156,6 +156,45 @@ test('current issue excludes forthcoming articles and labels its collection date
   assert.equal(ids.currentIssueLabel.textContent, 'Volume 30 · December 2026');
   assert.equal(ids.libraryStatus.textContent, '');
   assert.equal(ids.libraryStatus.hidden, true);
+});
+
+test('issue picker defaults to January, shows four adjacent issues, and filters each selected issue', async () => {
+  const articles = [
+    {pmcid:'PMC29',title:'October archive',articleType:'Research Article',volume:'29',issueDate:'2026-10-01'},
+    {pmcid:'PMC30',title:'December research',articleType:'Research Article',volume:'30',issueDate:'2026-12-01',published:'2026-09-01'},
+    {pmcid:'PMC31',title:'January research',articleType:'Research Article',volume:'31',issueDate:'2027-01-01',published:'2026-11-01',theme:'Lipids'},
+    {pmcid:'PMC32',title:'February editorial',articleType:'Editorial',volume:'32',issueDate:'2027-02-01',published:'2026-10-01'},
+    {pmcid:'PMC33',title:'March research',articleType:'Research Article',volume:'33',issueDate:'2027-03-01',published:'2026-12-01'}
+  ];
+  const {ids} = await page('', {articles,currentVolume:'31',currentIssueDate:'2027-01-01'});
+  assert.match(ids.issueVolumeFilters.innerHTML,/December 2026/);
+  assert.match(ids.issueVolumeFilters.innerHTML,/January 2027/);
+  assert.match(ids.issueVolumeFilters.innerHTML,/February 2027/);
+  assert.match(ids.issueVolumeFilters.innerHTML,/March 2027/);
+  assert.doesNotMatch(ids.issueVolumeFilters.innerHTML,/October 2026/);
+  assert.match(ids.issueVolumeFilters.innerHTML,/data-issue-volume="31" aria-pressed="true"/);
+  assert.match(ids.currentIssueThemes.innerHTML,/January research/);
+  assert.match(ids.currentIssueThemes.innerHTML,/Issue: January 2027/);
+  assert.match(ids.currentIssueThemes.innerHTML,/2027;31/);
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/December research|February editorial|March research/);
+  ids.issueTopicFilter.value = 'Lipids';
+  ids.issueVolumeFilters.listeners.click({target:{closest:()=>({dataset:{issueVolume:'32'}})}});
+  assert.match(ids.currentIssueThemes.innerHTML,/February editorial/);
+  assert.doesNotMatch(ids.currentIssueThemes.innerHTML,/January research/);
+  assert.equal(ids.currentIssueLabel.textContent,'Volume 32 · February 2027');
+  assert.equal(ids.heroIssueLabel.textContent,'Selected issue');
+  assert.equal(ids.issueTopicFilter.value,'');
+  assert.match(ids.issueTypeFilters.innerHTML,/Editorials \(1\)/);
+  ids.issueVolumeFilters.listeners.click({target:{closest:()=>({dataset:{issueVolume:'33'}})}});
+  assert.match(ids.currentIssueThemes.innerHTML,/March research/);
+  assert.match(ids.issueTypeFilters.innerHTML,/Research \(1\)/);
+});
+
+test('journal cover appears beside the editor message without an outdated issue caption', () => {
+  const html=fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  assert.match(html, /<summary class="editor-message-summary"><img class="editor-message-cover"/);
+  assert.doesNotMatch(html, /Previous issue cover|Browse the October issue/);
+  assert.match(html, /id="issueVolumeFilters"/);
 });
 
 test('issue expansion toggles controls without rebuilding existing players', async () => {

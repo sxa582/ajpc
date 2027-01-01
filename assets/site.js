@@ -83,9 +83,17 @@
   }
 
   let issueArticles = [];
+  let issueData = null;
+  let visibleIssues = [];
+  let selectedIssueVolume = '';
   let issueType = '';
   let issueExpanded = false;
   const initialIssueCount = 8;
+  const issueMonth = value => {
+    const date = value ? new Date(`${value}T00:00:00Z`) : null;
+    return date && !Number.isNaN(date.valueOf())
+      ? new Intl.DateTimeFormat('en-US', {month:'long', year:'numeric', timeZone:'UTC'}).format(date) : '';
+  };
   const typeLabels = { 'Research Article':'Research', 'Review Article':'Reviews', 'Editorial':'Editorials', 'Brief Report':'Brief reports', 'Discussion':'Discussion', 'Letter':'Letters' };
   const arrowIcon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
   const playIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg>';
@@ -115,7 +123,8 @@
     }
     container.innerHTML = papers.map(article => {
       const panelId = abstractId(article, 'issue');
-      const year = (article.published || '').slice(0, 4);
+      const year = (article.issueDate || article.published || '').slice(0, 4);
+      const assignedIssue = issueMonth(article.issueDate) || issueMonth(visibleIssues.find(issue => issue.volume === selectedIssueVolume)?.date);
       const citation = [year, article.volume].filter(Boolean).join(';') + (article.articleNumber ? `:${article.articleNumber}` : '');
       const open = /^CC BY(?:-NC(?:-ND)?)? (?:3|4)\.0$/.test(article.license || '');
       return `<article class="theme-paper">
@@ -123,6 +132,7 @@
         <div class="paper-title-row"><h3 class="paper-title"><a href="${articleURL(article)}">${escapeHTML(article.title)}</a></h3>${podcastButton(article, 'issue')}</div>
         <p class="paper-byline">${escapeHTML(byline(article))}</p>
         <div class="paper-publication"><div class="paper-citation"><span><cite>AJPC.</cite> ${escapeHTML(citation)}</span>
+          ${assignedIssue ? `<span class="paper-issue-date">Issue: ${escapeHTML(assignedIssue)}</span>` : ''}
           ${open ? '<span class="open-access"><svg class="icon" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8V5a3 3 0 0 1 6 0"/><rect x="3" y="8" width="10" height="9" rx="1"/><path d="M8 11v3"/></svg>Open access</span>' : ''}</div>
           <div class="paper-row-actions"><button class="abstract-toggle-link" type="button" data-abstract-target="${escapeHTML(panelId)}" aria-expanded="false" aria-controls="${escapeHTML(panelId)}">Show abstract</button><a class="view-article" href="${articleURL(article)}">View article ${arrowIcon}</a></div>
         </div>
@@ -135,14 +145,50 @@
   function renderCurrentIssue(data) {
     const container = document.getElementById('currentIssueThemes');
     if (!container || !Array.isArray(data.articles)) return;
-    const issueDate = data.currentIssueDate ? new Date(`${data.currentIssueDate}T00:00:00Z`) : null;
-    const month = issueDate && !Number.isNaN(issueDate.valueOf())
-      ? new Intl.DateTimeFormat('en-US', { month:'long', year:'numeric', timeZone:'UTC' }).format(issueDate) : '';
+    issueData = data;
+    const volumes = new Map();
+    for (const article of data.articles) {
+      const volume = String(article.volume || '');
+      if (!/^\d+$/.test(volume)) continue;
+      const date = article.issueDate || (volume === String(data.currentVolume) ? data.currentIssueDate : '');
+      if (!volumes.has(volume) || (!volumes.get(volume).date && date)) volumes.set(volume, {volume, date});
+    }
+    const allIssues = [...volumes.values()].sort((a,b) => Number(a.volume) - Number(b.volume));
+    if (!allIssues.length) {
+      container.innerHTML = '<p class="feed-status">No issue-indexed articles are available yet.</p>';
+      return;
+    }
+    let currentIndex = allIssues.findIndex(issue => issue.volume === String(data.currentVolume));
+    if (currentIndex < 0) currentIndex = allIssues.length - 1;
+    const start = Math.max(0, Math.min(currentIndex - 1, allIssues.length - 4));
+    visibleIssues = allIssues.slice(start, start + 4);
+    const current = allIssues[currentIndex];
+    const buttons = document.getElementById('issueVolumeFilters');
+    if (buttons) buttons.innerHTML = visibleIssues.map(issue => {
+      const month = issueMonth(issue.date) || `Volume ${issue.volume}`;
+      const currentLabel = issue.volume === current.volume ? 'Current · ' : '';
+      return `<button type="button" data-issue-volume="${escapeHTML(issue.volume)}" aria-pressed="${issue.volume === current.volume}" aria-controls="currentIssueThemes"><span>${escapeHTML(month)}</span><small>${escapeHTML(currentLabel + (issue.date ? 'Volume ' + issue.volume : ''))}</small></button>`;
+    }).join('');
+    selectIssue(current.volume);
+    renderFeaturedBriefing();
+  }
+
+  function selectIssue(volume) {
+    const issue = visibleIssues.find(candidate => candidate.volume === volume);
+    if (!issue || !issueData) return;
+    const container = document.getElementById('currentIssueThemes');
+    container?.querySelectorAll('audio').forEach(audio => audio.pause());
+    selectedIssueVolume = issue.volume;
+    issueExpanded = false;
+    const month = issueMonth(issue.date);
     const label = document.getElementById('currentIssueLabel');
-    if (label) label.textContent = `Volume ${data.currentVolume}${month ? ` · ${month}` : ''}`;
+    if (label) label.textContent = `Volume ${issue.volume}${month ? ` · ${month}` : ''}`;
     const heroDate = document.getElementById('heroIssueDate');
-    if (heroDate) heroDate.textContent = [month, data.currentVolume ? `Volume ${data.currentVolume}` : ''].filter(Boolean).join(' / ');
-    issueArticles = data.currentVolume ? data.articles.filter(article => String(article.volume || '') === String(data.currentVolume)) : [];
+    if (heroDate) heroDate.textContent = [month, `Volume ${issue.volume}`].filter(Boolean).join(' / ');
+    const heroLabel = document.getElementById('heroIssueLabel');
+    if (heroLabel) heroLabel.textContent = issue.volume === String(issueData.currentVolume) ? 'Current issue' : 'Selected issue';
+    document.querySelectorAll('[data-issue-volume]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.issueVolume === issue.volume)));
+    issueArticles = issueData.articles.filter(article => String(article.volume || '') === issue.volume);
     const articleOrder = ['Research Article','Review Article','Brief Report','Editorial','Discussion','Letter'];
     issueArticles.sort((a,b) => {
       const rank = article => articleOrder.includes(article.articleType) ? articleOrder.indexOf(article.articleType) : 100;
@@ -158,10 +204,15 @@
     if (topicFilter) {
       const topics = [...new Set(issueArticles.map(article => article.theme).filter(Boolean))].sort();
       topicFilter.innerHTML = '<option value="">All topics</option>' + topics.map(topic => `<option value="${escapeHTML(topic)}">${escapeHTML(topic)}</option>`).join('');
+      topicFilter.value = '';
     }
     renderIssueRows();
-    renderFeaturedBriefing();
   }
+
+  document.getElementById('issueVolumeFilters')?.addEventListener('click', event => {
+    const button = event.target.closest('[data-issue-volume]');
+    if (button && button.dataset.issueVolume !== selectedIssueVolume) selectIssue(button.dataset.issueVolume);
+  });
 
   document.getElementById('issueTypeFilters')?.addEventListener('click', event => {
     const button = event.target.closest('[data-issue-type]');
