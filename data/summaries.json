@@ -1738,5 +1738,67 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13920645": {
+    "sourceHash": "93f0bb5415f5f116fab45886018a636207d4d5e1213e209dacbd0c2878d5700b",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T16:02:13.153095+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T16:02:13.153111+00:00",
+    "transcript": "data/transcripts/PMC13920645-93f0bb5415f5f116-0f5b9f3c.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In a U.S. claims-based observational study of 544,103 adults with atherosclerotic cardiovascular disease and prior statin use, starting and remaining on evolocumab rather than ezetimibe, while maintaining baseline statin-use status, was associated with a 20% lower hazard of first fatal or nonfatal myocardial infarction (hazard ratio, 0.80; 95% CI, 0.70–0.91). Among the 41.4% with a recorded baseline LDL cholesterol value, estimated 4-year risks were 5.88% versus 7.76%, respectively. Median follow-up was only 4.3 months with evolocumab and 5.8 months with ezetimibe, so the 4-year estimates should not be read as outcomes observed over four years for most patients. The full-cohort hazard ratio used a calibration method that assumes the estimated bias from omitting LDL cholesterol applies to patients without a recorded value after accounting for measured differences. Treatment was not randomized, and residual confounding remains possible. The findings add a direct comparison from routine care but do not establish that evolocumab caused the lower hazard.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today's article is titled “Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with atherosclerotic cardiovascular disease: an active-comparator new-user study,” by Nihar Desai and colleagues.\n\nThe authors asked whether adults with established cardiovascular disease were less likely to have a heart attack if they started evolocumab rather than ezetimibe. Earlier trials directly compared how much the two drugs lowered low-density lipoprotein cholesterol, or LDL cholesterol, but did not compare cardiovascular outcomes.\n\nThe researchers used United States insurance claims and linked lab data to compare new users of the two drugs. The study was designed to emulate a trial, but treatment was not randomly assigned. All participants had used a statin at some point, though not everyone was taking one when they started the study drug. The main analysis compared patients who stayed on their starting drug and did not start or stop a statin. The researchers used statistical weighting to account for measured differences between groups and for why follow-up ended.\n\nThe primary outcome was the first fatal or nonfatal heart attack during follow-up. Compared with ezetimibe, evolocumab was associated with a twenty percent lower hazard of that outcome. The hazard ratio was zero point eight zero, with a ninety-five percent confidence interval from zero point seven zero to zero point nine one. Among patients with a recorded starting LDL cholesterol value, the estimated four-year risk was five point eight eight percent with evolocumab and seven point seven six percent with ezetimibe.\n\nBut the typical patient was followed for much less than four years. Median follow-up was four point three months with evolocumab and five point eight months with ezetimibe. Starting LDL cholesterol was missing for more than half the cohort, and the overall estimate assumes the correction for missing values carries over from patients with recorded results after accounting for measured differences.\n\nThe association was similar when follow-up continued despite changes in statin use. It was stronger in the prespecified subgroup already taking a statin at the start. Five of six checks for hidden bias found no clear difference, though shingles vaccination was more common in the evolocumab group after adjustment. Those checks cannot rule out unmeasured differences. Claims also show that a drug was dispensed, not whether it was taken. Amgen funded the study and participated in its design, analysis, and interpretation.\n\nThe study adds a direct comparison from routine care for two options when statins alone do not get LDL cholesterol to goal. It does not prove that one drug prevented more heart attacks than the other. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a nonrandomized comparison. Weighting balanced measured characteristics, but claims incompletely capture factors such as statin intolerance, insurance denials, and prior failure to reach LDL cholesterol goals. Five of six negative-control confidence intervals included the null; the non-null shingles vaccination result and the limited scope of these checks mean residual confounding cannot be ruled out. Baseline LDL cholesterol was missing for 58.6%; the full-cohort hazard ratio depends on whether the bias correction derived from patients with measured LDL cholesterol applies to patients without it after reweighting. Median follow-up was 4.3 months with evolocumab and 5.8 months with ezetimibe, well short of the 48-month risk horizon. Dispensing claims do not confirm adherence, and heart attacks were identified using claims codes or a claims-based mortality algorithm. Amgen funded the study, and its employees were involved in design, data collection, analysis, interpretation, article review, and the decision to submit.",
+    "claims": [
+      {
+        "claim": "Among 544,103 eligible patients, 64,421 started evolocumab and 479,682 started ezetimibe.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "Among 544,103 eligible patients with ASCVD, 64,421 initiated evolocumab and 479,682 initiated ezetimibe."
+      },
+      {
+        "claim": "The calibrated full-cohort hazard ratio for first fatal or nonfatal myocardial infarction with evolocumab versus ezetimibe was 0.80 (95% CI, 0.70–0.91).",
+        "sourceSection": "section-13",
+        "evidenceQuote": "The HR estimate for the overall study cohort, combining the fully adjusted estimate in the complete-LDL-C cohort and the estimate calibrated for missing LDL-C in the incomplete-LDL-C cohort, yielded an HR of 0.80 (95% CI: 0.70–0.91) (Fig. 4A)."
+      },
+      {
+        "claim": "Among patients with recorded baseline LDL cholesterol, weighted 48-month risks of fatal or nonfatal myocardial infarction were 5.88% with evolocumab and 7.76% with ezetimibe.",
+        "sourceSection": "section-13",
+        "evidenceQuote": "In the complete-LDL-C cohort, the weighted cumulative risk of fatal or nonfatal MI at 48 months was 5.88% (95% CI: 4.77%–7.00%) among patients initiating evolocumab and 7.76% (95% CI: 7.31%–8.20%) among patients initiating ezetimibe (Fig. 3A)."
+      },
+      {
+        "claim": "Median follow-up was 4.3 months with evolocumab and 5.8 months with ezetimibe.",
+        "sourceSection": "section-13",
+        "evidenceQuote": "Median follow-up was 4.3 months (Q1–Q3, 2.4–10.5) and 5.8 months (Q1–Q3, 2.9–14.6), respectively."
+      },
+      {
+        "claim": "Baseline LDL cholesterol was recorded for 41.4% of patients and missing for 58.6%.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "Baseline LDL-C was available for 41.4% of patients (complete-LDL-C cohort) and unavailable for 58.6% (incomplete-LDL-C cohort)."
+      },
+      {
+        "claim": "Keeping patients in follow-up after changes in statin use gave a similar myocardial infarction hazard ratio of 0.79 (95% CI, 0.72–0.87).",
+        "sourceSection": "section-14",
+        "evidenceQuote": "those initiating evolocumab as compared to initiating ezetimibe had a similarly lower hazard of fatal or nonfatal MI (HR, 0.79; 95% CI: 0.72–0.87)"
+      },
+      {
+        "claim": "In the prespecified subgroup taking statins at treatment initiation, the association was numerically stronger (hazard ratio, 0.63; 95% CI, 0.54–0.75).",
+        "sourceSection": "section-15",
+        "evidenceQuote": "In the prespecified subgroup analysis, restricting the study population to only those receiving statin therapy at index, patients initiating evolocumab (N = 35,688) as compared to initiating ezetimibe (N = 365,630) had a lower hazard of fatal or nonfatal MI (HR, 0.63; 95% CI: 0.54–0.75)"
+      },
+      {
+        "claim": "Five of six negative-control confidence intervals included the null; shingles vaccination was the exception (hazard ratio, 1.16; 95% CI, 1.03–1.30).",
+        "sourceSection": "section-12",
+        "evidenceQuote": "Of the six NCOs across three domains of confounding, five had 95% CIs that included the null; although herpes zoster vaccination showed a non-null association (HR, 1.16; 95% CI, 1.03–1.30)"
+      }
+    ],
+    "pmcid": "PMC13920645",
+    "doi": "10.1016/j.ajpc.2026.102577",
+    "checks": [
+      "exact-source-evidence",
+      "independent-source-check",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }

@@ -1718,7 +1718,11 @@
       "sourceHash": "93f0bb5415f5f116fab45886018a636207d4d5e1213e209dacbd0c2878d5700b",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.072856,
+      "inputTokens": 23953,
+      "outputTokens": 2495
     },
     {
       "id": "d90d07632300490db67b25869831414a",
@@ -1726,7 +1730,13 @@
       "sourceHash": "2a24aff0b12b0e2ac122a48541495f4c1a500271d6eae20db22159a5cf178227",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "Independent source check did not approve the briefing: The narration says the difference in perceived susceptibility to dementia versus cardiovascular disease “did not translate into” higher willingness to pay. The study reported that perception difference and separately found no significant difference in willingness to pay across messages, but it did not test whether perceived susceptibility influenced willingness to pay. Present these findings separately.",
+      "usageSettled": true,
+      "usageUsd": 0.054614,
+      "inputTokens": 17322,
+      "outputTokens": 1997
     }
   ]
 }
