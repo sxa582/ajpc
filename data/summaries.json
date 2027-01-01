@@ -2048,5 +2048,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914471": {
+    "sourceHash": "45be30e2ff53de5f4ae79edb68fc21a657a17680e5bdec1bbfd0ceb6b17887be",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:18:47.354847+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:18:47.354886+00:00",
+    "transcript": "data/transcripts/PMC13914471-45be30e2ff53de5f-fde16c07.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This retrospective external validation tested an unchanged chest X-ray AI score in 10,132 MIMIC adults younger than 60 without recorded baseline cardiovascular disease. Over a median 3.8 years, 7.5% developed atherosclerotic cardiovascular disease, heart failure, or atrial fibrillation. At the top-decile cutoff, the image score had higher positive predictive value than age alone for the composite (20.2% vs 15.5%) and heart failure (12.6% vs 7.4%). Among adults with PREVENT-HF risk below 5%, heart failure was recorded in 9.3% of the highest-scoring tenth versus 2.8% of the remaining 90%; the flag captured 27.2% of observed heart failure events. In patients with complete, valid inputs, the image score did not significantly outperform PREVENT-HF at the top-decile cutoff, and adding it to clinical equations did not establish incremental predictive value. This hospital-based study used diagnosis codes and encounter-dependent follow-up, and clinical-score comparisons involved selected subsets. The raw score was not calibrated for individual five-year risk. It is a potential prompt for formal assessment, not a replacement for validated equations; clinical benefit remains unproven.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday's paper is titled “Chest X-ray artificial intelligence for cardiovascular risk flagging in younger patients: An AI-CVD study within the Medical Information Mart for Intensive Care, MIMIC,” by Hamed Zarei and colleagues. The question was whether a chest X-ray already taken for another reason could help flag younger adults who might otherwise miss a formal cardiovascular risk assessment.\n\nThis was a retrospective observational study, not a trial. The team tested an existing image score without retraining it, using upright chest X-rays from ten thousand one hundred thirty-two adults younger than sixty with no recorded cardiovascular disease at baseline. Outcome tracking started one hundred eighty days after the X-ray. Over a median follow-up of three point eight years, seven point five percent had a recorded event in the combined outcome: atherosclerotic cardiovascular disease, heart failure, or atrial fibrillation.\n\nAcross cutoffs, the image score did better than age alone at balancing how often a flag was correct against how many cases it captured. The area under the precision recall curve was zero point one seven zero versus zero point one three two for the combined outcome, and zero point one one nine versus zero point zero six four for heart failure. At the prespecified top ten percent cutoff for each predictor, twenty point two percent of people flagged by the image score had a combined event, versus fifteen point five percent flagged by age. For heart failure, those figures were twelve point six versus seven point four percent.\n\nAmong people whose PREVENT heart failure estimate was below five percent, heart failure was recorded in nine point three percent of the highest-scoring tenth by X-ray, versus two point eight percent of the remaining ninety percent. That flag captured just over a quarter of observed heart failure events in this group.\n\nBut in the subset with complete, valid inputs for PREVENT, the heart failure event rate among those flagged was ten point seven percent for the X-ray score versus twelve point one percent for PREVENT, a difference that was not statistically significant. Adding the image score to established clinical equations did not show a statistically significant improvement in predictive performance.\n\nThis hospital-based cohort may not represent people undergoing routine prevention assessment. Outcomes came from diagnosis codes, follow-up depended on observable encounters, and patients with valid clinical scores differed from those without them. The raw image score was not calibrated as a five-year probability. The potential use is to prompt formal assessment, not to replace validated risk equations. Whether flagging improves care still needs prospective testing. For the full methods and results, see the original paper.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was a retrospective study of adults with eligible upright chest radiographs in a hospital-based database, so event rates and positive predictive values may not generalize to asymptomatic screening populations. Outcomes were identified from diagnosis codes rather than prospectively adjudicated, and events outside observable MIMIC encounters could be missed. Clinical risk equations could be compared only in subsets with complete, in-range inputs; those patients were systematically older and differed in other baseline characteristics. The frozen score was originally developed for cardiovascular mortality in an older population and was not recalibrated for five-year risk in this cohort. Incremental predictive value was not established, and the study did not prospectively test whether acting on the flag improves care or outcomes.",
+    "claims": [
+      {
+        "claim": "The primary cohort included 10,132 adults younger than 60, and 756 (7.5%) developed the composite outcome over a median 3.8 years.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among 10,132 patients (mean age 40.9 ± 12.0 years; 39.3% male), 756 (7.5%) developed Total CVD (atherosclerotic cardiovascular disease [ASCVD], heart failure [HF], or atrial fibrillation [AF]) over a median 3.8 years."
+      },
+      {
+        "claim": "The image score had higher area under the precision-recall curve than age alone for the composite and for heart failure.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "CXR CVD-Risk had higher AUPRC than age for Total CVD (0.170 vs 0.132) and HF (0.119 vs 0.064)."
+      },
+      {
+        "claim": "At the prespecified top-decile cutoff, the image score had higher positive predictive value than age alone for the composite and for heart failure.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "At the prespecified top-decile threshold, positive predictive value (PPV) was 20.2% versus 15.5% for age for Total CVD ( p < 0.001) and 12.6% versus 7.4% for HF ( p < 0.001)."
+      },
+      {
+        "claim": "Among adults with PREVENT-HF risk below 5%, the top image-score decile had a 9.3% observed heart failure event rate versus 2.8% in the bottom 90% and captured 27.2% of observed events.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among patients with PREVENT-HF <5%, the CXR CVD-Risk top decile had a 9.3% HF event rate versus 2.8% in the bottom 90% (RR 3.35, 95% CI 2.46–4.58), capturing 27.2% of HF events while flagging 10%."
+      },
+      {
+        "claim": "In the complete, range-valid heart failure subset, top-decile positive predictive value was 10.7% for the image score and 12.1% for PREVENT-HF; the difference was not statistically significant.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Within complete, range-valid clinical-model subsets, PPV for HF at the top-decile threshold was 10.7% (95% CI, 8.5–13.5) for CXR CVD-Risk and 12.1% (95% CI, 9.7–15.0) for PREVENT-HF ( p = 0.350)."
+      },
+      {
+        "claim": "Adding the image score to established clinical equations did not demonstrate statistically significant incremental predictive performance.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Adding CXR CVD-Risk to the clinical equations also did not demonstrate statistically significant incremental performance"
+      },
+      {
+        "claim": "The raw score is an investigational flag, not a calibrated absolute-risk estimate or a replacement for clinical equations; prospective studies are needed to establish utility.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "CXR CVD-Risk should be interpreted as an opportunistic flag to prompt further cardiovascular risk assessment, not as a calibrated absolute-risk estimate or a substitute for validated clinical risk equations; prospective studies with prespecified thresholds, a defined downstream action, and calibration to the intended-use population will be required to establish clinical utility."
+      },
+      {
+        "claim": "Hospital-based sampling, coded outcomes, encounter-dependent follow-up, and selection into complete-input subsets limit interpretation.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "First, MIMIC is a hospital-based database, and patients undergoing PA chest radiography are not representative of a general asymptomatic primary-prevention population. Observed event rates and PPVs are therefore specific to this population and should not be extrapolated directly to population screening settings. Second, cardiovascular outcomes were identified from routinely collected diagnosis codes rather than prospective adjudication. Post-CVD mortality is a derived endpoint requiring an incident cardiovascular event followed by death and does not represent adjudicated cardiovascular mortality. Third, follow-up in MIMIC depends on subsequent observable healthcare encounters. Although encounter-density analyses showed essentially no attenuation of the association between CXR CVD-Risk and outcomes after adjustment for healthcare utilization, these analyses address only one potential mechanism of surveillance bias and cannot exclude all differential outcome ascertainment. Fourth, patients with complete inputs for PREVENT-ASCVD, PREVENT-HF, and CHARGE-AF differed substantially from patients excluded from these comparisons because of missing or out-of-range inputs, limiting generalizability of the clinical-model comparisons."
+      }
+    ],
+    "pmcid": "PMC13914471",
+    "doi": "10.1016/j.ajpc.2026.101839",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13914443": {
+    "sourceHash": "6b35f732c23f7b95e20239ee6a12bf418a3e663266bdbf47ccc6d80afa7cc161",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:21:26.220743+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:21:26.220757+00:00",
+    "transcript": "data/transcripts/PMC13914443-6b35f732c23f7b95-a939b7ee.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This systematic review and meta-analysis pooled 19 observational studies involving 8,509 people with familial hypercholesterolemia (FH) or severe hypercholesterolemia (SH, defined as LDL cholesterol of at least 190 mg/dL). A coronary artery calcium (CAC) score of zero was more common in SH than FH, though the difference was borderline (51% vs. 39%; p = 0.05). Scores of 1–100 did not differ significantly (36% vs. 34%); scores above 100 were less common in SH (14% vs. 27%). In five studies with 3,565 participants and a mean follow-up of 5.7 years, pooled atherosclerotic cardiovascular event rates were 2.06 with CAC of zero versus 25.49 with any CAC, per 1,000 person-years. Prevalence varied substantially across studies. Few events occurred in the zero-score subgroups, limiting comparisons between FH and SH. Selection, potential misclassification, and differences in baseline risk and treatment limit interpretation. A zero score did not mean zero risk, and the review did not establish whether using CAC scores to guide treatment improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday we’re covering “Coronary artery calcification and cardiovascular events in familial and severe hypercholesterolemia: A systematic review and meta-analysis,” by Reed Mszar and colleagues. The authors asked two questions. How much calcium is detectable in the coronary arteries of people with familial hypercholesterolemia compared with those with severe hypercholesterolemia? And how often do cardiovascular events occur in people with and without detectable calcium?\n\nThe review pooled nineteen observational studies with eight thousand five hundred nine participants. About forty percent had heterozygous familial hypercholesterolemia diagnosed by clinical criteria or genetic testing. The rest were in the severe hypercholesterolemia group, defined by an LDL cholesterol level of at least one hundred ninety milligrams per deciliter. The authors pooled the proportions in three calcium score ranges: zero, one through one hundred, and above one hundred.\n\nOverall, the pooled estimate for a score of zero was forty-four percent. It was fifty-one percent in the severe group and thirty-nine percent in the familial group, a borderline statistical difference. The proportion with scores from one through one hundred did not differ significantly: thirty-six percent in the severe group and thirty-four percent in the familial group. Scores above one hundred were less common in the severe group, at fourteen percent, than in the familial group, at twenty-seven percent. These proportions varied substantially across studies.\n\nThe cardiovascular event analysis used five studies with three thousand five hundred sixty-five participants, followed for an average of five point seven years. The pooled rate of atherosclerotic cardiovascular events, including outcomes such as heart attack and stroke, was two point zero six per thousand person-years with a calcium score of zero, versus twenty-five point four nine with any detectable calcium. That difference was statistically significant.\n\nThe comparisons between the familial and severe groups within each calcium category were less certain. Among people with a score of zero, there were only seven events in the familial group and thirteen in the severe group. The groups also differed in age, risk factors, and statin use, and some people with familial hypercholesterolemia may have been misclassified. Participants came from selected imaging cohorts, so the results may not apply to the broader population.\n\nThe clinical takeaway is that calcium scores helped distinguish groups with different event rates over the follow-up period. But a score of zero did not mean zero risk, and these observational studies did not establish whether using calcium scores to guide treatment improves outcomes. For the full analysis and its limitations, read the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "All included studies were observational. CAC prevalence showed substantial between-study heterogeneity, and participant selection and confounding were common sources of potential bias. Age, cardiovascular risk factors, and statin use differed between groups, and some people with FH may have been misclassified as having SH. The event analysis included only five studies; among participants with CAC of zero, only 7 events occurred in FH and 13 in SH, making subgroup comparisons uncertain. Selected imaging cohorts and intensive lipid care limit generalizability. The analysis did not establish that CAC-guided treatment improves outcomes.",
+    "claims": [
+      {
+        "claim": "The review included 19 studies and 8,509 participants.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "A total of 19 studies ( n = 8509 individuals) were included"
+      },
+      {
+        "claim": "All included studies were observational, and five contributed to the ASCVD event meta-analysis.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "All studies had baseline data on CAC scores and used observational study designs. In total, 8 studies reported data on ASCVD events and/or mortality outcomes, of which 5 were included in our meta-analysis of ASCVD events."
+      },
+      {
+        "claim": "Pooled CAC of zero was 44% overall, 51% in SH, and 39% in FH; the group difference was borderline.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "The pooled prevalence of CAC=0 was 44% (SH: 51% vs. FH: 39%, p = 0.05)"
+      },
+      {
+        "claim": "CAC of 1–100 did not differ significantly between SH and FH; CAC above 100 was less common in SH.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "the prevalence of CAC 1–100 was 34% (SH: 36% vs. FH: 34%, p = 0.58) and 23% for CAC > 100 (SH: 14% vs. FH: 27%, p = 0.02)."
+      },
+      {
+        "claim": "In the pooled event analysis, the rate was 2.06 per 1,000 person-years with CAC of zero versus 25.49 with any CAC.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Individuals with CAC = 0 had a lower ASCVD event rate (per 1000 person-years) (2.06 [95% CI, 0.68–4.01]) compared to those with CAC > 0 (25.49 [95% CI, 18.14–34.02]) ( p < 0.001)."
+      },
+      {
+        "claim": "Pooled CAC prevalence estimates showed substantial between-study heterogeneity.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "We found high statistical heterogeneity for all analyses of the prevalence of CAC."
+      },
+      {
+        "claim": "Few events occurred among people with CAC of zero: 7 in FH and 13 in SH.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "we observed only 7 and 13 ASCVD events among individuals with FH and SH (and CAC = 0), respectively."
+      },
+      {
+        "claim": "The findings come from selected imaging cohorts receiving more intensive care, limiting generalizability.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "findings based on these included studies represent selected populations from specialized research cohorts enrolled in imaging studies and who are receiving more intensive cardiovascular care at specific lipid centers"
+      }
+    ],
+    "pmcid": "PMC13914443",
+    "doi": "10.1016/j.ajpc.2026.101822",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
