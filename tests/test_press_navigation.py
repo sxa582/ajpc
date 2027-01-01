@@ -20,9 +20,11 @@ class PressNavigationTests(unittest.TestCase):
         source = (ROOT / 'videos.html').read_text(encoding='utf-8')
         self.assertIn('href="articles-in-press.html">Articles in Press</a>', source)
 
-    def test_research_explainer_branding_in_public_pages_and_templates(self):
-        pages = [page for page in ROOT.glob('*.html') if not page.name.startswith('article-PMC')]
-        pages += list((ROOT / 'templates').glob('*.html'))
+    def test_research_explainer_branding_in_primary_public_pages(self):
+        pages = [page for page in ROOT.glob('*.html')
+                 if page.name != 'article.html' and not page.name.startswith('article-PMC')]
+        # The generated article/abstract pages retain their exact template HTML.
+        # Shared navigation adds the branding on load; the node test covers this.
         for page in pages:
             with self.subTest(page=page.name):
                 source = page.read_text(encoding='utf-8')
