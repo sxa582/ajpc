@@ -1800,5 +1800,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914449": {
+    "sourceHash": "d44f29280842f7e2c05561064601f121c2e4bfe482b93a8e79721bd8bf81a363",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:07:49.240936+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:07:49.240957+00:00",
+    "transcript": "data/transcripts/PMC13914449-d44f29280842f7e2-a7c0e74e.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective study of TriNetX electronic health records, adults aged 30–89 with measured, markedly elevated lipoprotein(a), or Lp(a), were matched within age groups to adults with low levels. Over up to 10 years, heart attack risk ratios fell from 2.00 at ages 30–49 to 1.68 at 50–69 and 1.42 at 70–89, but the absolute excess stayed near 3 percentage points. Absolute differences for coronary artery disease also remained substantial. For aortic stenosis, the absolute difference grew with age, and the ratio-of-risk-ratios test found no significant interaction between Lp(a) and age (<60 versus ≥60; p=0.36). The study compared markedly elevated levels (≥100 mg/dL or ≥250 nmol/L) with low levels (<30 mg/dL or <75 nmol/L), not the full concentration range. Selective testing, variable measurement timing, diagnostic coding, residual confounding, and survivor bias limit interpretation. The findings support early risk assessment but do not show whether lowering Lp(a) improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Age-dependent associations between elevated lipoprotein A and cardiovascular outcomes,” by Mark Atallah and colleagues. The researchers asked whether markedly elevated lipoprotein A is more strongly associated with cardiovascular disease in younger adults and whether that pattern differs by outcome.\n\nThis was a retrospective study using electronic health records from the TriNetX Research Network. It included adults ages thirty to eighty-nine with a documented lipoprotein A measurement. Within each age group, researchers matched adults with markedly elevated levels to adults with low levels on measured risk factors. Markedly elevated meant at least one hundred milligrams per deciliter or at least two hundred fifty nanomoles per liter. Low meant below thirty milligrams per deciliter or below seventy-five nanomoles per liter. The primary outcomes were new heart attacks, coronary artery disease, ischemic stroke or transient ischemic attack, heart failure, and aortic stenosis, assessed over up to ten years.\n\nCompared with low levels within the same age group, markedly elevated levels were associated with twice the heart attack risk at ages thirty to forty-nine, one point six eight times the risk at fifty to sixty-nine, and one point four two times the risk at seventy to eighty-nine. Yet the absolute gaps were three, three point two, and two point seven percentage points, respectively. For coronary artery disease, the relative association also weakened with age, but the absolute gap ranged from about six to nearly ten percentage points. The relative association with heart failure also weakened. For ischemic stroke or transient ischemic attack, the association was not statistically significant in the oldest group.\n\nAortic stenosis looked different. The absolute gap widened from less than half a percentage point in the youngest group to more than two percentage points in the oldest. In a separate analysis, researchers compared the risk ratio for elevated versus low levels in adults younger than sixty with that in adults sixty or older. For aortic stenosis, the ratio of those risk ratios was one point zero nine, with a p value of zero point three six. That test did not detect a statistically significant difference.\n\nOnly people tested in routine care were included, and the reasons for testing were unknown. Measurement timing varied, diagnoses came from codes, and matching could not rule out unmeasured differences or survivor bias. The study also did not assess the full range of lipoprotein A levels.\n\nThe findings support considering lipoprotein A early in cardiovascular risk assessment. They also show why a smaller relative difference at older ages need not mean a small absolute difference. The study did not test whether lowering lipoprotein A improves outcomes. For more detail, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective observational study cannot establish that age itself explains the differences in association or that lowering Lp(a) would improve outcomes. Matching addressed measured factors only. Testing was selective, the reasons for testing were unavailable, and testing practices may differ by age, limiting generalizability. Measurement timing relative to disease onset varied, coded outcomes may be misclassified, and survivor bias could contribute to weaker associations in older adults. The comparison of markedly elevated with low Lp(a) does not characterize intermediate levels. The nonsignificant aortic stenosis interaction does not establish that the relative association is identical across ages.",
+    "claims": [
+      {
+        "claim": "The study was a retrospective electronic health record analysis with one-to-one propensity matching within age groups.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Within each age stratum, patients with elevated and low Lp(a) were matched using 1:1 propensity score matching implemented through the TriNetX platform."
+      },
+      {
+        "claim": "The heart attack risk ratio for markedly elevated versus low Lp(a) declined from 2.00 at ages 30–49 to 1.68 at 50–69 and 1.42 at 70–89.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Individuals aged 30 to 49 years exhibited a twofold higher risk of MI compared with those with low Lp(a) (RR 2.00, 95% CI 1.77–2.27), whereas the corresponding risk ratios decreased to 1.68 (95% CI 1.56–1.82) among individuals aged 50 to 69 years and 1.42 (95% CI 1.28–1.59) among those aged 70 to 89 years (p-trend <0.001)."
+      },
+      {
+        "claim": "Absolute risk differences for heart attack were 3.0, 3.2, and 2.7 percentage points from youngest to oldest; for coronary artery disease they were 6.1, 9.6, and 7.2 points.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Corresponding absolute risk differences remained relatively consistent at 3.0, 3.2, and 2.7 percentage points, despite decreasing relative risk estimates. Similarly, for CAD, absolute risk differences were 6.1, 9.6, and 7.2 percentage points across the three age groups, demonstrating substantial excess risk at all ages."
+      },
+      {
+        "claim": "The relative association with coronary artery disease weakened across age groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Relative risk estimates decreased from 1.75 (95% CI 1.62–1.88) in the youngest age group to 1.48 (95% CI 1.43–1.54) in the intermediate age group and to 1.25 (95% CI 1.19–1.31) in the oldest age group (p-trend <0.001)."
+      },
+      {
+        "claim": "The relative association with heart failure weakened across age groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "HF demonstrated comparable attenuation across age strata, with risk ratios declining from 1.54 (95% CI 1.37–1.73) in individuals aged 30 to 49 years to 1.13 (95% CI 1.05–1.22) in individuals aged 70 to 89 years (p-trend <0.001)."
+      },
+      {
+        "claim": "The association with ischemic stroke or transient ischemic attack was not statistically significant in the oldest group.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the association between elevated Lp(a) and ischemic stroke/TIA weakened progressively with age and became nonsignificant, decreasing from 1.48 (95% CI 1.29–1.70) in the youngest age group to 1.05 (95% CI 0.95–1.16) in the oldest age group"
+      },
+      {
+        "claim": "The absolute risk difference for aortic stenosis increased from 0.42 to 1.39 to 2.37 percentage points across the three age groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the absolute risk difference for aortic stenosis increased progressively with age, from 0.42 to 1.39 and 2.37 percentage points"
+      },
+      {
+        "claim": "For aortic stenosis, the elevated-versus-low Lp(a) risk ratio did not differ significantly between adults younger than 60 and those 60 or older on the ratio-of-risk-ratios scale.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In the formal interaction analysis, aortic stenosis demonstrated no significant age interaction (ratio of RRs 1.09, P = 0.36)"
+      }
+    ],
+    "pmcid": "PMC13914449",
+    "doi": "10.1016/j.ajpc.2026.102617",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13914459": {
+    "sourceHash": "0aca2d61571a2fd3a2869bec8d5833698628f701609ed541ff4a95dcffee254f",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:10:29.637221+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:10:29.637235+00:00",
+    "transcript": "data/transcripts/PMC13914459-0aca2d61571a2fd3-a1bfc0ad.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "UNRAVEL was a cross-sectional observational study of lipoprotein(a) testing outside usual clinician-initiated pathways for adults with confirmed atherosclerotic cardiovascular disease. It combined electronic health record outreach, remote enrollment, and in-person blood draws. Of 922 enrollees, 917 (99.5%) completed laboratory testing; the analytical cohort included 921 adults. Median lipoprotein(a) was 40 nmol/L, and 27.3% had levels at or above 125 nmol/L. Levels varied across self-reported racial and ethnic groups, but uneven enrollment, geographic concentration in Connecticut, and possible selection related to digital access limit generalizability. Overall experience averaged 9.3 out of 10 among those who rated it, but only 46.9% of the analytical cohort completed the exit survey. The findings support feasibility among people who enrolled, not improved access compared with usual care or better clinical outcomes. Results went directly to participants, and subsequent clinical follow-up and treatment changes were not systematically assessed.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is titled “Decentralized Lipoprotein A testing in adults with atherosclerotic cardiovascular disease: Initial findings from the UNRAVEL study,” by Mitsuaki Sawano and colleagues.\n\nLipoprotein A is an established cardiovascular risk factor, but testing remains uncommon. The researchers asked whether adults who already had atherosclerotic cardiovascular disease could be recruited and tested outside the usual pathway, where a clinician initiates testing. This was a one-time observational study, not a trial comparing testing strategies. The introduction frames feasibility as the main objective, while the methods name the distribution of lipoprotein A across four self-reported racial and ethnic groups as the primary outcome.\n\nThe team used electronic health record outreach, clinician referrals, and digital and community recruitment. Participants enrolled remotely, and the study team verified their cardiovascular disease through medical records. The blood draw still required an in-person visit. Of the nine hundred twenty-two people who enrolled, nine hundred seventeen completed laboratory testing. That’s ninety-nine point five percent of enrollees, not of everyone contacted. The final analysis cohort included nine hundred twenty-one adults.\n\nThe median lipoprotein A level was forty nanomoles per liter. Twenty-seven point three percent had levels at or above one hundred twenty-five nanomoles per liter, a clinically relevant threshold. The highest median was among Black participants, while the highest proportion at or above that threshold was among South Asian participants. Those are two different measures. Both describe the people recruited into this study, and the South Asian subgroup was small.\n\nOverall experience averaged nine point three out of ten among those who rated it. But fewer than half of the analysis cohort completed the exit survey, so the rating may not reflect the experience of everyone enrolled. And just over ninety percent of the cohort lived in Connecticut. Uneven enrollment across racial and ethnic groups and possible selection related to digital access limit how broadly these findings apply.\n\nThe key takeaway is that people who enrolled were very likely to complete testing, even though they still had to travel for a blood draw. The study does not tell us whether this approach improves access compared with usual care or leads to better cardiovascular outcomes. Results were returned directly to participants, not sent separately to their clinicians. The team did not systematically track whether people later consulted a clinician or changed treatment. That distinction matters: completing a test is not the same as connecting someone with follow-up care.\n\nFor more on how recruitment worked and where the study encountered barriers, read the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The cross-sectional observational design had no usual-care comparator and cannot establish whether decentralized testing improves access or cardiovascular outcomes. The cohort was geographically concentrated (90.1% in Connecticut), enrollment was uneven across self-reported racial and ethnic groups, and digital access and willingness to participate may have selected who enrolled. The subgroup findings are descriptive, and the South Asian subgroup included only 39 participants. Only 432 of 921 participants completed the exit survey, creating potential nonresponse bias. Blood draws still required travel, and clinician follow-up and treatment changes were not systematically assessed. The paper also describes the prescreening denominator inconsistently: the Results distinguish 2,463 people who accessed prescreening from 1,952 who completed it, whereas the Abstract and Discussion describe 2,463 as completers.",
+    "claims": [
+      {
+        "claim": "The hybrid model combined electronic health record outreach, remote enrollment, and laboratory testing outside conventional clinician-initiated pathways.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "UNRAVEL demonstrated the feasibility of a hybrid decentralized model integrating EHR-enabled identification and outreach, remote enrollment, and laboratory testing to engage adults with medically confirmed ASCVD outside conventional clinician-initiated Lp(a) testing pathways."
+      },
+      {
+        "claim": "The Methods identify the distribution of lipoprotein(a) across four prespecified racial and ethnic groups as the primary outcome.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The primary outcome was the distribution of Lp(a) among adults with established ASCVD across the four prespecified racial/ethnic groups."
+      },
+      {
+        "claim": "917 of 922 enrollees (99.5%) completed laboratory testing; the analytical cohort included 921 adults.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among eligible individuals, 922 (82.5%) provided informed consent and enrolled, and 917 (99.5% of enrolled participants) completed laboratory testing. One enrolled participant was subsequently excluded from the analysis because they self-identified as Southeast Asian but not South Asian, yielding a final analytical cohort of 921 participants."
+      },
+      {
+        "claim": "Median lipoprotein(a) was 40 nmol/L, and 27.3% had levels at or above 125 nmol/L.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "a median of 40 nmol/L (IQR 11–163) ( Table 2 ). Elevated Lp(a) was common: 27.3% of participants had Lp(a) ≥125 nmol/L"
+      },
+      {
+        "claim": "Within the recruited cohort, Black participants had the highest median, while South Asian participants had the highest proportion at or above 125 nmol/L.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Black participants had higher Lp(a) levels (median, 118 nmol/L [IQR, 40–182]), while South Asian participants had the highest prevalence of Lp(a) ≥125 nmol/L (38.5%)."
+      },
+      {
+        "claim": "Only 46.9% completed the exit survey; among those who rated overall experience, the mean was 9.3 out of 10.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among 921 participants in the analytical cohort, 432 (46.9%) completed the exit survey ( Table 3 ). Respondents reported favorable experiences with the decentralized study, including interactions with the study team (mean, 9.5 [SD, 1.0]), overall experience (9.3 [SD, 1.3]), and participant-friendliness (9.2 [SD, 1.2]) on a 10-point scale."
+      },
+      {
+        "claim": "Recruitment was geographically concentrated, and digital access and engagement may have influenced participation.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "However, recruitment remained geographically concentrated in the New England region, and participation was subject to potential selection related to digital access and engagement."
+      },
+      {
+        "claim": "Results were returned to participants, but clinician follow-up and treatment changes were not systematically assessed.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Although results were returned directly to participants, subsequent clinician follow-up, treatment changes, and family testing were not systematically assessed."
+      }
+    ],
+    "pmcid": "PMC13914459",
+    "doi": "10.1016/j.ajpc.2026.102572",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
