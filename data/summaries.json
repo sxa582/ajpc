@@ -2417,5 +2417,66 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676046": {
+    "sourceHash": "a0dcba77e0e646717aadb6ec4894ae1b0567ad7472a50235959dab8e4ad745ec",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:35:40.506645+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:35:40.506659+00:00",
+    "transcript": "data/transcripts/PMC13676046-a0dcba77e0e64671-b2298a18.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In a retrospective analysis of 49,611 UK Biobank participants with gradable retinal photographs, no baseline cardiovascular disease, and no baseline lipid-lowering therapy, retinal AI identified groups with higher observed 10-year cardiovascular event rates within every QRISK3 category. The event rate was 11.2% among those flagged by retinal AI alone and 12.1% among those with QRISK3 of at least 10%. Requiring both criteria raised the event rate among those flagged to 14.1%, but captured only 41.0% of all events, versus 57.8% with QRISK3 alone. Participants flagged by retinal AI whose QRISK3 was below 10% had an observed event rate of 7.7%. This selected, predominantly White cohort may not represent routine primary care. The study did not establish absolute-risk calibration or show that retinal-guided care improves outcomes. The findings support further evaluation, not a change in treatment eligibility.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is titled “Retinal AI risk stratification and cardiovascular event yield across QRISK three categories in UK Biobank,” by Sahil Thakur and colleagues.\n\nThe question was whether artificial intelligence applied to retinal photographs could help identify people more likely to have a cardiovascular event, even among people already in the same QRISK three category. The researchers also asked what would happen if they required both the retinal test and QRISK three to flag someone.\n\nThis was a retrospective observational study, not a treatment trial. It included forty nine thousand six hundred eleven UK Biobank participants with a gradable retinal photograph and enough information to calculate QRISK three. None had established cardiovascular disease or were taking lipid lowering therapy at baseline. The main outcome was a first fatal or nonfatal cardiovascular event within ten years of imaging, identified from hospital and death records.\n\nSeven percent of the cohort had an event. Among people the retinal tool flagged as high risk, eleven point two percent had an event. That was similar to the twelve point one percent among people with a QRISK three estimate of ten percent or higher.\n\nWithin each QRISK three category, the retinal high risk group had more events per person than those not flagged as retinal high risk. The gaps were three point four percentage points in the lowest category, four point one in the middle category, and five in the highest category.\n\nRequiring both retinal high risk and a QRISK three estimate of ten percent or higher raised the event rate among those flagged to fourteen point one percent. But that stricter rule captured only forty one percent of all events, compared with fifty seven point eight percent using the QRISK three threshold alone. So the people flagged were more likely to have an event, but more future events were missed.\n\nAmong people flagged by the retinal tool whose QRISK three estimate was below ten percent, the observed event rate was seven point seven percent. That group’s event rate still fell below the ten percent benchmark the paper discusses for treatment decisions. The study did not show that using retinal results to guide treatment improves outcomes.\n\nThe study drew on one predominantly White volunteer cohort, so the event rates may not carry over to routine primary care. The researchers did not formally check how well predictions matched absolute risk or assess whether acting on the results would improve clinical decisions. The findings support further testing of retinal imaging as a way to identify higher risk groups, but not its adoption in routine care. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a retrospective association study in one predominantly White UK Biobank cohort subject to healthy-volunteer selection. It excluded people with established cardiovascular disease or baseline lipid-lowering therapy and required gradable photographs and complete QRISK3 inputs. QRISK3 was calculated from Biobank data rather than routine primary-care records, and the cohort was not drawn from diabetic retinopathy screening. The observed rates and yields may not generalize. Formal calibration, decision-curve analysis, and net reclassification analysis were not performed. External validation and prospective evaluation are needed; whether retinal-guided treatment improves outcomes remains unproven.",
+    "claims": [
+      {
+        "claim": "This retrospective analysis included 49,611 selected UK Biobank participants and examined first fatal or nonfatal cardiovascular events within 10 years.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "This was a retrospective analysis of UK Biobank (approved application 68,428), restricted to participants with a gradable fundus photograph (image quality score below 0.2), no prevalent CVD at baseline, no lipid-lowering therapy at baseline and the inputs required to compute QRISK3 (n = 49,611). Baseline was the retinal imaging date and follow-up extended up to 10 years. (Fig. 1A) The outcome was the first fatal or non-fatal CVD event within 10 years"
+      },
+      {
+        "claim": "The cohort event rate was 7.0%; the rate was 11.2% among retinal high-risk participants and 12.1% among those with QRISK3 of at least 10%.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Over 10 years there were 3472 incident CVD events (7.0%). Event rates rose across retinal categories, from 2.7% (95% CI 2.4–3.0) in the low group to 5.7% (5.4–6.1) moderate to 11.2% (10.8–11.7) high; the high group (2057 events among 18,321) was similar to QRISK3 of 10% or more (12.1%, 11.6–12.6; 2008 among 16,554)"
+      },
+      {
+        "claim": "Compared with participants not flagged as retinal high risk in the same QRISK3 band, retinal high-risk participants had event rates higher by 3.4, 4.1, and 5.0 percentage points across the ascending bands.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "the non-high subgroup in the same band, with an absolute risk difference of 3.4 percentage points (95% CI 2.7–4.2) below 7.5%, 4.1 (2.8–5.3) in the borderline band and 5.0 (4.1–6.0) at 10% or more"
+      },
+      {
+        "claim": "Requiring both positive criteria raised the event rate among those flagged from 12.1% to 14.1% and reduced sensitivity from 57.8% to 41.0%, compared with the QRISK3 threshold alone.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "QRISK3 of 10% or more performed similarly (PPV 12.1% [11.6–12.6], sensitivity 57.8% [56.2–59.5], specificity 68.5% [68.0–68.9], NNS 8.2 [7.9–8.6]). Untreated lipid thresholds separated events weakly (PPV 7.1% to 9.2%; NNS 10.8–14.0). Within each QRISK3 band the retinal high-risk subgroup had a higher observed event rate than the band overall (Fig. 1B) and the non-high subgroup in the same band, with an absolute risk difference of 3.4 percentage points (95% CI 2.7–4.2) below 7.5%, 4.1 (2.8–5.3) in the borderline band and 5.0 (4.1–6.0) at 10% or more; denominators, events and event rates are in the Fig. 1 data table (Fig. 1C). Requiring both retinal high risk and QRISK3 of 10% or more produced the highest yield of any strategy (PPV 14.1%, 13.4–14.8; NNS 7.1, 6.8–7.4) but flagged fewer people, so sensitivity fell to 41.0% (39.4–42.7)."
+      },
+      {
+        "claim": "The observed 10-year event rate was 7.7% among participants who were retinal high risk but below the 10% QRISK3 threshold.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "8215 were below QRISK3 10%; their observed 10-year event rate was 7.7% (7.1–8.3), which remained below the NICE 10% threshold"
+      },
+      {
+        "claim": "The study did not test whether retinal-guided treatment improves outcomes.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "These are association analyses in a single cohort, not a test of whether retinal-guided treatment changes outcomes"
+      },
+      {
+        "claim": "Selection in a single, predominantly European-ancestry cohort may limit transferability of absolute event rates and yields.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "Limitations include a single, predominantly European-ancestry cohort subject to healthy-volunteer selection, so absolute event rates and yields may not transfer to the general population."
+      },
+      {
+        "claim": "Formal calibration, decision-curve analysis, and net reclassification analysis were not performed; external validation and prospective evaluation are needed before clinical use.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "Formal calibration to absolute risk, decision-curve analysis and net reclassification analyses were not undertaken here and are needed, alongside external validation and prospective evaluation, before clinical use."
+      }
+    ],
+    "pmcid": "PMC13676046",
+    "doi": "10.1016/j.ajpc.2026.101780",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
