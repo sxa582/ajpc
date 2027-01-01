@@ -1,0 +1,573 @@
+{
+  "pmcid": "PMC13931596",
+  "pmid": "",
+  "doi": "10.1016/j.ajpc.2026.102604",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13931596/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Associations of PM2.5 and its constituents with atherosclerotic cardiovascular disease: potential mediating effect of plasma proteins",
+  "articleType": "Research Article",
+  "published": "2026-11-26",
+  "issueDate": "2027-03-01",
+  "pmcidVersion": "PMC13931596.1",
+  "year": "2026",
+  "volume": "33",
+  "issue": "",
+  "articleNumber": "102604",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Dankang",
+      "surname": "Li",
+      "display": "Dankang Li"
+    },
+    {
+      "given": "Moying",
+      "surname": "Xiang",
+      "display": "Moying Xiang"
+    },
+    {
+      "given": "Jiao",
+      "surname": "Yang",
+      "display": "Jiao Yang"
+    },
+    {
+      "given": "Guangyu",
+      "surname": "Wang",
+      "display": "Guangyu Wang"
+    }
+  ],
+  "affiliations": [
+    "aDepartment of Public Health and Preventive Medicine, School of Medicine, Jianghan University, Wuhan, Hubei, 430056, PR China",
+    "bHubei Key Laboratory of Cognitive and Affective Disorders, Jianghan University, Wuhan, Hubei, 430056, PR China",
+    "cHubei Provincial Demonstration Center for Experimental Medicine Education, School of Medicine, Jianghan University, Wuhan, Hubei, 430056, PR China",
+    "dSchool of Medicine, Jianghan University, Wuhan, Hubei, 430056, PR China",
+    "eInstitute of Physical and Arts Education, China National Academy of Educational Sciences, Beijing, 100080, PR China",
+    "fDepartment of Radiation Oncology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, PR China"
+  ],
+  "keywords": [
+    "Plasma proteomics",
+    "Atherosclerotic cardiovascular disease",
+    "PM2.5 and its constituents"
+  ],
+  "abstract": [
+    {
+      "html": "While the cardiovascular effects of PM<sub>2.5</sub> are increasingly recognized, the associations of specific PM<sub>2.5</sub> constituents with atherosclerotic cardiovascular disease (ASCVD) and the underlying biological mechanisms remain incompletely understood. We aimed to assess the associations of PM<sub>2.5</sub> constituents with arterial stiffness and ASCVD risk, and to identify potential proteomic mediators. UK Biobank data were used. PM<sub>2.5</sub> and its constituents (EC, OM, NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup>) were estimated using EMEP4UK-WRF model. Multivariable linear and Cox regression models assessed constituent-specific associations, while Qgcomp evaluated joint associations. Olink proteomic data were used for exploratory mediation analyses. Among 162,673 participants in baseline ASI analysis, 25,274 in ASI progression analysis, and 481,781 in ASCVD cohort, long-term exposure to specific PM<sub>2.5</sub> constituents, particularly NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, were consistently associated with higher baseline ASI, accelerated ASI progression, and increased ASCVD risk (all <em>P</em> &lt; 0.001). In mixture analyses, NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> consistently contributed positive weights across all three outcomes, with SO<sub>4</sub><sup>2-</sup> accounting for the largest positive weight for baseline ASI (52.5%) and ASCVD (64.2%), and NH<sub>4</sub><sup>+</sup> for ASI progression (61.7%). Exploratory proteomic mediation analyses identified constituent-specific candidate mediators, including <em>SEPTIN8, HGF, PLAUR, GDF15</em>, and <em>MMP12</em>. Functional enrichment implicated inflammatory signaling, immune regulation, and extracellular matrix remodeling as potential pathways linking PM<sub>2.5</sub> constituents to ASCVD. These findings highlight NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> as important PM<sub>2.5</sub> constituents associated with arterial stiffness and ASCVD risk, underscoring the importance of constituent-specific assessments beyond total PM<sub>2.5</sub> mass. Proteomic findings provide further insights into potential inflammatory, immune, and extracellular matrix-related pathways underlying these associations."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Atherosclerotic cardiovascular disease (ASCVD) is one of the most consequential public health challenges worldwide, representing a major driver of cardiovascular morbidity, mortality, and disability [[1], [2], [3]]. Evidence from the Global Burden of Disease (GBD) Study 2023 indicates that ASCVD imposed a substantial disease burden, being responsible for &gt;261 million disability-adjusted life years (DALYs) globally and contributing substantially to economic losses [4]. Given this substantial health and economic burden, identifying modifiable risk factors for ASCVD and developing effective preventive strategies are essential for reducing its global impact."
+        },
+        {
+          "type": "paragraph",
+          "html": "In recent years, growing evidence from environmental epidemiological studies has linked air pollution to cardiovascular disease, highlighting its role as an important modifiable environmental risk factor for ASCVD [5]. Particulate matter with an aerodynamic diameter of ≤2.5 μm (PM<sub>2.5</sub>), an important ambient air pollutant, has been associated with an increased risk of ASCVD in previous studies [6]. Importantly, as a complex mixture, PM<sub>2.5</sub> consists of various constituents, mainly including elemental carbon (EC), organic matter (OM), sulfate (SO<sub>4</sub><sup>2-</sup>), nitrate (NO<sub>3</sub><sup>-</sup>), and ammonium (NH<sub>4</sub><sup>+</sup>), and different constituents may elicit varied toxic effects [7,8]. Previous studies have examined the associations of individual PM<sub>2.5</sub> constituents with cardiovascular outcomes, including several prospective cohort studies [[9], [10], [11]]. However, evidence remains limited regarding the associations of these constituents with arterial stiffness progression and whether their associations are consistent across arterial stiffness and incident ASCVD. Further investigation in populations with relatively low levels of air pollution may help clarify these associations."
+        },
+        {
+          "type": "paragraph",
+          "html": "Several biological processes, including oxidative stress, inflammation, endothelial dysfunction, and thrombosis, have been implicated in the associations between PM<sub>2.5</sub> exposure and cardiovascular disease [12,13]. However, the molecular pathways potentially involved in the associations of individual PM<sub>2.5</sub> constituents with ASCVD remain incompletely understood. Plasma proteins are involved in numerous physiological and pathological processes and may reflect biological responses to environmental exposures. Recent population based studies have used plasma proteomic profiling to identify proteins associated with air pollution exposure and disease outcomes [14,15]. Nevertheless, the potential mediating roles of circulating proteins in the associations between specific PM<sub>2.5</sub> constituents and incident ASCVD require further investigation."
+        },
+        {
+          "type": "paragraph",
+          "html": "In this study, we examined the associations of long-term exposure to PM<sub>2.5</sub> and its major constituents with baseline arterial stiffness, arterial stiffness progression, and incident ASCVD using data from the UK Biobank. We also integrated plasma proteomic data to identify candidate proteins potentially involved in the associations between PM<sub>2.5</sub> constituents and ASCVD."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Study design and participants selection",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Participants were drawn from the UK Biobank, an ongoing population-based prospective cohort established between 2006 and 2010. &gt;500,000 adults aged 37–73 years were recruited through 22 assessment centers located in England, Scotland, and Wales [16]. At enrollment, participants completed questionnaires, underwent physical and functional assessments, and provided biological samples, including blood, urine, and saliva. These biospecimens subsequently enabled large-scale biomarker studies, including plasma proteomic profiling [16]. The derivation of the analytical population is illustrated in Supplementary Figure S1, and the overall analytical framework is summarized in Fig. 1. The UK Biobank received approval from the North West Multi-center Research Ethics Committee (reference number: 11/NW/0382). Written informed consent was obtained from all participants before enrollment."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Overview of the study design in this study.",
+          "src": "assets/pmc/PMC13931596/gr1.webp",
+          "alt": "Fig. 1 Overview of the study design in this study.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr1.webp",
+          "assetETag": "\"e3ca7cf2d7dc82ddadd1ef80cbe52fe0\""
+        }
+      ]
+    },
+    {
+      "title": "Assessment of PM2.5 and its constituents",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Annual mean concentrations of PM<sub>2.5</sub> and five major constituents, namely EC, OM, NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup>, were estimated across the United Kingdom on a 3 km × 3 km spatial grid. Estimates were generated using the European Monitoring and Evaluation program model for the United Kingdom (EMEP4UK), with meteorological inputs derived from the Weather Research and Forecasting (WRF) model [17]. The EMEP4UK-WRF framework demonstrated good agreement with national monitoring observations, with correlation coefficients of 0.96, 0.95, and 0.97 for NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup>, respectively. Comparisons between model-derived constituent concentrations and measurements obtained from monitoring stations yielded additional correlation coefficients ranging from 0.86 to 0.88 [[18], [19], [20]]. Exposure estimates generated by this modeling system have been used in previous environmental epidemiological investigations of the health effects associated with PM<sub>2.5</sub> constituents [19,21,22]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Participant-specific annual exposure estimates for PM<sub>2.5</sub> and its constituents between 2006 and 2021 were assigned by linking modeled concentrations to residential addresses while accounting for changes in residence over time [23]. For the cross-sectional analysis of baseline arterial stiffness, exposure was defined as the annual concentration corresponding to the year in which the baseline assessment was conducted. The same baseline annual exposure estimates were used for the analyses of arterial stiffness progression and incident ASCVD."
+        }
+      ]
+    },
+    {
+      "title": "Outcome assessment",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Arterial stiffness index (ASI) was measured noninvasively during visits to UK Biobank assessment centers. After an appropriate resting period, peripheral pulse waveforms were recorded using a photoplethysmographic device (PulseTrace PCA 2™, CareFusion, USA) placed on a finger, preferably the index finger of the non-dominant hand [24]. The recorded waveform comprised a systolic peak followed by a diastolic peak. The interval between the two peaks, defined as peak-to-peak time (PPT), reflects the propagation time of the pulse wave through the peripheral arterial system [25]. ASI was calculated by dividing the participant’s height in meters by PPT and was expressed in meters per second (m/s)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Incident ASCVD events were ascertained through linkage with hospital inpatient records and national mortality registries [26]. ASCVD was defined as a composite endpoint encompassing coronary artery disease (CAD), ischemic stroke (IS), and peripheral artery disease (PAD). The diagnostic and procedural codes used to identify these outcomes are listed in Supplementary Table S1. Person-time was calculated from the date of baseline assessment to the earliest occurrence of an incident ASCVD event, death, loss to follow-up, or the end of follow-up on October 31, 2022."
+        }
+      ]
+    },
+    {
+      "title": "Plasma proteomic profiling",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Proteomic data were obtained from the UK Biobank Pharma Proteomics Project (UKB-PPP) [27]. As part of this project, baseline plasma samples from approximately 53,000 UK Biobank participants were analyzed using the Olink Explore 3072 Proximity Extension Assay platform. The assay quantified 2941 protein analytes representing 2923 unique proteins [28]. Protein abundance was expressed as normalized protein expression (NPX), a log<sub>2</sub>-scale measure of relative abundance produced after standardized preprocessing, normalization, and quality-control procedures implemented by Olink. The present analyses used proteomic measurements obtained from baseline samples. Duplicate participant records were initially removed. Proteins with missing measurements in &gt;20% of participants and participants with missing values for &gt;10% of the measured proteins were subsequently excluded. Residual missing values were imputed separately for each protein using the corresponding median NPX value. Before the association and mediation analyses, the imputed NPX measurements were subjected to a rank-based inverse normal transformation to reduce the influence of skewed distributions and extreme values, consistent with previous UK Biobank proteomic studies [28]."
+        }
+      ]
+    },
+    {
+      "title": "Covariates assessment",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Potential confounders were identified a priori based on previous evidence concerning air pollution and cardiovascular risk and were further informed by a directed acyclic graph (Supplementary Figure S2). The covariate set comprised sociodemographic and socioeconomic characteristics, including age, sex, race, educational attainment, and the Townsend deprivation index; lifestyle-related factors, including physical activity [29], smoking status, alcohol consumption, body mass index (BMI), and the consumption of fruits, vegetables, unprocessed red meat, processed meat, and fish; pre-existing clinical conditions, including diabetes and hypertension; and estimated glomerular filtration rate (eGFR) [30]. Missing covariate values were addressed by multiple imputation using fully conditional specification."
+        }
+      ]
+    },
+    {
+      "title": "Statistical analyses",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Continuous variables were summarized as means and standard deviations (SDs), whereas categorical variables were reported as frequencies and percentages. Three endpoints were evaluated: baseline ASI as a cross-sectional endpoint, annualized ASI progression as a longitudinal continuous endpoint, and incident ASCVD as a time-to-event endpoint. Annualized ASI progression was calculated by subtracting baseline ASI from follow-up ASI and dividing the resulting difference by the interval between measurements in years."
+        },
+        {
+          "type": "paragraph",
+          "html": "Multivariable linear regression models were fitted to estimate the associations of PM<sub>2.5</sub> and its constituents with baseline ASI and annualized ASI progression. Associations with incident ASCVD were examined using multivariable Cox proportional hazards regression. The proportional hazards assumption was evaluated using Schoenfeld residuals, with no evidence of violation. Models for annualized ASI progression were additionally adjusted for baseline ASI. Models examining individual PM<sub>2.5</sub> constituents were further adjusted for baseline PM<sub>2.5</sub> mass concentration."
+        },
+        {
+          "type": "paragraph",
+          "html": "Potential nonlinear exposure-response relationships were characterized using restricted cubic spline models with three knots located at the 10th, 50th, and 90th percentiles of the exposure distribution. Separate spline models were fitted for baseline ASI, annualized ASI progression, and incident ASCVD. Departure from linearity was assessed using likelihood ratio tests. Quantile g-computation (Qgcomp) was additionally applied to estimate the joint associations of the PM<sub>2.5</sub> constituent mixture with each outcome and to quantify the relative contribution of individual constituents. This approach estimates the expected difference in an outcome associated with a simultaneous one-quartile increase in all mixture components by fitting a marginal structural model [31]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Several sensitivity analyses were undertaken to evaluate the robustness of the findings. First, the analyses were repeated among participants with complete information for all covariates. Second, participants who developed ASCVD during the first two years of follow-up were excluded to reduce the possibility of reverse causation. Third, Cox proportional hazards models with time-varying air pollution exposures were fitted using the counting-process formulation. Follow-up time was divided into one-year intervals, with pollutant concentrations updated according to the corresponding annual exposure estimates, while baseline covariates were held constant throughout follow-up. Fourth, Fine-Gray subdistribution hazards models were applied, with death treated as a competing event. Finally, the primary analyses were repeated after restricting the study population to participants with available Olink proteomic measurements."
+        },
+        {
+          "type": "paragraph",
+          "html": "Candidate mediator proteins were identified through a sequential procedure that evaluated both exposure-protein and protein-outcome associations. Linear regression models were used for continuous outcomes, whereas Cox proportional hazards models were used for incident ASCVD. Formal mediation analyses were then conducted with the <em>mediation</em> package in R to estimate the extent to which individual plasma proteins mediated the associations between PM<sub>2.5</sub> constituents and incident ASCVD. Because the <em>mediate</em>() function does not directly support Cox regression models, incident ASCVD was modeled using Poisson regression, with the logarithm of follow-up time included as an offset, in accordance with previously described methods [32]. The average causal mediation effect (ACME), average direct effect (ADE), total effect, and proportion mediated were estimated for each protein. Proteins were considered potential mediators when the ACME remained significant after false discovery rate (FDR) correction and the estimated mediation proportion exceeded the median value across the evaluated proteins, consistent with previous proteomic mediation studies [32]. To account for correlations among candidate mediator proteins, we performed an exploratory principal component analysis (PCA)-based joint indirect association analysis. The first 10 principal components were jointly included in Cox models, and the joint indirect association index was calculated using the product of coefficients from linear and Cox regression models."
+        },
+        {
+          "type": "paragraph",
+          "html": "To investigate the potential biological functions of proteins showing consistent mediation evidence, enrichment analyses were performed with Metascape using the Gene Ontology (GO), Kyoto Encyclopedia of Genes and Genomes (KEGG), and Reactome databases [33]. Protein-protein interaction networks were subsequently generated using STRING to characterize potential functional relationships among the identified proteins."
+        },
+        {
+          "type": "paragraph",
+          "html": "All analyses were performed using R software, version 4.5.0 (R Project for Statistical Computing). For proteomic analyses, statistical significance was defined as an FDR-adjusted <em>P</em> value &lt;0.05. For the remaining association analyses, statistical significance was determined using a two-sided <em>P</em> value &lt;0.05."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Characteristics of the study population",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Baseline characteristics of participants included in the three analytic cohorts are presented in Table 1. A total of 162,673 individuals were included in the baseline study, 25,274 in the progression study, and 481,781 in the cohort study. The mean ages of participants in the baseline, progression, and cohort studies were 56.56 ± 8.16, 55.41 ± 7.64, and 56.31 ± 8.09 years, respectively. The proportions of female participants across the three cohorts were 55.4%, 52.4%, and 55.6%, respectively. Additional detailed demographic characteristics, lifestyle factors, medical histories, and laboratory measurements of the participants are presented in Table 1."
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Demographic Characteristics of Participants.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"2\">Characteristic</th><th colspan=\"1\" rowspan=\"1\">Baseline study</th><th colspan=\"1\" rowspan=\"1\">Progression study</th><th colspan=\"1\" rowspan=\"1\">Cohort study</th></tr><tr><th colspan=\"1\" rowspan=\"1\">n = 162,673</th><th colspan=\"1\" rowspan=\"1\">n = 25,274</th><th colspan=\"1\" rowspan=\"1\">n = 481,781</th></tr><tr><td colspan=\"1\" rowspan=\"1\">Age, years (mean ± SD)</td><td colspan=\"1\" rowspan=\"1\">56.56 (8.16)</td><td colspan=\"1\" rowspan=\"1\">55.41 (7.64)</td><td colspan=\"1\" rowspan=\"1\">56.31 (8.09)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Sex, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Female</td><td colspan=\"1\" rowspan=\"1\">90,063 (55.4)</td><td colspan=\"1\" rowspan=\"1\">13,254 (52.4)</td><td colspan=\"1\" rowspan=\"1\">267,787 (55.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Male</td><td colspan=\"1\" rowspan=\"1\">72,610 (44.6)</td><td colspan=\"1\" rowspan=\"1\">12,020 (47.6)</td><td colspan=\"1\" rowspan=\"1\">213,994 (44.4)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Race, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">White ethnicity</td><td colspan=\"1\" rowspan=\"1\">148,629 (91.4)</td><td colspan=\"1\" rowspan=\"1\">24,149 (95.5)</td><td colspan=\"1\" rowspan=\"1\">455,689 (94.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Mixed ethnicity</td><td colspan=\"1\" rowspan=\"1\">1266 (0.8)</td><td colspan=\"1\" rowspan=\"1\">162 (0.6)</td><td colspan=\"1\" rowspan=\"1\">2878 (0.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Asian ethnicity</td><td colspan=\"1\" rowspan=\"1\">5587 (3.4)</td><td colspan=\"1\" rowspan=\"1\">415 (1.6)</td><td colspan=\"1\" rowspan=\"1\">9287 (1.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Black ethnicity</td><td colspan=\"1\" rowspan=\"1\">4418 (2.7)</td><td colspan=\"1\" rowspan=\"1\">286 (1.1)</td><td colspan=\"1\" rowspan=\"1\">7925 (1.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Chinese ethnicity</td><td colspan=\"1\" rowspan=\"1\">647 (0.4)</td><td colspan=\"1\" rowspan=\"1\">83 (0.3)</td><td colspan=\"1\" rowspan=\"1\">1556 (0.3)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Other ethnicity</td><td colspan=\"1\" rowspan=\"1\">2126 (1.3)</td><td colspan=\"1\" rowspan=\"1\">179 (0.7)</td><td colspan=\"1\" rowspan=\"1\">4446 (0.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Education, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">College or university degree</td><td colspan=\"1\" rowspan=\"1\">55,149 (33.9)</td><td colspan=\"1\" rowspan=\"1\">11,771 (46.6)</td><td colspan=\"1\" rowspan=\"1\">158,358 (32.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">A/AS levels or equivalent</td><td colspan=\"1\" rowspan=\"1\">18,458 (11.3)</td><td colspan=\"1\" rowspan=\"1\">3368 (13.3)</td><td colspan=\"1\" rowspan=\"1\">54,065 (11.2)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">O levels, GCSEs, or CSEs</td><td colspan=\"1\" rowspan=\"1\">45,935 (28.2)</td><td colspan=\"1\" rowspan=\"1\">6062 (24.0)</td><td colspan=\"1\" rowspan=\"1\">133,998 (27.8)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">NVQ or HND or HNC or Other</td><td colspan=\"1\" rowspan=\"1\">19,069 (11.7)</td><td colspan=\"1\" rowspan=\"1\">2620 (10.4)</td><td colspan=\"1\" rowspan=\"1\">56,072 (11.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">None</td><td colspan=\"1\" rowspan=\"1\">24,062 (14.8)</td><td colspan=\"1\" rowspan=\"1\">1453 (5.7)</td><td colspan=\"1\" rowspan=\"1\">79,288 (16.5)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Townsend deprivation index (mean ± SD)</td><td colspan=\"1\" rowspan=\"1\">−1.12 (2.95)</td><td colspan=\"1\" rowspan=\"1\">−1.79 (2.63)</td><td colspan=\"1\" rowspan=\"1\">−1.33 (3.08)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">BMI categories, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Normal weight</td><td colspan=\"1\" rowspan=\"1\">54,556 (33.5)</td><td colspan=\"1\" rowspan=\"1\">9691 (38.3)</td><td colspan=\"1\" rowspan=\"1\">162,123 (33.7)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Overweight</td><td colspan=\"1\" rowspan=\"1\">68,713 (42.2)</td><td colspan=\"1\" rowspan=\"1\">10,820 (42.8)</td><td colspan=\"1\" rowspan=\"1\">204,405 (42.4)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Obesity</td><td colspan=\"1\" rowspan=\"1\">39,404 (24.2)</td><td colspan=\"1\" rowspan=\"1\">4763 (18.8)</td><td colspan=\"1\" rowspan=\"1\">115,253 (23.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Smoking, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Never</td><td colspan=\"1\" rowspan=\"1\">91,107 (56.0)</td><td colspan=\"1\" rowspan=\"1\">15,271 (60.4)</td><td colspan=\"1\" rowspan=\"1\">267,589 (55.5)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Previous</td><td colspan=\"1\" rowspan=\"1\">55,196 (33.9)</td><td colspan=\"1\" rowspan=\"1\">8495 (33.6)</td><td colspan=\"1\" rowspan=\"1\">163,655 (34.0)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current</td><td colspan=\"1\" rowspan=\"1\">16,370 (10.1)</td><td colspan=\"1\" rowspan=\"1\">1508 (6.0)</td><td colspan=\"1\" rowspan=\"1\">50,537 (10.5)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Alcohol drinking, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Never</td><td colspan=\"1\" rowspan=\"1\">8237 (5.1)</td><td colspan=\"1\" rowspan=\"1\">658 (2.6)</td><td colspan=\"1\" rowspan=\"1\">21,334 (4.4)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Previous</td><td colspan=\"1\" rowspan=\"1\">5854 (3.6)</td><td colspan=\"1\" rowspan=\"1\">571 (2.3)</td><td colspan=\"1\" rowspan=\"1\">16,805 (3.5)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current</td><td colspan=\"1\" rowspan=\"1\">148,582 (91.3)</td><td colspan=\"1\" rowspan=\"1\">24,045 (95.1)</td><td colspan=\"1\" rowspan=\"1\">443,642 (92.1)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Physical activity, summed MET (mean ± SD)</td><td colspan=\"1\" rowspan=\"1\">2726.85 (2686.83)</td><td colspan=\"1\" rowspan=\"1\">2571.30 (2480.99)</td><td colspan=\"1\" rowspan=\"1\">2664.96 (2664.15)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Healthy diet score, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">0∼1</td><td colspan=\"1\" rowspan=\"1\">23,687 (14.6)</td><td colspan=\"1\" rowspan=\"1\">3774 (14.9)</td><td colspan=\"1\" rowspan=\"1\">71,891 (14.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2∼3</td><td colspan=\"1\" rowspan=\"1\">85,518 (52.6)</td><td colspan=\"1\" rowspan=\"1\">12,963 (51.3)</td><td colspan=\"1\" rowspan=\"1\">253,810 (52.7)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">4∼5</td><td colspan=\"1\" rowspan=\"1\">53,468 (32.9)</td><td colspan=\"1\" rowspan=\"1\">8537 (33.8)</td><td colspan=\"1\" rowspan=\"1\">156,080 (32.4)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diabetes, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">None</td><td colspan=\"1\" rowspan=\"1\">154,295 (94.8)</td><td colspan=\"1\" rowspan=\"1\">24,555 (97.2)</td><td colspan=\"1\" rowspan=\"1\">459,235 (95.3)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">8378 (5.2)</td><td colspan=\"1\" rowspan=\"1\">719 (2.8)</td><td colspan=\"1\" rowspan=\"1\">22,546 (4.7)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">High blood pressure, n (%)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">None</td><td colspan=\"1\" rowspan=\"1\">124,820 (76.7)</td><td colspan=\"1\" rowspan=\"1\">20,563 (81.4)</td><td colspan=\"1\" rowspan=\"1\">370,359 (76.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Yes</td><td colspan=\"1\" rowspan=\"1\">37,853 (23.3)</td><td colspan=\"1\" rowspan=\"1\">4711 (18.6)</td><td colspan=\"1\" rowspan=\"1\">111,422 (23.1)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">eGFR, mL/min/1.73 m<sup>2</sup> (mean ± SD)</td><td colspan=\"1\" rowspan=\"1\">90.87 (13.30)</td><td colspan=\"1\" rowspan=\"1\">91.54 (12.34)</td><td colspan=\"1\" rowspan=\"1\">91.14 (13.28)</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "The distribution of air pollution exposures is presented in Supplementary Table S2. The mean concentrations at the baseline were 11.23 μg/m<sup>3</sup> for PM<sub>2.5</sub>, 1.13 μg/m<sup>3</sup> for EC, 2.22 μg/m<sup>3</sup> for OM, 1.46 μg/m<sup>3</sup> for NH<sub>4</sub><sup>+</sup>, 2.14 μg/m<sup>3</sup> for NO<sub>3</sub><sup>-</sup>, and 2.25 μg/m<sup>3</sup> for SO<sub>4</sub><sup>2-</sup>. There were positive correlations between PM<sub>2.5</sub> and its constituents, the correlation coefficient ranged from 0.43 to 0.98 (Supplementary Table S3)."
+        }
+      ]
+    },
+    {
+      "title": "Associations of PM2.5 and its constituents with arterial stiffness and ascvd",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Associations of PM<sub>2.5</sub> and its constituents with baseline ASI, ASI progression, and incident ASCVD are presented in Table 2. PM<sub>2.5</sub> was not significantly associated with baseline ASI (β = 0.011, 95% CI: −0.023–0.044, <em>P</em> = 0.538) or ASI progression (β = 0.017, 95% CI: −0.006–0.040, <em>P</em> = 0.144). In contrast, significant associations were observed for several PM<sub>2.5</sub> constituents. At baseline, EC (β = −1.140, 95% CI: −1.259–1.021) and OM (β = −0.684, 95% CI: −0.795–0.574) were negatively associated with ASI, whereas NH<sub>4</sub><sup>+</sup> (β = 0.407, 95% CI: 0.361–0.453), NO<sub>3</sub><sup>-</sup> (β = 0.105, 95% CI: 0.070–0.140), and SO<sub>4</sub><sup>2-</sup> (β = 0.261, 95% CI: 0.226–0.297) showed positive associations (all <em>P</em> &lt; 0.001). In the progression study, NH<sub>4</sub><sup>+</sup> (β = 0.060, 95% CI: 0.050–0.070) and SO<sub>4</sub><sup>2-</sup> (β = 0.065, 95% CI: 0.055–0.074) were positively associated with ASI progression, whereas OM showed a negative association (β = −0.150, 95% CI: −0.189–0.110) (all <em>P</em> &lt; 0.001)."
+        },
+        {
+          "type": "table",
+          "label": "Table 2",
+          "caption": "Association of PM<sub>2.5</sub> and its constituents with the baseline ASI, rate of increase in ASI, and risk of ASCVD events.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"2\">Pollutant</th><th colspan=\"2\" rowspan=\"1\">Baseline study</th><th colspan=\"2\" rowspan=\"1\">Progression study</th><th colspan=\"2\" rowspan=\"1\">Cohort study</th></tr><tr><th colspan=\"1\" rowspan=\"1\">β (95% CI)</th><th colspan=\"1\" rowspan=\"1\">P value</th><th colspan=\"1\" rowspan=\"1\">β (95% CI)</th><th colspan=\"1\" rowspan=\"1\">P value</th><th colspan=\"1\" rowspan=\"1\">HR (95% CI)</th><th colspan=\"1\" rowspan=\"1\">P value</th></tr><tr><td colspan=\"1\" rowspan=\"1\">PM<sub>2.5</sub></td><td colspan=\"1\" rowspan=\"1\">0.011 (−0.023, 0.044)</td><td colspan=\"1\" rowspan=\"1\">0.538</td><td colspan=\"1\" rowspan=\"1\">0.017 (−0.006, 0.040)</td><td colspan=\"1\" rowspan=\"1\">0.144</td><td colspan=\"1\" rowspan=\"1\">1.002 (0.990, 1.014)</td><td colspan=\"1\" rowspan=\"1\">0.791</td></tr><tr><td colspan=\"1\" rowspan=\"1\">EC</td><td colspan=\"1\" rowspan=\"1\">−1.140 (−1.259, −1.021)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">−0.039 (−0.087, 0.008)</td><td colspan=\"1\" rowspan=\"1\">0.104</td><td colspan=\"1\" rowspan=\"1\">0.927 (0.896, 0.959)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">OM</td><td colspan=\"1\" rowspan=\"1\">−0.684 (−0.795, −0.574)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">−0.150 (−0.189, −0.110)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0.881 (0.853, 0.909)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">NH<sub>4</sub><sup>+</sup></td><td colspan=\"1\" rowspan=\"1\">0.407 (0.361, 0.453)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0.060 (0.050, 0.070)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1.069 (1.046, 1.093)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">NO<sub>3</sub><sup>-</sup></td><td colspan=\"1\" rowspan=\"1\">0.105 (0.070, 0.140)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0.006 (−0.013, 0.024)</td><td colspan=\"1\" rowspan=\"1\">0.550</td><td colspan=\"1\" rowspan=\"1\">1.007 (0.992, 1.022)</td><td colspan=\"1\" rowspan=\"1\">0.370</td></tr><tr><td colspan=\"1\" rowspan=\"1\">SO<sub>4</sub><sup>2-</sup></td><td colspan=\"1\" rowspan=\"1\">0.261 (0.226, 0.297)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0.065 (0.055, 0.074)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1.068 (1.049, 1.087)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "In the prospective cohort study, during a median follow-up of 13.52 years (6157,148.8 person-years), 48,105 incident ASCVD cases were identified, corresponding to a crude incidence rate of 7.81 cases per 1000 person-years. In the multivariate-adjusted model, PM<sub>2.5</sub> was not significantly associated with incident ASCVD (HR = 1.002, 95% CI: 0.990–1.014, <em>P</em> = 0.791). Among its constituents, NH<sub>4</sub><sup>+</sup> (HR = 1.069, 95% CI: 1.046–1.093) and SO<sub>4</sub><sup>2-</sup> (HR = 1.068, 95% CI: 1.049–1.087) were associated with an increased risk of ASCVD, whereas EC (HR = 0.927, 95% CI: 0.896–0.959) and OM (HR = 0.881, 95% CI: 0.853–0.909) showed inverse associations (all <em>P</em> &lt; 0.001). No significant association was observed for NO<sub>3</sub><sup>-</sup> (HR = 1.007, 95% CI: 0.992–1.022, <em>P</em> = 0.370). Overall, NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> consistently showed positive associations across all three outcomes (Table 2). Similar positive associations of SO<sub>4</sub><sup>2-</sup> with ASCVD risk were observed across CAD, IS, and PAD, whereas NH<sub>4</sub><sup>+</sup> showed significant positive associations with CAD and PAD. Furthermore, we categorized the exposure levels of PM<sub>2.5</sub> and its constituents into quartiles to assess their associations with arterial stiffness and ASCVD (Supplementary Figure S4). Notably, among all the evaluated constituents, individuals in the highest quartile of SO<sub>4</sub><sup>2-</sup> exposure consistently demonstrated the most pronounced adverse effects across all three study cohorts."
+        },
+        {
+          "type": "paragraph",
+          "html": "In sensitivity analyses, the positive associations of NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> with baseline ASI, ASI progression, and incident ASCVD remained consistent after restricting the analyses to participants with complete covariate information (Supplementary Table S4). For incident ASCVD, these associations were also robust after excluding events occurring within the first two years of follow-up, applying time-varying Cox models, accounting for competing risks using Fine-Gray models, and restricting the analyses to participants with Olink proteomic data (Supplementary Table S5)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Fig. 2 illustrates the exposure-response relationships between PM<sub>2.5</sub> and its constituents and the three outcomes. In the baseline study, significant nonlinear associations were observed for PM<sub>2.5</sub> and all its constituents (all <em>P</em> for nonlinearity &lt; 0.05). In the progression study, nonlinear associations were also observed for PM<sub>2.5</sub>, EC, OM, NH<sub>4</sub>+, and NO<sub>3</sub><sup>-</sup> (all <em>P</em> for nonlinearity &lt; 0.05), whereas the association for SO<sub>4</sub><sup>2-</sup> showed no evidence of nonlinearity (<em>P</em> for nonlinearity = 0.678). For incident ASCVD, significant nonlinear associations were observed for PM<sub>2.5</sub> and all its constituents (all <em>P</em> for nonlinearity &lt; 0.001), with distinct exposure-response patterns. Specifically, PM<sub>2.5</sub>, EC, and NO<sub>3</sub><sup>-</sup> exhibited inverted U-shaped patterns, while OM showed a relatively flat association at lower concentrations followed by a decline at higher concentrations. NH<sub>4</sub><sup>+</sup> showed an initial increase followed by a gradual decrease, whereas SO<sub>4</sub><sup>2-</sup> exhibited a continuously increasing association with ASCVD risk."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 2",
+          "caption": "The dose-response curves for the association of PM<sub>2.5</sub> and its constituents with the baseline ASI, rate of increase in ASI, and risk of ASCVD events. From top to bottom, the dose-response associations are shown for the baseline ASI (A), rate of increase in ASI (B), and risk of ASCVD events (C). This dose-response curve was calculated using restricted cubic splines with 3 knots at the 10th, 50th, and 90th percentile of the distribution. The solid line indicates Beta coefficients (β) and hazard ratio (HR), and shaded area indicates 95% confidence interval (CI). All models were adjusted for age, sex, race, education, Townsend deprivation index, BMI, smoking status, alcohol drinking, physical activity, healthy dietary pattern, diabetes, high blood pressure, eGFR, PM<sub>2.5</sub> mass concentration (only for the PM<sub>2.5</sub> constituents), and baseline ASI (only for progression study). Abbreviations: β, beta coefficients; HR, hazard ratio; CI, confidence interval; ASI, arterial stiffness index; ASCVD, atherosclerotic cardiovascular disease; PM<sub>2.5</sub>, particulate matter with aerodynamic diameter ≤2.5 μm; EC, elemental carbon; OM, organic matter; SO<sub>4</sub><sup>2-</sup>, sulfate; NO<sub>3</sub><sup>-</sup>, nitrate; NH<sub>4</sub><sup>+</sup>, ammonium.",
+          "src": "assets/pmc/PMC13931596/gr2.webp",
+          "alt": "Fig. 2 The dose-response curves for the association of PM2.5 and its constituents with the baseline ASI, rate of increase in ASI, and risk of ASCVD events.From top to bottom, the dose-response associations are shown for the baseline ASI (A), rate of increase in ASI (B), and risk of ASCVD events (C). This dose-response curve was calculated using restricted cubic splines with 3 knots at the 10th, 50th, and 90th percentile of the distribution. The solid line indicates Beta coefficients (β) and hazard ratio (HR), and shaded area indicates 95% confidence interval (CI).All models were adjusted for age, sex, race, education, Townsend deprivation index, BMI, smoking status, alcohol drinking, physical activity, healthy dietary pattern, diabetes, high blood pressure, eGFR, PM2.5 mass concentration (only for the PM2.5 constituents), and baseline ASI (only for progression study).Abbreviations: β, beta coefficients; HR, hazard ratio; CI, confidence interval; ASI, arterial stiffness index; ASCVD, atherosclerotic cardiovascular disease; PM2.5, particulate matter with aerodynamic diameter ≤2.5 μm; EC, elemental carbon; OM, organic matter; SO42-, sulfate; NO3-, nitrate; NH4+, ammonium.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr2.webp",
+          "assetETag": "\"0ede77d5ebd3df1060bf7934b46587c4\""
+        }
+      ]
+    },
+    {
+      "title": "Joint associations of PM2.5 constituents by qgcomp",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Fig. 3 summarizes the joint associations of PM<sub>2.5</sub> constituent mixtures and the corresponding component-specific weights derived from Qgcomp analyses. In the baseline study, the constituent mixture was positively associated with ASI (β = 0.049, 95% CI: 0.027–0.070, <em>P</em> &lt; 0.001). The constituent with the largest estimated positive weight was SO<sub>4</sub><sup>2-</sup> (weighted at 52.5%), followed by OM (30.9%), NO<sub>3</sub><sup>-</sup> (15.2%), and NH<sub>4</sub><sup>+</sup> (1.4%). In the progression study, the joint effect of the constituent mixture on the progression of ASI was not statistically significant (β = 0.004, 95% CI: −0.015–0.023, <em>P</em> = 0.688). NH<sub>4</sub><sup>+</sup> (61.7%) and SO<sub>4</sub><sup>2-</sup> (38.3%) contributed to the positive weights. Similarly, the constituent mixture was not significantly associated with incident ASCVD (HR = 0.991, 95% CI: 0.981–1.001, <em>P</em> = 0.089). Among all PM<sub>2.5</sub> constituents, SO<sub>4</sub><sup>2-</sup> contributed the largest positive weight (64.2%) to the overall effect, followed by EC (22.6%) and NH<sub>4</sub><sup>+</sup> (13.2%)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 3",
+          "caption": "Weights of each constituent in the association of mixed exposure to PM<sub>2.5</sub> constituents with the baseline ASI, rate of increase in ASI, and risk of ASCVD events in the quantile g-computation models. From top to bottom, the association of mixed exposure are shown for the baseline ASI (A), rate of increase in ASI (B), and risk of ASCVD events (C). Positive and negative weights represent the relative contributions of individual constituents to the positive and negative directions of the mixture association, respectively. The overall mixture effects are expressed as beta coefficients (β) or hazard ratios (HRs) with 95% confidence intervals (CIs), corresponding to a simultaneous one-quartile increase in all five PM<sub>2.5</sub> constituents. All models were adjusted for age, sex, race, education, Townsend deprivation index, BMI, smoking status, alcohol drinking, physical activity, healthy dietary pattern, diabetes, high blood pressure, eGFR, and baseline ASI (only for progression study). Abbreviations: β, beta coefficients; HR, hazard ratio; CI, confidence interval; ASI, arterial stiffness index; ASCVD, atherosclerotic cardiovascular disease; PM<sub>2.5</sub>, particulate matter with aerodynamic diameter ≤2.5 μm; EC, elemental carbon; OM, organic matter; SO<sub>4</sub><sup>2-</sup>, sulfate; NO<sub>3</sub><sup>-</sup>, nitrate; NH<sub>4</sub><sup>+</sup>, ammonium.",
+          "src": "assets/pmc/PMC13931596/gr3.webp",
+          "alt": "Fig. 3 Weights of each constituent in the association of mixed exposure to PM2.5 constituents with the baseline ASI, rate of increase in ASI, and risk of ASCVD events in the quantile g-computation models.From top to bottom, the association of mixed exposure are shown for the baseline ASI (A), rate of increase in ASI (B), and risk of ASCVD events (C).Positive and negative weights represent the relative contributions of individual constituents to the positive and negative directions of the mixture association, respectively. The overall mixture effects are expressed as beta coefficients (β) or hazard ratios (HRs) with 95% confidence intervals (CIs), corresponding to a simultaneous one-quartile increase in all five PM2.5 constituents.All models were adjusted for age, sex, race, education, Townsend deprivation index, BMI, smoking status, alcohol drinking, physical activity, healthy dietary pattern, diabetes, high blood pressure, eGFR, and baseline ASI (only for progression study).Abbreviations: β, beta coefficients; HR, hazard ratio; CI, confidence interval; ASI, arterial stiffness index; ASCVD, atherosclerotic cardiovascular disease; PM2.5, particulate matter with aerodynamic diameter ≤2.5 μm; EC, elemental carbon; OM, organic matter; SO42-, sulfate; NO3-, nitrate; NH4+, ammonium.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr3.webp",
+          "assetETag": "\"37c93452208aea886dd3adc40df41882\""
+        }
+      ]
+    },
+    {
+      "title": "Associations of air pollutants with plasma protein abundance",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We examined the associations of PM<sub>2.5</sub> and its constituents with the abundance of 2911 plasma proteins (Fig. 4A–B). After FDR adjustment (FDR&lt;0.05). the number of significantly associated proteins ranged from 953 to 1601 across the six pollutants. Specifically, NO<sub>3</sub><sup>−</sup> and NH<sub>4</sub><sup>+</sup> were associated with the largest numbers of proteins, with 1601 (1384 positive and 217 inverse associations) and 1572 (1349 positive and 223 inverse associations), respectively. For the remaining constituents, the models revealed 1264 significant associations for OM (1021 positive and 243 inverse), 999 for SO<sub>4</sub><sup>2-</sup> (715 positive and 284 inverse), and 953 for EC (727 positive and 226 inverse)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 4",
+          "caption": "Associations between PM<sub>2.5</sub> and its constituents and plasma proteins. (A) Volcano plots showing the multivariable-adjusted beta coefficients and corresponding statistical significance for the associations of PM<sub>2.5</sub> and its constituents with plasma proteins. The x-axis represents the effect size beta coefficient, and the y-axis represents -log<sub>10</sub>(<em>P</em>-value). Red dots indicate proteins positively associated with the corresponding pollutant, blue dots indicate proteins negatively associated with the pollutant, and gray dots indicate proteins that were not statistically significant. Significant associations were defined using an FDR threshold of &lt; 0.05 after Benjamini Hochberg correction. (B) Number of plasma proteins significantly associated with PM<sub>2.5</sub> and its constituents. Red and blue bars represent positively and negatively associated proteins, respectively. (C) Heatmap showing the regression coefficients (β) for selected plasma proteins across PM<sub>2.5</sub> and its constituents. For each pollutant, the five proteins with the smallest P values were selected, and duplicate proteins were removed. Colors indicate the direction and magnitude of the associations, with red representing positive coefficients and blue representing negative coefficients. Asterisks indicate statistically significant associations (FDR &lt; 0.05). Rows were hierarchically clustered according to their association patterns across pollutants. (D-F) Functional enrichment analysis of pollutant-associated proteins using GO biological process (D), KEGG pathway (E), and Reactome pathway (F) databases. The color intensity represents -log<sub>10</sub>(FDR), indicating enrichment significance after Benjamini Hochberg correction. Top 10 most significantly and commonly enriched functions and pathways are shown.",
+          "src": "assets/pmc/PMC13931596/gr4.webp",
+          "alt": "Fig. 4 Associations between PM2.5 and its constituents and plasma proteins.(A) Volcano plots showing the multivariable-adjusted beta coefficients and corresponding statistical significance for the associations of PM2.5 and its constituents with plasma proteins. The x-axis represents the effect size beta coefficient, and the y-axis represents -log10(P-value). Red dots indicate proteins positively associated with the corresponding pollutant, blue dots indicate proteins negatively associated with the pollutant, and gray dots indicate proteins that were not statistically significant. Significant associations were defined using an FDR threshold of < 0.05 after Benjamini Hochberg correction.(B) Number of plasma proteins significantly associated with PM2.5 and its constituents. Red and blue bars represent positively and negatively associated proteins, respectively.(C) Heatmap showing the regression coefficients (β) for selected plasma proteins across PM2.5 and its constituents. For each pollutant, the five proteins with the smallest P values were selected, and duplicate proteins were removed. Colors indicate the direction and magnitude of the associations, with red representing positive coefficients and blue representing negative coefficients. Asterisks indicate statistically significant associations (FDR < 0.05). Rows were hierarchically clustered according to their association patterns across pollutants.(D-F) Functional enrichment analysis of pollutant-associated proteins using GO biological process (D), KEGG pathway (E), and Reactome pathway (F) databases. The color intensity represents -log10(FDR), indicating enrichment significance after Benjamini Hochberg correction. Top 10 most significantly and commonly enriched functions and pathways are shown.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr4.webp",
+          "assetETag": "\"04dc2604cac92803beaa412c838b4e95\""
+        },
+        {
+          "type": "paragraph",
+          "html": "To evaluate the shared molecular alterations driven by these exposures, we further examined the consistency and overlap of these pollutant-associated proteins. The selected proteins generally showed similar directions and patterns of association across PM<sub>2.5</sub> and its constituents, as reflected by their regression coefficients (β) (Fig. 4C). Furthermore, the UpSet intersection analysis revealed that a robust core set of 379 plasma proteins was commonly associated with all six evaluated air pollution metrics in the exact same direction, representing the largest intersection and a shared circulating proteomic signature responsive to ambient air pollution (Supplementary Figure S5). Supplementary Figure S6 shows the top 50 plasma proteins associated with PM<sub>2.5</sub> and its constituents, ranked by statistical significance among proteins with FDR &lt; 0.05. Notably, the top two heavily altered biomarkers ranking first and second for each pollutant were <em>SF3B4</em> and <em>SNX9</em> for total PM<sub>2.5</sub> mass, <em>HAGH</em> and <em>PSMG4</em> for both EC and OM, <em>OPHN1</em> and <em>NEXN</em> for both NO<sub>3</sub><sup>-</sup> and NH<sub>4</sub><sup>+</sup>, and <em>TGFA</em> and <em>SF3B4</em> for SO<sub>4</sub><sup>2-</sup> (Supplementary Figure S6)."
+        },
+        {
+          "type": "paragraph",
+          "html": "Functional enrichment of proteins associated with PM<sub>2.5</sub> and its constituents highlighted immune-inflammatory responses and cell trafficking, with prominent GO terms involving leukocyte migration, cell chemotaxis, and taxis (Fig. 4D). KEGG and Reactome analyses further supported these findings, with enrichment in inflammation-related pathways, including cytokine-cytokine receptor interaction, PI3K-Akt signaling, and neutrophil degranulation, as well as extracellular matrix organization (Fig. 4E-F). Moreover, individual pollutants exhibited both shared and distinct enrichment patterns (Supplementary Figures S7-S9). Specifically, EC and OM shared highly similar enrichment patterns, particularly involving leukocyte chemotaxis, MAPK and PI3K-Akt signaling, and lipid and atherosclerosis-related pathways (Supplementary Figures S7-S9). Similarly, NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup> exhibited overlapping enrichment in immune-inflammatory processes, including leukocyte migration, cytokine signaling, and extracellular matrix organization, although the relative prominence of individual pathways varied across constituents (Supplementary Figures S7-S9). Across all six pollutants, leukocyte migration and chemotaxis emerged as common enriched biological processes, suggesting shared pollutant-associated proteomic responses."
+        }
+      ]
+    },
+    {
+      "title": "Mediation analysis of proteins",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "We identified a total of 1180 unique proteins that were significantly associated with the risk of incident ASCVD (FDR&lt;0.05), including 1053 prominent risk-associated proteins such as <em>GDF15, MMP12, NTproBNP</em>, and <em>TNFRSF10B</em> (Fig. 5A). Conversely, 127 proteins, including <em>PON3, KITLG, BCAN</em>, and <em>ITGA11</em>, were inversely associated with ASCVD risk (Fig. 5A). To explore potential biological pathways linking PM<sub>2.5</sub> constituents with ASCVD, mediation analyses were subsequently performed using the identified protein candidates. The number of identified mediator proteins varied across pollutants, with OM showing the highest median mediation proportion (Fig. 5B). By integrating proteins associated with pollutant exposure, ASCVD risk, and mediation criteria (FDR &lt;0.05 and mediation proportion above the median cutoff), we identified 191, 129, 176, 228, 223, and 233 candidate mediators for PM<sub>2.5</sub>, EC, OM, NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup>, respectively. Among the identified significant mediators, we further ranked the top 10 proteins with the highest mediation proportions for each pollutant (Fig. 5C and Supplementary Table S6). Notably, the top-ranked mediators exhibited distinct molecular profiles depending on the specific constituents. For EC and OM, <em>SEPTIN8, HGF</em>, and <em>PLAUR</em> consistently emerged as the leading mediators. This was particularly pronounced for OM, where <em>SEPTIN8</em> accounted for the highest mediation proportion of 13.35%, followed by <em>HGF</em> (10.85%) and <em>PLAUR</em> (8.87%). For NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, <em>GDF15</em> ranked first by mediating 1.24% and 3.62% of the associations, respectively, followed by <em>NTproBNP</em> and <em>MMP12</em> also ranking among the leading mediators. Furthermore, for NO<sub>3</sub><sup>-</sup>, <em>DTNB</em> exhibited the highest mediation proportion (4.82%), accompanied by unique top-ranking targets such as <em>CHCHD10</em> (3.91%) and <em>NUCB2</em> (3.90%). In the exploratory PCA-based analysis, the first 10 principal components explained 43.0%−57.4% of the variance in candidate protein abundances. Positive joint indirect association indices were observed for all six pollutants, ranging from 0.013 (95% CI: 0.009–0.017) for NO<sub>3</sub><sup>-</sup> to 0.033 (95% CI: 0.026–0.040) for EC (Supplementary Table S7)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 5",
+          "caption": "Mediation analysis of PM<sub>2.5</sub> and its constituents, plasma proteins, and risk of ASCVD events. (A) Volcano plot showing the associations between plasma proteins and incident ASCVD. The x-axis represents log hazard ratios for incident ASCVD, and the y-axis represents -log<sub>10</sub>(<em>P</em>-value). Red dots indicate proteins associated with increased ASCVD risk, blue dots indicate proteins associated with lower ASCVD risk, and gray dots indicate proteins that were not statistically significant. Significant associations were defined using an FDR threshold of &lt; 0.05 after Benjamini Hochberg correction. (B) Number of formal mediator proteins identified for PM<sub>2.5</sub> and each constituent. Bars indicate the number of formal mediators, and the line indicates the median mediation proportion for each pollutant. (C) Sankey diagram illustrating the associations among PM<sub>2.5</sub> and its constituents, selected mediator proteins, and incident ASCVD. The diagram displays representative mediator proteins and their links to individual pollutants and ASCVD. The top 10 mediator proteins for each pollutant were selected for visualization. The height of each node reflects the number of displayed connections rather than the magnitude of mediation effects. Link colors distinguish different pollutants. (D) Functional enrichment analysis of formal mediator proteins using GO, KEGG, and Reactome databases. The color intensity represents -log<sub>10</sub>(FDR), indicating enrichment significance after Benjamini Hochberg correction. Top 10 most significantly and commonly enriched functions and pathways are shown. (E) Protein-protein interaction (PPI) network for mediating-effect proteins on PM<sub>2.5</sub> constituents and ASCVD. Node size represents the number of pollutants for which the protein was identified as a mediator, edge width represents the STRING interaction score, and node color represents the stacked mediation proportion.",
+          "src": "assets/pmc/PMC13931596/gr5.webp",
+          "alt": "Fig. 5 Mediation analysis of PM2.5 and its constituents, plasma proteins, and risk of ASCVD events.(A) Volcano plot showing the associations between plasma proteins and incident ASCVD. The x-axis represents log hazard ratios for incident ASCVD, and the y-axis represents -log10(P-value). Red dots indicate proteins associated with increased ASCVD risk, blue dots indicate proteins associated with lower ASCVD risk, and gray dots indicate proteins that were not statistically significant. Significant associations were defined using an FDR threshold of < 0.05 after Benjamini Hochberg correction.(B) Number of formal mediator proteins identified for PM2.5 and each constituent. Bars indicate the number of formal mediators, and the line indicates the median mediation proportion for each pollutant.(C) Sankey diagram illustrating the associations among PM2.5 and its constituents, selected mediator proteins, and incident ASCVD. The diagram displays representative mediator proteins and their links to individual pollutants and ASCVD. The top 10 mediator proteins for each pollutant were selected for visualization. The height of each node reflects the number of displayed connections rather than the magnitude of mediation effects. Link colors distinguish different pollutants.(D) Functional enrichment analysis of formal mediator proteins using GO, KEGG, and Reactome databases. The color intensity represents -log10(FDR), indicating enrichment significance after Benjamini Hochberg correction. Top 10 most significantly and commonly enriched functions and pathways are shown.(E) Protein-protein interaction (PPI) network for mediating-effect proteins on PM2.5 constituents and ASCVD. Node size represents the number of pollutants for which the protein was identified as a mediator, edge width represents the STRING interaction score, and node color represents the stacked mediation proportion.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr5.webp",
+          "assetETag": "\"1fe3810b9ec30c044b5bbb79360378df\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The pathway enrichment analyses revealed both shared and pollutant-specific patterns (Fig. 5D and Supplementary Figures S10-S12). In the GO biological process analysis, the most significant terms identified across PM<sub>2.5</sub> constituents were leukocyte migration, regulation of leukocyte migration, and chemotaxis. KEGG pathway analysis identified cytokine-cytokine receptor interaction, viral protein interaction with cytokine and cytokine receptor, and PI3K-Akt signaling as prominent enriched pathways across multiple constituents. Similarly, the Reactome analysis identified extracellular matrix organization, neutrophil degranulation, and signaling by interleukins as major enriched processes. In particular, NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> showed highly similar enrichment patterns, including cytokine-cytokine receptor interaction, PI3K-Akt signaling, extracellular matrix organization, and neutrophil degranulation. A PPI network was established for the top 30 formal mediators (Fig. 5E). The network consisted of 25 nodes and 65 edges (PPI enrichment <em>P</em> &lt; 0.001), indicating that these interactions were significantly greater than expected by chance. Network centrality analysis identified several core hub proteins with high degree centrality, including <em>HGF, TIMP1, MMP9</em>, and <em>MMP12</em>."
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In this large longitudinal study, our study demonstrates that long-term exposure to specific PM<sub>2.5</sub> constituents, particularly NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, were associated with increased arterial stiffness, accelerated arterial stiffness progression, and elevated ASCVD risk. Mixture modeling further highlighted NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> as a dominant contributor within the PM<sub>2.5</sub> constituent mixture, particularly in relation to arterial stiffness and ASCVD risk. Integrating plasma proteomic data, we further investigated potential molecular mechanisms linking PM<sub>2.5</sub> constituents with ASCVD, identifying candidate mediator proteins with distinct profiles across constituents. The mediator profiles differed across constituents: <em>SEPTIN8, HGF</em>, and <em>PLAUR</em> were identified as prominent potential mediators for EC and OM, whereas <em>GDF15, NTproBNP</em>, and <em>MMP12</em> were mainly implicated in the potential pathways linking SO<sub>4</sub><sup>2-</sup> and NH<sub>4</sub><sup>+</sup> exposure with ASCVD risk. Functional annotation of these candidate mediators suggested their involvement in inflammatory signaling, immune regulation, extracellular matrix remodeling, and atherosclerosis-related biological processes. Notably, SO<sub>4</sub><sup>2-</sup> and NH<sub>4</sub><sup>+</sup> exhibited highly overlapping enrichment profiles, characterized by cytokine-cytokine receptor interaction, PI3K-Akt signaling, neutrophil degranulation, and extracellular matrix organization. The PPI network analysis additionally highlighted <em>HGF</em> and <em>MMP12</em> as central hub proteins, suggesting potential roles for inflammatory responses and extracellular matrix remodeling in the associations between PM<sub>2.5</sub> constituents and ASCVD."
+        },
+        {
+          "type": "paragraph",
+          "html": "Although previous epidemiological studies have reported associations between PM<sub>2.5</sub> constituents and ASCVD, the findings have varied across studies [[34], [35], [36]]. In a cross-sectional study of 69,722 Chinese adults, Li et al. reported positive associations of BC, OM, NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>, and SO<sub>4</sub><sup>2-</sup> with predicted 10-year ASCVD risk [9]. Similarly, a prospective cohort study conducted in Beijing, Tianjin, and Hebei found increased ASCVD risks associated with BC, OM, and SO<sub>4</sub><sup>2-</sup>, with HRs of 2.14, 1.92, and 1.65, respectively [37]. These results differ from our findings, particularly for the carbonaceous constituents, as EC and OM were inversely associated with incident ASCVD in our analyses. Several methodological differences are relevant when comparing these findings. First, the study by Li et al. examined predicted ASCVD risk based on a risk assessment algorithm rather than incident clinical events, whereas our study assessed ASCVD occurrence during prospective follow up. Second, our individual constituent models additionally adjusted for total PM<sub>2.5</sub> mass, which changes the interpretation of the constituent coefficients. As discussed by Mostofsky et al., associations estimated with and without adjustment for total particulate mass do not necessarily represent the same exposure contrast [38]. Furthermore, differences in exposure assessment, including pollutant models, exposure windows, and concentration distributions, may influence the comparability of estimates. These considerations are particularly relevant for EC and OM, which may reflect mixtures of emissions from different sources rather than chemically uniform exposures. Therefore, the inverse associations observed in our study should be interpreted as conditional associations under the specified models, rather than evidence of protective effects."
+        },
+        {
+          "type": "paragraph",
+          "html": "Among the investigated constituents, NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> consistently showed positive associations with baseline ASI, ASI progression, and incident ASCVD. In the prospective cohort analysis, each IQR increase in NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> was associated an increased risk of ASCVD, with HRs of 1.069 (95% CI: 1.046–1.093) and 1.068 (95% CI: 1.049–1.087) respectively. Furthermore, SO<sub>4</sub><sup>2-</sup> was positively associated with all three ASCVD subtypes, including CAD, IS, and PAD, whereas NH<sub>4</sub><sup>+</sup> showed significant positive associations with CAD and PAD. These findings are consistent with previous epidemiological evidence. In a prospective Chinese cohort, Liu et al. reported positive associations of SO<sub>4</sub><sup>2</sup> (HR = 1.721, 95% CI: 1.517- 1.951) and NH<sub>4</sub><sup>+</sup> (HR = 1.537, 95% CI: 1.341–1.762) [39]. Similarily, a UK Biobank study involving 477,853 participants found that SO<sub>4</sub><sup>2</sup> showed particularly strong associations with peripheral vascular disease and thoracic aortic aneurysm, while NH<sub>4</sub><sup>+</sup> was associated with several cardiovascular outcomes [11]. Additional evidence from the United States suggested that reductions in NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> contributed substantially to the estimated decline in cardiovascular mortality attributable to PM<sub>2.5</sub> constituents between 2001 and 2020 [40]. Although these studies differed in their populations, exposure assessments, and cardiovascular outcomes, their findings support the relevance of secondary inorganic constituents to cardiovascular health. As major components of secondary inorganic aerosols, NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> are closely linked to atmospheric reactions involving ammonia and sulfur dioxide, respectively. However, their observed associations may also reflect exposure to broader pollution mixtures rather than the intrinsic toxicity of the individual ions. Importantly, our study extends previous evidence by demonstrating consistent positive associations of NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> with both subclinical measures of arterial stiffness and incident ASCVD. These findings suggest that consideration of secondary inorganic constituents may provide additional information beyond total PM<sub>2.5</sub> mass in cardiovascular risk assessment."
+        },
+        {
+          "type": "paragraph",
+          "html": "The Qgcomp analyses provided a complementary assessment of the joint associations of PM2.5 constituents with cardiovascular outcomes. The constituent mixture was positively associated with baseline ASI, whereas no significant overall associations were observed for ASI progression or incident ASCVD. Unlike the individual constituent models, Qgcomp estimates the association corresponding to a simultaneous increase in all constituents, allowing their conditional coefficients to differ in direction [31]. Notably, OM showed an inverse association with baseline ASI in the individual constituent model but a positive weight in the Qgcomp analysis. In the individual constituent models, associations were estimated after adjustment for total PM<sub>2.5</sub> mass, whereas Qgcomp simultaneously considered multiple constituents. These different exposure contrasts, together with correlations among constituents, may explain the changes in the estimated direction of some associations [38]. In Qgcomp, positive and negative weights are normalized separately and reflect the relative magnitudes of constituent coefficients within each direction. Therefore, the 100% negative weight of EC in the baseline ASI analysis indicates that EC was the only constituent with a negative coefficient in that model, rather than providing evidence of a protective effect. Furthermore, positive and negative conditional coefficients may offset each other in the overall mixture estimate, which may partly explain the nonsignificant associations observed for ASI progression and incident ASCVD despite the positive associations of NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> in the individual constituent models. Thus, Qgcomp weights should not be interpreted as the proportions of cardiovascular risk attributable to individual constituents, particularly when the overall mixture association is not statistically significant."
+        },
+        {
+          "type": "paragraph",
+          "html": "In the results about molecular responses to long-term air pollution exposure, PM<sub>2.5</sub> mass and its constituents showed broad and partly overlapping proteomic associations. Enrichment analyses indicated both shared immune and inflammatory pathways and constituent-specific patterns. The subsequent mediation analysis further revealed constituent-specific heterogeneity in candidate mediating proteins, with <em>SEPTIN8, HGF</em>, and <em>PLAUR</em> leading for EC and OM, <em>GDF15, NTproBNP</em>, and <em>MMP12</em> leading for NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, and <em>DTNB</em> for NO<sub>3</sub><sup>-</sup>. Functionally, HGF is hepatocyte growth factor, a growth factor involved in endothelial repair, angiogenesis, and tissue remodeling [41], and <em>PLAUR</em> is the urokinase plasminogen activator surface receptor, which participates in plasminogen activation, cell migration, inflammation, and extracellular matrix remodeling [42]. <em>HGF</em> and <em>PLAUR</em> are involved in inflammatory regulation, tissue repair, extracellular matrix remodeling, and endothelial responses, suggesting that carbonaceous constituents may be more closely linked to vascular structural and remodeling processes. For NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, several top-ranked mediators, including <em>GDF15, NTproBNP</em>, and <em>MMP12</em>, have established links with cardiovascular stress and inflammatory processes. <em>GDF15</em> is a stress-responsive cytokine involved in inflammatory regulation and cardiometabolic stress responses [43], whereas <em>NTproBNP</em> reflects myocardial wall stress and has been widely used as a biomarker of cardiac dysfunction [44]. In addition, <em>MMP12</em>, a macrophage-derived matrix metalloproteinase, participates in inflammatory activation and extracellular matrix degradation, processes closely related to vascular remodeling and atherosclerotic progression [45]. The functions of these proteins suggest that secondary inorganic ions constituents may be linked to ASCVD risk through inflammatory, cardiometabolic stress, and matrix remodeling pathways. These above patterns are consistent with the enrichment results, which showed enrichment mainly in inflammatory, immune, extracellular matrix remodeling, and atherosclerosis-related pathways. By contrast, both <em>SEPTIN8</em> and <em>DTNB</em> have been less extensively studied in air pollution-related cardiovascular disease, although they emerged as the top-ranked candidate mediators for carbonaceous constituents and NO<sub>3</sub><sup>-</sup> in our study, respectively. Particularly, <em>SEPTIN8</em> alone accounted for 13.47% of the estimated mediation proportion in the association between OM and ASCVD. Functionally, <em>SEPTIN8</em> is septin-8, a cytoskeleton-related protein that may participate in platelet secretion and vesicle trafficking [46], whereas <em>DTNB</em> is dystrobrevin beta, a scaffolding protein involved in membrane-associated protein complexes [47]. These findings suggest that <em>SEPTIN8</em> and <em>DTNB</em> may reflect cytoskeletal organization, vesicle trafficking, and membrane-associated cellular processes that have been underexplored in cardiovascular injury associated with PM<sub>2.5</sub> exposure. Their identification may provide novel candidate proteins for future mechanistic investigation and offer new clues for understanding the constituent-specific molecular pathways linking PM<sub>2.5</sub> exposure to ASCVD risk."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our study has several key advances. Rather than focusing solely on total PM<sub>2.5</sub> mass, we evaluated the independent associations of major PM<sub>2.5</sub>constituents with arterial stiffness, its progression, and incident ASCVD, providing a more refined assessment of constituent-specific cardiovascular effects. Furthermore, by integrating large-scale plasma proteomic profiling into a prospective cohort framework, this study provides evidence regarding potential protein-mediated pathways linking individual PM<sub>2.5</sub> constituents with ASCVD risk. Several limitations should also be considered when interpreting these findings. First, due to the observational study design, causal relationships between PM<sub>2.5</sub> constituents, plasma proteins, and ASCVD risk could not be demonstrated, and residual or unknown confounding could not be completely ruled out. Second, individual exposure estimates were derived from residential addresses and did not account for exposures in other environments, such as workplaces, indoor settings, or daily activity spaces, which may have resulted in exposure misclassification. However, unlike many previous studies, our exposure assessment incorporated changes in participants’ residential addresses over time, which may have reduced potential misclassification bias in long-term exposure estimation. Third, exposure was estimated as the baseline concentration of each pollutant. Although baseline concentrations provide a practical approach for characterizing pollutant exposure, they may not fully capture temporal fluctuations or short-term variations in individual exposure patterns. Nevertheless, this exposure metric has been widely applied in environmental epidemiological studies, and our results remained robust in sensitivity analyses incorporating time-varying Cox models [48]. Fourth, although the current proteomic dataset enabled comprehensive profiling of circulating proteins, not all circulating proteins were measured. Fifth, although air pollution exposure and ASCVD outcomes were assessed over time, plasma proteomic profiling was performed only at baseline, precluding assessment of temporal variation in protein expression during follow-up. Because protein levels may change over time, the observed mediation effects should be interpreted as evidence based on baseline proteomic status rather than dynamic mechanisms over the full follow-up period. Finally, our proteomic mediation analyses were exploratory and primarily aimed at identifying potential molecular pathways linking air pollution exposure to ASCVD. Although we additionally considered correlations among candidate proteins using PCA, the complex interactions among proteins and their potential causal mediating roles remain to be elucidated in future studies."
+        },
+        {
+          "type": "paragraph",
+          "html": "In summary, this study indicated that long-term exposure to specific PM<sub>2.5</sub> constituents, particularly NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup>, were consistently associated with increased arterial stiffness, accelerated arterial stiffness progression, and elevated ASCVD risk, and further identified NH<sub>4</sub><sup>+</sup> and SO<sub>4</sub><sup>2-</sup> as a critical constituent to drive these relationships. Proteomic mediation analyses identified candidate mediator proteins with distinct profiles across PM<sub>2.5</sub> constituents, with carbonaceous constituents and secondary inorganic constituents each showing characteristic protein association patterns, mainly enriched in inflammatory, immune, extracellular matrix remodeling, and atherosclerosis-related pathways. In particular, the identification of <em>SEPTIN8</em> and <em>DTNB</em> as potential mediators may provide novel candidate proteins for future mechanistic studies. Our findings not only advance our understanding of the cardiovascular associations of individual PM<sub>2.5</sub> constituents beyond total PM<sub>2.5</sub> mass but also provide insights into potential molecular pathways linking environmental exposures with ASCVD."
+        },
+        {
+          "type": "figure",
+          "label": "",
+          "caption": "Central Illustration.",
+          "src": "assets/pmc/PMC13931596/gr6.webp",
+          "alt": "Central Illustration.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13931596.1/gr6.webp",
+          "assetETag": "\"eefe2f4fa318caf7328e95f24fba016e\""
+        }
+      ]
+    },
+    {
+      "title": "Data availability",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "All UK Biobank information is available online at the webpage (<a href=\"http://www.ukbiobank.co.uk\">www.ukbiobank.co.uk</a>), Data are available on application. This research was conducted using the application number 532,852."
+        }
+      ]
+    },
+    {
+      "title": "Funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This study was funded by The Research Fund of Jianghan University (Grant No 2025JCYJ12)."
+        }
+      ]
+    },
+    {
+      "title": "Guarantor’s statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Dr. Jiao Yang is the guarantor of this work and, as such, had full access to all the data in the study and takes responsibility for the integrity of the data and the accuracy of the data analysis."
+        }
+      ]
+    },
+    {
+      "title": "Ethical approval",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "UK Biobank received ethical approval from the North West Multi-center Research Ethics Committee (REC reference: 11/NW/03820). All participants provided informed consent to participate."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Dankang Li:</strong> Data curation. <strong>Moying Xiang:</strong> Formal analysis. <strong>Jiao Yang:</strong> Conceptualization. <strong>Guangyu Wang:</strong> Investigation."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare no conflicts of interest that pertain to this work."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "GBD 2023 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global burden of lower respiratory infections and aetiologies, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet infect dis. 2026;26(4):343–361. DOI: 10.1016/S1473-3099(25)00689-9. PMID: 41412141"
+    },
+    {
+      "text": "GBD 2023 Cancer Collaborators. The global, regional, and national burden of cancer, 1990–2023, with forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025;406(10512):1565–1586. DOI: 10.1016/S0140-6736(25)01635-6. PMCID: PMC12687902. PMID: 41015051"
+    },
+    {
+      "text": "Global Burden of Cardiovascular Diseases and Risks 2023 Collaborators. Global, regional, and national burden of cardiovascular diseases and risk factors in 204 countries and territories, 1990-2023. J. Am. Coll. Cardiol. 2025;86(22):2167–2243. DOI: 10.1016/j.jacc.2025.08.015. PMID: 40990886"
+    },
+    {
+      "text": "Bray G, Darrow B, Skedgel C. The burden of LDL-cholesterol-driven atherosclerotic cardiovascular diseases. 2026."
+    },
+    {
+      "text": "Bhatnagar A. Cardiovascular effects of particulate air pollution. Annu Rev Med. 2022;73:393–406. DOI: 10.1146/annurev-med-042220-011549. PMCID: PMC10132287. PMID: 34644154"
+    },
+    {
+      "text": "Ma T, Knobel P, Hadley M, Colicino E, Amini H, Federman A, Schwartz J, Steenland K, Sade MY. Source-specific PM(2.5) and atherosclerotic cardiovascular disease mortality. NEJM Evid. 2024;3(12). DOI: 10.1056/EVIDoa2400182. PMCID: PMC12068246. PMID: 39589192"
+    },
+    {
+      "text": "Liang CS, Duan FK, He KB, Ma YL. Review on recent progress in observations, source identifications and countermeasures of PM2.5. Env Int. 2016;86:150–170. DOI: 10.1016/j.envint.2015.10.016. PMID: 26595670"
+    },
+    {
+      "text": "Li X, Li J, Zhou J, Ayada I, Pan Q, van der Laan LJW, Li P. Mapping the association between environmental pollutants and steatotic liver disease: a systematic review and meta-analysis. Env. Res. 2025;285(Pt 5). DOI: 10.1016/j.envres.2025.122623. PMID: 40840603"
+    },
+    {
+      "text": "Li J, Tang W, Li S, He C, Dai Y, Feng S, Zeng C, Yang T, Meng Q, Meng J, Pan Y, Deji S, Zhang J, Xie L, Guo B, Lin H, Zhao X, China Multi-Ethnic Cohort Study Collaborative Group. Ambient PM2.5 and its components associated with 10-year atherosclerotic cardiovascular disease risk in Chinese adults. Ecotoxicol Env Saf. 2023;263. DOI: 10.1016/j.ecoenv.2023.115371. PMID: 37643506"
+    },
+    {
+      "text": "Han Y, Liang M, Xu T, Pan M, Gong J, Huang B, Xie L, Xie X, Hong H. Association of PM2.5 exposure with 10-year atherosclerotic cardiovascular disease risk: a mediation analysis of blood and urinary biomarkers. Front Public Health. 2026;14. DOI: 10.3389/fpubh.2026.1799605. PMCID: PMC13106173. PMID: 42040082"
+    },
+    {
+      "text": "Shengtao Wei, Hu P, Chen L, Tian F, Ran S, Rao M, Lin H. Differential associations of constituents of ambient fine particulate matter with 12 cardiovascular diseases: a prospective study. Atherosclerosis. 2026;415. DOI: 10.1016/j.atherosclerosis.2026.120675. PMID: 41722385"
+    },
+    {
+      "text": "Bevan GH, Al-Kindi SG, Brook RD, Münzel T, Rajagopalan S. Ambient air pollution and atherosclerosis: insights into dose, time, and mechanisms. Arterioscler thromb vasc biol. 2021;41(2):628–637. DOI: 10.1161/ATVBAHA.120.315219. PMID: 33327745"
+    },
+    {
+      "text": "Niu X, Yu J, Sun J, Zhang X, Zhou L, Liu X, He K, Peng Z, Niu X, Xu H, Cao J, Ho KF, Liu P, Shen Z. New mechanisms of PM2. 5 induced atherosclerosis: source dependent toxicity and pathogenesis. Environ Res. 2025;266. DOI: 10.1016/j.envres.2024.120535. PMID: 39643260"
+    },
+    {
+      "text": "Li W, Li K, Zhou P, Cheng Y, Zhao Y, Meng X, Niu Y, Zong G, Zhang G, Kan H, Wang S. Plasma proteome mediates the associations between air pollution exposure and disease risk. Nat. Commun. 2026. DOI: 10.1038/s41467-026-68972-6. PMCID: PMC12963387. PMID: 41620459"
+    },
+    {
+      "text": "Wang M, Ma Y, Zheng Y, Tao Y, Mu W, Yang L, Li J, Li Z, Shi C. Proteomic biomarkers as mediators in the Association between Air Pollution and Incident Depression and Anxiety: evidence from the UK Biobank. Depress Anxiety. 2025;2025(1). DOI: 10.1155/da/3984517. PMCID: PMC12226169. PMID: 40611827"
+    },
+    {
+      "text": "Sudlow C, Gallacher J, Allen N, Beral V, Burton P, Danesh J, Downey P, Elliott P, Green J, Landray M, Liu B, Matthews P, Ong G, Pell J, Silman A, Young A, Sprosen T, Peakman T, Collins R. UK biobank: an open access resource for identifying the causes of a wide range of complex diseases of middle and old age. PLoS Med. Mar 2015;12(3). DOI: 10.1371/journal.pmed.1001779. PMCID: PMC4380465. PMID: 25826379"
+    },
+    {
+      "text": "Scheffler J.V. European Monitoring and Evaluation Program Model for the UK (EMEP4UK) daily atmospheric composition for 2002-2021. NERC EDS Environ Inf Data Cent. 2022. DOI: 10.5285/ca302d30-7b8b-46ec-90b6-67b79df00c92"
+    },
+    {
+      "text": "Baranyi G, Williamson L, Feng Z, Tomlinson S, Vieno M, Dibben C. Early life PM(2.5) exposure, childhood cognitive ability and mortality between age 11 and 86: a record-linkage life-course study from Scotland. Env. Res. 2023;238(Pt 1). DOI: 10.1016/j.envres.2023.117021. PMID: 37659643"
+    },
+    {
+      "text": "Baranyi G, Deary IJ, McCartney DL, Harris SE, Shortt N, Reis S, Russ TC, Ward Thompson C, Vieno M, Cox SR, Pearce J. Life-course exposure to air pollution and biological ageing in the Lothian Birth Cohort 1936. Env Int. 2022;169. DOI: 10.1016/j.envint.2022.107501. PMID: 36126422"
+    },
+    {
+      "text": "Oxley T, Vieno M, Woodward H, ApSimon H, Mehlig D, Beck R, Nemitz E, Reis S. Reduced-form and complex ACTM modelling for air quality policy development: a model inter-comparison. Env Int. 2023;171. DOI: 10.1016/j.envint.2022.107676. PMID: 36495675"
+    },
+    {
+      "text": "Zheng L, Su B, Cui FP, Li D, Ma Y, Xing M, Tang L, Wang J, Tian Y, Zheng X. Long-term exposure to PM(2.5) constituents, genetic susceptibility, and incident dementia: a prospective cohort study among 0.2 million older adults. Env Sci Technol. 2025;59(9):4493–4504. DOI: 10.1021/acs.est.4c08188. PMID: 39998422"
+    },
+    {
+      "text": "Cui F, Zheng L, Zhang J, Tang L, Ma Y, Li D, Wang J, Xing M, Xie J, Yang J, Tian Y. Long-term exposure to fine particulate matter constituents, genetic susceptibility, and incident heart failure among 411 807 adults. Eur J Heart Fail. 2025;27:2270–2281. DOI: 10.1002/ejhf.3486. PMID: 39439267"
+    },
+    {
+      "text": "Cui F, Zheng L, Zhang J, Tang L, Ma Y, Li D, Wang J, Xing M, Xie J, Yang J, Tian Y. Long-term exposure to fine particulate matter constituents, genetic susceptibility, and incident heart failure among 411 807 adults. Eur J Heart Fail. 2025;27(11):2270–2281. DOI: 10.1002/ejhf.3486. PMID: 39439267"
+    },
+    {
+      "text": "Rory C. UK biobank protocol: a large-scale prospective epidemiological resource. UK Biobank. Pages: 112. Updated 2007-03-21. https://policycommons.net/artifacts/1774896/uk-biobank/."
+    },
+    {
+      "text": "Millasseau SC, Kelly RP, Ritter JM, Chowienczyk PJ. Determination of age-related increases in large artery stiffness by digital pulse contour analysis. Clin Sci (L.). 2002;103(4):371–377. DOI: 10.1042/cs1030371. PMID: 12241535"
+    },
+    {
+      "text": "Gumuser ED, Schuermans A, Cho SMJ, Sporn ZA, Uddin MM, Paruchuri K, Nakao T, Yu Z, Haidermota S, Hornsby W, Weeks LD, Niroula A, Jaiswal S, Libby P, Ebert BL, Bick AG, Natarajan P, Honigberg MC. Clonal hematopoiesis of indeterminate potential predicts adverse outcomes in patients with atherosclerotic cardiovascular disease. J Am Coll Cardiol. 2023;81(20):1996–2009. DOI: 10.1016/j.jacc.2023.03.401. PMCID: PMC10249057. PMID: 37197843"
+    },
+    {
+      "text": "Sun B.B., Chiou J., Traylor M. Genetic regulation of the human plasma proteome in 54,306 UK Biobank participants. bioRxiv. 2022. DOI: 10.1101/2022.06.17.496443"
+    },
+    {
+      "text": "Sun BB, Chiou J, Traylor M, Benner C, Hsu YH, Richardson TG, Surendran P, Mahajan A, Robins C, Vasquez-Grinnell SG, Hou L, Kvikstad EM, Burren OS, Davitte J, Ferber KL, Gillies CE, Hedman ÅK, Hu S, Lin T, Mikkilineni R, Pendergrass RK, Pickering C, Prins B, Baird D, Chen CY, Ward LD, Deaton AM, Welsh S, Willis CM, Lehner N, Arnold M, Wörheide MA, Suhre K, Kastenmüller G, Sethi A, Cule M, Raj A, Alnylam Human Genetics, AstraZeneca Genomics Initiative, Biogen Biobank Team, Bristol Myers Squibb, Genentech Human Genetics, GlaxoSmithKline Genomic Sciences, Pfizer Integrative Biology, Population Analytics of Janssen Data Sciences, Regeneron Genetics Center, Burkitt-Gray L, Melamud E, Black MH, Fauman EB, Howson JMM, Kang HM, McCarthy MI, Nioi P, Petrovski S, Scott RA, Smith EN, Szalma S, Waterworth DM, Mitnaul LJ, Szustakowski JD, Gibson BW, Miller MR, Whelan CD. Plasma proteomic associations with genetics and health in the UK Biobank. Nature. 2023;622(7982):329–338. DOI: 10.1038/s41586-023-06592-6. PMCID: PMC10567551. PMID: 37794186"
+    },
+    {
+      "text": "Lloyd-Jones DM, Hong Y, Labarthe D, Mozaffarian D, Appel LJ, Van Horn L, Greenlund K, Daniels S, Nichol G, Tomaselli GF, Arnett DK, Fonarow GC, Ho PM, Lauer MS, Masoudi FA, Robertson RM, Roger V, Schwamm LH, Sorlie P, Yancy CW, Rosamond WD, American Heart Association Strategic Planning Task Force and Statistics Committee. Defining and setting national goals for cardiovascular health promotion and disease reduction: the American Heart Association's strategic Impact goal through 2020 and beyond. Circulation. 2010;121(4):586–613. DOI: 10.1161/CIRCULATIONAHA.109.192703. PMID: 20089546"
+    },
+    {
+      "text": "Wang M, Zhou T, Song Y, Li X, Ma H, Hu Y, Heianza Y, Qi L. Joint exposure to various ambient air pollutants and incident heart failure: a prospective analysis in UK Biobank. Eur Heart J. 2021;42(16):1582–1591. DOI: 10.1093/eurheartj/ehaa1031. PMCID: PMC8060055. PMID: 33527989"
+    },
+    {
+      "text": "Keil AP, Buckley JP, O'Brien KM, Ferguson KK, Zhao S, White AJ. A quantile-based g-computation approach to addressing the effects of exposure mixtures. Env Health Perspect. 2020;128(4). DOI: 10.1289/ehp5838. PMCID: PMC7228100. PMID: 32255670"
+    },
+    {
+      "text": "Li W, Li K, Zhou P, Cheng Y, Zhao Y, Meng X, Niu Y, Zong G, Zhang G, Kan H, Wang S. Plasma proteome mediates the associations between air pollution exposure and disease risk. Nat Commun. Jan 31 2026;17. DOI: 10.1038/s41467-026-68972-6. PMCID: PMC12963387. PMID: 41620459"
+    },
+    {
+      "text": "Zhou Y, Zhou B, Pache L, Chang M, Khodabakhshi AH, Tanaseichuk O, Benner C, Chanda SK. Metascape provides a biologist-oriented resource for the analysis of systems-level datasets. Nat Commun. Apr 3 2019;10(1):1523. DOI: 10.1038/s41467-019-09234-6. PMCID: PMC6447622. PMID: 30944313"
+    },
+    {
+      "text": "Kim H, Kim J, Kim S, Kang SH, Kim HJ, Kim H, Heo J, Yi SM, Kim K, Youn TJ, Chae IH. Cardiovascular effects of long-term exposure to air pollution: a population-based study with 900 845 person-years of follow-up. J Am Heart Assoc. 2017;6:11. DOI: 10.1161/JAHA.117.007170. PMCID: PMC5721790. PMID: 29118034"
+    },
+    {
+      "text": "Bai L, Shin S, Burnett RT, Kwong JC, Hystad P, van Donkelaar A, Goldberg MS, Lavigne E, Copes R, Martin RV, Kopp A, Chen H. Exposure to ambient air pollution and the incidence of congestive heart failure and acute myocardial infarction: a population-based study of 5.1 million Canadian adults living in Ontario. Env Int. 2019;132. DOI: 10.1016/j.envint.2019.105004. PMID: 31387019"
+    },
+    {
+      "text": "Tewma C, Mifsud JL. The impact of air pollution on atherosclerotic cardiovascular disease development. Br J Cardiol. 2024;31(2):013. DOI: 10.5837/bjc.2024.013. PMCID: PMC11562564. PMID: 39555468"
+    },
+    {
+      "text": "Li B, Wen F, Liu K, Xie Y, Zhang F, Li P, Sun Y, Qu A, Yang X, Zhang L. The mediation effect of lipids, blood pressure and BMI between air pollutant mixture and atherosclerotic cardiovascular disease: the CHCN-BTH cohort study. Ecotoxicol Env Saf. 2023;264. DOI: 10.1016/j.ecoenv.2023.115491. PMID: 37729805"
+    },
+    {
+      "text": "Mostofsky E, Schwartz J, Coull BA, Koutrakis P, Wellenius GA, Suh HH, Gold DR, Mittleman MA. Modeling the association between particle constituents of air pollution and health outcomes. Am J Epidemiol. 2012;176(4):317–326. DOI: 10.1093/aje/kws018. PMCID: PMC3491968. PMID: 22850792"
+    },
+    {
+      "text": "Liu L, Zhang Y, Yang Z, Luo S, Zhang Y. Long-term exposure to fine particulate constituents and cardiovascular diseases in Chinese adults. J Hazard Mater. 2021;416. DOI: 10.1016/j.jhazmat.2021.126051. PMID: 34492892"
+    },
+    {
+      "text": "Hu Y, Chu L, Renzetti S, Zang E, Opara I, Lu Y, Spatz ES, Krumholz HM, Chen K. Spatial and racial/ethnic disparities in cardiovascular mortality attributable to PM(2.5) components in the contiguous United States. Sci Adv. 2026;12(5):eadx2075. DOI: 10.1126/sciadv.adx2075. PMCID: PMC12851041. PMID: 41604483"
+    },
+    {
+      "text": "Xu Q, Guo D, Shi M, Wang Y, Yang P, Jia Y, Sun L, Liu Y, Chang X, He Y, Hui L, Zhang Y, Zhu Z. Genetically determined plasma hepatocyte growth factor levels are associated with the risk and prognosis of ischemic stroke. Stroke. 2024;55(6):1535–1542. DOI: 10.1161/STROKEAHA.123.045430. PMID: 38572663"
+    },
+    {
+      "text": "Béné MC, Castoldi G, Knapp W, Rigolin GM, Escribano L, Lemez P, Ludwig WD, Matutes E, Orfao A, Lanza F, van't Veer M, EGIL, European Group on Immunological Classification of Leukemias. CD87 (urokinase-type plasminogen activator receptor), function and pathology in hematological disorders: a review. Leukemia. 2004;18(3):394–400. DOI: 10.1038/sj.leu.2403250. PMID: 14671631"
+    },
+    {
+      "text": "Wang D, Day EA, Townsend LK, Djordjevic D, Jørgensen SB, Steinberg GR. GDF15: emerging biology and therapeutic applications for obesity and cardiometabolic disease. Nat Rev Endocrinol. 2021;17(10):592–607. DOI: 10.1038/s41574-021-00529-7. PMID: 34381196"
+    },
+    {
+      "text": "Tsutsui H, Albert NM, Coats AJS, Anker SD, Bayes-Genis A, Butler J, Chioncel O, Defilippi CR, Drazner MH, Felker GM, Filippatos G, Fiuzat M, Ide T, Januzzi JL, Kinugawa K, Kuwahara K, Matsue Y, Mentz RJ, Metra M, Pandey A, Rosano G, Saito Y, Sakata Y, Sato N, Seferovic PM, Teerlink J, Yamamoto K, Yoshimura M. Natriuretic peptides: role in the diagnosis and management of heart failure: a scientific statement from the Heart Failure Association of the European Society of Cardiology, Heart Failure Society of America and Japanese Heart Failure Society. Eur J Heart Fail. 2023;25(5):616–631. DOI: 10.1002/ejhf.2848. PMID: 37098791"
+    },
+    {
+      "text": "Zhou X, Zhang C, Yang S, Yang L, Luo W, Zhang W, Zhang X, Chao J. Macrophage-derived MMP12 promotes fibrosis through sustained damage to endothelial cells. J Hazard Mater. 2024;461. DOI: 10.1016/j.jhazmat.2023.132733. PMID: 37816293"
+    },
+    {
+      "text": "Liu H, Yan P, Wu C, Rao M, Zhu J, Lv L, Li W, Liang Y, Qi S, Lu K, Kong E. Palmitoylated Sept8-204 modulates learning and anxiety by regulating filopodia arborization and actin dynamics. Sci Signal. 2023;16(814):eadi8645. DOI: 10.1126/scisignal.adi8645. PMID: 38051778"
+    },
+    {
+      "text": "Fratini F, Macchia G, Torreri P, Matteucci A, Salzano AM, Crescenzi M, Macioce P, Petrucci TC, Ceccarini M. Phosphorylation on threonine 11 of beta-dystrobrevin alters its interaction with kinesin heavy chain. FEBS J. 2012;279(22):4131–4144. DOI: 10.1111/febs.12006. PMID: 22978324"
+    },
+    {
+      "text": "Han B, Hu LW, Bai Z. Human exposure assessment for air pollution. Adv Exp Med Biol. 2017;1017:27–57. DOI: 10.1007/978-981-10-5657-4_3. PMID: 29177958"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "028421b10e22d2aee64bdc8b34a5fd4022d6c7afa481b599b2596bfc9fc52e43"
+}

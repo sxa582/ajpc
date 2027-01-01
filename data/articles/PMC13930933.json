@@ -1,0 +1,555 @@
+{
+  "pmcid": "PMC13930933",
+  "pmid": "",
+  "doi": "10.1016/j.ajpc.2026.102558",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930933/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "Prevalence and prognostic value of updated pre-HF staging definitions",
+  "articleType": "Research Article",
+  "published": "2026-10-10",
+  "issueDate": "2027-03-01",
+  "pmcidVersion": "PMC13930933.1",
+  "year": "2026",
+  "volume": "33",
+  "issue": "",
+  "articleNumber": "102558",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Neil",
+      "surname": "Keshvani",
+      "display": "Neil Keshvani"
+    },
+    {
+      "given": "Matthew W.",
+      "surname": "Segar",
+      "display": "Matthew W. Segar"
+    },
+    {
+      "given": "Kershaw V.",
+      "surname": "Patel",
+      "display": "Kershaw V. Patel"
+    },
+    {
+      "given": "Antoni",
+      "surname": "Bayes-Genis",
+      "display": "Antoni Bayes-Genis"
+    },
+    {
+      "given": "Muthiah",
+      "surname": "Vaduganathan",
+      "display": "Muthiah Vaduganathan"
+    },
+    {
+      "given": "Javed",
+      "surname": "Butler",
+      "display": "Javed Butler"
+    },
+    {
+      "given": "Ambarish",
+      "surname": "Pandey",
+      "display": "Ambarish Pandey"
+    }
+  ],
+  "affiliations": [
+    "aBaylor Scott and White Research Institute, Dallas, TX, USA",
+    "bBaylor Scott and White The Heart Hospital, Plano, TX, USA",
+    "cDivision of Cardiology, Department of Medicine, UT Southwestern Medical Center, Dallas, TX, USA",
+    "dDepartment of Cardiology, Ascension St. Vincent, Indianapolis, IN, USA",
+    "eDepartment of Cardiology, Houston Methodist DeBakey Heart and Vascular Center, Houston, TX, USA",
+    "fHeart Institute, Hospital Universitari Germans Trias I Pujol, CIBERCV, Badalona, Spain",
+    "gBrigham and Women’s Hospital, Harvard Medical School, Boston, MA, USA",
+    "hDepartment of Medicine, University of Mississippi, Jackson, MS, USA",
+    "iDivision of Cardiology, Department of Medicine, University of Michigan School of Medicine, 1301 Catherine Street, Ann Arbor, MI, 48109, USA"
+  ],
+  "keywords": [
+    "Heart failure staging",
+    "Cardiac biomarkers",
+    "Echocardiography",
+    "Risk prediction",
+    "Reclassification"
+  ],
+  "abstract": [
+    {
+      "html": "<strong>Background:</strong> Heart failure (HF) guidelines redefined Stage B HF to include elevated cardiac biomarkers alongside echocardiographic abnormalities. Whether this improves identification and prognostication beyond the former echo-only definition is unknown."
+    },
+    {
+      "html": "<strong>Methods:</strong> Participants without HF or CVD were pooled from four community-based cohorts (ARIC, CRIC, FHS Offspring, FHS Third Generation). Stage B<sub>Former</sub> was defined as echo abnormalities alone, Stage B<sub>Updated</sub> as echo and/or biomarker abnormalities, and Stage B<sub>Updated</sub> further subclassified as Biomarker Only, Echo Only, or Biomarker+Echo. Cox models assessed HF risk for Stage B vs Stage A under each definition and across Stage B<sub>updated</sub> subtypes. Incremental value over PREVENT-HF was assessed by net reclassification index (NRI) and integrated discrimination index (IDI) . Optimal NT-proBNP thresholds for predicting HF risk were stratified by echo abnormality status."
+    },
+    {
+      "html": "<strong>Results:</strong> Among 11,426 participants (56% women, mean age 60y), 8,413 (73.6%) were Stage B<sub>Updated</sub> vs 6,659 (58.3%) Stage B<sub>Former</sub>, with 15.4% newly classified by biomarkers alone. Risk of incident HF associated with Stage B versus Stage A HF was higher using the updated (aHR[95%CI], 3.02[2.12–4.31]) versus former definition (1.67[1.36–2.06]). Among Stage B<sub>updated</sub> subtypes, Stage B<sub>Biomarker Only</sub> (3.11[2.07–4.66]) and Stage B<sub>Biomarker+Echo</sub> (5.12 [3.54–7.41]) carried elevated risk of incident HF, but Stage B<sub>Echo Only</sub> did not (1.31 [0.86–1.99]). When added to PREVENT-HF, the updated definition improved reclassification (NRI, 0.099[0.040–0.152]) and discrimination slope (IDI, 0.009[0.006–0.012]); the former provided a smaller gain in discrimination slope (IDI, 0.003[0.000–0.007]) without improving reclassification (NRI, 0.020[−0.050 to 0.088]). Optimal NT-proBNP thresholds were lower without than with echo abnormalities (80.3 vs 166.3 pg/mL), and risk above each threshold was elevated in both strata (5.70[3.00–10.83] and 4.84[3.75–6.24])."
+    },
+    {
+      "html": "<strong>Conclusions:</strong> Incorporating biomarkers into HF staging identifies a substantial at-risk subgroup missed by echo alone, supporting biomarker inclusion in Stage B HF criteria."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Heart failure (HF) remains a leading cause of morbidity, mortality, and healthcare expenditure worldwide, with prevalence projected to increase to 11.4 million adults in the United States by 2050 [1,2]. Once clinically manifest, HF follows a progressive trajectory associated with recurrent hospitalizations, reduced quality of life, and substantial mortality despite treatment with guideline-directed medical therapy. Consequently, identifying individuals at risk for HF before the onset of symptoms during the preclinical stages of disease represents a critical opportunity for early intervention and prevention [3]. Strategies to identify preclinical HF (pre-HF) should provide incremental prognostic value over established tools and scale for widespread implementation."
+        },
+        {
+          "type": "paragraph",
+          "html": "N-terminal pro-B-type natriuretic peptide (NT-proBNP) and high-sensitivity cardiac troponin (hs-cTn) are cardiac biomarkers that predict the development of HF [4]. This was recognized by the updated definition of Stage B pre-HF (Stage B<sub>updated</sub>) that extended beyond the presence of structural heart disease in the former definition (Stage B<sub>former</sub>) to include the presence of elevated cardiac biomarkers [5]. Cardiac biomarkers reclassify nearly one-fifth of older individuals from Stage A<sub>former</sub> at-risk for HF to Stage B<sub>updated</sub> pre-HF [6]. However, the impact of incorporating cardiac biomarkers to identify Stage B pre-HF in a middle-aged population remains undefined. Additionally, whether the updated staging definition adds prognostic information beyond the former definition, echocardiography and contemporary risk prediction with the Predicting Risk of cardiovascular disease EVENTs–Heart Failure (PREVENT-HF) equations has not been evaluated [7]. This is clinically relevant as the 2026 cardiovascular-kidney-metabolic (CKM) syndrome guideline recommends biomarker testing to detect pre-HF among individuals with a PREVENT-HF 10-year risk of 5% or greater [8]. The prognostic value of the components of the updated Stage B pre-HF definition also represents an important knowledge gap."
+        },
+        {
+          "type": "paragraph",
+          "html": "Accordingly, we pooled individual-level data from four community-based cohorts to evaluate how the updated definition of Stage B pre-HF would reclassify HF and predict HF risk. We hypothesized that incorporating cardiac biomarkers into the definition of Stage B pre-HF would identify a clinically actionable group at high risk for developing HF."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": []
+    },
+    {
+      "title": "Data source and study population",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Individual-level participant data were pooled from four community-based epidemiologic cohort studies. Deidentified data from the Atherosclerosis Risk in Communities (ARIC) study, the Framingham Heart Study (FHS) Offspring Cohort, and the FHS Third Generation Cohort were accessed through the National Institutes of Health Biologic Specimen and Data Repository Information Coordinating Center (BioLINCC). Data from the Chronic Renal Insufficiency Cohort (CRIC) study were obtained from the National Institute of Diabetes and Digestive and Kidney Diseases Central Repository."
+        },
+        {
+          "type": "paragraph",
+          "html": "Study design and protocols for each cohort have been detailed previously and are summarized in the <strong>eMethods</strong> [[9], [10], [11], [12], [13]]. ARIC visit 5, FHS Offspring Cohort examination 6, and the baseline visits for FHS Third Generation Cohort and CRIC were established as baseline visits for the present study. The present analysis was restricted to participants classified as Stage A or Stage B HF. Participants with prevalent symptomatic HF were excluded, as were participants with prevalent cardiovascular disease. Participants meeting criteria for neither stage were also excluded, defined as the absence of CKM risk factors (body mass index ≥30 kg/m², hypertension, diabetes mellitus, hypertriglyceridemia [triglycerides ≥135 mg/dL], or eGFR &lt;60 mL/min/1.73 m²) together with the absence of both echocardiographic abnormality and cardiac biomarker elevation. All participants provided written informed consent at enrollment into each primary study. The current analysis was considered exempt from institutional review board approval at UT Southwestern Medical Center."
+        }
+      ]
+    },
+    {
+      "title": "Transthoracic echocardiography",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Transthoracic echocardiography was performed in all four cohorts, although the specific parameters acquired differed by cohort. Echocardiographic abnormalities were defined by the presence of at least one of the following: left ventricular (LV) ejection fraction (LVEF) &lt; 50%, left atrial enlargement (left atrial volume index &gt;34 mL/m² or left atrial diameter index &gt; 2.3 cm/m<sup>2</sup> where left atrial volume index was unavailable), LV hypertrophy (LV mass index ≥115 g/m² in men or ≥95 g/m² in women), LV chamber enlargement (LV internal diameter at end-diastole ≥6.0 cm in men or ≥5.4 cm in women), or diastolic dysfunction. Participants were classified as having an echocardiographic abnormality if any available criterion was met and as not having an abnormality if all available criteria were normal. Additional details about the definition of diastolic dysfunction used in the present study are provided in <strong>eMethods</strong>."
+        }
+      ]
+    },
+    {
+      "title": "Cardiac biomarkers",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "NT-proBNP was measured in the ARIC, CRIC, and FHS Third Generation cohorts from blood specimens collected at the previously described visit for each cohort [6,[14], [15], [16]]. NT-proBNP was quantified using the Cobas e411 platform (Roche Diagnostics) in ARIC and the Elecsys 2010 platform (Roche Diagnostics) in the CRIC and FHS Third Generation Cohorts. B-type natriuretic peptide (BNP) was measured in the FHS Offspring Cohort using a noncompetitive immunoradiometric assay [17,18]. Natriuretic peptide elevation was defined using assay-specific guideline thresholds applied in native units, as NT-proBNP ≥125 pg/mL or, in the FHS Offspring Cohort, BNP ≥35 pg/mL [5]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Hs-cTn was measured across all included cohorts. Hs-cTnT was quantified using the Elecsys platform (Roche Diagnostics) in the ARIC and CRIC cohorts [6,15]. Hs-cTnI was measured using an ultrasensitive single-molecule counting immunoassay (Erenna; Singulex) in the FHS Offspring and Third Generation Cohorts [18,19]. Consistent with prior studies, elevated troponin was defined as hs-cTnT ≥14 ng/L or hs-cTnI ≥31 ng/L and these thresholds were used to identify Stage B<sub>updated</sub> pre-HF [20,21]."
+        }
+      ]
+    },
+    {
+      "title": "Stages of HF",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Stages of HF were identified using the former and updated definitions. The former definition of HF stages was based on the presence of risk factors and structural or functional cardiac abnormalities. Stage A<sub>former</sub> at-risk for HF included participants with risk factors for HF but no evidence of structural heart disease based on echo. Participants with at least one echocardiographic abnormality were classified as Stage B<sub>former</sub> pre-HF."
+        },
+        {
+          "type": "paragraph",
+          "html": "Building on the former definition, the updated definition of HF stages also accounted for cardiac biomarker concentrations [5]. Stage A<sub>updated</sub> at-risk for HF included participants with HF risk factors who had neither echocardiographic abnormality nor elevated cardiac biomarkers. Participants with an echocardiographic abnormality, elevated cardiac biomarkers, or both were classified as Stage B<sub>updated</sub> pre-HF. Within Stage B<sub>updated</sub> pre-HF, participants were further categorized into three mutually exclusive subtypes according to the criteria met: Stage B<sub>Echo Only</sub>, Stage B<sub>Biomarker Only</sub>, and Stage B<sub>Biomarker + Echo</sub>."
+        }
+      ]
+    },
+    {
+      "title": "Covariates",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "All participants underwent comprehensive clinical examinations at study-specific index visits using standardized protocols as detailed in the <strong>eMethods</strong>. Demographic data (age, sex, race/ethnicity) and smoking history were obtained from self-reported questionnaires. Study-specific protocols were employed for measurement of systolic and diastolic blood pressure, body weight, and height. Body mass index (BMI) was derived as weight in kilograms divided by the square of height in meters<sup>2</sup>. Serum creatinine, fasting plasma glucose, and lipid concentrations were quantified per cohort-specific laboratory protocols. Estimated glomerular filtration rate (eGFR) was calculated using the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) 2021 creatinine equation [22]. A standard 12-lead electrocardiogram was recorded at each study visit."
+        }
+      ]
+    },
+    {
+      "title": "Outcome of interest",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The primary endpoint was incident HF, defined as the first physician-adjudicated HF hospitalization or HF death in all cohorts and, in the FHS cohorts, also an outpatient HF diagnosis meeting FHS criteria. Cohort-specific ascertainment and adjudication methods are detailed in the <strong>eMethods</strong>. To standardize follow-up duration across cohorts with varying enrollment periods, all outcomes were censored at 10 years from the index visit or at date of last contact, whichever occurred first."
+        }
+      ]
+    },
+    {
+      "title": "Statistical analysis",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Baseline characteristics are presented as mean (SD), median [IQR], or n (%) as appropriate. Differences across groups were compared using ANOVA, Kruskal-Wallis, or chi-squared tests. The prevalence of each stage and of each Stage B<sub>updated</sub> subtype was calculated overall and separately in women and men. The association of pre-HF stage with incident HF was evaluated using Cox proportional hazards regression. The primary comparison was performed across Stage A at-risk for HF and Stage B pre-HF using both the former and updated definitions. In analyses of the updated definition of HF stages, groups were defined based on specific criteria as follows: Stage A<sub>updated</sub>, Stage B<sub>Echo Only</sub>, Stage B<sub>Biomarker Only</sub>, Stage B<sub>Biomarker + Echo</sub>. Cox models were adjusted for age, sex, race/ethnicity, BMI, current tobacco use, hypertension, diabetes mellitus, and baseline eGFR. Missing covariate data were addressed using random forest-based single imputation prior to analysis. Cumulative incidence of HF was estimated using the Kaplan-Meier method across HF stages. 10-year cumulative incidence estimates with 95% confidence intervals were derived from the inverted survival function. In a sensitivity analysis, we also estimated cumulative incidence using the Aalen-Johansen method, with death from non-HF causes treated as a competing event. Within Stage B<sub>Biomarker Only</sub> and Stage B<sub>Biomarker+Echo</sub>, we additionally examined associations with incident HF by elevation of natriuretic peptide alone, hs-cTn alone, or both. In sensitivity analyses, we stratified associations of Stage B<sub>updated</sub> and its subtypes with incident HF by eGFR (&lt;60 versus ≥60 mL/min/1.73 m²) and sex, with heterogeneity assessed using multiplicative interaction terms and additionally adjusted for log-transformed urine albumin-to-creatinine ratio (UACR) among participants with available measurements. In exploratory analyses, we additionally compared associations of each stage with incident HF with preserved (LVEF ≥50%) versus reduced (LVEF &lt;50%) ejection fraction among events with available subtype."
+        },
+        {
+          "type": "paragraph",
+          "html": "The incremental prognostic value of each HF staging definition was assessed by comparing a baseline model consisting of the 10-year PREVENT-HF risk score alone with models incorporating former and updated HF staging definitions [23]. PREVENT-HF entered the models as the untransformed 10-year predicted probability, and we applied the equations to all participants. Model discrimination was quantified using the Harrell C-index at a 10-year horizon; nested C-indices were compared using the nonparametric method of Kang et al. for right-censored outcomes [24]. Calibration was assessed using the calibration slope and intercept and by comparing mean predicted and observed 10-year risk across deciles of predicted risk. Reclassification performance was evaluated by the net reclassification improvement (NRI) at 5%, 10%, and 20% risk thresholds, with event and non-event components reported separately, and using the integrated discrimination improvement (IDI), reported as an absolute difference in mean predicted 10-year risk between participants who did and did not develop HF. The 5% threshold corresponds to the 2026 CKM guideline recommendation for biomarker testing, and 10% and 20% are conventional risk strata [8]. The NRI accounted for right censoring using Kaplan-Meier estimates of the event and non-event proportions. The 95% CIs for the NRI and IDI were estimated using 1,000 bootstrap resamples with the percentile method, and P values were derived from bootstrap standard errors using a normal approximation."
+        },
+        {
+          "type": "paragraph",
+          "html": "Optimal NT-proBNP thresholds were derived among participants with directly measured NT-proBNP (ARIC, CRIC, and FHS Third Generation Cohorts) using the Youden index, which maximizes the sum of sensitivity and specificity, applied separately among participants with and without echo abnormalities [25]. Derived thresholds were internally validated using 1,000 bootstrap resamples, with percentile confidence intervals and optimism-corrected sensitivity and specificity. The association of NT-proBNP elevation above each threshold with incident HF was evaluated in stratum-specific adjusted Cox models. Effect modification by sex, age (&lt;65 versus ≥65 years), BMI (&lt;30 versus ≥30 kg/m²), and eGFR (&lt;60 versus ≥60 mL/min/1.73 m²) was assessed by including a multiplicative interaction term between NT-proBNP elevation above the threshold and each subgroup variable."
+        },
+        {
+          "type": "paragraph",
+          "html": "All analyses were conducted using R version 4.4.1 (R Foundation for Statistical Computing, Vienna, Austria). A two-sided P value &lt;0.05 was considered statistically significant."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The analytic cohort comprised 11,426 participants free of prevalent HF and CVD who met criteria for Stage A or Stage B HF at the index study visit (Fig. 1). Mean age was 60.0 (SD 15.8) years, 5,056 (44.2%) were male, and 1,685 (14.7%) self-identified as Black. Cohort-specific baseline characteristics are presented in <strong>eTable 1</strong>. Cohort-specific availability of each echocardiographic parameter and the prevalence of each abnormality among participants with the measurement are reported in <strong>eTable 2</strong>."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Derivation of the analytic cohort. Flow diagram illustrating the derivation of the analytic sample from the four participating community-based epidemiological cohort studies: the Atherosclerosis Risk in Communities (ARIC) Study (Visit 5, 2011–2013), the Chronic Renal Insufficiency Cohort (CRIC) Study, the Framingham Heart Study (FHS) Offspring Study (Examination 6, 1995–1998), and the FHS Third Generation Cohort (Examination 1, 2002–2005).",
+          "src": "assets/pmc/PMC13930933/gr1.webp",
+          "alt": "Fig. 1 Derivation of the analytic cohort.Flow diagram illustrating the derivation of the analytic sample from the four participating community-based epidemiological cohort studies: the Atherosclerosis Risk in Communities (ARIC) Study (Visit 5, 2011–2013), the Chronic Renal Insufficiency Cohort (CRIC) Study, the Framingham Heart Study (FHS) Offspring Study (Examination 6, 1995–1998), and the FHS Third Generation Cohort (Examination 1, 2002–2005).",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930933.1/gr1.webp",
+          "assetETag": "\"5ac19408a6dbdd0a20564467fe6b5305\""
+        }
+      ]
+    },
+    {
+      "title": "Prevalence and baseline characteristics of HF stages",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Using the former HF staging definitions, 4,767 (41.7%) participants were classified as Stage A<sub>former</sub> at-risk for HF and 6,659 (58.3%) as Stage B<sub>former</sub> pre-HF. In contrast, using the updated HF staging definitions, 3,013 (26.4%) participants were identified as having Stage A<sub>updated</sub> at-risk for HF and 8,413 (73.6%) with Stage B<sub>updated</sub> pre-HF (Fig. 2). Stage A<sub>updated</sub> was less common in women than in men (23.1% versus 30.5%), and Stage B<sub>updated</sub> correspondingly more common (76.9% versus 69.5%). Compared with participants with Stage A<sub>former</sub> at-risk for HF, those with Stage A<sub>updated</sub> at-risk for HF were younger (mean age 54.7 vs 58.8 years) and had a lower burden of risk factors with less hypertension (43.8% vs 48.5%) and diabetes (14.5% vs 17.2%), higher eGFR (80.5 vs 77.8 mL/min/1.73m²), and lower cardiac stress assessed by NT-proBNP (44.5 vs 138.4 pg/mL; Table 1). A total of 1,754 participants (15.4% of the cohort) were classified as Stage B<sub>updated</sub> pre-HF based on presence of elevated cardiac biomarkers without echocardiographic abnormalities, of whom 836 (47.7%) had natriuretic peptide elevation alone, 595 (33.9%) hs-cTn elevation alone, and 323 (18.4%) both (<strong>eTable 3</strong>)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 2",
+          "caption": "Prevalence of stage A and stage B pre-HF by staging definition. Proportion of participants classified as Stage A or Stage B pre–heart failure (HF) under the former and updated staging definitions in the pooled cohort. Under the updated definition, Stage B comprises three mutually exclusive subtypes defined by echocardiographic abnormality alone, biomarker elevation alone, or both. Participants classified as Stage B<sub>Biomarker Only</sub> would have been classified as Stage A under the former definition. The bracket denotes the subset of Stage B<sub>updated</sub> meeting biomarker criteria (with or without echocardiographic abnormality).",
+          "src": "assets/pmc/PMC13930933/gr2.webp",
+          "alt": "Fig. 2 Prevalence of stage A and stage B pre-HF by staging definition.Proportion of participants classified as Stage A or Stage B pre–heart failure (HF) under the former and updated staging definitions in the pooled cohort. Under the updated definition, Stage B comprises three mutually exclusive subtypes defined by echocardiographic abnormality alone, biomarker elevation alone, or both. Participants classified as Stage BBiomarker Only would have been classified as Stage A under the former definition. The bracket denotes the subset of Stage Bupdated meeting biomarker criteria (with or without echocardiographic abnormality).",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930933.1/gr2.webp",
+          "assetETag": "\"bbd7fa8fb74b2234e6d9023701ecdf6e\""
+        },
+        {
+          "type": "table",
+          "label": "Table 1",
+          "caption": "Baseline characteristics by former and updated pre-HF staging definitions.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"3\" rowspan=\"1\"><strong>Former Definition</strong></th><th colspan=\"3\" rowspan=\"1\"><strong>Updated Definition</strong></th></tr><tr><th colspan=\"1\" rowspan=\"1\"><strong>Characteristic</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage A<sub>former</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage</strong><strong>B<sub>former</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>P Value</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage A<sub>updated</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage B<sub>updated</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>P Value</strong></th></tr><tr><td colspan=\"1\" rowspan=\"1\">No. of participants</td><td colspan=\"1\" rowspan=\"1\">4,767</td><td colspan=\"1\" rowspan=\"1\">6,659</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">3,013</td><td colspan=\"1\" rowspan=\"1\">8,413</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Age, years</td><td colspan=\"1\" rowspan=\"1\">58.8 (16.0)</td><td colspan=\"1\" rowspan=\"1\">60.8 (15.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">54.7 (14.6)</td><td colspan=\"1\" rowspan=\"1\">61.9 (15.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Male sex</td><td colspan=\"1\" rowspan=\"1\">2,290 (48.0)</td><td colspan=\"1\" rowspan=\"1\">2,766 (41.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1,542 (51.2)</td><td colspan=\"1\" rowspan=\"1\">3,514 (41.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Race</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Black</td><td colspan=\"1\" rowspan=\"1\">536 (11.2)</td><td colspan=\"1\" rowspan=\"1\">1,149 (17.3)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">264 (8.8)</td><td colspan=\"1\" rowspan=\"1\">1,421 (16.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">White</td><td colspan=\"1\" rowspan=\"1\">4,187 (87.8)</td><td colspan=\"1\" rowspan=\"1\">5,410 (81.2)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">2,717 (90.2)</td><td colspan=\"1\" rowspan=\"1\">6,880 (81.8)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Other</td><td colspan=\"1\" rowspan=\"1\">44 (0.9)</td><td colspan=\"1\" rowspan=\"1\">100 (1.5)</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">32 (1.1)</td><td colspan=\"1\" rowspan=\"1\">112 (1.3)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Systolic blood pressure, mm Hg</td><td colspan=\"1\" rowspan=\"1\">125.7 (16.8)</td><td colspan=\"1\" rowspan=\"1\">127.4 (19.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">125.0 (16.1)</td><td colspan=\"1\" rowspan=\"1\">127.3 (19.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diastolic blood pressure, mm Hg</td><td colspan=\"1\" rowspan=\"1\">73.1 (11.1)</td><td colspan=\"1\" rowspan=\"1\">71.7 (11.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">75.4 (10.5)</td><td colspan=\"1\" rowspan=\"1\">71.2 (11.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Waist circumference, cm</td><td colspan=\"1\" rowspan=\"1\">101.1 (14.5)</td><td colspan=\"1\" rowspan=\"1\">98.6 (15.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">102.6 (13.9)</td><td colspan=\"1\" rowspan=\"1\">98.6 (15.7)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Body mass index, kg/m²</td><td colspan=\"1\" rowspan=\"1\">29.4 (6.0)</td><td colspan=\"1\" rowspan=\"1\">28.6 (6.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">30.1 (5.8)</td><td colspan=\"1\" rowspan=\"1\">28.5 (6.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current alcohol use</td><td colspan=\"1\" rowspan=\"1\">3,116 (67.4)</td><td colspan=\"1\" rowspan=\"1\">4,263 (64.9)</td><td colspan=\"1\" rowspan=\"1\">0.007</td><td colspan=\"1\" rowspan=\"1\">2,093 (70.4)</td><td colspan=\"1\" rowspan=\"1\">5,286 (64.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current tobacco use</td><td colspan=\"1\" rowspan=\"1\">513 (10.8)</td><td colspan=\"1\" rowspan=\"1\">766 (11.5)</td><td colspan=\"1\" rowspan=\"1\">0.23</td><td colspan=\"1\" rowspan=\"1\">393 (13.0)</td><td colspan=\"1\" rowspan=\"1\">886 (10.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Hypertension</td><td colspan=\"1\" rowspan=\"1\">2,249 (48.5)</td><td colspan=\"1\" rowspan=\"1\">3,728 (57.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1,270 (43.8)</td><td colspan=\"1\" rowspan=\"1\">4,707 (57.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Prediabetes</td><td colspan=\"1\" rowspan=\"1\">1,463 (30.7)</td><td colspan=\"1\" rowspan=\"1\">1,761 (26.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">986 (32.7)</td><td colspan=\"1\" rowspan=\"1\">2,238 (26.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diabetes</td><td colspan=\"1\" rowspan=\"1\">822 (17.2)</td><td colspan=\"1\" rowspan=\"1\">1,518 (22.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">438 (14.5)</td><td colspan=\"1\" rowspan=\"1\">1,902 (22.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Antihypertensive medication</td><td colspan=\"1\" rowspan=\"1\">1,957 (41.1)</td><td colspan=\"1\" rowspan=\"1\">3,496 (52.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1,064 (35.3)</td><td colspan=\"1\" rowspan=\"1\">4,389 (52.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Statin therapy</td><td colspan=\"1\" rowspan=\"1\">1,288 (27.0)</td><td colspan=\"1\" rowspan=\"1\">2,196 (33.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">631 (20.9)</td><td colspan=\"1\" rowspan=\"1\">2,853 (33.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Serum creatinine, mg/dL</td><td colspan=\"1\" rowspan=\"1\">1.04 (0.40)</td><td colspan=\"1\" rowspan=\"1\">1.15 (0.54)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">1.03 (0.33)</td><td colspan=\"1\" rowspan=\"1\">1.13 (0.53)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Estimated GFR, mL/min/1.73 m²</td><td colspan=\"1\" rowspan=\"1\">77.8 (23.6)</td><td colspan=\"1\" rowspan=\"1\">71.7 (26.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">80.5 (23.7)</td><td colspan=\"1\" rowspan=\"1\">72.0 (25.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Fasting plasma glucose, mg/dL</td><td colspan=\"1\" rowspan=\"1\">105.1 (26.0)</td><td colspan=\"1\" rowspan=\"1\">106.9 (34.9)</td><td colspan=\"1\" rowspan=\"1\">0.002</td><td colspan=\"1\" rowspan=\"1\">104.8 (26.1)</td><td colspan=\"1\" rowspan=\"1\">106.7 (33.2)</td><td colspan=\"1\" rowspan=\"1\">0.006</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HDL cholesterol, mg/dL</td><td colspan=\"1\" rowspan=\"1\">50.6 (14.8)</td><td colspan=\"1\" rowspan=\"1\">52.9 (15.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">48.9 (14.5)</td><td colspan=\"1\" rowspan=\"1\">53.0 (15.7)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Triglycerides, mg/dL</td><td colspan=\"1\" rowspan=\"1\">144.8 (118.9)</td><td colspan=\"1\" rowspan=\"1\">130.6 (91.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">156.2 (137.7)</td><td colspan=\"1\" rowspan=\"1\">129.4 (87.7)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">QRS duration, ms</td><td colspan=\"1\" rowspan=\"1\">88.6 (14.2)</td><td colspan=\"1\" rowspan=\"1\">91.5 (17.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">87.3 (12.9)</td><td colspan=\"1\" rowspan=\"1\">91.4 (17.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"7\" rowspan=\"1\"><em>Cardiac biomarkers</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">NT-proBNP, pg/mL</td><td colspan=\"1\" rowspan=\"1\">138.4 (672.2)</td><td colspan=\"1\" rowspan=\"1\">216.2 (750.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">44.5 (32.6)</td><td colspan=\"1\" rowspan=\"1\">224.0 (810.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">BNP, pg/mL</td><td colspan=\"1\" rowspan=\"1\">11.0 (12.3)</td><td colspan=\"1\" rowspan=\"1\">17.8 (21.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">8.9 (7.0)</td><td colspan=\"1\" rowspan=\"1\">18.8 (22.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"7\" rowspan=\"1\"><em>Echocardiographic measures</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV ejection fraction, %</td><td colspan=\"1\" rowspan=\"1\">63.3 (5.0)</td><td colspan=\"1\" rowspan=\"1\">61.7 (7.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">62.8 (4.7)</td><td colspan=\"1\" rowspan=\"1\">62.2 (7.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV ejection fraction &lt;50%</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">405 (6.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">405 (5.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV mass index, g/m²</td><td colspan=\"1\" rowspan=\"1\">79.8 (14.9)</td><td colspan=\"1\" rowspan=\"1\">91.8 (22.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">81.0 (14.9)</td><td colspan=\"1\" rowspan=\"1\">89.0 (22.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV internal diameter, end-diastole, cm</td><td colspan=\"1\" rowspan=\"1\">4.60 (0.51)</td><td colspan=\"1\" rowspan=\"1\">4.64 (0.59)</td><td colspan=\"1\" rowspan=\"1\">0.001</td><td colspan=\"1\" rowspan=\"1\">4.67 (0.51)</td><td colspan=\"1\" rowspan=\"1\">4.60 (0.57)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LA volume index, mL/m²</td><td colspan=\"1\" rowspan=\"1\">23.0 (5.2)</td><td colspan=\"1\" rowspan=\"1\">27.3 (10.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">22.0 (5.0)</td><td colspan=\"1\" rowspan=\"1\">26.2 (9.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">E/e′ ratio</td><td colspan=\"1\" rowspan=\"1\">9.53 (2.16)</td><td colspan=\"1\" rowspan=\"1\">11.93 (4.06)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">9.39 (2.13)</td><td colspan=\"1\" rowspan=\"1\">11.23 (3.75)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diastolic dysfunction</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">3,882 (75.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">3,882 (57.7)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"7\" rowspan=\"1\"><em>Risk scores and outcomes</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">PREVENT-HF 10-year risk, %</td><td colspan=\"1\" rowspan=\"1\">8.0 (9.0)</td><td colspan=\"1\" rowspan=\"1\">11.0 (11.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">5.0 (6.0)</td><td colspan=\"1\" rowspan=\"1\">11.0 (11.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Incident heart failure</td><td colspan=\"1\" rowspan=\"1\">126 (2.6)</td><td colspan=\"1\" rowspan=\"1\">398 (6.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">37 (1.2)</td><td colspan=\"1\" rowspan=\"1\">487 (5.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Follow-up, years</td><td colspan=\"1\" rowspan=\"1\">8.36 (2.20)</td><td colspan=\"1\" rowspan=\"1\">8.26 (2.38)</td><td colspan=\"1\" rowspan=\"1\">0.03</td><td colspan=\"1\" rowspan=\"1\">8.91 (1.87)</td><td colspan=\"1\" rowspan=\"1\">8.08 (2.41)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr></table>"
+        },
+        {
+          "type": "paragraph",
+          "html": "Baseline characteristics differed across HF stages and subtypes under the updated definition (Table 2). Participants with Stage B<sub>Echo Only</sub> pre-HF were similar to those with Stage A<sub>updated</sub> at-risk for HF with respect to age (55.7 vs 54.7 years), hypertension (43.5% vs 43.8%), diabetes (14.5% vs 14.5%), eGFR (79.2 vs 80.5 mL/min/1.73m²), and NT-proBNP (50.3 vs 44.5 pg/mL). In contrast, participants with Stage B<sub>Biomarker Only</sub> and Stage B<sub>Biomarker+Echo</sub> pre-HF were older (66.0 and 67.5 years) and had a higher burden of risk factors, with greater prevalence of hypertension (56.6% and 74.8%) and diabetes (21.9% and 33.6%), lower eGFR (73.1 and 61.9 mL/min/1.73m²), and higher NT-proBNP (249.6 and 386.6 pg/mL). Among participants with Stage B<sub>Biomarker+Echo</sub>, 1,276 (44.1%) had natriuretic peptide elevation alone, 737 (25.5%) hs-cTn elevation alone, and 879 (30.4%) both. The proportion of Black participants increased across Stage A<sub>updated</sub>, Stage B<sub>Echo Only</sub>, Stage B<sub>Biomarker Only</sub>, and Stage B<sub>Biomarker+Echo</sub> (8.8%, 12.5%, 15.5%, and 23.4%, respectively)."
+        },
+        {
+          "type": "table",
+          "label": "Table 2",
+          "caption": "Baseline characteristics by stage A<sub>updated</sub> and stage B<sub>updated</sub> pre-HF subtype.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"><strong>Characteristic</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage A<sub>updated</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage B<sub>Echo Only</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage B<sub>Biomarker Only</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Stage B<sub>Biomarker+Echo</sub></strong></th><th colspan=\"1\" rowspan=\"1\"><strong>P Value</strong></th></tr><tr><td colspan=\"1\" rowspan=\"1\">No. of participants</td><td colspan=\"1\" rowspan=\"1\">3,013</td><td colspan=\"1\" rowspan=\"1\">3,767</td><td colspan=\"1\" rowspan=\"1\">1,754</td><td colspan=\"1\" rowspan=\"1\">2,892</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Age, years</td><td colspan=\"1\" rowspan=\"1\">54.7 (14.6)</td><td colspan=\"1\" rowspan=\"1\">55.7 (15.1)</td><td colspan=\"1\" rowspan=\"1\">66.0 (15.7)</td><td colspan=\"1\" rowspan=\"1\">67.5 (13.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Male sex</td><td colspan=\"1\" rowspan=\"1\">1,542 (51.2)</td><td colspan=\"1\" rowspan=\"1\">1,544 (41.0)</td><td colspan=\"1\" rowspan=\"1\">748 (42.6)</td><td colspan=\"1\" rowspan=\"1\">1,222 (42.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Race</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Black</td><td colspan=\"1\" rowspan=\"1\">264 (8.8)</td><td colspan=\"1\" rowspan=\"1\">471 (12.5)</td><td colspan=\"1\" rowspan=\"1\">272 (15.5)</td><td colspan=\"1\" rowspan=\"1\">678 (23.4)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">White</td><td colspan=\"1\" rowspan=\"1\">2,717 (90.2)</td><td colspan=\"1\" rowspan=\"1\">3,243 (86.1)</td><td colspan=\"1\" rowspan=\"1\">1,470 (83.8)</td><td colspan=\"1\" rowspan=\"1\">2,167 (74.9)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Other</td><td colspan=\"1\" rowspan=\"1\">32 (1.1)</td><td colspan=\"1\" rowspan=\"1\">53 (1.4)</td><td colspan=\"1\" rowspan=\"1\">12 (0.7)</td><td colspan=\"1\" rowspan=\"1\">47 (1.6)</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">Systolic blood pressure, mm Hg</td><td colspan=\"1\" rowspan=\"1\">125.0 (16.1)</td><td colspan=\"1\" rowspan=\"1\">123.9 (17.7)</td><td colspan=\"1\" rowspan=\"1\">126.8 (17.8)</td><td colspan=\"1\" rowspan=\"1\">131.9 (20.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diastolic blood pressure, mm Hg</td><td colspan=\"1\" rowspan=\"1\">75.4 (10.5)</td><td colspan=\"1\" rowspan=\"1\">73.2 (10.4)</td><td colspan=\"1\" rowspan=\"1\">69.1 (11.1)</td><td colspan=\"1\" rowspan=\"1\">69.8 (12.3)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Waist circumference, cm</td><td colspan=\"1\" rowspan=\"1\">102.6 (13.9)</td><td colspan=\"1\" rowspan=\"1\">96.3 (15.0)</td><td colspan=\"1\" rowspan=\"1\">98.5 (15.1)</td><td colspan=\"1\" rowspan=\"1\">101.7 (16.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Body mass index, kg/m²</td><td colspan=\"1\" rowspan=\"1\">30.1 (5.8)</td><td colspan=\"1\" rowspan=\"1\">27.9 (5.7)</td><td colspan=\"1\" rowspan=\"1\">28.1 (6.0)</td><td colspan=\"1\" rowspan=\"1\">29.5 (6.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current alcohol use</td><td colspan=\"1\" rowspan=\"1\">2,093 (70.4)</td><td colspan=\"1\" rowspan=\"1\">2,656 (71.0)</td><td colspan=\"1\" rowspan=\"1\">1,023 (62.0)</td><td colspan=\"1\" rowspan=\"1\">1,607 (56.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Current tobacco use</td><td colspan=\"1\" rowspan=\"1\">393 (13.0)</td><td colspan=\"1\" rowspan=\"1\">455 (12.1)</td><td colspan=\"1\" rowspan=\"1\">120 (6.8)</td><td colspan=\"1\" rowspan=\"1\">311 (10.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Hypertension</td><td colspan=\"1\" rowspan=\"1\">1,270 (43.8)</td><td colspan=\"1\" rowspan=\"1\">1,599 (43.5)</td><td colspan=\"1\" rowspan=\"1\">979 (56.6)</td><td colspan=\"1\" rowspan=\"1\">2,129 (74.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Prediabetes</td><td colspan=\"1\" rowspan=\"1\">986 (32.7)</td><td colspan=\"1\" rowspan=\"1\">1,014 (26.9)</td><td colspan=\"1\" rowspan=\"1\">477 (27.2)</td><td colspan=\"1\" rowspan=\"1\">747 (25.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diabetes</td><td colspan=\"1\" rowspan=\"1\">438 (14.5)</td><td colspan=\"1\" rowspan=\"1\">546 (14.5)</td><td colspan=\"1\" rowspan=\"1\">384 (21.9)</td><td colspan=\"1\" rowspan=\"1\">972 (33.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Antihypertensive medication</td><td colspan=\"1\" rowspan=\"1\">1,064 (35.3)</td><td colspan=\"1\" rowspan=\"1\">1,461 (38.8)</td><td colspan=\"1\" rowspan=\"1\">893 (50.9)</td><td colspan=\"1\" rowspan=\"1\">2,035 (70.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Statin therapy</td><td colspan=\"1\" rowspan=\"1\">631 (20.9)</td><td colspan=\"1\" rowspan=\"1\">913 (24.2)</td><td colspan=\"1\" rowspan=\"1\">657 (37.5)</td><td colspan=\"1\" rowspan=\"1\">1,283 (44.4)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Serum creatinine, mg/dL</td><td colspan=\"1\" rowspan=\"1\">1.03 (0.33)</td><td colspan=\"1\" rowspan=\"1\">1.03 (0.37)</td><td colspan=\"1\" rowspan=\"1\">1.07 (0.50)</td><td colspan=\"1\" rowspan=\"1\">1.30 (0.68)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Estimated GFR, mL/min/1.73 m²</td><td colspan=\"1\" rowspan=\"1\">80.5 (23.7)</td><td colspan=\"1\" rowspan=\"1\">79.2 (25.4)</td><td colspan=\"1\" rowspan=\"1\">73.1 (22.9)</td><td colspan=\"1\" rowspan=\"1\">61.9 (24.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Fasting plasma glucose, mg/dL</td><td colspan=\"1\" rowspan=\"1\">104.8 (26.1)</td><td colspan=\"1\" rowspan=\"1\">102.7 (27.5)</td><td colspan=\"1\" rowspan=\"1\">105.6 (25.8)</td><td colspan=\"1\" rowspan=\"1\">112.5 (42.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HDL cholesterol, mg/dL</td><td colspan=\"1\" rowspan=\"1\">48.9 (14.5)</td><td colspan=\"1\" rowspan=\"1\">53.7 (16.2)</td><td colspan=\"1\" rowspan=\"1\">53.5 (14.9)</td><td colspan=\"1\" rowspan=\"1\">51.9 (15.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Triglycerides, mg/dL</td><td colspan=\"1\" rowspan=\"1\">156.2 (137.7)</td><td colspan=\"1\" rowspan=\"1\">128.7 (91.7)</td><td colspan=\"1\" rowspan=\"1\">125.1 (72.3)</td><td colspan=\"1\" rowspan=\"1\">133.0 (90.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">QRS duration, ms</td><td colspan=\"1\" rowspan=\"1\">87.3 (12.9)</td><td colspan=\"1\" rowspan=\"1\">88.5 (14.2)</td><td colspan=\"1\" rowspan=\"1\">91.0 (16.0)</td><td colspan=\"1\" rowspan=\"1\">95.4 (20.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"6\" rowspan=\"1\"><em>Cardiac biomarkers</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">NT-proBNP, pg/mL</td><td colspan=\"1\" rowspan=\"1\">44.5 (32.6)</td><td colspan=\"1\" rowspan=\"1\">50.3 (32.5)</td><td colspan=\"1\" rowspan=\"1\">249.6 (981.8)</td><td colspan=\"1\" rowspan=\"1\">386.6 (1041.2)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">BNP, pg/mL</td><td colspan=\"1\" rowspan=\"1\">8.9 (7.0)</td><td colspan=\"1\" rowspan=\"1\">11.1 (8.0)</td><td colspan=\"1\" rowspan=\"1\">28.8 (26.1)</td><td colspan=\"1\" rowspan=\"1\">43.9 (34.9)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"6\" rowspan=\"1\"><em>Echocardiographic measures</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV ejection fraction, %</td><td colspan=\"1\" rowspan=\"1\">62.8 (4.7)</td><td colspan=\"1\" rowspan=\"1\">62.2 (6.4)</td><td colspan=\"1\" rowspan=\"1\">64.3 (5.4)</td><td colspan=\"1\" rowspan=\"1\">61.1 (8.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV ejection fraction &lt;50%</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">150 (4.1)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">255 (9.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV mass index, g/m²</td><td colspan=\"1\" rowspan=\"1\">81.0 (14.9)</td><td colspan=\"1\" rowspan=\"1\">90.7 (20.3)</td><td colspan=\"1\" rowspan=\"1\">77.8 (14.6)</td><td colspan=\"1\" rowspan=\"1\">93.4 (25.5)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LV internal diameter, end-diastole, cm</td><td colspan=\"1\" rowspan=\"1\">4.67 (0.51)</td><td colspan=\"1\" rowspan=\"1\">4.69 (0.57)</td><td colspan=\"1\" rowspan=\"1\">4.48 (0.48)</td><td colspan=\"1\" rowspan=\"1\">4.56 (0.61)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">LA volume index, mL/m²</td><td colspan=\"1\" rowspan=\"1\">22.0 (5.0)</td><td colspan=\"1\" rowspan=\"1\">23.6 (7.1)</td><td colspan=\"1\" rowspan=\"1\">23.7 (5.2)</td><td colspan=\"1\" rowspan=\"1\">29.3 (10.8)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">E/e′ ratio</td><td colspan=\"1\" rowspan=\"1\">9.39 (2.13)</td><td colspan=\"1\" rowspan=\"1\">11.08 (3.38)</td><td colspan=\"1\" rowspan=\"1\">9.63 (2.18)</td><td colspan=\"1\" rowspan=\"1\">12.39 (4.32)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Diastolic dysfunction</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">1,904 (72.2)</td><td colspan=\"1\" rowspan=\"1\">0 (0.0)</td><td colspan=\"1\" rowspan=\"1\">1,978 (78.1)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"6\" rowspan=\"1\"><em>Risk scores and outcomes</em></td></tr><tr><td colspan=\"1\" rowspan=\"1\">PREVENT-HF 10-year risk, %</td><td colspan=\"1\" rowspan=\"1\">5.0 (6.0)</td><td colspan=\"1\" rowspan=\"1\">6.0 (7.0)</td><td colspan=\"1\" rowspan=\"1\">12.0 (10.0)</td><td colspan=\"1\" rowspan=\"1\">17.0 (12.0)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Incident heart failure</td><td colspan=\"1\" rowspan=\"1\">37 (1.2)</td><td colspan=\"1\" rowspan=\"1\">62 (1.6)</td><td colspan=\"1\" rowspan=\"1\">89 (5.1)</td><td colspan=\"1\" rowspan=\"1\">336 (11.6)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Follow-up, years</td><td colspan=\"1\" rowspan=\"1\">8.91 (1.87)</td><td colspan=\"1\" rowspan=\"1\">8.97 (1.91)</td><td colspan=\"1\" rowspan=\"1\">7.41 (2.39)</td><td colspan=\"1\" rowspan=\"1\">7.34 (2.61)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr></table>"
+        }
+      ]
+    },
+    {
+      "title": "Association of HF stages with HF risk",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Over 10 years of follow-up, there were 524 incident HF events. Participants with Stage A<sub>updated</sub> at-risk for HF had lower 10-year risk of HF compared with those with Stage A<sub>former</sub> at-risk for HF (cumulative incidence [95% CI]: 1.4% [1.0–1.9%] versus 3.1% [2.6–3.7%]). In contrast, 10-year risk of HF was similar among participants with Stage B pre-HF defined using the former and updated definitions (cumulative incidence [95% CI]: 6.9% [6.2–7.6%] and 6.8% [6.2–7.4%], respectively; Table 3). Estimates were similar when accounting for the competing risk of non-HF death using the Aalen-Johansen method (eTable 4). In adjusted analysis, Stage B pre-HF was associated with higher risk of incident HF compared with Stage A at-risk for HF across definitions. Risk of developing HF associated with Stage B pre-HF (versus Stage A at-risk for HF) was higher using the updated definition (aHR [95% CI], 3.02 [2.12–4.31]) compared with the former definition (aHR [95% CI], 1.67 [1.36–2.06]; Fig. 3). Among the 299 events with available HF subtype, Stage B<sub>updated</sub> was associated with both HFpEF (aHR 1.89 [1.09–3.27]) and HFrEF (2.63 [1.47–4.72]; <strong>eTable 5</strong>). In sensitivity analysis, the association of Stage B<sub>updated</sub> (vs Stage A<sub>updated</sub>) was not modified by baseline eGFR (aHR 2.43 [1.57–3.77] for eGFR ≥60 and 3.51 [1.89–6.52] for eGFR &lt;60 mL/min/1.73 m²; P<sub>interaction</sub> = 0.79; <strong>eTable 6</strong>). The association of Stage B<sub>updated</sub> with incident HF, compared with Stage A<sub>updated</sub>, was modestly attenuated but remained significant after additional adjustment for log-transformed UACR (<strong>eTable 7</strong>)."
+        },
+        {
+          "type": "table",
+          "label": "Table 3",
+          "caption": "Incidence of heart failure by pre-HF stage under the former and updated definitions.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"><strong>Group</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>n (%)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>HF events, n (%)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Person-years</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Rate per 1,000 person-years</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>10-yr cumulative incidence, % (95% CI)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Crude HR (95% CI)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Adjusted HR (95% CI)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Absolute risk difference vs referent, percentage points (95% CI)</strong></th></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage A<sub>former</sub></td><td colspan=\"1\" rowspan=\"1\">4,767 (41.7)</td><td colspan=\"1\" rowspan=\"1\">126 (2.6)</td><td colspan=\"1\" rowspan=\"1\">39,844</td><td colspan=\"1\" rowspan=\"1\">3.2 (2.6–3.8)</td><td colspan=\"1\" rowspan=\"1\">3.1 (2.6–3.7)</td><td colspan=\"1\" rowspan=\"1\">Reference</td><td colspan=\"1\" rowspan=\"1\">Reference</td><td colspan=\"1\" rowspan=\"1\">Reference</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage B<sub>former</sub></td><td colspan=\"1\" rowspan=\"1\">6,659 (58.3)</td><td colspan=\"1\" rowspan=\"1\">398 (6.0)</td><td colspan=\"1\" rowspan=\"1\">55,023</td><td colspan=\"1\" rowspan=\"1\">7.2 (6.5–8.0)</td><td colspan=\"1\" rowspan=\"1\">6.9 (6.2–7.6)</td><td colspan=\"1\" rowspan=\"1\">2.29 (1.88–2.80)</td><td colspan=\"1\" rowspan=\"1\">1.67 (1.36–2.06)</td><td colspan=\"1\" rowspan=\"1\">3.8 (2.9–4.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage A<sub>updated</sub></td><td colspan=\"1\" rowspan=\"1\">3,013 (26.4)</td><td colspan=\"1\" rowspan=\"1\">37 (1.2)</td><td colspan=\"1\" rowspan=\"1\">26,854</td><td colspan=\"1\" rowspan=\"1\">1.4 (1.0–1.9)</td><td colspan=\"1\" rowspan=\"1\">1.4 (1.0–1.9)</td><td colspan=\"1\" rowspan=\"1\">Reference</td><td colspan=\"1\" rowspan=\"1\">Reference</td><td colspan=\"1\" rowspan=\"1\">Reference</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage B<sub>updated</sub></td><td colspan=\"1\" rowspan=\"1\">8,413 (73.6)</td><td colspan=\"1\" rowspan=\"1\">487 (5.8)</td><td colspan=\"1\" rowspan=\"1\">68,013</td><td colspan=\"1\" rowspan=\"1\">7.2 (6.5–7.8)</td><td colspan=\"1\" rowspan=\"1\">6.8 (6.2–7.4)</td><td colspan=\"1\" rowspan=\"1\">5.19 (3.72–7.26)</td><td colspan=\"1\" rowspan=\"1\">3.02 (2.12–4.31)</td><td colspan=\"1\" rowspan=\"1\">5.4 (4.7–6.2)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage B<sub>Echo Only</sub></td><td colspan=\"1\" rowspan=\"1\">3,767 (33.0)</td><td colspan=\"1\" rowspan=\"1\">62 (1.6)</td><td colspan=\"1\" rowspan=\"1\">33,797</td><td colspan=\"1\" rowspan=\"1\">1.8 (1.4–2.4)</td><td colspan=\"1\" rowspan=\"1\">1.8 (1.4–2.3)</td><td colspan=\"1\" rowspan=\"1\">1.33 (0.89–2.00)</td><td colspan=\"1\" rowspan=\"1\">1.31 (0.86–1.99)</td><td colspan=\"1\" rowspan=\"1\">0.4 (-0.2–1.1)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage B<sub>Biomarker Only</sub></td><td colspan=\"1\" rowspan=\"1\">1,754 (15.4)</td><td colspan=\"1\" rowspan=\"1\">89 (5.1)</td><td colspan=\"1\" rowspan=\"1\">12,990</td><td colspan=\"1\" rowspan=\"1\">6.9 (5.5–8.4)</td><td colspan=\"1\" rowspan=\"1\">6.8 (5.3–8.3)</td><td colspan=\"1\" rowspan=\"1\">5.02 (3.42–7.38)</td><td colspan=\"1\" rowspan=\"1\">3.11 (2.07–4.66)</td><td colspan=\"1\" rowspan=\"1\">5.4 (3.8–6.9)</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Stage B<sub>Biomarker+Echo</sub></td><td colspan=\"1\" rowspan=\"1\">2,892 (25.3)</td><td colspan=\"1\" rowspan=\"1\">336 (11.6)</td><td colspan=\"1\" rowspan=\"1\">21,226</td><td colspan=\"1\" rowspan=\"1\">15.8 (14.2–17.6)</td><td colspan=\"1\" rowspan=\"1\">14.8 (13.3–16.3)</td><td colspan=\"1\" rowspan=\"1\">11.65 (8.29–16.37)</td><td colspan=\"1\" rowspan=\"1\">5.12 (3.54–7.41)</td><td colspan=\"1\" rowspan=\"1\">13.4 (11.8–15.0)</td></tr></table>"
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 3",
+          "caption": "Adjusted risk of incident heart failure by pre-HF staging definition and stage B<sub>updated</sub> subtype. Multivariable-adjusted hazard ratios and 95% confidence intervals for incident heart failure (HF). <strong>(A)</strong> Stage B versus Stage A under the former and updated staging definitions. <strong>(B)</strong> Mutually exclusive Stage B<sub>updated</sub> subtypes versus Stage A<sub>updated</sub>. Models were adjusted for age, sex, race/ethnicity, body mass index, current tobacco use, hypertension, diabetes mellitus, and baseline estimated glomerular filtration rate.",
+          "src": "assets/pmc/PMC13930933/gr3.webp",
+          "alt": "Fig. 3 Adjusted risk of incident heart failure by pre-HF staging definition and stage Bupdated subtype.Multivariable-adjusted hazard ratios and 95% confidence intervals for incident heart failure (HF). (A) Stage B versus Stage A under the former and updated staging definitions. (B) Mutually exclusive Stage Bupdated subtypes versus Stage Aupdated. Models were adjusted for age, sex, race/ethnicity, body mass index, current tobacco use, hypertension, diabetes mellitus, and baseline estimated glomerular filtration rate.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930933.1/gr3.webp",
+          "assetETag": "\"ad2496cedf1b39f1d0367baa2cf65454\""
+        },
+        {
+          "type": "paragraph",
+          "html": "In the analysis of the updated HF staging definition, there was a graded increase in the 10-year cumulative incidence of HF across Stage A<sub>updated</sub> at-risk for HF (1.4%), Stage B<sub>Echo Only</sub> (1.8%), Stage B<sub>Biomarker Only</sub> (6.8%), and Stage B<sub>Biomarker+Echo</sub> (14.8%) pre-HF (Fig. 4). In adjusted analysis, compared with Stage A<sub>updated</sub> at-risk for HF, Stage B<sub>Biomarker Only</sub> and Stage B<sub>Biomarker+Echo</sub> pre-HF were each associated with higher risk of incident HF (aHR [95% CI]: 3.11 [2.07–4.66] and 5.12 [3.54–7.41], respectively; Fig. 3). Within biomarker-defined groups, risk of incident HF was highest with concurrent elevation of natriuretic peptide and hs-cTn (aHR 6.09 [3.74–9.93] for Stage B<sub>Biomarker Only</sub> and 9.48 [6.38–14.07] for Stage B<sub>Biomarker+Echo</sub>), followed by natriuretic peptide elevation alone (3.10 [1.93–4.97] and 4.77 [3.20–7.12]) and then hs-cTn elevation alone (1.60 [0.82–3.10] and 2.59 [1.61–4.17]; <strong>eTable 3</strong>). In contrast, there was no significant difference in HF risk between Stage A<sub>updated</sub> at-risk for HF and Stage B<sub>Echo Only</sub> pre-HF in adjusted analysis (aHR [95% CI]: 1.31 [0.86–1.99]). Findings were similar for incident HFpEF and HFrEF across stage B subtypes, and Stage B<sub>Echo Only</sub> was not associated with either HF subgroup (<strong>eTable 5</strong>). In sensitivity analyses, neither baseline eGFR nor sex modified the associations of Stage B<sub>Echo Only</sub>, Stage B<sub>Biomarker Only</sub>, or Stage B<sub>Biomarker+Echo</sub> with incident HF (P<sub>interaction</sub> = 0.78 for eGFR [<strong>eTable 6</strong>] and 0.61 for sex [<strong>eTable 8</strong>])."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 4",
+          "caption": "Cumulative incidence of heart failure across pre-HF stages under the updated definition. Kaplan-Meier cumulative incidence of incident heart failure (HF) over 10 years of follow-up among 11,426 participants, according to pre-HF stage defined by the updated staging definition: Stage A<sub>updated</sub>, Stage B<sub>Echo Only</sub>, Stage B<sub>Biomarker Only</sub>, and Stage B<sub>Biomarker+Echo</sub>. Subtypes are mutually exclusive. Follow-up was censored at 10 years from the index visit or at date of last contact, whichever occurred first.",
+          "src": "assets/pmc/PMC13930933/gr4.webp",
+          "alt": "Fig. 4 Cumulative incidence of heart failure across pre-HF stages under the updated definition.Kaplan-Meier cumulative incidence of incident heart failure (HF) over 10 years of follow-up among 11,426 participants, according to pre-HF stage defined by the updated staging definition: Stage Aupdated, Stage BEcho Only, Stage BBiomarker Only, and Stage BBiomarker+Echo. Subtypes are mutually exclusive. Follow-up was censored at 10 years from the index visit or at date of last contact, whichever occurred first.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930933.1/gr4.webp",
+          "assetETag": "\"6e5b50a10cb6c7878d6e47a429d69b97\""
+        }
+      ]
+    },
+    {
+      "title": "HF stages and HF risk prediction",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The baseline PREVENT-HF model had good discrimination (C-index 0.817; 95% CI 0.802–0.831). Calibration slope was 0.92 (95% CI 0.66–1.19) and intercept was -0.007 (95% CI -0.026 to 0.013), with overestimation of predicted risk in the lowest five deciles (absolute differences ≤2.5 percentage points) and in the highest decile (19.2% predicted versus 15.5% observed) and modest underestimation in deciles 6 through 9 (<strong>eTables 9 and 10</strong>). Adding either staging definition did not improve the C-index (0.813 for the former and 0.810 for the updated definition, <strong>eTable 11</strong>) or materially change calibration (<strong>eTable 9</strong>). The updated definition improved discrimination slope (absolute IDI 0.009; 95% CI 0.006–0.012) and reclassification (NRI 0.099; 95% CI 0.040–0.152; P = 0.001), reflecting appropriate upward reclassification of participants who developed HF (event NRI 0.163; 95% CI 0.110–0.216) partially offset by upward reclassification of participants who did not (non-event NRI -0.064; 95% CI −0.071 to −0.058, <strong>eTable 12</strong>). In contrast, the former definition produced a smaller gain in discrimination slope (absolute IDI 0.003; 95% CI 0.000–0.007) and no improvement in reclassification (NRI 0.020; 95% CI −0.050 to 0.088; P = 0.56) (<strong>eTable 13</strong>)."
+        }
+      ]
+    },
+    {
+      "title": "Optimal NT-proBNP thresholds",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Data-derived optimal NT-proBNP thresholds for predicting incident HF risk over 10-year follow-up are shown in Table 4. These analyses were restricted to participants with directly measured NT-proBNP (ARIC, CRIC, and FHS Third Generation Cohorts). The optimal NT-proBNP threshold for predicting HF was 80.3 pg/mL (95% CI 61.8-120.3) among participants without and 166.3 pg/mL (95% CI 110.5-200.0) among those with echocardiographic abnormality. After correcting for optimism, sensitivity and specificity were 82.7% and 58.0% without and 69.6% and 73.9% with echocardiographic abnormality, respectively. NT-proBNP above versus below the stratum-specific threshold was associated with higher HF risk both among participants without echo abnormalities (aHR [95% CI], 5.70 [3.00–10.83]) and among those with echo abnormalities (4.84 [3.75–6.24]). In sensitivity analyses, NT-proBNP above versus below the threshold was associated with a higher risk of incident HF within every subgroup, consistently across sex (P<sub>interaction</sub> = 0.42) and age (P<sub>interaction</sub> = 0.88) groups. However, the magnitude of association was somewhat stronger among participants with BMI &lt;30 kg/m² than ≥30 kg/m² (P<sub>interaction</sub> = 0.01) and among those with eGFR ≥60 than &lt;60 mL/min/1.73 m² (P<sub>interaction</sub> = 0.05, <strong>eTable 14</strong>). Among participants without echocardiographic abnormality, 444 (12.5%) had NT-proBNP between 80.3 and 124 pg/mL and did not meet the natriuretic peptide criterion for Stage B<sub>updated</sub>. Participants in this group had a 10-year cumulative incidence of HF of 5.4% (95% CI 2.9–7.9) versus 0.7% among those with NT-proBNP below 80.3 pg/mL, and the association remained significant after adjustment (aHR 4.48, 95% CI 2.14–9.41)."
+        },
+        {
+          "type": "table",
+          "label": "Table 4",
+          "caption": "Optimal NT-proBNP Thresholds for incident heart failure by echocardiographic abnormality status.",
+          "html": "<table><tr><th colspan=\"1\" rowspan=\"1\"></th><th colspan=\"1\" rowspan=\"1\"><strong>NT-proBNP Threshold, pg/mL</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>aHR (95% CI)</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>P Value</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Sensitivity, %</strong></th><th colspan=\"1\" rowspan=\"1\"><strong>Specificity, %</strong></th></tr><tr><td colspan=\"1\" rowspan=\"1\">Without echocardiographic abnormality</td><td colspan=\"1\" rowspan=\"1\">80.3 (61.8–120.3)</td><td colspan=\"1\" rowspan=\"1\">5.70 (3.00-10.83)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">82.7</td><td colspan=\"1\" rowspan=\"1\">58.0</td></tr><tr><td colspan=\"1\" rowspan=\"1\">With echocardiographic abnormality</td><td colspan=\"1\" rowspan=\"1\">166.3 (110.5–200.0)</td><td colspan=\"1\" rowspan=\"1\">4.84 (3.75-6.24)</td><td colspan=\"1\" rowspan=\"1\">&lt;0.001</td><td colspan=\"1\" rowspan=\"1\">69.6</td><td colspan=\"1\" rowspan=\"1\">73.9</td></tr></table>"
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In this pooled analysis of four community-based cohorts, several key findings emerged. 15.4% of participants were identified as having Stage B<sub>updated</sub> pre-HF based on presence of elevated natriuretic peptide or hs-cTn concentrations who would have otherwise been classified as Stage A<sub>former</sub> at-risk for HF if cardiac biomarkers were not considered. This group reclassified as Stage B<sub>updated</sub> pre-HF based on biomarkers alone had elevated risk for developing HF compared with Stage A<sub>updated</sub> at-risk for HF, unlike those with Stage B<sub>updated</sub> pre-HF based on echo only. Additionally, the former and updated HF staging definitions improved the discrimination slope (IDI) of the 10-year PREVENT-HF model without improving the C-index, but only the updated definition incorporating cardiac biomarkers improved reclassification. Taken together, these findings suggest that Stage B pre-HF, especially the updated definition incorporating cardiac biomarkers, may refine identification of individuals at risk for progression to clinical HF when added to the PREVENT-HF model."
+        },
+        {
+          "type": "paragraph",
+          "html": "A prior study including older community-dwelling adults (mean age 76 years) demonstrated that 21% were re-classified as Stage B<sub>updated</sub> pre-HF based on biomarkers alone [6]. The present study includes the ARIC Visit 5 participants analyzed in that report (36% of the present cohort) and extends this observation to a broader age range (mean age 60 years), including younger adults in whom interventions targeting HF primary prevention may be more clinically relevant, with a comparable proportion reclassified. The prognostic implications of biomarker-defined Stage B<sub>updated</sub> pre-HF were likewise consistent, with elevated HF risk relative to Stage A<sub>updated</sub> at-risk for HF. The larger hazard ratio under the updated definition partly reflects removal of biomarker-positive participants from the referent group, whose 10-year HF incidence fell from 3.1% to 1.4%, whereas incidence in Stage B was essentially unchanged (6.9% and 6.8%). The two studies differed, however, in the risk associated with Stage B<sub>Echo Only</sub> pre-HF, which was not associated with incident HF in the present analysis. This difference may reflect differences in study populations, including a higher proportion of participants with echocardiographic abnormality alone in the present study (33% versus 16%), age-related differences in the prognostic significance of diastolic dysfunction, and variability in echocardiographic assessment."
+        },
+        {
+          "type": "paragraph",
+          "html": "Adding either HF staging definition to the 10-year PREVENT-HF risk score did not improve the Harrell C-index, but both produced gains in discrimination slope, with a larger gain for the updated than the former definition (IDI 0.9 versus 0.3 percentage points). The absence of a C-index improvement may reflect the limited sensitivity of global concordance statistics to risk redistribution at clinically actionable thresholds [26]. Only the updated definition improved reclassification, reflecting upward reclassification of participants who developed HF partially offset by upward reclassification of participants who did not. Grant, et al. previously evaluated the incremental value of different preclinical HF measures and demonstrated improvement in discrimination and reclassification with the addition of cardiac biomarkers to PREVENT-HF and more modest improvements with further addition of echo abnormalities [27]. Taken together, pre-clinical HF assessment is complementary to PREVENT-HF, but the updated HF staging definition incorporating cardiac biomarkers may offer advantages to echo evaluation."
+        },
+        {
+          "type": "paragraph",
+          "html": "Participants with Stage B<sub>Biomarker Only</sub> pre-HF, who would have been classified as Stage A<sub>former</sub>, had substantially higher risk of incident HF than those with Stage A<sub>updated</sub>. Natriuretic peptide elevations reflect active myocardial wall stress and hs-cTn elevations signal ongoing subclinical myocardial injury, pathological processes that operate upstream, and may be detectable before, structural remodeling by echocardiography [28]. Consistent with this mechanism, prior studies demonstrate that each of these cardiac biomarkers predict adverse cardiac remodeling and impaired function on follow-up, and they independently predict Stage B pre-HF to Stage C clinical HF progression after adjustment for echocardiographic findings [[29], [30], [31]]. Stage B<sub>Biomarker+Echo</sub> pre-HF carried the highest risk of incident HF and may represent the most clinically actionable subgroup within Stage B<sub>updated</sub>. This finding is conceptually consistent with the phenotype of &#x27;malignant LVH,&#x27; in which the co-occurrence of structural LV hypertrophy and biomarker evidence of subclinical myocardial injury or hemodynamic stress identifies a phenotype at substantially higher risk for incident HF and mortality than either abnormality alone [32,33]. In contrast, echo abnormalities in the absence of cardiac biomarker elevation may provide a morphological readout of risk factor exposure already reflected in the clinical variables, limiting its capacity to contribute independent prognostic information beyond PREVENT-HF. The absence of an association for Stage B<sub>Echo Only</sub> pre-HF should not be interpreted to indicate that echocardiographic abnormality lacks prognostic value, and validation in cohorts with uniform and complete echocardiographic phenotyping is needed."
+        },
+        {
+          "type": "paragraph",
+          "html": "Specific thresholds for elevated NT-proBNP were proposed previously based on demographics (age, sex) and comorbid conditions (obesity, chronic kidney disease, and atrial fibrillation) [34]. Here, we found that the optimal threshold of NT-proBNP varied based on presence of echo abnormalities, with lower concentrations for those free of structural and functional heart disease. Among individuals without echo abnormalities, NT-proBNP concentrations between 80.3 to &lt;125 pg/mL identified participants with increased risk of incident HF but would not be identified as Stage B<sub>updated</sub> pre-HF according to the conventional NT-proBNP ≥125 pg/mL threshold. Among echo-abnormal participants, the higher optimal threshold likely reflects the elevated baseline NT-proBNP distribution that accompanies structural heart disease. Adjusted HF risk above each stratum-specific threshold was of similar magnitude, indicating that the two cutoffs mark a comparable degree of risk elevation in biologically distinct populations. These stratum-specific thresholds are exploratory and hypothesis-generating and require validation in other cohorts before they inform clinical decision thresholds."
+        }
+      ]
+    },
+    {
+      "title": "Clinical implications",
+      "level": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The results from the present study have several important clinical implications. Our study findings suggest that 36.8% of adults with Stage A<sub>former</sub> at-risk for HF (15.4% of the overall cohort) would be reclassified as having Stage B<sub>updated</sub> pre-HF. These data support the use of cardiac biomarkers to identify individuals at higher risk for HF but do not show that treating biomarker-defined pre-HF improves outcomes or indicate which therapy to use; identification should prompt assessment for existing indications rather than confer eligibility on its own. Consistent with the CKM syndrome guideline, treatment decisions depend on comorbid indications such as diabetes, chronic kidney disease, or obesity [8]. A risk-based approach targeting individuals with elevated risk for developing HF with preventive therapies may lead to efficient allocation of resources [35,36]. Because Stage B<sub>updated</sub> is broad, prioritization within this group is likely needed, and participants with Stage B<sub>Biomarker+Echo</sub>, whose 10-year HF incidence was 14.8%, may represent the highest-risk group for targeted evaluation and preventive strategies. Subsequent echo assessment among individuals with elevated cardiac biomarkers would follow the STOP-HF trial protocol and is consistent with the CKM Syndrome guideline recommendation [37]. However, first-line screening with echo is resource-intensive, costly, and misses a substantial proportion of individuals with abnormal cardiac biomarkers who go on to develop HF [38]. On the basis of the improved HF risk prediction with the addition of cardiac biomarkers to the PREVENT-HF model, a complementary approach incorporating both tools may be an effective approach to identifying high-risk groups. Furthermore, this integration of quantitative and qualitative risk assessment is an important example of incorporating complementary strategies in risk prediction which has been recommended in evaluation and management of CKM syndrome with estimating 10-year risk of CVD and staging [8]."
+        },
+        {
+          "type": "paragraph",
+          "html": "The present study is strengthened by inclusion of a large and diverse study population, measurement of cardiac biomarkers and echocardiography according to standardized protocols, and adjudicated outcome assessment. However, there are several limitations worth highlighting. First, echocardiography and cardiac biomarkers were measured at a single time point, and serial assessment may enhance HF risk prediction. Second, natriuretic peptide and troponin assays, as well as echocardiography protocols, differed across cohorts. Although we used validated assays, standardized echocardiographic cutoffs, and assay-specific thresholds, cross-assay comparability remains a limitation. BNP and NT-proBNP are not interconvertible, and hs-cTnT and hs-cTnI measure different analytes with different reference populations. Third, not all echocardiographic parameters were available in every cohort, and participants were classified as free of echocardiographic abnormality when all available criteria were normal, which may have led to underascertainment of echocardiographic abnormality and attenuated the apparent risk of the echo-defined groups, including Stage B<sub>Echo Only</sub>. Fourth, because participants meeting criteria for neither stage were excluded, the stage proportions reported here describe the analytic population and should not be interpreted as prevalence estimates in the source cohorts. Fifth, the NT-proBNP thresholds were derived and internally validated in the same sample and have not been externally validated. Sixth, non-HF death may compete with incident HF in these older, CKD-enriched cohorts, and Kaplan-Meier estimates may overestimate absolute HF risk. Finally, the observational design precludes causal inference, and without treatment data or a prospective intervention, we could not assess whether preventive pharmacotherapy modified the observed associations."
+        }
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Among adults without CVD, cardiac biomarkers identified a substantial proportion of participants with Stage B<sub>updated</sub> pre-HF who are at high risk for developing Stage C clinical HF who would have otherwise been considered lower risk with stage A<sub>former</sub> at-risk for HF. Incorporating the updated HF staging system with the PREVENT-HF risk score may enhance HF risk prediction. Future studies are needed to evaluate HF risk prediction strategies, including a combined approach of quantitative and qualitative risk assessment, as well as effectiveness of interventions to prevent progression to clinical HF."
+        }
+      ]
+    },
+    {
+      "title": "Funding/support",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This study was supported by an investigator-initiated research grant by 10.13039/100016545Roche Diagnostics to UT Southwestern Medical Center, Dallas, Texas (principal investigator Dr. Pandey). The sponsor had no role in the study design, conduct, data analysis, interpretation, manuscript preparation, or in the decision to submit the manuscript for publication."
+        }
+      ]
+    },
+    {
+      "title": "Disclosures",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Dr. Keshvani has received honoraria from Science37. Dr. Segar reports honoraria from Idorsia and Otsuka, non-financial support from Merck, is an advisor for AccurKardia, is on the advisory board of descendantsDNA, and is the founder of ReCODE Medical. Dr Patel has served as a consultant to Novo Nordisk; has served on the advisory board for Roche Diagnostics; has participated on a clinical trial committee for a study sponsored by Retension Pharmaceuticals. Dr. Vaduganathan has received research grant support, served on advisory boards, or had speaker engagements with Alnylam Pharmaceuticals, American Regent, Amgen, AstraZeneca, Bayer AG, Baxter Healthcare, BMS, Boehringer Ingelheim, Chiesi, Cytokinetics, Esperion, Fresenius Medical Care, Idorsia Pharmaceuticals, Lexicon Pharmaceuticals, Merck, Milestone Pharmaceuticals, Novartis, Novo Nordisk, Pharmacosmos, Recordati, Relypsa, Roche Diagnostics, Sanofi, and Tricog Health, and participates on clinical trial committees for studies sponsored by Amgen, AstraZeneca, Boehringer Ingelheim, Galmed, Novartis, Bayer AG, Occlutech, Pharmacosmos, and Impulse Dynamics. Dr Butler has served as a consultant for Abbott, Adaptyx, Amgen, Anumana, AskBio, AstraZeneca, Bayer, Berlin Heals, Boehringer Ingelheim, Boston Scientific, BridgeBio, Bristol Myers Squibb, Cardiac Dimension, CSL Vifor, Chugai, CVRx, Cytokinetics, Daxor, Diastol, Edgewise, Edwards, Eikonizo, Impulse Dynamics, Imbria, Intellia, Inventiva, Levator, Lexicon, Eli Lilly, Kardigan, Mankind, Medtronic, Merck, Novartis, NovoNordisk, Pfizer, Pharmacosmos, Pharmain, Prolaio, Pulnovo, Recordati, Regeneron, Reprieve, Roche, Saillent, Salubris, Servier, Scirent, Secretome, TekkunLev, Tenex, and Zoll. Dr. Pandey has received research support from the National Institute of Health, American Heart Association, Applied Therapeutics, Roche, Ultromics, Gilead Sciences, Bayer, and AstraZeneca and honoraria as an advisor, consultant, or speaker for Tricog Health Inc, Lilly, Rivus, Roche Diagnostics, Axon Therapies, Edward Lifesciences, Science37, Novo Nordisk, Bayer, Medical AI, Astra Zeneca, Baylor Scott and White Research Institute, Boehringer Ingelheim, iRhythm Technologies, Tourmaline Bio, Merck, Sarfez Pharmaceuticals, Ultromics, Kardigan, Tenax Pharma, Alnylam, Abbott, Kilele Health, Anumana, Acorai, Novartis, Antlia Biosciences. All other authors have reported that they have no relationships relevant to the contents of this paper to disclose."
+        }
+      ]
+    },
+    {
+      "title": "Data availability",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The data underlying this analysis are not available directly from the authors. Deidentified datasets may be requested from the respective data repositories and coordinating centers through submission of research proposals with requisite approvals."
+        }
+      ]
+    },
+    {
+      "title": "Author declaration",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "I declare that this manuscript is original, has not been published before and is not currently being considered for publication elsewhere. I confirm that the manuscript has been read and approved by all named authors and that there are no other persons who satisfied the criteria for authorship but are not listed. I further confirm that the order of authors listed in the manuscript has been approved by all the enlisted authors. I understand that as the Corresponding Author, I am the sole contact for the Editorial process. I will be responsible for communicating with the other authors about progress, submissions of revisions and final approval of proofs."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Neil Keshvani:</strong> Writing – original draft. <strong>Matthew W. Segar:</strong> Writing – review &amp; editing, Formal analysis, Data curation. <strong>Kershaw V. Patel:</strong> Writing – original draft. <strong>Antoni Bayes-Genis:</strong> Writing – review &amp; editing. <strong>Muthiah Vaduganathan:</strong> Writing – review &amp; editing. <strong>Javed Butler:</strong> Writing – review &amp; editing. <strong>Ambarish Pandey:</strong> Writing – review &amp; editing, Supervision, Funding acquisition, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests: Dr. Keshvani has received honoraria from Science 37. Dr. Segar reports honoraria from Idorsia and Otsuka, non-financial support from Merck, is an advisor for AccurKardia, is on the advisory board of descendantsDNA, and is the founder of ReCODE Medical. Dr. Patel has served as a consultant to Novo Nordisk; has served on the advisory board for Roche Diagnostics; has participated on a clinical trial committee for a study sponsored by Retension Pharmaceuticals. Dr. Vaduganathan has received research grant support, served on advisory boards, or had speaker engagements with Alnylam Pharmaceuticals, American Regent, Amgen, AstraZeneca, Bayer AG, Baxter Healthcare, BMS, Boehringer Ingelheim, Chiesi, Cytokinetics, Esperion, Fresenius Medical Care, Idorsia Pharmaceuticals, Lexicon Pharmaceuticals, Merck, Milestone Pharmaceuticals, Novartis, Novo Nordisk, Pharmacosmos, Recordati, Relypsa, Roche Diagnostics, Sanofi, and Tricog Health, and participates on clinical trial committees for studies sponsored by Amgen, AstraZeneca, Boehringer Ingelheim, Galmed, Novartis, Bayer AG, Occlutech, Pharmacosmos, and Impulse Dynamics. Dr. Butler has served as a consultant for Abbott, Adaptyx, Amgen, Anumana, AskBio, AstraZeneca, Bayer, Berlin Heals, Boehringer Ingelheim, Boston Scientific, BridgeBio, Bristol Myers Squibb, Cardiac Dimension, CSL Vifor, Chugai, CVRx, Cytokinetics, Daxor, Diastol, Edgewise, Edwards, Eikonizo, Impulse Dynamics, Imbria, Intellia, Inventiva, Levator, Lexicon, Eli Lilly, Kardigan, Mankind, Medtronic, Merck, Novartis, NovoNordisk, Pfizer, Pharmacosmos, Pharmain, Prolaio, Pulnovo, Recordati, Regeneron, Reprieve, Roche, Saillent, Salubris, Servier, Scirent, Secretome, TekkunLev, Tenex, and Zoll. Dr. Pandey has received research support from the National Institutes of Health, American Heart Association, Applied Therapeutics, Roche, Ultromics, Gilead Sciences, Bayer, and AstraZeneca and honoraria as an advisor, consultant, or speaker for Tricog Health Inc, Lilly, Rivus, Roche Diagnostics, Axon Therapies, Edwards Lifesciences, Science37, Novo Nordisk, Bayer, Medical AI, AstraZeneca, Baylor Scott and White Research Institute, Boehringer Ingelheim, iRhythm Technologies, Tourmaline Bio, Merck, Sarfez Pharmaceuticals, Ultromics, Kardigan, Tenax Pharma, Alnylam, Abbott, Kilele Health, Anumana, Acorai, Novartis, Antlia Biosciences. All other authors have reported that they have no relationships relevant to the contents of this paper to disclose."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "WRITING COMMITTEE MEMBERS. HF STATS 2025: heart failure epidemiology and outcomes statistics an updated 2025 report from the heart failure society of America. J Card Fail. 2025. DOI: 10.1016/j.cardfail.2025.07.007. PMID: 40987671"
+    },
+    {
+      "text": "Joynt Maddox KE, Elkind MSV, Aparicio HJ, Commodore-Mensah Y, de Ferranti SD, Dowd WN, Hernandez AF, Khavjou O, Michos ED, Palaniappan L, Penko J, Poudel R, Roger VL, Kazi DS, American Heart Association. Forecasting the burden of cardiovascular disease and stroke in the United States through 2050-prevalence of risk factors and disease: a presidential advisory from the American heart association. Circulation. 2024. DOI: 10.1161/CIR.0000000000001256. PMID: 38832505"
+    },
+    {
+      "text": "Bozkurt B. Pre-heart failure: an important opportunity to prevent a deadly disease. JACC Heart Fail. 2023;11(8 Pt 1):1027–1031. DOI: 10.1016/j.jchf.2023.07.001. PMID: 37558381"
+    },
+    {
+      "text": "Kalogeropoulos AP, Georgiopoulou VV, deFilippi CR, Gottdiener JS, Butler J, Cardiovascular Health Study. Echocardiography, natriuretic peptides, and risk for incident heart failure in older adults: the cardiovascular health study. JACC Cardiovasc Imaging. 2012;5(2):131–140. DOI: 10.1016/j.jcmg.2011.11.011. PMCID: PMC3293933. PMID: 22340818"
+    },
+    {
+      "text": "Heidenreich PA, Bozkurt B, Aguilar D, Allen LA, Byun JJ, Colvin MM, Deswal A, Drazner MH, Dunlay SM, Evers LR, Fang JC, Fedson SE, Fonarow GC, Hayek SS, Hernandez AF, Khazanie P, Kittleson MM, Lee CS, Link MS, Milano CA, Nnacheta LC, Sandhu AT, Stevenson LW, Vardeny O, Vest AR, Yancy CW. 2022 AHA/ACC/HFSA guideline for the management of heart failure: a report of the American college of cardiology/American heart association joint committee on clinical practice guidelines. J Am Coll Cardiol. 2022;79(17):e263–e421. DOI: 10.1016/j.jacc.2021.12.012. PMID: 35379503"
+    },
+    {
+      "text": "Jia X, Al Rifai M, Ndumele CE, Virani SS, de Lemos JA, Lee E, Shah AM, Echouffo-Tcheugui JB, Bozkurt B, Hoogeveen R, Selvin E, Ballantyne CM, Nambi V. Reclassification of pre-heart failure stages using cardiac biomarkers: the ARIC study. JACC Heart Fail. 2023;11(4):440–450. DOI: 10.1016/j.jchf.2022.12.005. PMCID: PMC10248756. PMID: 36881398"
+    },
+    {
+      "text": "Khan SS, Coresh J, Pencina MJ, Ndumele CE, Rangaswami J, Chow SL, Palaniappan LP, Sperling LS, Virani SS, Ho JE, Neeland IJ, Tuttle KR, Rajgopal Singh R, Elkind MSV, Lloyd-Jones DM, American Heart Association. Novel prediction equations for absolute risk assessment of total cardiovascular disease incorporating cardiovascular-kidney-metabolic health: a scientific statement from the American heart association. Circulation. 2023;148(24):1982–2004. DOI: 10.1161/CIR.0000000000001191. PMID: 37947094"
+    },
+    {
+      "text": "Writing Committee Members, Ndumele CE, Rodriguez F, Dixon DL, Khan SS, Mukherjee D, Bajaj M, Bangalore S, Bozkurt B, Breathett K, Clarke SL, de Boer IH, Ellison DH, Evangelista LS, Heffron SP, Kazi DS, Kulshreshtha A, Lingvay I, Low Wang CC, Mercado CA, Morton JM, Neeland IJ, Pagidipati N, Powell-Wiley TM, Rangaswami J, Rao G, Reza N, Saeed A, St Peter W, Starks JB, Sterling M, Talbot AW, Tran AH, Tuttle KR, VanWagner LB, Vest AR, Virani SS. 2026 AHA/ACC/ADA/ASN guideline for the prevention, detection, evaluation, and management of cardiovascular-kidney-metabolic syndrome: a report of the American college of cardiology/American heart association joint committee on clinical practice guidelines. Circulation. 2026. DOI: 10.1161/CIR.0000000000001453. PMCID: PMC13869173. PMID: 42263157"
+    },
+    {
+      "text": "ARIC Investigators. The atherosclerosis risk in communities (ARIC) study: design and objectives. Am J Epidemiol. 1989;129(4):687–702. PMID: 2646917"
+    },
+    {
+      "text": "Feldman HI, Appel LJ, Chertow GM, Cifelli D, Cizman B, Daugirdas J, Fink JC, Franklin-Becker ED, Go AS, Hamm LL, He J, Hostetter T, Hsu CY, Jamerson K, Joffe M, Kusek JW, Landis JR, Lash JP, Miller ER, Mohler ER, Muntner P, Ojo AO, Rahman M, Townsend RR, Wright JT, Chronic Renal Insufficiency Cohort (CRIC) Study Investigators. The chronic renal insufficiency cohort (CRIC) study: design and methods. J Am Soc Nephrol. 2003;14(7 Suppl 2):S148–S153. DOI: 10.1097/01.asn.0000070149.78399.ce. PMID: 12819321"
+    },
+    {
+      "text": "Feinleib M, Kannel WB, Garrison RJ, McNamara PM, Castelli WP. The Framingham offspring study. Design and preliminary data. Prev Med. 1975;4(4):518–525. DOI: 10.1016/0091-7435(75)90037-7. PMID: 1208363"
+    },
+    {
+      "text": "Kannel WB, Feinleib M, McNamara PM, Garrison RJ, Castelli WP. An investigation of coronary heart disease in families. The Framingham offspring study. Am J Epidemiol. 1979;110(3):281–290. DOI: 10.1093/oxfordjournals.aje.a112813. PMID: 474565"
+    },
+    {
+      "text": "Splansky GL, Corey D, Yang Q, Atwood LD, Cupples LA, Benjamin EJ, D'Agostino RB, Fox CS, Larson MG, Murabito JM, O'Donnell CJ, Vasan RS, Wolf PA, Levy D. The third generation cohort of the national heart, lung, and blood institute's Framingham heart study: design, recruitment, and initial examination. Am J Epidemiol. 2007;165(11):1328–1335. DOI: 10.1093/aje/kwm021. PMID: 17372189"
+    },
+    {
+      "text": "Fradley MG, Larson MG, Cheng S, McCabe E, Coglianese E, Shah RV, Levy D, Vasan RS, Wang TJ. Reference limits for N-terminal-pro-B-type natriuretic peptide in healthy individuals (from the Framingham heart study). Am J Cardiol. 2011;108(9):1341–1345. DOI: 10.1016/j.amjcard.2011.06.057. PMCID: PMC3209520. PMID: 21864812"
+    },
+    {
+      "text": "Lidgard B, Zelnick LR, Go A, O'Brien KD, Bansal N, CRIC Study Investigators *. Framingham and American college of cardiology/American heart association pooled cohort equations, high-sensitivity troponin T, and N-terminal pro-brain-type natriuretic peptide for predicting atherosclerotic cardiovascular events across the spectrum of kidney dysfunction. J Am Heart Assoc. 2022;11(11). DOI: 10.1161/JAHA.121.024913. PMCID: PMC9238746. PMID: 35621223"
+    },
+    {
+      "text": "Bansal N, Hyre Anderson A, Yang W, Christenson RH, deFilippi CR, Deo R, Dries DL, Go AS, He J, Kusek JW, Lash JP, Raj D, Rosas S, Wolf M, Zhang X, Shlipak MG, Feldman HI. High-sensitivity troponin T and N-terminal pro-B-type natriuretic peptide (NT-proBNP) and risk of incident heart failure in patients with CKD: the chronic renal insufficiency cohort (CRIC) Study. J Am Soc Nephrol. 2015;26(4):946–956. DOI: 10.1681/ASN.2014010108. PMCID: PMC4378105. PMID: 25278510"
+    },
+    {
+      "text": "Wang TJ, Larson MG, Levy D, Leip EP, Benjamin EJ, Wilson PW, Sutherland P, Omland T, Vasan RS. Impact of age and sex on plasma natriuretic peptide levels in healthy adults. Am J Cardiol. 2002;90(3):254–258. DOI: 10.1016/s0002-9149(02)02464-5. PMID: 12127613"
+    },
+    {
+      "text": "Wang TJ, Wollert KC, Larson MG, Coglianese E, McCabe EL, Cheng S, Ho JE, Fradley MG, Ghorbani A, Xanthakis V, Kempf T, Benjamin EJ, Levy D, Vasan RS, Januzzi JL. Prognostic utility of novel biomarkers of cardiovascular stress: the Framingham heart study. Circulation. 2012;126(13):1596–1604. DOI: 10.1161/CIRCULATIONAHA.112.129437. PMCID: PMC3656719. PMID: 22907935"
+    },
+    {
+      "text": "Xanthakis V, Enserro DM, Larson MG, Wollert KC, Januzzi JL, Levy D, Aragam J, Benjamin EJ, Cheng S, Wang TJ, Mitchell GF, Vasan RS. Prevalence, neurohormonal correlates, and prognosis of heart failure stages in the community. JACC Heart Fail. 2016;4(10):808–815. DOI: 10.1016/j.jchf.2016.05.001. PMCID: PMC8450920. PMID: 27395350"
+    },
+    {
+      "text": "Bhatia PM, Daniels LB. Highly sensitive cardiac troponins: the evidence behind sex-specific cutoffs. J Am Heart Assoc. 2020;9(10). DOI: 10.1161/JAHA.119.015272. PMCID: PMC7660872. PMID: 32390494"
+    },
+    {
+      "text": "Contemporary cardiac troponin I and T assay analytical characteristics designated by manufacturer IFCC committee on clinical applications of cardiac bio-markers (C-CB) v012026: international federation of clinical chemistry and laboratory medicine; [Available from: https://ifccfiles.com/2026/01/Contemporary-Cardiac-Troponin-I-and-T-Assay-Analytical-Characteristics-Designated-By-Manufacturer-v012026.pdf."
+    },
+    {
+      "text": "Inker LA, Eneanya ND, Coresh J, Tighiouart H, Wang D, Sang Y, Crews DC, Doria A, Estrella MM, Froissart M, Grams ME, Greene T, Grubb A, Gudnason V, Gutiérrez OM, Kalil R, Karger AB, Mauer M, Navis G, Nelson RG, Poggio ED, Rodby R, Rossing P, Rule AD, Selvin E, Seegmiller JC, Shlipak MG, Torres VE, Yang W, Ballew SH, Couture SJ, Powe NR, Levey AS, Chronic Kidney Disease Epidemiology Collaboration. New creatinine- and cystatin C-based equations to estimate GFR without race. N Engl J Med. 2021;385(19):1737–1749. DOI: 10.1056/NEJMoa2102953. PMCID: PMC8822996. PMID: 34554658"
+    },
+    {
+      "text": "Khan SS, Matsushita K, Sang Y, Ballew SH, Grams ME, Surapaneni A, Blaha MJ, Carson AP, Chang AR, Ciemins E, Go AS, Gutierrez OM, Hwang SJ, Jassal SK, Kovesdy CP, Lloyd-Jones DM, Shlipak MG, Palaniappan LP, Sperling L, Virani SS, Tuttle K, Neeland IJ, Chow SL, Rangaswami J, Pencina MJ, Ndumele CE, Coresh J, Chronic Kidney Disease Prognosis Consortium and the American Heart Association Cardiovascular-Kidney-Metabolic Science Advisory Group. Development and validation of the American heart association's PREVENT equations. Circulation. 2024;149(6):430–449. DOI: 10.1161/CIRCULATIONAHA.123.067626. PMCID: PMC10910659. PMID: 37947085"
+    },
+    {
+      "text": "Kang L, Chen W, Petrick NA, Gallas BD. Comparing two correlated C indices with right-censored survival outcome: a one-shot nonparametric approach. Stat Med. 2015;34(4):685–703. DOI: 10.1002/sim.6370. PMCID: PMC4314453. PMID: 25399736"
+    },
+    {
+      "text": "YOUDEN WJ. Index for rating diagnostic tests. Cancer. 1950;3(1):32–35. DOI: 10.1002/1097-0142(1950)3:1<32::aid-cncr2820030106>3.0.co;2-3. PMID: 15405679"
+    },
+    {
+      "text": "Pencina MJ, D'Agostino RB, D'Agostino RB, Vasan RS. Evaluating the added predictive ability of a new marker: from area under the ROC curve to reclassification and beyond. Stat Med. 2008;27(2):157–172. DOI: 10.1002/sim.2929. PMID: 17569110"
+    },
+    {
+      "text": "Grant JK, Zhang S, Khan SS, Ozkan B, Blumer V, Nambi V, Echouffo-Tcheugui JB, Pandey A, Blumenthal RS, Ballantyne CM, Selvin E, Matsushita K, Shah A, Coresh J, Ndumele CE. Predicted risk, preclinical heart failure measures, and incident heart failure: the ARIC study. JACC Heart Fail. 2025;13(11). DOI: 10.1016/j.jchf.2025.102659. PMID: 41045906"
+    },
+    {
+      "text": "Chow SL, Maisel AS, Anand I, Bozkurt B, de Boer RA, Felker GM, Fonarow GC, Greenberg B, Januzzi JL, Kiernan MS, Liu PP, Wang TJ, Yancy CW, Zile MR, American Heart Association Clinical Pharmacology Committee of the Council on Clinical Cardiology; Council on Basic Cardiovascular Sciences; Council on Cardiovascular Disease in the Young; Council on Cardiovascular and Stroke Nursing; Council on Cardiopulmonary, Critical Care, Perioperative and Resuscitation; Council on Epidemiology and Prevention; Council on Functional Genomics and Translational Biology; and Council on Quality of Care and Outcomes Research. Role of biomarkers for the prevention, assessment, and management of heart failure: a scientific statement from the American heart association. Circulation. 2017;135(22). DOI: 10.1161/CIR.0000000000000490. PMID: 28446515"
+    },
+    {
+      "text": "Myhre PL, Claggett B, Ballantyne CM, Hoogeveen RC, Selvin E, Matsushita K, Kitzman D, Konety S, Mosley T, Shah AM. NT-proBNP and cardiac troponin I, but not cardiac troponin T, are associated with 7-year changes in cardiac structure and function in older adults: the ARIC study. Circulation. 2024;150(23):1847–1857. DOI: 10.1161/CIRCULATIONAHA.124.069735. PMCID: PMC11611620. PMID: 39315431"
+    },
+    {
+      "text": "Seliger SL, Hong SN, Christenson RH, Kronmal R, Daniels LB, Lima JAC, de Lemos JA, Bertoni A, deFilippi CR. High-sensitive cardiac troponin T as an early biochemical signature for clinical and subclinical heart failure: MESA (multi-ethnic study of atherosclerosis). Circulation. 2017;135(16):1494–1505. DOI: 10.1161/CIRCULATIONAHA.116.025505. PMCID: PMC5401621. PMID: 28159799"
+    },
+    {
+      "text": "Nohara-Shitama Y, Chang PP, Matsushita K, Kucharska-Newton A, Shah A, Mathews L. Imaging and cardiac biomarker associations with preclinical heart failure stage B to C progression. JACC Adv. 2026;5(1). DOI: 10.1016/j.jacadv.2025.102500. PMCID: PMC12869859. PMID: 41609288"
+    },
+    {
+      "text": "Pandey A, Keshvani N, Ayers C, Correa A, Drazner MH, Lewis A, Rodriguez CJ, Hall ME, Fox ER, Mentz RJ, deFilippi C, Seliger SL, Ballantyne CM, Neeland IJ, de Lemos JA, Berry JD. Association of cardiac injury and malignant left ventricular hypertrophy with risk of heart failure in African Americans: the Jackson heart study. JAMA Cardiol. 2019;4(1):51–58. DOI: 10.1001/jamacardio.2018.4300. PMCID: PMC6439681. PMID: 30566191"
+    },
+    {
+      "text": "Neeland IJ, Drazner MH, Berry JD, Ayers CR, deFilippi C, Seliger SL, Nambi V, McGuire DK, Omland T, de Lemos JA. Biomarkers of chronic cardiac injury and hemodynamic stress identify a malignant phenotype of left ventricular hypertrophy in the general population. J Am Coll Cardiol. 2013;61(2):187–195. DOI: 10.1016/j.jacc.2012.10.012. PMCID: PMC3547631. PMID: 23219305"
+    },
+    {
+      "text": "Bayes-Genis A, Docherty KF, Petrie MC, Januzzi JL, Mueller C, Anderson L, Bozkurt B, Butler J, Chioncel O, Cleland JGF, Christodorescu R, Del Prato S, Gustafsson F, Lam CSP, Moura B, Pop-Busui R, Seferovic P, Volterrani M, Vaduganathan M, Metra M, Rosano G. Practical algorithms for early diagnosis of heart failure and heart stress using NT-proBNP: a clinical consensus statement from the Heart failure association of the ESC. Eur J Heart Fail. 2023;25(11):1891–1898. DOI: 10.1002/ejhf.3036. PMID: 37712339"
+    },
+    {
+      "text": "Berry JD, Nambi V, Ambrosius WT, Chen H, Killeen AA, Taylor A, Toto RD, Soliman EZ, McEvoy JW, Pandey A, Joshi PH, Blankenberg S, Kitzman DW, Ballantyne CM, de Lemos JA. Associations of high-sensitivity troponin and natriuretic peptide levels with outcomes after intensive blood pressure lowering: findings from the SPRINT randomized clinical trial. JAMA Cardiol. 2021;6(12):1397–1405. DOI: 10.1001/jamacardio.2021.3187. PMCID: PMC8411355. PMID: 34468696"
+    },
+    {
+      "text": "Zelniker TA, Morrow DA, Mosenzon O, Goodrich EL, Jarolim P, Murphy SA, Bhatt DL, Leiter LA, McGuire DK, Wilding J, Bode C, Lewis BS, Gause-Nilsson I, Langkilde AM, Fredriksson M, Raz I, Sabatine MS, Wiviott SD. Relationship between baseline cardiac biomarkers and cardiovascular death or hospitalization for heart failure with and without sodium-glucose co-transporter 2 inhibitor therapy in DECLARE-TIMI 58. Eur J Heart Fail. 2021;23(6):1026–1036. DOI: 10.1002/ejhf.2073. PMID: 33269486"
+    },
+    {
+      "text": "Ledwidge M, Gallagher J, Conlon C, Tallon E, O'Connell E, Dawkins I, Watson C, O'Hanlon R, Bermingham M, Patle A, Badabhagni MR, Murtagh G, Voon V, Tilson L, Barry M, McDonald L, Maurer B, McDonald K. Natriuretic peptide-based screening and collaborative care for heart failure: the STOP-HF randomized trial. JAMA. 2013;310(1):66–74. DOI: 10.1001/jama.2013.7588. PMID: 23821090"
+    },
+    {
+      "text": "Patel KV, Segar MW, Klonoff DC, Khan MS, Usman MS, Lam CSP, Verma S, DeFilippis AP, Nasir K, Bakker SJL, Westenbrink BD, Dullaart RPF, Butler J, Vaduganathan M, Pandey A. Optimal screening for predicting and preventing the risk of heart failure among adults with diabetes without atherosclerotic cardiovascular disease: a pooled cohort analysis. Circulation. 2024;149(4):293–304. DOI: 10.1161/CIRCULATIONAHA.123.067530. PMCID: PMC11257100. PMID: 37950893"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "efbf1075dbd5a51dc3778c1ad6f38713b1af3d3f050b9a6a7d9c577e8bab7105"
+}

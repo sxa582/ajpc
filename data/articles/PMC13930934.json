@@ -1,0 +1,210 @@
+{
+  "pmcid": "PMC13930934",
+  "pmid": "",
+  "doi": "10.1016/j.ajpc.2026.102574",
+  "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930934/",
+  "journal": "American Journal of Preventive Cardiology",
+  "title": "ECG-based artificial intelligence to detect diastolic dysfunction with elevated left atrial pressure in Kenya",
+  "articleType": "Brief Report",
+  "published": "2026-10-23",
+  "issueDate": "2027-03-01",
+  "pmcidVersion": "PMC13930934.1",
+  "year": "2026",
+  "volume": "33",
+  "issue": "",
+  "articleNumber": "102574",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseText": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "copyright": "2026",
+  "permissionNotices": "© 2026 The Authors2026https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+  "authors": [
+    {
+      "given": "Hak Seung",
+      "surname": "Lee",
+      "display": "Hak Seung Lee"
+    },
+    {
+      "given": "Matthew W",
+      "surname": "Segar",
+      "display": "Matthew W Segar"
+    },
+    {
+      "given": "Muhammad Shariq",
+      "surname": "Usman",
+      "display": "Muhammad Shariq Usman"
+    },
+    {
+      "given": "Min Sung",
+      "surname": "Lee",
+      "display": "Min Sung Lee"
+    },
+    {
+      "given": "Joon-Myoung",
+      "surname": "Kwon",
+      "display": "Joon-Myoung Kwon"
+    },
+    {
+      "given": "Kyung-Hee",
+      "surname": "Kim",
+      "display": "Kyung-Hee Kim"
+    },
+    {
+      "given": "Seung-Pyo",
+      "surname": "Lee",
+      "display": "Seung-Pyo Lee"
+    },
+    {
+      "given": "Clara Rodrigues Alves",
+      "surname": "de Oliveira",
+      "display": "Clara Rodrigues Alves de Oliveira"
+    },
+    {
+      "given": "Ambarish",
+      "surname": "Pandey",
+      "display": "Ambarish Pandey"
+    }
+  ],
+  "affiliations": [
+    "aDigital Healthcare Institute, Sejong Medical Research Institute, Bucheon, Republic of Korea",
+    "bMedical AI Co., Ltd., Seoul, Republic of Korea",
+    "cDepartment of Cardiology, Ascension St Vincent, Indianapolis, IN, USA",
+    "dDivision of Cardiology, Department of Internal Medicine, University of Texas Southwestern Medical Center, Dallas, TX, USA",
+    "eDivision of Cardiology, Department of Internal Medicine, Incheon Sejong Hospital, Cardiovascular Center, Incheon, Republic of Korea",
+    "fDepartment of Internal Medicine, Seoul National University College of Medicine and Seoul National University Hospital, Seoul, Republic of Korea",
+    "gBiomedical Research Institute, Seoul National University, Seoul, Republic of Korea",
+    "hHealthcare AI Research Institute, Seoul National University Hospital, Seoul, Republic of Korea",
+    "iDepartment of Internal Medicine, Medical School, Universidade Federal de Minas Gerais, Belo Horizonte, MG, Brazil",
+    "jTelehealth Center, University Hospital, and Telehealth Network of Minas Gerais, Universidade Federal de Minas Gerais, Belo Horizonte, MG, Brazil",
+    "kDivision of Cardiovascular Medicine, Department of Internal Medicine, University of Michigan Medical School, Ann Arbor, MI, USA"
+  ],
+  "keywords": [
+    "AI-ECG",
+    "Low-middle income countries",
+    "HFpEF"
+  ],
+  "abstract": [],
+  "sections": [
+    {
+      "title": "Article",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The emergence of disease-modifying therapies for symptomatic heart failure with preserved ejection fraction (HFpEF) has increased interest in earlier identification of patients at risk. Diastolic dysfunction with elevated left atrial pressure (DD-eLAP) is an echocardiographic phenotype reflecting impaired left ventricular (LV) relaxation and raised filling pressures. In individuals without heart failure (HF) symptoms, it is consistent with pre-HF (stage B), and it is associated with heightened risk for progression to symptomatic HFpEF and adverse cardiovascular events[1]."
+        },
+        {
+          "type": "paragraph",
+          "html": "Echocardiography remains the reference standard for diagnosing DD and estimating filling pressures; however, access to echocardiography and trained sonographers is severely constrained in resource-limited settings such as low- and middle-income countries (LMICs)[2]. Artificial intelligence-enabled electrocardiogram (AI-ECG) offers a scalable, low-cost approach to DD-eLAP detection. A deep-learning AI-ECG model developed in a US tertiary-care population has been shown to grade DD and detect elevated filling pressures, with prognostic value comparable to echocardiography[3]. Similarly, an AI-ECG algorithm developed in Korean cohorts (AiTiALVDD) showed good discrimination for detecting elevated E/e’ and correlated with invasively measured LV filling pressure[4]. Separately, we have demonstrated that AI-ECG can accurately identify LV systolic dysfunction (LVSD) among healthcare-seeking adults in Kenya[5]. Whether AI-ECG can detect DD-eLAP in a real-world LMIC population, however, remains unknown. Accordingly, we externally evaluated the diagnostic performance of an AI-ECG algorithm for detecting DD-eLAP among adults seeking routine care in Kenya and assessed the association between AI predictions and echocardiographic markers of cardiac dysfunction."
+        }
+      ]
+    },
+    {
+      "title": "Methods",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "This was a multicenter prospective cross-sectional study that enrolled participants from eight healthcare facilities in Kenya between June and December 2024. The study protocol was approved by the Kenya Medical Research Institute Scientific and Ethics Review Unit and individual hospital ethics committees. All participants provided written informed consent, with forms available in both English and Kiswahili. The eligibility criteria and study procedures have been described previously[5]. Briefly, adults aged ≥18 years who were seeking routine clinical care and were able to provide informed consent were eligible. Participants underwent cardiovascular risk assessment, a standard 12-lead ECG (GE MAC600, GE Healthcare), and transthoracic echocardiography (GE Versana or SonoSite M-Turbo system) within 7 days of enrollment. The current study included participants for whom the AI-ECG algorithm successfully generated a prediction score. Participants were excluded if their DD-eLAP status could not be determined because of missing echocardiographic measurements."
+        },
+        {
+          "type": "paragraph",
+          "html": "The definitions of DD-eLAP and its components were adapted from the 2025 American Society of Echocardiography (ASE) guideline for the evaluation of LV diastolic function[6]. DD-eLAP was defined as LA enlargement (LA volume index &gt;34 mL/m²) with either (1) increased E/e′ (septal ≥15, lateral ≥13, or average ≥14) OR (2) reduced e’ (septal ≤6, lateral ≤7, or average ≤6.5 cm/s) with E/A ratio &gt;0.8."
+        },
+        {
+          "type": "paragraph",
+          "html": "The AI-ECG algorithm (AiTiALVDD v0.90.00), originally developed to detect elevated filling pressure defined by a septal E/e′ &gt; 15, generated a probability of DD-eLAP (0–100) from the 12-lead ECG (XML, 500 Hz) using its built-in preprocessing pipeline, without additional preprocessing by the investigators[4]. The high-risk threshold (AI-ECG score ≥20.8) was prespecified from the original model and was not optimized in this cohort. Predictions were evaluated against the echocardiographic DD-eLAP definition described above. We assessed discrimination using the area under the receiver operating characteristic curve (AUROC) and reported sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV) with 95% confidence intervals. Positive and negative likelihood ratios were calculated, and post-test probabilities of DD-eLAP were derived from the observed prevalence. In a sensitivity analysis, diagnostic performance was re-estimated after excluding participants with atrial fibrillation on the ECG. We also compared AI-ECG with left atrial enlargement reported in the standard ECG interpretation, identified from the ECG report text. AUROCs were compared using the DeLong test. Multivariable logistic regression evaluated the adjusted association of a high-risk AI-ECG result with echo-confirmed abnormalities, with adjustment for age, sex, Framingham risk score, and atrial fibrillation. Analyses were performed using R version 4.5.2 (2025–10–31; R Foundation) and p &lt; 0.05 was considered statistically significant."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Among 1593 participants, 1288 (80.9%) had available echocardiographic variables for DD-eLAP assessment and were included in the analysis cohort (mean age: 59 y, 62% female). The median interval between ECG and echocardiography was 1 day (IQR 0–7). Echo-confirmed DD-eLAP was present in 9.3% (120/1288). The AI-ECG identified 47.9% of participants as high-risk for DD-eLAP (115 true positive, 502 false positive, 666 true negative, and 5 false negative). Participants categorized as high-risk (vs. low-risk) for DD-eLAP by the AI-ECG were older (age: 62 vs 56 y), had a greater burden of established cardiovascular disease (31.9% vs 20.8%), and demonstrated higher LV mass index (95.9 vs 72.0 g/m<sup>2</sup>) and greater LA enlargement (37.1% vs 5.3%, p &lt; 0.001 for all). For the detection of DD-eLAP, the algorithm demonstrated good overall discrimination (AUROC 0.90, 95% CI: 0.88–0.93) with high sensitivity (95.8%, 95% CI: 90.6–98.2) and negative predictive value (99.3%, 95% CI:98.3–99.7). The specificity was modest (57.0% [54.2%–59.8%]) with low PPV (18.6% 95% CI: 15.8–21.9) (Fig. 1A, B). The positive and negative likelihood ratios were 2.23 (95% CI: 2.07–2.41] and 0.07 (95% CI: 0.03–0.17) respectively. At the observed prevalence of 9.3%, the post-test probability of DD-eLAP was 18.6% after a high-risk result and 0.75% after a low-risk result. AI-ECG demonstrated similar discrimination for the individual components of the DD-eLAP phenotype, including increased E/e′ (AUROC 0.86) and LA enlargement (AUROC 0.85) (Fig. 1A, B). In multivariable-adjusted models, a high-risk AI-ECG result was independently associated with DD-eLAP (OR 33.1, 95% CI: 13.3–82.3, p &lt; 0.001) and with each of its echocardiographic components (Fig. 1C). The performance of the AI-ECG model in predicting DD-eLAP was substantially higher than that of LA enlargement by ECG report (prevalence: 5.5%; AUROC 0.57, 95% CI: 0.54–0.61; DeLong p &lt; 0.001). In a sensitivity analysis excluding patients with atrial fibrillation (n = 30; 2.3%) the discrimination of AI-ECG in predicting DD-eLAP was unchanged (AUROC 0.90, 95% CI: 0.88–0.93)."
+        },
+        {
+          "type": "figure",
+          "label": "Fig. 1",
+          "caption": "Diagnostic performance of the AI-ECG algorithm for predicting diastolic dysfunction with elevated left atrial pressure (DD-eLAP) and its echocardiographic components. (A) Receiver operating characteristic curves for AI-ECG detection of DD-eLAP, increased E/e′ (septal ≥15, lateral ≥13, or average ≥14), and LA enlargement; (B) Diagnostic test characteristics of the AI-ECG algorithm for predicting DD-eLAP and its individual echocardiographic components*; (C) Multivariable logistic regression associations between a high-risk AI-ECG result and echocardiographic outcomes, adjusted for age, sex, Framingham risk score, and atrial fibrillation. <em>Abbreviations:</em> AUROC, area under the receiver operating characteristic curve; CI, confidence interval; DD, diastolic dysfunction; DD-eLAP, diastolic dysfunction with elevated left atrial pressure; E/e′, ratio of early mitral inflow velocity to early mitral annular velocity; LA, left atrial; LAP, left atrial pressure; NPV, negative predictive value; OR, odds ratio; PPV, positive predictive value. <em>* Elevated E/e′ and LA enlargement denote the individual echocardiographic components of DD-eLAP. The same AI-ECG threshold (high</em> vs <em>low risk) was applied to all outcomes.</em>",
+          "src": "assets/pmc/PMC13930934/gr1.webp",
+          "alt": "Fig. 1 Diagnostic performance of the AI-ECG algorithm for predicting diastolic dysfunction with elevated left atrial pressure (DD-eLAP) and its echocardiographic components. (A) Receiver operating characteristic curves for AI-ECG detection of DD-eLAP, increased E/e′ (septal ≥15, lateral ≥13, or average ≥14), and LA enlargement; (B) Diagnostic test characteristics of the AI-ECG algorithm for predicting DD-eLAP and its individual echocardiographic components*; (C) Multivariable logistic regression associations between a high-risk AI-ECG result and echocardiographic outcomes, adjusted for age, sex, Framingham risk score, and atrial fibrillation. Abbreviations: AUROC, area under the receiver operating characteristic curve; CI, confidence interval; DD, diastolic dysfunction; DD-eLAP, diastolic dysfunction with elevated left atrial pressure; E/e′, ratio of early mitral inflow velocity to early mitral annular velocity; LA, left atrial; LAP, left atrial pressure; NPV, negative predictive value; OR, odds ratio; PPV, positive predictive value. * Elevated E/e′ and LA enlargement denote the individual echocardiographic components of DD-eLAP. The same AI-ECG threshold (high vs low risk) was applied to all outcomes.",
+          "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930934.1/gr1.webp",
+          "assetETag": "\"9aee8adc61f82c172122c655d86c0ccb\""
+        }
+      ]
+    },
+    {
+      "title": "Discussion",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "In this cross-sectional study of adults seeking routine care in Kenya, AI-ECG showed good discrimination for echocardiographic DD-eLAP (AUROC 0.90), with high sensitivity but modest specificity at the prespecified threshold. A low-risk AI-ECG result reduced the probability of DD-eLAP from 9.3% to 0.75% (negative likelihood ratio 0.07), whereas a high-risk result increased it meaningfully to 18.6% (positive likelihood ratio 2.23). In this cohort, limiting echocardiography to participants with a high-risk AI-ECG result would have reduced echocardiogram use by 52% while missing ∼4% of cases. AI-ECG may therefore be better suited as a rule-out and triage tool to prioritize limited echocardiography, and high-risk results require confirmatory echocardiography. The high NPV partly reflects the low prevalence of DD-eLAP, and prospective studies should test AI-ECG-guided care pathways, including in higher-risk populations where NPV is expected to be lower, before echocardiography is deferred on the basis of a low-risk result. Recalibrating the threshold or combining AI-ECG with clinical risk factors may improve specificity, but this will require validation."
+        },
+        {
+          "type": "paragraph",
+          "html": "Limitations include the cross-sectional design precluding assessment of incident HF, inclusion of healthcare-seeking adults limiting its generalizability to community-dwelling lower-risk screening populations, and predominance of sinus rhythm limiting the assessment of its performance among individuals with atrial fibrillation. Finally, echocardiographic filling-pressure measures are imperfect surrogates for invasive LAP and patient-centered outcomes."
+        },
+        {
+          "type": "paragraph",
+          "html": "In conclusion, AI-ECG may detect DD-eLAP in resource-limited settings. Future studies should assess whether AI-ECG-guided assessment of DD-eLAP and LV systolic dysfunction could identify at-risk patients for echocardiographic confirmation, risk-factor optimization, and prevention of future HF events in LMIC populations."
+        }
+      ]
+    },
+    {
+      "title": "Funding",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The study was funded by a research grant from AstraZeneca and in-kind support from Medical AI (ECG-AI algorithm) and Tricog (echocardiographic and ECG acquisition)."
+        }
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "<strong>Hak Seung Lee:</strong> Writing – original draft, Software, Methodology, Investigation, Conceptualization. <strong>Matthew W Segar:</strong> Writing – original draft, Visualization, Formal analysis. <strong>Muhammad Shariq Usman:</strong> Writing – review &amp; editing, Writing – original draft. <strong>Min Sung Lee:</strong> Software, Formal analysis, Data curation. <strong>Joon-Myoung Kwon:</strong> Software, Resources, Methodology. <strong>Kyung-Hee Kim:</strong> Investigation, Data curation. <strong>Seung-Pyo Lee:</strong> Validation, Investigation, Data curation. <strong>Clara Rodrigues Alves de Oliveira:</strong> Writing – review &amp; editing, Investigation, Data curation. <strong>Ambarish Pandey:</strong> Writing – review &amp; editing, Supervision, Project administration, Funding acquisition, Conceptualization."
+        }
+      ]
+    },
+    {
+      "title": "Declaration of competing interest",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests: Ambarish Pandey reports financial support was provided by AstraZeneca Pharmaceuticals LP. Hak Seung Lee reports a relationship with Medical AI Co., Ltd. that includes: employment and equity or stocks. Min Sung Lee reports a relationship with Medical AI Co., Ltd. that includes: employment and equity or stocks. Joon-Myoung Kwon reports a relationship with Medical AI Co., Ltd. that includes: employment and equity or stocks. Matthew W. Segar reports a relationship with Merck that includes: non-financial support. Matthew W. Segar reports a relationship with Idorsia that includes: speaking and lecture fees. Matthew W. Segar reports a relationship with Otsuka that includes: speaking and lecture fees. Matthew W. Segar reports a relationship with AccurKardia that includes: consulting or advisory. Matthew W. Segar reports a relationship with descendantsDNA that includes: board membership. Matthew W. Segar reports a relationship with ReCODE Medical that includes: equity or stocks. Ambarish Pandey reports a relationship with National Institutes of Health that includes: funding grants. Ambarish Pandey reports a relationship with American Heart Association that includes: funding grants. Ambarish Pandey reports a relationship with Applied Therapeutics that includes: funding grants. Ambarish Pandey reports a relationship with AstraZeneca that includes: consulting or advisory, funding grants, and speaking and lecture fees. Ambarish Pandey reports a relationship with Bayer that includes: consulting or advisory, funding grants, and speaking and lecture fees. Ambarish Pandey reports a relationship with Gilead Sciences that includes: funding grants. Ambarish Pandey reports a relationship with Roche that includes: funding grants. Ambarish Pandey reports a relationship with Ultromics that includes: consulting or advisory, funding grants, and speaking and lecture fees. Ambarish Pandey reports a relationship with Abbott that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Acorai that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Alnylam that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Anumana that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Antlia Biosciences that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Axon Therapies that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Baylor Scott and White Research Institute that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Boehringer Ingelheim that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Edward Lifesciences that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Encarda that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with iRhythm Technologies that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Kardigan that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Kilele Health that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Lilly that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Medical AI that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Merck that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Novartis that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Novo Nordisk that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Rivus that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Roche Diagnostics that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Sarfez Pharmaceuticals that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Science37 that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Tenax Pharma that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Tourmaline Bio that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey reports a relationship with Tricog Health Inc. that includes: consulting or advisory and speaking and lecture fees. Ambarish Pandey has patent #US provisional patent application 63/912,172 - heart failure polypill (filed November 2025) pending to None. Hak Seung Lee has patent with royalties paid to Medical AI Co., Ltd. Min Sung Lee has patent with royalties paid to Medical AI Co., Ltd. Joon-Myoung Kwon has patent with royalties paid to Medical AI Co., Ltd. Matthew W. Segar is the founder of ReCODE Medical and serves as an advisor to AccurKardia and as an executive-board member of descendantsDNA. Hak Seung Lee, Min Sung Lee, and Joon-Myoung Kwon are employees of Medical AI Co., Ltd. and report equity and royalty relationships with the company; Medical AI provided the AI-ECG algorithm used in this study as in-kind support. Muhammad Shariq Usman, Kyung-Hee Kim, Clara Rodrigues Alves de Oliveira, and Seung-Pyo Lee declare no competing interests. If there are other authors, they declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Walsh MN, Kober L, Sliwa K, Adamo M, Agarwal A, Banerjee A, Bozkurt B, Cikes M, Damasceno A, Desai AS, Felker GM, Hogan G, Kinugawa K, Kittleson M, Lam CSP, McDonagh T, Metra M, Mullens W, Ribeiro ALP, Vaughn Y, Vest A, Joint American Heart Association (AHA)/American College of Cardiology (ACC)/European Society of Cardiology (ESC)/World Heart Federation (WHF) Task Force for the Universal Definition of Heart Failure in collaboration with the Heart Failure Society of America (HFSA), the Heart Failure Association (HFA) of the European Society of Cardiology, and the Japanese Heart Failure Society (JHFS). AHA/ACC/ESC/WHF Expert consensus document: second universal definition of heart failure (2026). Circulation. 2026;154:e279–ee93. DOI: 10.1161/CIR.0000000000001455. PMID: 42366997"
+    },
+    {
+      "text": "Carlson S, Duber HC, Achan J, Ikilezi G, Mokdad AH, Stergachis A, Wollum A, Bukhman G, Roth GA. Capacity for diagnosis and treatment of heart failure in sub-Saharan Africa. Heart. 2017;103:1874–1879. DOI: 10.1136/heartjnl-2016-310913. PMID: 28490619"
+    },
+    {
+      "text": "Lee E, Ito S, Miranda WR, Lopez-Jimenez F, Kane GC, Asirvatham SJ, Noseworthy PA, Friedman PA, Carter RE, Borlaug BA, Attia ZI, Oh JK. Artificial intelligence-enabled ECG for left ventricular diastolic function and filling pressure. npj Digital Med. 2024;7:4. DOI: 10.1038/s41746-023-00993-7. PMCID: PMC10770308. PMID: 38182738"
+    },
+    {
+      "text": "Lim J, Lee MS, Suh JH, Kang S, Lee HS, Jang JH, Son JM, Kwon JM, Kim YJ, Kim KH, Lee SP. Artificial intelligence-enabled ECG for elevated E/e'on echocardiography: hemodynamic relevance and prognostic value. J Am Heart Assoc. 2026. DOI: 10.1161/JAHA.125.046989. PMCID: PMC13279472. PMID: 42047199"
+    },
+    {
+      "text": "Pandey A, Keshvani N, Segar MW, Kwon JM, Lee HS, Bhograj C, Mashilane KI, Jain N, Mwiti W, Wambari E, Nguchu H, Wagana-Muriithi LN, Anyira E, Namasaka P, Mbau L, Wairagu A, Muthui-Mutua B, Bikoro M, Mwita MCR, Njeri I, Gituma B, Mbogo D, Ngolobe A, Nabiswa H, Samia B. Artificial intelligence electrocardiogram and left ventricular systolic dysfunction in Kenya. JAMA Cardiol. 2026;11:554-62. DOI: 10.1001/jamacardio.2026.0908. PMCID: PMC13150732. PMID: 42090146"
+    },
+    {
+      "text": "Nagueh SF, Sanborn DY, Oh JK, Anderson B, Billick K, Derumeaux G, Klein A, Koulogiannis K, Mitchell C, Shah A, Sharma K, Smiseth OA, Tsang TSM. Recommendations for the evaluation of left ventricular diastolic function by echocardiography and for heart failure with preserved ejection fraction diagnosis: an update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2025;38:537–569. DOI: 10.1016/j.echo.2025.03.011. PMID: 40617625"
+    }
+  ],
+  "source": "PMC EFetch JATS XML",
+  "contentHash": "0a6281ae6105b5a2d70af806627b7c9a78bb29c43f5a52cf30b744a4af112522"
+}
