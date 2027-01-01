@@ -193,6 +193,19 @@ class GenerationBudgetTests(unittest.TestCase):
             self.assertEqual(generation.prepare(self.root, self.config, self.batch)['items'], [])
             self.assertEqual(len(generation.prepare(self.root, self.config, self.batch, 'PMC1')['items']), 1)
 
+    def test_baselined_missing_current_and_upcoming_papers_are_queued_but_archive_is_not(self):
+        path = self.root / 'data/articles.json'
+        index = json.loads(path.read_text())
+        index.update(currentVolume='31', forthcomingVolumes=['32','33'])
+        for item, volume in zip(index['articles'], ['30','31','32','33']):
+            item['volume'] = volume
+        path.write_text(json.dumps(index))
+        state = {'seen': {item['pmcid']:item['contentHash'] for item in index['articles']}, 'reservations':[]}
+        (self.root / generation.STATE_PATH).write_text(json.dumps(state))
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            batch = generation.prepare(self.root, self.config, self.batch)
+        self.assertEqual([item['pmcid'] for item in batch['items']], ['PMC2','PMC3'])
+
     def test_explicit_batch_selects_only_requested_papers_within_existing_limits(self):
         with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
             batch = generation.prepare(self.root, self.config, self.batch, 'PMC2,PMC4')

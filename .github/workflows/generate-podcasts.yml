@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       current_issue:
-        description: 'Backfill missing research articles and brief reports in the current issue'
+        description: 'Backfill missing briefings in the current and upcoming issues'
         type: boolean
         default: false
       revision_context:
@@ -19,6 +19,12 @@ on:
         description: 'Test Kokoro only, without OpenAI calls or website publication'
         type: boolean
         default: false
+  push:
+    branches: [main]
+    paths:
+      - 'config/briefing-permissions.json'
+  schedule:
+    - cron: '15 */6 * * *'
   workflow_run:
     workflows: ['Sync AJPC articles from PMC']
     types: [completed]
@@ -32,7 +38,11 @@ concurrency:
 
 jobs:
   current-issue:
-    if: github.event_name == 'workflow_dispatch' && inputs.current_issue && !inputs.voice_smoke_test
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.current_issue && !inputs.voice_smoke_test) ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository) ||
+      github.event_name == 'schedule' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -47,7 +57,7 @@ jobs:
       - uses: ./.github/actions/setup-kokoro
       - name: Check publication safeguards
         run: python -m unittest discover -s tests -v
-      - name: Generate missing current-issue briefings in durable batches
+      - name: Generate missing current and upcoming issue briefings in durable batches
         env:
           GITHUB_TOKEN: ${{ github.token }}
           REVISION_CONTEXT_JSON: ${{ inputs.revision_context }}
@@ -90,7 +100,7 @@ jobs:
             ${{ runner.temp }}/ajpc-voice-check.json
           retention-days: 7
   briefings:
-    if: "!inputs.current_issue && !inputs.voice_smoke_test && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))"
+    if: "github.event_name == 'workflow_dispatch' && !inputs.current_issue && !inputs.voice_smoke_test"
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

@@ -101,6 +101,21 @@ def validate_config(config):
         raise ValueError('Unsupported narrator voice')
 
 
+def active_volume_ids(index):
+    """Current and upcoming volumes, as selected by the journal index."""
+    return {str(value) for value in [index.get('currentVolume'), *index.get('forthcomingVolumes', [])] if value}
+
+
+def legacy_review_rejection(attempts):
+    # Retry old settled AI-review rejections under the new single-pass policy,
+    # but do not repeatedly retry a new failed generation.
+    return bool(attempts) and all(
+        item['status'] == 'failed' and item.get('usageSettled')
+        and item.get('failureDetail', '').startswith('Independent source check did not approve the briefing:')
+        for item in attempts
+    )
+
+
 def prepare(root, config, batch_path, selected=None):
     selected_ids = set(selected.split(',')) if selected else set()
     if any(not re.fullmatch(r'PMC\d+', value) for value in selected_ids):
@@ -121,8 +136,13 @@ def prepare(root, config, batch_path, selected=None):
     spent = sum((accounted_cost(item) for item in reservations), Decimal(0))
     reserve = Decimal(str(config['reservationUsdPerEpisode']))
     budget = Decimal(str(config['monthlyBudgetUsd']))
+    active_volumes = active_volume_ids(index)
     for entry in index['articles']:
         pmcid = entry['pmcid']
+        if selected_ids and pmcid not in selected_ids:
+            continue
+        if not selected_ids and active_volumes and str(entry.get('volume', '')) not in active_volumes:
+            continue
         article = read_json(root / f'data/articles/{pmcid}.json', {})
         if not allows_automated_briefing(article, root):
             if pmcid in selected_ids:
@@ -137,13 +157,11 @@ def prepare(root, config, batch_path, selected=None):
         newly_seen = pmcid not in state['seen']
         needs_update = previous.get('aiGenerated') and previous.get('sourceHash') != source_hash
         attempts = [item for item in state['reservations'] if item['pmcid'] == pmcid and item['sourceHash'] == source_hash]
-        # Recover previously blocked drafts once under the single-pass policy; never reuse the rejected text.
-        legacy_review_failure = bool(attempts) and all(
-            item['status'] == 'failed' and item.get('usageSettled')
-            and item.get('failureDetail', '').startswith('Independent source check did not approve the briefing:')
-            for item in attempts
-        )
-        candidate = (pmcid in selected_ids) if selected_ids else (newly_seen or needs_update or legacy_review_failure)
+        legacy_review_failure = legacy_review_rejection(attempts)
+        # An already-indexed paper without a briefing must not be excluded just
+        # because its source was baselined before the briefing policy changed.
+        active_missing = str(entry.get('volume', '')) in active_volumes and not previous
+        candidate = (pmcid in selected_ids) if selected_ids else (newly_seen or needs_update or legacy_review_failure or active_missing)
         if not candidate or (previous and not needs_update and pmcid not in selected_ids):
             continue
         if attempts and not (legacy_review_failure or (pmcid in selected_ids and all(item['status'] == 'failed' and item.get('usageSettled') for item in attempts))):
