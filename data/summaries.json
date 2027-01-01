@@ -2478,5 +2478,123 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676044": {
+    "sourceHash": "2487cb875deb6c44da134ff433d3e99afb8000c1a18b6ba3696b776c82681766",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:38:24.310622+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:38:24.310636+00:00",
+    "transcript": "data/transcripts/PMC13676044-2487cb875deb6c44-8a3da331.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a paired survey of 89 physicians at one academic medical center, 29 (32.6%) chose to start blood pressure medication for a hypothetical patient with stage 1 hypertension after three months of lifestyle changes. When the otherwise identical vignette included a coronary artery calcium score of 110 Agatston units, 49 (55.1%) chose medication. Twenty physicians switched toward medication and none switched away, a difference of 22.5 percentage points (95% confidence interval, 13.8 to 31.1; p < 0.0001). No statistically significant effect of vignette order was detected. The small, voluntary convenience sample limits generalizability, and the vignettes omitted information needed to calculate a PREVENT-CVD risk score. The study measured hypothetical choices, not actual prescribing or patient outcomes, and does not establish whether calcium-guided treatment improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Influence of coronary artery calcium scores on hypertension management decision-making,” by Michael H. Kim and colleagues. The authors asked whether seeing a high coronary artery calcium score would change a physician’s decision to start blood pressure medication. The paper notes that calcium scores have an established role in decisions about cholesterol treatment, but the blood pressure guideline gives less detail on how to use them.\n\nThis was a paired survey, not a treatment trial. Physicians in primary care and cardiovascular medicine at one academic medical center answered two versions of the same hypothetical case. Eighty-nine completed both. The patient was a fifty-five-year-old man who did not smoke. His clinic blood pressure was one hundred thirty-two over eighty millimeters of mercury after three months of diet and exercise changes. In each version, physicians chose between starting medication and continuing management without it. The only difference was that one version included a coronary artery calcium score of one hundred ten Agatston units. The order of the cases was randomized.\n\nWithout the score, twenty-nine of eighty-nine physicians chose medication, or thirty-two point six percent. With the score, forty-nine of eighty-nine did, or fifty-five point one percent. Twenty physicians switched from management without medication to starting medication, and none switched the other way. That was a difference of twenty-two point five percentage points, with a ninety-five percent confidence interval from thirteen point eight to thirty-one point one percentage points. The paired difference was statistically significant. The study did not detect a statistically significant difference in switching according to which version physicians saw first.\n\nIn a subgroup analysis, trainees had higher odds than attending physicians of choosing medication when the score was omitted. With the score included, the difference between trainees and attendings was not statistically significant. That does not establish that the score affected the two groups differently.\n\nThe sample was small and voluntary, and it came from one academic center where calcium scans are common. The high proportion of trainees may limit how well the results reflect practice elsewhere. The case also omitted information needed to calculate the cardiovascular risk score discussed in the paper.\n\nThe key distinction is that showing the calcium score changed how some physicians answered a hypothetical question. The survey did not measure what they prescribed in practice or what happened to patients. The authors say randomized trials that measure patient outcomes are needed before calcium scores can be used to guide hypertension recommendations. For the full vignette and paired results, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was a hypothetical vignette survey, not a treatment trial; it measured neither actual prescribing nor patient outcomes. The 89 complete responses came from a voluntary convenience sample at a single academic center where calcium scans are common. The small sample, high proportion of trainees, and lack of an a priori power calculation limit generalizability and warrant caution when interpreting subgroup results. Race, body mass index, and estimated glomerular filtration rate were omitted, so a PREVENT-CVD score could not be calculated. The investigators could not verify whether any individual submitted multiple responses.",
+    "claims": [
+      {
+        "claim": "The paired survey compared the same hypothetical case with and without a coronary artery calcium score of 110 Agatston units.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The second vignette was identical except for the addition of a CAC score of 110 Agatston units (AU)."
+      },
+      {
+        "claim": "The analysis included only the 89 complete surveys.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Ninety-three physicians completed at least a portion of the survey and 89 participants completed the entire survey. Only complete surveys were included."
+      },
+      {
+        "claim": "Medication was chosen by 29 of 89 physicians without the score and 49 of 89 with it.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Twenty-nine participants selected pharmacologic management (32.6%) without knowledge of the CAC score, compared with 49 (55.1%) who selected pharmacologic management with knowledge of the CAC score."
+      },
+      {
+        "claim": "Twenty physicians switched toward medication and none switched away, a statistically significant difference of 22.5 percentage points (95% CI, 13.8 to 31.1).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "There were 20 (22.5%) instances of the answer changing from non-pharmacologic to pharmacologic management after knowing the CAC score (Scenario +Rx) and 0 (0.0%) instances in the opposite direction (Scenario -Rx) (Table 1B). Physicians were more likely to select pharmacologic management when the vignette included a high CAC score, reflected by a statistically significant difference in both the proportion of discordant pairs (ꭓ 2 = 18.05, p < 0.0001) and the estimated percentages of Scenario +Rx and that of Scenario -Rx (difference = 22.5%, p < 0.0001, 95% CI [13.8%-31.1%])."
+      },
+      {
+        "claim": "The study detected no statistically significant difference in switching by vignette order.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A two-sided Fisher’s exact test revealed no significant ordering effect ( p = 0.45) between the two groups."
+      },
+      {
+        "claim": "Trainees had higher odds than attendings of choosing medication without the calcium score; with the score, the odds difference was not statistically significant. These separate comparisons do not establish an interaction.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The odds ratio of trainees selecting pharmacologic management was 2.63 times greater than attendings ( p = 0.04, 95% CI [1.01–6.85]). When including the CAC score, the subgroup analysis revealed no statistically significant difference in the proportion of response preference when stratified by training level ( Fig. 1 C). There was no statistically significant difference in the odds of selecting pharmacologic management between trainees and attendings (odds ratio 2.08, p = 0.07, 95% CI [0.88, 4.89])."
+      },
+      {
+        "claim": "The survey was voluntary and conducted at one academic center where calcium scans are common.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The survey was voluntary within a single academic center where obtaining CAC scans is common, potentially introducing sampling and institutional biases."
+      },
+      {
+        "claim": "The authors call for randomized trials that measure outcomes before using calcium scores to guide hypertension recommendations.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Outcomes-based randomized trials will be needed to justify CAC-guided hypertension guidelines."
+      }
+    ],
+    "pmcid": "PMC13676044",
+    "doi": "10.1016/j.ajpc.2026.101779",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676121": {
+    "sourceHash": "6996282a3ae5593d2b779409ea7476e294adc631dca3cc91780a01f86f2e8adb",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:41:06.874343+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:41:06.874357+00:00",
+    "transcript": "data/transcripts/PMC13676121-6996282a3ae5593d-0fc41c87.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In an observational study of 596 Omani adults recruited from major hospitals in Muscat, median lipoprotein(a) was 70 nmol/L among 422 selected patients and 30 nmol/L among 174 healthy volunteers. The adjusted analysis of cardiovascular disease history was limited to 280 patients with familial hypercholesterolemia. Compared with levels below each respective cutoff, levels of at least 75 and 125 nmol/L were associated with 3.58 and 4.54 times the odds of prior cardiovascular disease, respectively, with wide confidence intervals. Elevated lipoprotein(a) often coexisted with large apolipoprotein(a) isoforms among patients, but isoform size was not measured in healthy volunteers. The selected sample and analysis of existing disease limit generalizability; the findings do not establish causation, predict future events, or validate Oman-specific treatment thresholds.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s brief report is “Elevated lipoprotein a and large apo a isoforms in Omani patients: a distinct cardiovascular risk profile,” by Amani Al Khaifi and colleagues. The researchers asked how lipoprotein a levels and the size of its signature protein, apolipoprotein a, varied in an Omani hospital sample. They also asked whether higher lipoprotein a was linked to a history of cardiovascular disease in patients with familial hypercholesterolemia.\n\nThis was an observational study, not a treatment trial. The team recruited five hundred ninety six Omani nationals from major hospitals in Muscat. Of these, one hundred seventy four were healthy volunteers selected to have no cardiovascular disease or cardiometabolic risk factors. The other four hundred twenty two had familial hypercholesterolemia, premature coronary artery disease, or severe aortic valve stenosis. Median lipoprotein a was seventy nanomoles per liter across the patient groups combined, compared with thirty nanomoles per liter in the healthy volunteers.\n\nThe adjusted analysis of cardiovascular disease history was limited to the two hundred eighty patients with familial hypercholesterolemia. The other patient groups and the healthy volunteers had been selected in ways that did not allow the same comparison. In the familial hypercholesterolemia group, each additional nanomole per liter was associated with about zero point six percent higher odds of having a history of cardiovascular disease. At or above seventy five nanomoles per liter, the adjusted odds were three point five eight times those below that cutoff. At or above one hundred twenty five nanomoles per liter, the odds were four point five four times those below that higher cutoff. Both cutoff estimates had wide confidence intervals. These were odds of having had disease, not estimates of the chance of a future event.\n\nA separate analysis looked at the size of the protein forms, or isoforms. Higher lipoprotein a was associated with a smaller size of the smaller isoform. For the larger isoform, there was no statistically significant correlation between size and lipoprotein a level. Even so, many patients had elevated lipoprotein a alongside large isoforms. The researchers did not measure isoform size in the healthy volunteers, so the study cannot say whether that pattern was more common in patients than in healthy Omanis.\n\nThe report adds data from an understudied population and identifies a pattern worth testing in broader Omani samples. But the selected hospital sample and the focus on disease history limit what we can conclude. The study cannot establish cause and effect or determine which treatment thresholds would be appropriate in Oman. For the full methods, results, and interpretation, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Participants were recruited from major hospitals in Muscat, and healthy volunteers were selected to be free of cardiovascular disease and cardiometabolic risk factors, limiting population-wide inference. Adjusted associations were estimated only in the familial hypercholesterolemia subgroup and concerned existing cardiovascular disease history rather than incident events. The cutoff estimates had wide confidence intervals. Apo(a) isoform sizes were not measured in healthy volunteers, preventing a direct patient–control comparison of isoform patterns. The study does not establish causation or validate population-specific treatment thresholds.",
+    "claims": [
+      {
+        "claim": "The Muscat hospital sample included 596 Omani nationals: 174 selected healthy volunteers and 422 patients with familial hypercholesterolemia, premature coronary artery disease, or aortic valve stenosis.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "596 Omani nationals were recruited from Muscat major hospitals including 174 healthy volunteers with no history of CVD, no cardiometabolic risk factor, no lipid-lowering treatment, and 422 patients with either familial hypercholesterolemia (FH), premature coronary artery disease (PCAD), or aortic valve stenosis (AVS)."
+      },
+      {
+        "claim": "Median Lp(a) was 70 nmol/L in the combined patient cohort versus 30 nmol/L in healthy volunteers.",
+        "sourceSection": "section-7",
+        "evidenceQuote": "Plasma Lp(a) concentrations in the patient cohort were significantly higher than those of healthy subjects, with respective median Lp(a) of 70 and 30 nmol/L (p < 0.001)."
+      },
+      {
+        "claim": "The cardiovascular disease association analysis was restricted to 280 patients with familial hypercholesterolemia because of how the other groups were selected.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "Given that all PCAD and AVS patients but none of the controls had suffered a cardiovascular event, we evaluated whether Lp(a) was a significant predictor of CVD only in the FH patient subgroup (n = 280)."
+      },
+      {
+        "claim": "Within the familial hypercholesterolemia subgroup, the adjusted odds ratio for cardiovascular disease was 1.006 per 1 nmol/L higher Lp(a), equivalent to about 0.6% higher odds, not a change in future event probability.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "Each 1 nmol/L increase in Lp(a) levels was associated with a 0.6% increase in CVD risk (OR: 1.006, 95% CI: 1.002–1.010; p = 0.002)."
+      },
+      {
+        "claim": "In the familial hypercholesterolemia subgroup, adjusted odds ratios for cardiovascular disease were 3.58 at or above 75 nmol/L and 4.54 at or above 125 nmol/L, each relative to levels below the respective cutoff.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "Likewise, FH patients with Lp(a) concentrations ≥75 nmol/L were at significantly higher risk of CVD than those with Lp(a) concentrations <75 nmol/L (OR: 3.58, 95% CI: 1.38–9.33; p = 0.009). Similarly, Lp(a) concentrations ≥125 nmol/L were strongly associated with the risk of CVD (OR: 4.54; 95% CI: 1.63–12.65; p = 0.004)."
+      },
+      {
+        "claim": "Lp(a) concentration correlated inversely with the size of the smaller apo(a) isoform; the correlation with the size of the larger isoform was not statistically significant.",
+        "sourceSection": "section-7",
+        "evidenceQuote": "As anticipated [1], there was a significant negative correlation (r = −0.262; p < 0.001) between the concentration of Lp(a) and the size of the smaller isoform but not with the size of the larger isoform (r = −0.117; p = 0.179)."
+      },
+      {
+        "claim": "Many patients had elevated Lp(a) alongside large apo(a) isoforms, but the study did not measure isoform sizes in healthy volunteers.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "To our surprise, we observed the coexistence of elevated Lp(a) plasma levels despite the expression of large apo(a) isoforms (≥23KIV domains) in a vast proportion of our patients. Unfortunately, we have not been able to determine the size of apo(a) isoforms in the healthy Omani group, which somewhat limits the scope of this observation."
+      }
+    ],
+    "pmcid": "PMC13676121",
+    "doi": "10.1016/j.ajpc.2026.101781",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
