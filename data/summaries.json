@@ -1924,5 +1924,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914467": {
+    "sourceHash": "436ea505d84e022c1ddbaea0ee9b0db8cdb244f8a976239dd8468d59105482c3",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:13:23.508484+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:13:23.508498+00:00",
+    "transcript": "data/transcripts/PMC13914467-436ea505d84e022c-0ecee269.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective analysis of 4,890 adults without baseline atherosclerotic cardiovascular disease in the Multi-Ethnic Study of Atherosclerosis, the retinal deep learning score RetiCAC separated risk among 3,469 participants classified as low to intermediate risk by the Pooled Cohort Equations. Observed 10-year event risks were 2.3%, 6.6%, and 15.7% across groups defined by cut points of 30.9 and 69.0. The cut points were selected in the same cohort using CT-measured coronary calcium, not cardiovascular outcomes, and need independent prospective confirmation. CT calcium scoring improved discrimination more than RetiCAC when added to either clinical risk calculator, although RetiCAC remained associated with events after adjustment for measured calcium and standard risk factors. A separate estimator combining RetiCAC, age, and sex matched the Pooled Cohort Equations on discrimination, but its absolute risk estimates required recalibration within the study cohort and still showed some miscalibration. This observational analysis did not establish clinical benefit or show that retinal imaging can replace CT calcium scoring.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nThe paper is titled “Deep learning-based analysis of retinal images for estimation of cardiovascular disease risk: the multi-ethnic study of atherosclerosis,” or MESA, by Ching Yu Cheng and colleagues.\n\nCould a photograph taken during eye care help identify people whose cardiovascular risk is higher than a standard calculator suggests? The researchers analyzed existing data from a prospective United States cohort. The analysis included four thousand eight hundred ninety adults without atherosclerotic cardiovascular disease at baseline, across four self-identified racial and ethnic groups. The study tracked and reviewed new cardiovascular events over an average of nine years.\n\nThe deep learning score, called RetiCAC, estimates the probability that coronary artery calcium is present. It does not measure how much calcium is there. The main comparison focused on three thousand four hundred sixty-nine people at low, borderline, or intermediate risk according to the Pooled Cohort Equations.\n\nAfter accounting for standard risk factors, the hazard of a cardiovascular event in the highest quarter of retinal scores was just over four times that in the lowest quarter. The model using calcium measured by computed tomography did a better job of ranking people by risk, but the difference was not statistically significant. That does not establish that the two methods perform equally well.\n\nThe researchers also tested fixed retinal score cutoffs of thirty point nine and sixty-nine. They selected the cutoffs using measured calcium in this same cohort, without looking at cardiovascular outcomes. Observed ten-year event risks were two point three percent in the low group, six point six percent in the middle group, and fifteen point seven percent in the high group. The low and high groups met the study’s prespecified expectations.\n\nAdding the retinal score improved how well both the Pooled Cohort Equations and the PREVENT equations ranked people by risk, but adding measured calcium improved both calculators more. The retinal score also remained associated with events after accounting for measured calcium and standard risk factors.\n\nA separate ten-year estimator combined the retinal score with age and sex. It ranked risk about as well as the Pooled Cohort Equations, but it initially underestimated absolute risk. Adjusting it to the study population improved agreement, although some miscalibration remained. That adjustment also means its calibration was not tested on fully independent data.\n\nEye photographs could offer another way to assess cardiovascular risk where calcium scans are unavailable. But this observational study did not test whether using the score improves care, and the cutoffs need prospective confirmation in a separate cohort. The findings do not establish that retinal imaging can replace calcium scanning.\n\nSee the original paper for the full methods, results, and subgroup analyses. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a retrospective, observational analysis of a prospective cohort. The retinal algorithm was frozen before testing, but the fixed cut points were derived against measured calcium within MESA and have not been independently confirmed. The separate absolute-risk estimator was recalibrated in MESA and still showed some miscalibration, including underestimation among participants aged 65 or younger. The analytic sample was healthier than the excluded participants, which may affect how well the observed absolute risks generalize. The study did not evaluate clinical implementation or cost-effectiveness, and it did not test whether use of the score improves patient outcomes.",
+    "claims": [
+      {
+        "claim": "The analysis included 4,890 participants from four racial and ethnic groups, with a mean follow-up of 9.0 years.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among 4890 participants (mean age 63±10 years; 52.2% female; White, Black, Hispanic, and Chinese; follow-up 9.0 ± 2.3 years), 9.7% had an event."
+      },
+      {
+        "claim": "RetiCAC estimates the probability of coronary artery calcium being present, not the amount of calcium.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "RetiCAC is therefore not a measure of calcium quantity, and its relationship to coronary calcification is associative rather than mechanistic."
+      },
+      {
+        "claim": "Among participants not classified as high risk by the Pooled Cohort Equations, the top versus bottom retinal score quartile had an adjusted event hazard ratio of 4.17, and the difference in discrimination versus measured calcium was not statistically significant.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among those not high risk by Pooled Cohort Equations (PCE; n = 3469), high-risk RetiCAC had adjusted HR 4.17 (95% CI 2.24–7.76) versus low, comparable to CAC ≥100 (HR 3.85, 95% CI 2.70–5.50); c-indices were 0.708 (0.675–0.742) and 0.731 (0.699–0.763; p = 0.098)."
+      },
+      {
+        "claim": "Fixed cut points of 30.9 and 69.0, derived against measured calcium rather than events, separated groups with observed 10-year risks of 2.3%, 6.6%, and 15.7%.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Deriving thresholds against measured CAC yielded fixed RetiCAC values of 30.9 (sensitivity 0.90 for CAC > 0) and 69.0 (specificity 0.90 for CAC ≥ 100), producing groups of 871, 2115, and 483 participants among those at low or moderate PCE risk ( Table 3 ). Both pre-specified hypotheses were met: observed 10-year ASCVD risk was 2.3% (95% CI 1.3–3.3) in the low group, 6.6% (5.5–7.6) in the moderate group, and 15.7% (12.3–19.0) in the high group"
+      },
+      {
+        "claim": "Adding the retinal score improved discrimination for both clinical calculators, but measured calcium improved it more.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Added to PCE, RetiCAC raised the c-index by 0.015 (95% CI 0.008–0.024; NRI 0.26); CAC by 0.046 (0.034–0.061; NRI 0.54), with similar gains beyond PREVENT."
+      },
+      {
+        "claim": "The portion of the retinal score not explained by measured calcium remained associated with events after adjustment for calcium and standard risk factors.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the component of RetiCAC not explained by measured CAC remained associated with incident ASCVD after adjustment for risk factors and CAC"
+      },
+      {
+        "claim": "The separate retinal estimator matched the Pooled Cohort Equations on discrimination, but calibration remained imperfect after recalibration.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "The retinal estimator was calibrated after recalibration (intercept 0.06, slope 0.74; HL p = 0.044) and in all four race/ethnicity groups (HL p = 0.14–0.96), with a c-index of 0.705 (0.684–0.727), comparable to PCE."
+      },
+      {
+        "claim": "The separate retinal estimator underestimated absolute risk before recalibration in MESA.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Before recalibration, the UK Biobank model systematically underestimated absolute risk in MESA (intercept 0.55; slope 0.76; modified HL test p < 0.001)"
+      }
+    ],
+    "pmcid": "PMC13914467",
+    "doi": "10.1016/j.ajpc.2026.102573",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13914448": {
+    "sourceHash": "d9e94005896bd7071930dcfe869ab018d192bfde2a941106deb424f7df141b2d",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:15:52.299578+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:15:52.299592+00:00",
+    "transcript": "data/transcripts/PMC13914448-d9e94005896bd707-b73df26a.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Among 187.6 million U.S. adults with a medical claim or lab report in 2023–2024, only 1.1% had a lipoprotein(a) test recorded from 2012 through 2024. Initial and repeat testing increased annually, but just 1.7% of adults with atherosclerotic cardiovascular disease had a recorded test. Among those initially tested, 25.6% had at least one repeat. In a subset with sufficient baseline data, adjusted odds of testing were 88% higher for White than Black adults and 10% higher for men than women. Incomplete claims and lab capture likely led to undercounting, the cohort was not a representative national sample, and race and ethnicity were unknown for 32.5% of the cohort. The study could not determine why tests were ordered or whether testing changed treatment or outcomes. The observation period ended before the 2026 guideline recommending at least one measurement for all U.S. adults.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s brief report is titled “Lipoprotein A testing remains rare in a contemporary U.S. cohort of one hundred eighty-eight million adults,” by Diane E. MacDougall and colleagues. Lipoprotein A is a largely inherited cardiovascular risk factor. The researchers asked how often adults had a recorded test, how testing changed over time, and who was more likely to be tested.\n\nThis was a retrospective observational study using the Family Heart Database. It included nearly one hundred eighty-eight million adults with at least one medical claim or lab report in twenty twenty-three or twenty twenty-four. For that group, the researchers looked back at records from twenty twelve through twenty twenty-four. They counted first and repeat tests and separately examined factors associated with testing among adults with enough baseline data and a qualifying lab test.\n\nThe main finding was that just one point one percent of adults had a lipoprotein A test on record, or about two million people. First and repeat testing increased each year. The proportion with a recorded test was one point seven percent among adults with atherosclerotic cardiovascular disease, two point six percent among adults with a lipid lab record, and three point three percent among those with both.\n\nRepeat testing was more common than the low overall testing rate might suggest. Among adults with a first test on record, twenty-five point six percent had at least one repeat. Ordering was also concentrated: one point eight percent of clinicians who ordered tests accounted for more than half of all tests. In the adjusted analysis, the odds of a recorded test were eighty-eight percent higher for White adults than for Black adults and ten percent higher for men than for women. These comparisons do not explain why testing differed.\n\nThe database did not capture all lab results, and billing claims could be incomplete or inaccurate. Some tests were therefore likely missed. Although the cohort was large, it was not designed to represent the entire country, and race and ethnicity were unknown for nearly a third of adults. The study also could not tell why clinicians ordered tests or whether testing changed treatment or health outcomes.\n\nThe paper notes that the twenty twenty-six dyslipidemia guideline recommends measuring lipoprotein A at least once in all U.S. adults. The study ended before that recommendation, so it describes a gap in recorded testing before the guideline, not whether testing changed after it. For the full methods and subgroup results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The Family Heart Database relies on billing claims that may be incomplete or inaccurate and on incomplete lipid lab capture. A missing test record does not establish that no test occurred, so the reported rates likely underestimate testing. The cohort included adults with recorded care in 2023–2024 and was not a probability sample. The adjusted analysis was limited to adults with 18 months of baseline data and a qualifying lab, and race and ethnicity were unknown for 32.5% of the full cohort. The study cannot establish why tests were ordered or repeated, what caused differences between groups, or whether testing changed treatment or outcomes. The data end in 2024 and cannot assess uptake of the 2026 guideline.",
+    "claims": [
+      {
+        "claim": "The article identifies lipoprotein(a) as a largely inherited cardiovascular risk factor and notes that the 2026 guideline recommends at least one measurement for all U.S. adults.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Lipoprotein(a) is a predominantly genetically determined, cardiovascular risk factor that is elevated in 20% of individuals [ 1 , 2 ]. A plethora of mendelian, genetic and observational evidence strongly supports a causal relationship between lipoprotein(a) level and atherosclerotic cardiovascular disease (ASCVD) risk [ [1] , [2] , [3] ]. Consequently, the 2026 AHA/ACC/Multisociety Dyslipidemia Guideline recommends that all US adults have lipoprotein(a) measured at least once [ 2 ]."
+      },
+      {
+        "claim": "The retrospective study selected adults with recorded care in 2023–2024 and assessed testing in records from 2012 through 2024.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "This retrospective cohort study included adults ≥18 years in the Family Heart Database® with at least one medical claim and/or lab report during 2023–2024 indicating these adults were receiving care within the US medical system during that time period. The study uses the 2023–2024 cohort and then looks back at all recorded medical claims and lab data from 2012–2024"
+      },
+      {
+        "claim": "Initial and repeat testing increased annually, but only 1.1% of the cohort had a recorded test; proportions were 2.6% with a lipid lab, 1.7% with atherosclerotic cardiovascular disease, and 3.3% with both.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "initial and repeat lipoprotein(a) testing increased annually from 2012–2024 ( Fig. 1 ). The proportion of adults from the 2023–2024 cohort with a reported lipoprotein(a) test was 1.1% (n = 2064,685/187,595,143); corresponding proportions in subgroups with a lipid lab (2.6%), ASCVD (1.7%) and ASCVD plus a lipid lab (3.3%) were higher ( Fig. 1 )."
+      },
+      {
+        "claim": "Among clinicians who ordered lipoprotein(a) tests, 1.8% accounted for more than half of all tests.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A small percentage of clinicians (1.8%; n = 2138/115,997), enriched with cardiologists and including many internal medicine and family medicine physicians, ordered more than half (>50%) of all tests ( Fig. 1 )."
+      },
+      {
+        "claim": "Among adults with an initial test, 25.6% had at least one repeat.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Repeat testing occurred in 25.6% of adults initially tested"
+      },
+      {
+        "claim": "In the adjusted analysis, testing odds were 88% higher for White than Black adults and 10% higher for men than women.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Testing was notably more likely in White compared with Black individuals (88% more likely); men compared with women (10% more likely)"
+      },
+      {
+        "claim": "Race and ethnicity were unknown for 32.5% of the cohort; the unknown category was included in the analysis.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "All race/ethnicity categories, including “unknown” (32.5% of total), were included in the analysis."
+      },
+      {
+        "claim": "Incomplete data likely led to undercounting, the cohort was not a probability sample, and the study did not establish testing intent or effects on treatment or outcomes.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "This study is limited by use of medical claims intended predominately for billing that may be incomplete or inaccurate. Lab data in the database are known to be incomplete; therefore, the number of lipoprotein(a) and other lipid tests are likely underestimated. While the cohort includes 2/3rds of US adults, it is not a probability sample and may not represent all subgroups. Finally, this study provides no insight into testing intent or subsequent impact on treatment or outcomes."
+      }
+    ],
+    "pmcid": "PMC13914448",
+    "doi": "10.1016/j.ajpc.2026.102571",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
