@@ -1,0 +1,51 @@
+name: Publish AJPC podcast feed
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'config/podcast-feed.json'
+      - 'scripts/build_podcast_feed.py'
+      - 'assets/podcast-cover.jpg'
+      - '.github/workflows/publish-podcast.yml'
+  schedule:
+    - cron: '41 15,21 * * *'
+  workflow_run:
+    workflows: ['Generate checked AJPC briefings', 'Sync AJPC articles from PMC']
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajpc-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate feed publication logic
+        run: python -m unittest discover -s tests -p 'test_podcast_feed.py' -v
+      - name: Build podcast RSS with public media preflight
+        run: python scripts/build_podcast_feed.py
+      - name: Commit podcast feed and publication ledger
+        run: |
+          git config user.name 'AJPC Podcast'
+          git config user.email 'actions@users.noreply.github.com'
+          git add podcast.xml data/podcast-feed-state.json
+          git diff --cached --quiet || git commit -m 'Refresh AJPC podcast feed'
+          git push
