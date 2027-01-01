@@ -2718,5 +2718,128 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676052": {
+    "sourceHash": "30fda7f051b52b8abbe393e00b8ff34da968cf58d923ad112ad471ff326be5f1",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:49:29.385698+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:49:29.385712+00:00",
+    "transcript": "data/transcripts/PMC13676052-30fda7f051b52b8a-99af7f1b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective UK Biobank study of 11,932 participants who underwent a first recorded coronary revascularization, the highest versus lowest fifth of coronary artery disease polygenic scores had a higher adjusted hazard of repeat revascularization (1.72; 95% CI, 1.39–2.14) and cardiovascular death (1.33; 95% CI, 1.09–1.63). After additional adjustment for baseline comorbidities, only the repeat-procedure association remained statistically significant. Nonfatal ischemic stroke and all-cause mortality did not differ significantly between the highest and lowest fifths. Adding the score improved reclassification for repeat procedures, but discrimination increased only modestly (C statistic, 0.611 to 0.623); neither measure improved for the other outcomes. Selection into the revascularized cohort and incomplete clinical and treatment data limit interpretation, while predominantly European ancestry limits generalizability. The study cannot establish causation or show that score-guided care improves outcomes. External validation, calibration assessment, and prospective evaluation are needed before clinical adoption.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday we’re covering “Coronary artery disease polygenic risk score and recurrent cardiovascular events after coronary artery revascularization: A UK Biobank analysis,” by Aman Goyal and colleagues. The authors asked whether a score that combines many genetic variants could help identify who is more likely to need another coronary procedure or die from cardiovascular causes after an initial procedure to restore blood flow.\n\nThe researchers looked back at UK Biobank data linked to National Health Service records. They included eleven thousand nine hundred thirty-two people with genetic scores who had a first recorded coronary revascularization after joining the Biobank. This could be a catheter-based procedure, bypass surgery, or both. The researchers grouped scores into the bottom fifth, the middle three fifths, and the top fifth. The main analyses accounted for age at the initial procedure, sex, and genetic background.\n\nCompared with the bottom fifth, the top fifth had an adjusted hazard ratio of one point seven two for a repeat procedure. The middle group also had a higher hazard, with a ratio of one point three one. For cardiovascular death, the top fifth had an adjusted hazard ratio of one point three three, while the middle group did not differ significantly from the bottom fifth. Neither nonfatal ischemic stroke nor death from any cause differed significantly between the top and bottom fifths.\n\nWhen the researchers also adjusted for baseline health conditions, only the association with repeat procedures remained statistically significant in the top fifth. In a separate prediction analysis, adding the genetic score to a model with clinical factors improved how well it ranked people by their likelihood of needing another procedure, but only modestly. The measure of discrimination rose from zero point six one one to zero point six two three. Risk reclassification also improved for repeat procedures. Neither measure improved for cardiovascular death, stroke, or death from any cause.\n\nThis observational study cannot tell us whether the genetic risk caused the repeat procedures. It included only people who survived, were referred, and underwent a procedure. Details about coronary anatomy, procedures, and treatment were missing or incomplete. The smaller bypass subgroup limited statistical power, and most participants were of European ancestry, which limits how broadly the findings apply.\n\nThe score was associated with a repeat procedure, but the study did not show that using it to guide follow-up, testing, or treatment improves outcomes. The findings need to be checked in other groups, and future studies need to test whether predicted risks match observed outcomes and whether the score is useful in practice. For the full methods and results, read the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The retrospective observational design precludes causal inference. Restricting the analysis to people who survived, were referred, and underwent revascularization may introduce selection and index event bias. Coronary anatomy, lesion complexity, completeness of revascularization, stent or graft characteristics, medication use and adherence, rehabilitation, and achievement of risk-factor targets were unavailable or incompletely captured, leaving room for residual and time-varying confounding. The smaller bypass subgroup limited statistical power, and the predominance of European ancestry limits generalizability. The study did not establish that score-guided care improves outcomes; external validation, calibration assessment, and prospective evaluation are needed before adoption.",
+    "claims": [
+      {
+        "claim": "The retrospective UK Biobank analysis included 11,932 participants with coronary artery disease polygenic risk score data after a first recorded revascularization following recruitment.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Of 501,092 UK Biobank participants, 12,288 (2.45%) underwent index coronary artery revascularization after recruitment (73.5% PCI, 18.5% CABG, and 8.0% both), of whom 11,932 had CAD PRS data, and were included."
+      },
+      {
+        "claim": "Compared with the low-score group, the high-score group had a higher adjusted hazard of cardiovascular death, but the intermediate-score group did not differ significantly.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Compared with the low-risk group, the high-risk group had a significantly greater risk of cardiovascular mortality (aHR 1.33; 95% CI: 1.09–1.63; p = 0.01), with no significant difference between the intermediate- and low-risk groups (aHR 0.89; 95% CI: 0.75–1.06; p = 0.19)."
+      },
+      {
+        "claim": "Compared with the low-score group, the adjusted hazard of repeat revascularization was higher in both the intermediate-score group (1.31) and the high-score group (1.72).",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "The risk of repeat coronary artery revascularization increased in a stepwise manner, being higher in the intermediate-risk group (aHR 1.31; 95% CI: 1.09–1.59; p < 0.001) and highest in the high-risk group (aHR 1.72; 95% CI: 1.39–2.14; p < 0.001)."
+      },
+      {
+        "claim": "Nonfatal ischemic stroke and all-cause mortality did not differ significantly between the high- and low-score groups.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Differences in non-fatal ischemic stroke (aHR 1.33; 95% CI: 0.95–1.87; p = 0.10) and all-cause mortality (aHR 1.09; 95% CI: 0.93–1.28; p = 0.28) between the high- and low-risk groups did not reach statistical significance."
+      },
+      {
+        "claim": "After adjustment for baseline comorbidities, only repeat revascularization remained significantly elevated in the high-score group relative to the low-score group.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "After additional adjustment for baseline comorbidities, only repeat revascularization remained significantly elevated in the high-risk group (aHR 1.75; 95% CI: 1.36–2.26; p < 0.001)."
+      },
+      {
+        "claim": "Adding the polygenic score modestly increased the C statistic from 0.611 to 0.623 and improved risk reclassification for repeat revascularization.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Adding CAD PRS to the reference model modestly improved discrimination for repeat coronary artery revascularization, increasing the C statistic from 0.611 (95% CI: 0.586–0.635) to 0.623 (95% CI: 0.599–0.647; p = 0.048), and improved reclassification (cNRI 0.17; 95% CI: 0.092–0.247; p < 0.001)."
+      },
+      {
+        "claim": "Adding the score did not improve discrimination or reclassification for cardiovascular mortality, nonfatal ischemic stroke, or all-cause mortality.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "CAD PRS did not improve discrimination or reclassification for cardiovascular mortality, nonfatal ischemic stroke, or all-cause mortality."
+      },
+      {
+        "claim": "The study did not demonstrate benefit from score-guided surveillance, testing, or treatment; further evaluation is required before clinical adoption.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "However, this study does not establish that PRS-guided surveillance, testing, or treatment improves outcomes. External validation, calibration assessment, and prospective evaluation are required before clinical adoption."
+      }
+    ],
+    "pmcid": "PMC13676052",
+    "doi": "10.1016/j.ajpc.2026.101770",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676063": {
+    "sourceHash": "0f24e1264a8dcdcca72b0d3528a82cca2cf1c546b0cb6964410d69de27ba1950",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:52:10.944850+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:52:10.944897+00:00",
+    "transcript": "data/transcripts/PMC13676063-0f24e1264a8dcdcc-31ddf776.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "This observational Qatar Biobank study combined 11 published genetic scores to test whether they could predict progression to severe hypercholesterolemia. Among 2,103 Qatari participants who were not taking statins and had baseline LDL cholesterol below 4.9 mmol/L, 117 reached the severe threshold over approximately six years and 140 entered the statin-treatment group. Each standard deviation higher composite score was associated with a hazard ratio of 1.86 for severe hypercholesterolemia (95% CI, 1.52–2.27). The score improved discrimination beyond age, sex, and BMI, but the improvement was not statistically significant once baseline LDL cholesterol was included, even though the association persisted. The association with statin initiation was weaker and did not persist after accounting for baseline LDL cholesterol. The study had no external validation, relied on one follow-up visit, and could not rule out residual effects of statin treatment on LDL cholesterol measurements.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s brief report is “Polygenic risk score assessment of L D L cholesterol levels and progression to severe hypercholesterolemia and statin treatment; a longitudinal study from a large middle eastern biobank,” by Umm-Kulthum Ismail Umlai and colleagues.\n\nThe question was whether a genetic score could help identify people who would develop severely high low-density lipoprotein cholesterol, or L D L cholesterol, before they reached that threshold. The researchers also looked at whether the score predicted who would start taking a statin.\n\nThis was an observational study of thirteen thousand six hundred ninety-five Qatari participants in the Qatar Biobank. The researchers combined eleven published genetic scores into one and evaluated it in separate validation and follow-up groups. In the validation group, the composite score improved the share of variation in treatment-adjusted L D L cholesterol explained by a model with age and sex by about thirteen percentage points, the largest gain among the scores evaluated.\n\nThe follow-up analysis included two thousand one hundred three people who were not taking statins and were below the severe threshold at baseline. That threshold was four point nine millimoles per liter, after accounting for cholesterol-lowering treatment. Over about six years, one hundred seventeen participants reached the severe threshold, and one hundred forty started statins and had treatment-adjusted L D L cholesterol below that threshold.\n\nFor each standard deviation higher genetic score, the hazard of developing severe hypercholesterolemia was one point eight six times as high. The highest-scoring fifth had about three and a half times the proportion of severe cases as the lowest-scoring fifth. In the time-to-event analysis, the hazard was four point six two times as high. The score also helped distinguish who progressed beyond what age, sex, and body mass index could tell the researchers.\n\nBut once baseline L D L cholesterol was included, the genetic score was still associated with progression without a statistically significant improvement in discrimination. The association with starting a statin was weaker. The score did not significantly improve discrimination for that outcome, and no genetic score predicted statin initiation after baseline L D L cholesterol was included.\n\nSo the genetic score may help identify higher risk before cholesterol becomes severely elevated, but the study did not show that it significantly improved discrimination when a baseline cholesterol measurement was already available. The study relied on a single follow-up visit, some effects of statin treatment may have remained despite the adjustment, and the score was not validated outside the Qatar Biobank.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The study was observational and does not establish causation or show that using the score improves clinical outcomes. It used a single follow-up visit and had no external validation. Residual effects of statin treatment may have persisted despite adjustment of LDL cholesterol values. Statin initiation is a treatment decision, not the same outcome as progression to severe hypercholesterolemia.",
+    "claims": [
+      {
+        "claim": "The final longitudinal test cohort included 2,103 participants. Over approximately six years, 117 progressed to severe hypercholesterolemia and 140 initiated statin treatment.",
+        "sourceSection": "section-6",
+        "evidenceQuote": "Test cohort characteristics ( n = 2,103) Over ∼ 6 years follow-up time, 117 subjects progressed to Severe HC, 140 progressed to incident Statin-Tx, and 1,846 remained without severe HC."
+      },
+      {
+        "claim": "Severe hypercholesterolemia was defined as treatment-corrected LDL cholesterol of at least 4.9 mmol/L; the statin-treatment group had corrected LDL cholesterol below that threshold.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Severe hypercholesterolemia (Severe-HC) was defined as corrected LDL-C ≥ 4.9 mmol/L while the statin-treatment group (Statin-Tx) comprised participants on treatment and had corrected LDL-C < 4.9 mmol/L."
+      },
+      {
+        "claim": "In validation, the composite score produced the largest improvement over the age-and-sex model for corrected LDL cholesterol, increasing adjusted R² by 0.1289.",
+        "sourceSection": "section-7",
+        "evidenceQuote": "had the largest incremental improvement when added to the model that included age and sex (Δ adjusted R 2 = 0.1289; P < 0.001; Fig. 1C-i)."
+      },
+      {
+        "claim": "Each standard deviation higher composite score was associated with a hazard ratio of 1.86 for severe hypercholesterolemia, and the score improved discrimination beyond age, sex, and BMI.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "cPGS predicted progression to severe hypercholesterolemia (HR/SD = 1.86; 95%CI 1.52–2.27; P < 0.001; Fig. 1D-i) and improved discrimination beyond age, sex, and BMI"
+      },
+      {
+        "claim": "The highest score quintile had 3.5 times the proportion of severe cases and a hazard ratio of 4.62 compared with the lowest quintile.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "The highest cPGS quintile had a 3.5-fold higher proportion of severe hypercholesterolemia cases and an HR of 4.62 (95% CI 2.40–8.89; P < 0.001) compared with the lowest quintile"
+      },
+      {
+        "claim": "The association with incident statin treatment was weaker, and the improvement in discrimination for that outcome was not statistically significant.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "Prediction of incident statin treatment was weaker (cPGS HR/SD = 1.30; 95%CI 1.09–1.56; P < 0.01, ΔC-index = 0.016; P = 0.10; Fig. 1Ei)."
+      },
+      {
+        "claim": "With baseline LDL cholesterol in the models, the composite score remained associated with severe hypercholesterolemia but did not significantly improve discrimination or reclassification, and no score predicted statin initiation.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "After adding baseline LDL-C to prediction models, cPGS remained associated with severe hypercholesterolemia (HR/SD = 1.38; 95%CI 1.11–1.71; P < 0.01), but the incremental improvement was not significant (ΔC-index = 0.008; P = 0.33; NRI = 0.272; P = 0.12), and no PGS predicted incident statin treatment."
+      },
+      {
+        "claim": "The study lacked external validation, relied on one follow-up visit, and may have been affected by residual effects of statin treatment.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "Limitations include the absence of external validation, analysis based on single follow-up visit, and potential residual effects of statin treatment."
+      }
+    ],
+    "pmcid": "PMC13676063",
+    "doi": "10.1016/j.ajpc.2026.101768",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
