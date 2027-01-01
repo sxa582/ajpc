@@ -2596,5 +2596,127 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676079": {
+    "sourceHash": "463ae32ca2118c3a8a6c2ebb5e3434a4a384208e3ab3e62d582ec80541c33783",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:43:50.093014+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:43:50.093028+00:00",
+    "transcript": "data/transcripts/PMC13676079-463ae32ca2118c3a-dcd834bf.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "Two before-and-after quality improvement pilots evaluated whether making lipoprotein(a) [Lp(a)] a searchable in-house order and educating clinicians could increase testing in New Jersey primary care. Testing rose from 8 of 8,062 patients (0.10%) to 228 of 11,644 (1.96%) at the East Orange VA, and from 16 of 1,572 (1.02%) to 104 of 4,742 (2.19%) at University Hospital in Newark. At the prespecified threshold of at least 75 nmol/L, 112 of 236 tested patients (47.4%) at the VA and 51 of 120 (42.5%) at the safety-net site had elevated results. Lipid-lowering therapy was started or intensified within six months in 41 of 112 (36.6%) and 16 of 51 (31.4%), respectively. Ordering was discretionary, so these proportions do not estimate population prevalence. The before-and-after design cannot establish causation. Short follow-up, untracked order completion, and limited data by race also prevented conclusions about sustained management or reduced screening disparities.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Implementing L P A Screening in Veterans Affairs and Safety Net Settings: A Dual Site Pilot Quality Improvement Initiative,” by Erfan Tasdighi and colleagues. Lipoprotein little a is a largely inherited risk factor for atherosclerotic cardiovascular disease. The authors asked whether making the test easier to order and educating clinicians would increase testing in primary care.\n\nThe team ran two parallel quality improvement pilots in New Jersey, one at the East Orange Veterans Affairs clinic and one at University Hospital, an urban safety net center in Newark serving a predominantly Black and Hispanic population. Adults seen in primary care were eligible. At both sites, clinicians went from having to request the test as a miscellaneous send out to having a searchable in house order in the electronic health record. Both sites also provided clinician education and a screening algorithm.\n\nThe primary outcome was the change in testing rates before and after implementation. At the Veterans Affairs site, testing rose from zero point one zero percent before implementation to one point nine six percent afterward, an increase of one point eight six percentage points. At the safety net site, testing rose from one point zero two percent to two point one nine percent. So even with the increase, both sites tested only about two percent of eligible patients after implementation.\n\nThe team also looked at what testing found and what happened next. Using the prespecified threshold of seventy five nanomoles per liter or higher, forty seven point four percent of those tested at the Veterans Affairs site and forty two point five percent at the safety net site had elevated results. Among patients with elevated results, clinicians started or intensified lipid lowering therapy within six months for thirty six point six percent at the Veterans Affairs site and thirty one point four percent at the safety net site.\n\nClinicians decided whom to test, so those high proportions may reflect a group already at greater risk. They do not estimate how common elevated results were across either clinic. The before and after comparison cannot show that the changes caused the increase. Follow up was short, order completion was not tracked, and each pilot involved one site. The available data could not show whether screening disparities by race narrowed.\n\nThe pilot illustrates how a change to the ordering workflow can be paired with education. It also shows why the authors call for more structured follow up: finding elevated results did not consistently lead to documented treatment changes. For details on the intervention and its limitations, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The before-and-after quality improvement design cannot establish that the intervention caused the increases in testing. Clinicians ordered tests at their discretion, so the tested group was likely enriched for risk and cannot establish prevalence among all eligible adults. The study could not confirm that all eligible adults were offered screening or track whether orders were completed. Follow-up was short, and each initiative involved only one site. Without baseline testing rates by race, race-stratified denominators, and longitudinal follow-up, the study could not determine whether screening disparities narrowed.",
+    "claims": [
+      {
+        "claim": "Both pilots paired clinician education with a distinct, searchable in-house lipoprotein(a) order.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "At both sites, the principal intervention made Lp(a) a distinct, searchable in-house laboratory order within the electronic health record (HER); at baseline it could be requested only as a miscellaneous send out, a substantial barrier to routine ordering. Both sites also delivered a clinician facing educational package"
+      },
+      {
+        "claim": "At the East Orange VA, testing rose from 8 of 8,062 patients (0.10%) before implementation to 228 of 11,644 (1.96%) afterward, an increase of 1.86 percentage points.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "8,062 primary care patients were seen, of whom 8 were screened by 5 clinicians (0.10%); after the intervention began in August 2024 (August 2024 to January 2025), 11,644 were seen, of whom 228 were screened by all 30 clinicians (1.96%), a 19.7 fold rise in the screening rate (absolute increase 1.86 percentage points)"
+      },
+      {
+        "claim": "At the Newark safety-net site, testing rose from 16 of 1,572 eligible adults (1.02%) before implementation to 104 of 4,742 (2.19%) afterward.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "1,572 eligible adults were seen, of whom 16 were screened (1.02%); after the intervention began on 1 August 2025 (August to December 2025), 4,742 eligible adults were seen, of whom 104 were screened (2.19%)"
+      },
+      {
+        "claim": "At the prespecified threshold of at least 75 nmol/L, elevated results were found in 112 of 236 tested patients at the VA and 51 of 120 at the safety-net site.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "At the prespecified primary threshold of 75 nmol/L or greater, elevated Lp(a) was present in 112 of 236 patients (47.4%) at PATRIOT and 51 of 120 (42.5%) at ACHILLES."
+      },
+      {
+        "claim": "Among patients with elevated results, lipid-lowering therapy was initiated or intensified in 41 of 112 (36.6%) at the VA and 16 of 51 (31.4%) at the safety-net site.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Among patients with elevated Lp(a), LLT was initiated or intensified in 41 of 112 (36.6%) at PATRIOT and 16 of 51 (31.4%) at ACHILLES"
+      },
+      {
+        "claim": "The management outcome was initiation or intensification of lipid-lowering therapy within six months.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "initiation or intensification of lipid lowering therapy (LLT) within 6 months, ascertained from the EHR"
+      },
+      {
+        "claim": "Discretionary ordering likely enriched the tested sample for risk, so the proportion with elevated results does not estimate prevalence among all eligible adults.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "the tested sample was likely risk enriched, and the high prevalence of elevated Lp(a) reflects those tested rather than all adults in these systems."
+      },
+      {
+        "claim": "Short follow-up, untracked order completion, and single-site implementation limited interpretation; the available data could not establish whether screening disparities narrowed.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "Follow up was short, order completion was not captured, and each initiative was single site, limiting generalizability. Without prior testing rates by race, race stratified denominators, and longitudinal follow up, we cannot determine whether screening disparities were truly reduced."
+      }
+    ],
+    "pmcid": "PMC13676079",
+    "doi": "10.1016/j.ajpc.2026.101777",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676049": {
+    "sourceHash": "89aafff7b7a6bd640655520dc4e182314e40cd27298523c484d6a3be8b1b5e27",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-01T23:46:40.881055+00:00",
+    "publicationStatusCheckedAt": "2027-01-01T23:46:40.881069+00:00",
+    "transcript": "data/transcripts/PMC13676049-89aafff7b7a6bd64-2736c877.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In a 12-week post-hoc analysis of FITTER, 85 patients with acute coronary syndrome and selected non-culprit coronary narrowings contributed 252 imaged segments from 87 vessels. The treatment groups were pooled after adding evolocumab to high-intensity statin therapy showed no significant short-term effect on coronary physiology, lipid burden, or plaque volume compared with statin therapy plus placebo. In adjusted segment-level models, a 100-point decrease in the peak lipid index was associated with a 1.01-percentage-point decrease in percent atheroma volume, whereas a 100-point higher baseline index was independently associated with a 0.50-percentage-point greater increase. At vessel level, higher baseline lipid burden was also associated with greater plaque growth, but change in the lipid index was not associated with change in plaque volume. The location of the peak shifted in 28 of 87 vessels. These associations do not establish causation or clinical benefit. Short follow-up, a selected population, fixed-length segments, and predominant sampling of the left anterior descending artery limit interpretation and generalizability.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s brief report is titled The role of coronary lipid burden in immediate atherosclerotic non-culprit plaque regression following acute coronary syndrome, by Jonathan Los and colleagues.\n\nAfter an acute coronary syndrome, what happens to plaques in arteries that did not cause the event? The researchers asked two distinct questions: whether plaques with more lipid at the start changed differently, and whether local changes in lipid tracked with changes in plaque size.\n\nThe original FITTER trial enrolled one hundred fifty patients with acute coronary syndrome and disease in multiple coronary arteries. After successful treatment of the artery responsible for the event, patients with another relevant narrowing were randomly assigned to evolocumab or placebo, both on top of high-intensity statins. Adding evolocumab did not significantly change coronary physiology, lipid burden, or plaque volume at twelve weeks compared with placebo. The researchers therefore pooled the groups for this post-hoc analysis of repeat imaging in eighty-five patients, covering eighty-seven vessels and two hundred fifty-two segments.\n\nThe team used ultrasound inside the artery to measure plaque and near-infrared spectroscopy to estimate lipid burden. Within each roughly twenty-millimeter segment, they recorded the highest lipid index found in any four-millimeter stretch. An index of three hundred twenty-five or higher indicated lipid-rich plaque. The main outcome was the change in percent atheroma volume, a measure of how much of the vessel was occupied by plaque.\n\nIn the adjusted analysis, a one-hundred-point drop in the local lipid index was associated with a decrease of one point zero one percentage points in percent atheroma volume. Separately, a one-hundred-point higher starting index was associated with a zero point five zero percentage point greater increase in percent atheroma volume, accounting for the change in the lipid index.\n\nIn the secondary vessel-level analysis, a higher starting index was also associated with greater plaque growth, but change in the vessel-wide index was not associated with change in plaque volume. The peak shifted to a different segment in twenty-eight vessels. The association between higher starting lipid burden and worse vessel physiology was not statistically significant.\n\nExploratory tests found no statistically significant differences in the modeled slopes linking lipid measures to absolute changes in segment-level plaque measures between evolocumab and placebo on top of statins, across acute coronary syndrome types, or between patients with and without prior statin use.\n\nThe study links local lipid loss with early plaque shrinkage but does not establish causation or clinical benefit. Follow-up was short, segment boundaries were chosen for analysis, and most segments came from the left anterior descending artery. These selected lesions may not represent the rest of the coronary circulation.\n\nFor the full methods and results, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a post-hoc association analysis of pooled randomized groups; randomization did not assign baseline plaque lipid burden or its change. Only vessels and segments with complete measurements were analyzed. Follow-up was 12 weeks, eligibility required a physiologically relevant non-culprit narrowing, and most segments came from the left anterior descending artery. The 20-mm segmentation could affect how focal changes were captured. The peak lipid index moved to a different segment in 28 of 87 vessels, so a vessel-wide change could compare different locations over time. The imaging findings do not establish causation or clinical benefit, and the nonsignificant interaction tests do not establish that the associations were identical across groups.",
+    "claims": [
+      {
+        "claim": "FITTER randomly assigned 150 patients with acute coronary syndrome and multivessel disease to evolocumab or placebo, both added to high-intensity statin therapy, for 12 weeks.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "randomly allocated 150 patients with ACS and multivessel disease to receive evolocumab or placebo in addition to high-intensity statin therapy for 12 weeks"
+      },
+      {
+        "claim": "There was no significant short-term incremental effect of evolocumab on intracoronary physiology, lipid burden, or atheroma volume, and the groups were pooled for this analysis.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "the addition of evolocumab had no significant short-term effect on intracoronary physiology, coronary lipid burden, or atheroma volume compared with high-intensity statin therapy alone [2,3]. Therefore, to investigate the dynamic interplay between coronary lipid burden and atheroma volume, treatment groups were pooled for the present study."
+      },
+      {
+        "claim": "The imaging analysis included 85 patients, 87 vessels, and 252 segments.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "A total of 85 patients (mean age 64.9±8.5 years, 17.6% female) with 87 vessels and 252 segments were included in this study"
+      },
+      {
+        "claim": "The study used a peak lipid index of 325 or higher to identify lipid-rich plaque.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "with values ≥325 indicating lipid-rich plaque associated with an increased risk of recurrent cardiovascular events"
+      },
+      {
+        "claim": "In the adjusted segment-level analysis, a 100-point decrease in the lipid index was associated with a 1.01-percentage-point decrease in percent atheroma volume, whereas a 100-point higher baseline index was independently associated with a 0.50-percentage-point greater increase.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "Both baseline maxLCBI 4mm and the change in maxLCBI 4mm contributed independently to changes in plaque volume (Fig. 1D). The change in maxLCBI 4mm exhibited a graded association with the change in PAV (β = 1.01% per 100-point change [95% CI: 0.43 to 1.59], P<0.001), as well as with normalized TAV, normalized EEM area , and maximum PB (Fig. 1D). Thereby, a reduction in maxLCBI 4mm was significantly associated with a reduction in plaque volume and reverse plaque remodeling. However, at the same time, higher baseline maxLCBI 4mm corresponded to a generally more progressive plaque phenotype, reflected by greater increases in PAV (β = 0.50% per 100-point increase in baseline maxLCBI 4mm [95% CI: 0.05 to 0.94], P=0.029)"
+      },
+      {
+        "claim": "No significant interactions were detected for the modeled segment-level plaque-volume associations by randomized treatment, acute coronary syndrome type, or baseline statin use.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "No significant interactions were observed for treatment group, ACS type, or baseline statin use."
+      },
+      {
+        "claim": "The peak lipid index shifted to a different segment in 28 vessels, and vessel-level change in the index was not associated with change in atheroma volume.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "The segment-level-derived maxLCBI 4mm shifted to a different segment within the same vessel in 28 (32.2%) vessels. Unlike the segment-level observations, the change in maxLCBI 4mm was not associated with changes in atheroma volume at the vessel level"
+      },
+      {
+        "claim": "Higher baseline vessel-level lipid burden was associated with greater increases in percent atheroma volume, but the association with declining fractional flow reserve did not reach statistical significance.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "higher vessel-level maxLCBI 4mm was associated with adverse changes in PAV (β = 0.42% per 100-point increase in baseline maxLCBI 4mm [95% CI: 0.07 to 0.78], P=0.023), normalized TAV, normalized EEM area , and maximum PB. A trend towards a decrease in FFR (β = -0.01 per 100-point increase in baseline maxLCBI 4mm [95% CI: -0.02 to 0.00], P=0.065) was observed"
+      }
+    ],
+    "pmcid": "PMC13676049",
+    "doi": "10.1016/j.ajpc.2026.101772",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
