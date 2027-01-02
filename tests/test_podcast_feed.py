@@ -68,6 +68,8 @@ class PodcastFeedTests(unittest.TestCase):
         items = root.findall('./channel/item')
         self.assertEqual(len(items),12)
         self.assertEqual(root.findtext('./channel/title'),'AJPC Briefing')
+        self.assertEqual(root.find('./channel/{'+ITUNES+'}image').get('href'),'https://ajpcardio.com/assets/podcast-cover-2027.jpg')
+        self.assertEqual(root.findtext('./channel/image/url'),'https://ajpcardio.com/assets/podcast-cover-2027.jpg')
         self.assertEqual(root.findtext('./channel/{'+ITUNES+'}owner/{'+ITUNES+'}email'),'podcast@example.org')
         self.assertEqual(len({i.findtext('guid') for i in items}),12)
         self.assertEqual(len({i.find('enclosure').get('url') for i in items}),12)
