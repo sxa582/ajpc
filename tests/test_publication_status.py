@@ -79,6 +79,31 @@ class IdentifierFallbackTests(unittest.TestCase):
             status.verify_publication(self.article,self.root)
         self.assertEqual(fetch.call_count,1)
 
+    def preprint(self, pmid='456', kind='Preprint', extra=''):
+        return f'<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>{pmid}</PMID><Article><PublicationTypeList><PublicationType>{kind}</PublicationType></PublicationTypeList></Article>{extra}</MedlineCitation></PubmedArticle></PubmedArticleSet>'.encode()
+
+    def test_verified_preprint_update_does_not_block_final_article(self):
+        self.article['pmid'] = '123'
+        final = self.pubmed(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateOf"><PMID>456</PMID></CommentsCorrections></CommentsCorrectionsList>')
+        prior = self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateIn"><PMID>123</PMID></CommentsCorrections></CommentsCorrectionsList>')
+        with patch.object(status,'retrieve',side_effect=[final,prior]) as fetch:
+            self.assertEqual(status.verify_publication(self.article,self.root),'pubmed:123')
+            self.assertEqual(fetch.call_args_list[1].args[2]['id'],'456')
+
+    def test_preprint_exception_fails_closed_on_other_flags_ambiguous_or_unavailable_record(self):
+        self.article['pmid'] = '123'
+        final = self.pubmed(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateOf"><PMID>456</PMID></CommentsCorrections></CommentsCorrectionsList>')
+        for prior in (self.preprint(kind='Journal Article'), self.preprint(pmid='999'),
+                      self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="RetractionIn"><PMID>888</PMID></CommentsCorrections></CommentsCorrectionsList>'),
+                      self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateIn"><PMID>999</PMID></CommentsCorrections></CommentsCorrectionsList>'),
+                      b'<PubmedArticleSet/>', status.PublicationStatusError('PubMed linked preprint request failed')):
+            with self.subTest(prior=prior), patch.object(status,'retrieve',side_effect=[final,prior]), self.assertRaises(status.PublicationStatusError):
+                status.verify_publication(self.article,self.root)
+        flagged = self.pubmed(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateOf"><PMID>456</PMID></CommentsCorrections><CommentsCorrections RefType="ErratumIn"><PMID>888</PMID></CommentsCorrections></CommentsCorrectionsList>')
+        with patch.object(status,'retrieve',return_value=flagged) as fetch, self.assertRaises(status.PublicationStatusError):
+            status.verify_publication(self.article,self.root)
+        self.assertEqual(fetch.call_count,1)
+
     def test_resolves_missing_pmid_from_pmc(self):
         with patch.object(status,'retrieve',side_effect=[self.mapping('123'),self.pubmed()]) as fetch:
             self.assertEqual(status.verify_publication(self.article,self.root),'pubmed-resolved:123')
