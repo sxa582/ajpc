@@ -5,11 +5,12 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 from decimal import Decimal
 from datetime import datetime, timezone
 
-from generate_briefings import ROOT, STATE_PATH, prepare, generate, read_json, active_volume_ids, legacy_review_rejection, accounted_cost
+from generate_briefings import ROOT, STATE_PATH, prepare, generate, read_json, active_volume_ids, legacy_review_rejection, accounted_cost, validate_config
 
 
 def active_papers(index):
@@ -39,11 +40,20 @@ def pending_papers(index, podcasts, state):
     return pending
 
 
-def can_reserve(config, state):
+def reservation_slots(config, state):
+    """Number of additional episodes the existing monthly safeguards permit."""
     month = datetime.now(timezone.utc).strftime('%Y-%m')
     reservations = [item for item in state['reservations'] if item['month'] == month]
     spent = sum((accounted_cost(item) for item in reservations), Decimal(0))
-    return len(reservations) < config['maxEpisodesPerMonth'] and spent + Decimal(str(config['reservationUsdPerEpisode'])) <= Decimal(str(config['monthlyBudgetUsd']))
+    reserve = Decimal(str(config['reservationUsdPerEpisode']))
+    if reserve <= 0:
+        raise ValueError('Episode reservation must be positive')
+    remaining = Decimal(str(config['monthlyBudgetUsd'])) - spent
+    return max(0, min(config['maxEpisodesPerMonth'] - len(reservations), int(remaining // reserve)))
+
+
+def can_reserve(config, state):
+    return reservation_slots(config, state) > 0
 
 
 def checkpoint(root, message):
@@ -61,29 +71,30 @@ def checkpoint(root, message):
         raise RuntimeError('Unable to inspect the publication checkpoint')
 
 
-def main():
-    index = read_json(ROOT / 'data/articles.json', {})
-    config = read_json(ROOT / 'config/podcasts.json', {})
-    podcasts = read_json(ROOT / 'data/podcasts.json', {})
-    state = read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []})
-    papers = active_papers(index)
-    pending = pending_papers(index, podcasts, state)
-    volumes = sorted(active_volume_ids(index), key=lambda value: int(value) if value.isdigit() else 99999)
-    cap = config.get('maxBackfillAttemptsPerRun', 24)
-    if not isinstance(cap, int) or not 1 <= cap <= 24:
-        raise ValueError('Backfill permits at most 24 paid attempts in one workflow')
-    print(f'Volumes {", ".join(volumes)}: {len(papers)} papers, {len(pending)} eligible missing or updated recordings.', flush=True)
-    failures = 0
-    attempted = 0
+def process_pending(pending, config, deadline):
+    """Complete durable batches until candidates, monthly funds, or time run out."""
+    attempted = failures = offset = 0
+    reason = 'candidates-exhausted'
     with tempfile.TemporaryDirectory(prefix='ajpc-issue-') as directory:
         batch_path = Path(directory) / 'batch.json'
-        batch_size = config['maxEpisodesPerRun']
-        for start in range(0, len(pending), batch_size):
+        while offset < len(pending):
             state = read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []})
-            if not config['enabled'] or attempted >= cap or not can_reserve(config, state):
-                print('Backfill paused at the configured workflow or monthly limit.', flush=True)
+            if not config['enabled']:
+                reason = 'disabled'
                 break
-            selected = pending[start:start + min(batch_size, cap - attempted)]
+            slots = reservation_slots(config, state)
+            if not slots:
+                reason = 'monthly-limit'
+                break
+            # Stop before reserving a new batch. Previously paid/reserved work
+            # has already reached a durable checkpoint, and the runner has
+            # time left for its final publication and cleanup steps.
+            if time.monotonic() >= deadline:
+                reason = 'time-limit'
+                break
+            size = min(config['maxEpisodesPerRun'], slots)
+            selected = pending[offset:offset + size]
+            offset += len(selected)
             print('Issue backfill batch: ' + ', '.join(selected), flush=True)
             batch = prepare(ROOT, config, batch_path, ','.join(selected))
             if not batch['items']:
@@ -95,19 +106,51 @@ def main():
                 failures += generate(ROOT, config, batch)
             finally:
                 checkpoint(ROOT, 'Publish generated issue briefings and record usage')
+    return attempted, failures, reason
+
+
+def should_continue(reason, attempted, remaining, config, state):
+    # Only resume a time-limited run that actually made progress. Never loop
+    # indefinitely on a blocked source, disabled generation, or depleted budget.
+    return (reason == 'time-limit' and attempted > 0 and remaining > 0
+            and config['enabled'] and can_reserve(config, state))
+
+
+def main():
+    index = read_json(ROOT / 'data/articles.json', {})
+    config = read_json(ROOT / 'config/podcasts.json', {})
+    podcasts = read_json(ROOT / 'data/podcasts.json', {})
+    state = read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []})
+    if config['enabled']:
+        validate_config(config)
+    papers = active_papers(index)
+    pending = pending_papers(index, podcasts, state)
+    volumes = sorted(active_volume_ids(index), key=lambda value: int(value) if value.isdigit() else 99999)
+    minutes = config.get('maxBackfillMinutesPerRun', 120)
+    if type(minutes) is not int or not 1 <= minutes <= 120:
+        raise ValueError('Backfill soft time limit must be between 1 and 120 minutes')
+    deadline = time.monotonic() + minutes * 60
+    print(f'Volumes {", ".join(volumes)}: {len(papers)} papers, {len(pending)} eligible missing or updated recordings.', flush=True)
+    attempted, failures, reason = process_pending(pending, config, deadline)
+    print(f'Backfill stopped: {reason}.', flush=True)
     podcasts = read_json(ROOT / 'data/podcasts.json', {})
     state = read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []})
     missing = [entry['pmcid'] for entry in papers if entry['pmcid'] not in podcasts]
+    remaining = len(pending_papers(index, podcasts, state))
+    continuation = should_continue(reason, attempted, remaining, config, state)
     result = {'volumes':volumes, 'papers':len(papers), 'podcasts':len(papers)-len(missing),
               'attempted':attempted, 'batchesWithFailures':failures, 'missing':missing,
-              'eligibleRemaining':len(pending_papers(index,podcasts,state))}
+              'eligibleRemaining':remaining, 'stopReason':reason, 'continuationNeeded':continuation}
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+            output.write(f'continue_backfill={str(continuation).lower()}\n')
     print(json.dumps(result), flush=True)
     if failures:
         print(f'::warning::{failures} backfill batches had individual failures; successful episodes were published and errors recorded.', flush=True)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
             summary.write('## Current and upcoming issue briefing coverage\n\n```json\n' + json.dumps(result, indent=2) + '\n```\n')
-    # Running out of the allotted budget, reaching the batch limit, or
+    # Running out of the allotted budget, reaching the soft time limit, or
     # individual article failures must not prevent successful recordings from
     # being deployed. Infrastructure and checkpoint failures still raise.
     return 0
