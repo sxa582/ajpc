@@ -10,7 +10,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from briefing_content import generation_source, fingerprint
 from content_policy import allows_automated_briefing, briefing_permission
-from run_issue_briefings import active_papers, pending_papers, can_reserve, reservation_slots, process_pending, should_continue
+from run_issue_briefings import active_papers, pending_papers, can_reserve, reservation_slots, process_pending, should_continue, recovery_requests
 
 
 class IssueBriefingTests(unittest.TestCase):
@@ -35,6 +35,25 @@ class IssueBriefingTests(unittest.TestCase):
         self.assertEqual(pending_papers(index,podcasts,state), ['PMC2','PMC3','PMC5'])
         state['reservations'].append({'pmcid':'PMC3','sourceHash':'hash3','status':'failed','usageSettled':True,'failureDetail':'New failure'})
         self.assertEqual(pending_papers(index,podcasts,state), ['PMC2','PMC5'])
+
+    def test_explicit_recovery_only_consumes_approved_exact_versions_once(self):
+        source_hash = 'a'*64
+        old_hash = 'b'*64
+        failure_id = 'c'*32
+        index = {'articles':[{'pmcid':'PMC1','contentHash':source_hash},{'pmcid':'PMC2','contentHash':source_hash}]}
+        podcasts = {'PMC1':{'aiGenerated':True,'sourceHash':old_hash},
+                    'PMC2':{'ownerProvided':True,'sourceHash':old_hash}}
+        state = {'reservations':[{'pmcid':'PMC1','sourceHash':source_hash,'id':failure_id,'status':'failed','usageSettled':True}]}
+        config = {'recoveryRequests':{'PMC1':{'sourceHash':source_hash,'expectedFailedReservationIds':[failure_id]},
+                                      'PMC2':{'sourceHash':source_hash,'replaceStaleSuppliedHash':old_hash}}}
+        self.assertEqual(recovery_requests(index,podcasts,state,config), [('PMC1',''),('PMC2',old_hash)])
+        state['reservations'].append({'pmcid':'PMC1','sourceHash':source_hash,'id':'d'*32,'status':'failed','usageSettled':True})
+        self.assertEqual(recovery_requests(index,podcasts,state,config), [('PMC2',old_hash)])
+        state['reservations'].append({'pmcid':'PMC2','sourceHash':source_hash,'id':'e'*32,'status':'reserved'})
+        self.assertFalse(recovery_requests(index,podcasts,state,config))
+        state['reservations'].pop()
+        index['articles'][1]['contentHash'] = 'f'*64
+        self.assertFalse(recovery_requests(index,podcasts,state,config))
 
     def test_complete_verified_xml_is_used_without_changing_fingerprint(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -11,5 +11,18 @@
   "pricesReviewedOn": "2026-12-06",
   "audioProvider": "kokoro",
   "voiceSpeed": 0.95,
-  "maxBackfillMinutesPerRun": 120
+  "maxBackfillMinutesPerRun": 120,
+  "recoveryRequests": {
+    "PMC13931569": {
+      "sourceHash": "e08d10e5855bb5120170cef04078fa70503c53752657834cf7d36e830afb4eb7",
+      "expectedFailedReservationIds": [
+        "31fe49a419a5402ebd966419dd4e981d"
+      ]
+    },
+    "PMC13632069": {
+      "sourceHash": "cc7481cc025ad4c7ed42b3a6f8b8cff268f3405ad2c43628bbaa1fdd74e04a67",
+      "replaceStaleSuppliedHash": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f",
+      "expectedFailedReservationIds": []
+    }
+  }
 }
