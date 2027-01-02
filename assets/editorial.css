@@ -592,3 +592,19 @@ body.has-audio-dock { padding-bottom: 110px; }
 .spotify-briefing-player { padding-block: 22px 6px !important; background: var(--paper); }
 .spotify-briefing-player iframe { display: block; width: 100%; max-width: 920px; height: 352px; border: 0; border-radius: 12px; }
 @media print { .spotify-briefing-player, .spotify-listen { display: none !important; } }
+
+/* Compact social links; the X timeline stays collapsed until requested. */
+.social-compact-group { display: grid; gap: 8px; min-width: 0; align-content: start; }
+.social-compact-card { min-width: 0; align-self: start; border: 1px solid var(--line); border-radius: 5px; background: #fff; }
+.journal-site .social-compact-link { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 13px; color: var(--ink); font: 650 .84rem/1.35 var(--sans); text-decoration: none; }
+.journal-site .social-compact-link:hover { background: #f8f6f6; color: var(--accent); }
+.social-brand-logo { display: block; width: 24px; height: 24px; object-fit: contain; flex: 0 0 24px; }
+.social-link-arrow { margin-left: auto; color: var(--muted); flex: 0 0 auto; font-size: .9rem; }
+.social-compact-posts { padding: 0 13px 8px; font-size: .76rem; }
+.social-compact-posts summary { width: fit-content; padding: 4px 0; color: var(--muted); cursor: pointer; }
+.social-compact-posts summary:hover { color: var(--accent); }
+.social-compact-posts .social-timeline { margin: 8px 0 0; }
+.social-compact-posts .social-timeline > a { padding: 10px 0; }
+@media (min-width: 701px) and (max-width: 1050px) {
+  .social-compact-group { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-column: 1 / -1; }
+}
