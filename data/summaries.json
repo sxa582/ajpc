@@ -5416,5 +5416,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930933": {
+    "sourceHash": "efbf1075dbd5a51dc3778c1ad6f38713b1af3d3f050b9a6a7d9c577e8bab7105",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:08:35.396632+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:08:35.396644+00:00",
+    "transcript": "data/transcripts/PMC13930933-efbf1075dbd5a51d-9424c1de.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264669",
+    "summary": "In a pooled observational analysis of 11,426 adults without existing cardiovascular disease who met Stage A or B criteria, adding cardiac biomarkers to echocardiography increased Stage B pre–heart failure classification from 58.3% to 73.6%. The 15.4% classified by biomarkers alone had a 10-year heart failure incidence of 6.8%, versus 1.4% in updated Stage A. Incidence was highest with both abnormalities (14.8%); echo alone was not significantly associated with higher adjusted risk. The updated definition separated Stage A from Stage B more clearly partly because Stage A became a lower-risk group; overall Stage B incidence barely changed. Adding updated staging to PREVENT-HF improved net reclassification and the discrimination slope, but not the C-index. The staging proportions apply to this selected sample, and incomplete echo measurements limit interpretation of the echo-only finding. The exploratory NT-proBNP cutoffs lack external validation, and the study did not test whether treating biomarker-defined pre–heart failure improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is “Prevalence and prognostic value of updated pre-HF staging definitions,” with pre-HF meaning pre–heart failure, by Neil Keshvani and colleagues.\n\nCan blood markers identify people at risk of developing heart failure whom echocardiography alone would miss? The researchers pooled observational data from four community cohorts. The analysis included eleven thousand four hundred twenty-six adults, with an average age of sixty, who had no existing cardiovascular disease and met criteria for Stage A or Stage B. The main outcome was new heart failure over up to ten years, including hospitalizations and deaths, and outpatient diagnoses in the two Framingham cohorts.\n\nThe updated definition counted elevated cardiac biomarkers, an abnormal heart ultrasound, or both. It classified seventy-three point six percent as Stage B, up from fifty-eight point three percent with ultrasound alone. Biomarkers alone accounted for fifteen point four percent of the entire study sample. There were five hundred twenty-four new heart failure events. The adjusted hazard ratio for Stage B versus Stage A was three point zero two with the updated definition, compared with one point six seven with the former definition. That wider gap partly reflects lower incidence in the newly defined Stage A group. Overall Stage B incidence barely changed.\n\nUnder the updated definition, estimated ten-year incidence was one point four percent for Stage A, one point eight percent for the ultrasound-only group, six point eight percent for the biomarker-only group, and fourteen point eight percent for people with both abnormalities. After adjustment, both groups with elevated biomarkers had higher hazards than updated Stage A. The ultrasound-only group did not have a statistically significant increase, which does not mean ultrasound findings have no prognostic value.\n\nAdding updated staging to the PREVENT heart failure risk score improved net risk reclassification and modestly widened the gap in average predicted risk between people who did and did not develop heart failure. It did not improve the model’s overall ability to rank risk. The former definition did not improve net reclassification.\n\nIn an exploratory analysis, the cutoff for the blood marker called N-terminal pro-B-type natriuretic peptide was eighty point three picograms per milliliter without ultrasound abnormalities and one hundred sixty-six point three with them. These cutoffs were derived in the study sample and need external validation.\n\nTesting occurred once, and ultrasound measurements and biomarker assays varied across cohorts. The staging percentages describe the selected sample, not the wider population. The findings show that biomarkers can flag higher risk even when available ultrasound measurements are normal. They do not show that treating people identified this way improves outcomes. For details, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "The pooled observational design cannot establish causation or show whether treatment guided by biomarker-defined pre–heart failure improves outcomes. Biomarkers and echocardiography were assessed once, and assays and imaging protocols varied across cohorts. Incomplete echocardiographic measurements may have missed abnormalities and weakened the apparent association in echo-defined groups. Excluding people who met neither Stage A nor Stage B criteria limits interpretation of the staging proportions to the analytic sample. The exploratory NT-proBNP cutoffs were internally, not externally, validated. Death from causes other than heart failure can make Kaplan–Meier estimates overstate absolute heart failure risk, although the competing-risk analysis yielded similar estimates.",
+    "claims": [
+      {
+        "claim": "Among 11,426 analyzed participants, 73.6% met updated Stage B criteria versus 58.3% under the former definition; 15.4% of the cohort was newly classified by biomarkers alone.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "8,413 (73.6%) were Stage B Updated vs 6,659 (58.3%) Stage B Former , with 15.4% newly classified by biomarkers alone."
+      },
+      {
+        "claim": "The adjusted Stage B versus Stage A hazard ratio was larger under the updated definition, partly because incidence fell in the redefined Stage A reference group, while Stage B incidence stayed similar.",
+        "sourceSection": "section-15",
+        "evidenceQuote": "The larger hazard ratio under the updated definition partly reflects removal of biomarker-positive participants from the referent group, whose 10-year HF incidence fell from 3.1% to 1.4%, whereas incidence in Stage B was essentially unchanged (6.9% and 6.8%)."
+      },
+      {
+        "claim": "Estimated 10-year heart failure incidence was 1.4% in updated Stage A, 1.8% in echo-only Stage B, 6.8% in biomarker-only Stage B, and 14.8% in Stage B with both abnormalities.",
+        "sourceSection": "section-12",
+        "evidenceQuote": "there was a graded increase in the 10-year cumulative incidence of HF across Stage A updated at-risk for HF (1.4%), Stage B Echo Only (1.8%), Stage B Biomarker Only (6.8%), and Stage B Biomarker+Echo (14.8%) pre-HF (Fig. 4)."
+      },
+      {
+        "claim": "Compared with updated Stage A, adjusted heart failure hazards were higher in the biomarker-only and biomarker-plus-echo groups; the echo-only estimate was not statistically significant.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Stage B Biomarker Only (3.11[2.07–4.66]) and Stage B Biomarker+Echo (5.12 [3.54–7.41]) carried elevated risk of incident HF, but Stage B Echo Only did not (1.31 [0.86–1.99])."
+      },
+      {
+        "claim": "When added to PREVENT-HF, updated staging improved the discrimination slope and net reclassification; former staging did not improve net reclassification.",
+        "sourceSection": "section-15",
+        "evidenceQuote": "the former and updated HF staging definitions improved the discrimination slope (IDI) of the 10-year PREVENT-HF model without improving the C-index, but only the updated definition incorporating cardiac biomarkers improved reclassification."
+      },
+      {
+        "claim": "Neither staging definition improved the PREVENT-HF C-index.",
+        "sourceSection": "section-13",
+        "evidenceQuote": "Adding either staging definition did not improve the C-index"
+      },
+      {
+        "claim": "Exploratory NT-proBNP cutoffs for predicting incident heart failure were 80.3 pg/mL without echocardiographic abnormalities and 166.3 pg/mL with them.",
+        "sourceSection": "section-14",
+        "evidenceQuote": "The optimal NT-proBNP threshold for predicting HF was 80.3 pg/mL (95% CI 61.8-120.3) among participants without and 166.3 pg/mL (95% CI 110.5-200.0) among those with echocardiographic abnormality."
+      },
+      {
+        "claim": "The study did not establish that treating biomarker-defined pre–heart failure improves outcomes.",
+        "sourceSection": "section-16",
+        "evidenceQuote": "but do not show that treating biomarker-defined pre-HF improves outcomes or indicate which therapy to use"
+      }
+    ],
+    "pmcid": "PMC13930933",
+    "doi": "10.1016/j.ajpc.2026.102558",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13930943": {
+    "sourceHash": "65e29b639d4beb134a4518dc83482781ac95b9724ac10e6b4f647cb935065f23",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:10:16.241157+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:10:16.241169+00:00",
+    "transcript": "data/transcripts/PMC13930943-65e29b639d4beb13-aa226ab8.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264657",
+    "summary": "In a prospective observational study of 4,972 adults undergoing coronary angiography at three Emory hospitals, the association between baseline HDL cholesterol and heart failure hospitalization was U-shaped. Over a median follow-up of 5.1 years, the estimated five-year incidence was 18.5% at HDL cholesterol ≥80 mg/dL versus 11.9% at 40–59 mg/dL, accounting for death as a competing event. Compared with 40–59 mg/dL, the adjusted subdistribution hazard ratio was 1.77 (95% CI, 1.15–2.74) at ≥80 mg/dL and 1.23 (95% CI, 1.04–1.46) below 40 mg/dL. The 60–79 mg/dL group did not show a statistically clear difference. Only 109 participants had HDL cholesterol ≥80 mg/dL, with 21 hospitalizations; the association weakened and was no longer statistically significant in the complete-case analysis. A single baseline measurement, possible residual confounding, and the referral population limit interpretation. The study does not establish causation or show that changing HDL cholesterol would change hospitalization risk.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today's paper is “Association of high-density lipoprotein cholesterol levels with heart failure hospitalization among adults undergoing coronary angiography,” by Ahmed Eldaidamouni and colleagues. The question was whether very high levels of this cholesterol, often called HDL cholesterol, were linked to more heart failure hospitalizations.\n\nThe researchers followed four thousand nine hundred seventy-two adults who underwent coronary angiography at three Emory hospitals for suspected or established coronary heart disease. About one third already had heart failure. This was an observational study, not a trial. The main outcome was the first heart failure hospitalization during follow-up, whether for new or worsening heart failure. Median follow-up was five point one years. The analysis accounted for death because it could occur before a hospitalization.\n\nAt five years, the estimated proportion hospitalized was eighteen point five percent among people with HDL cholesterol of eighty milligrams per deciliter or higher, compared with eleven point nine percent in the reference group of forty to fifty-nine milligrams per deciliter. After adjustment for other factors, the subdistribution hazard ratio was one point seven seven, with a ninety-five percent confidence interval from one point one five to two point seven four. Compared with the same reference group, the ratio was one point two three below forty milligrams per deciliter. The group from sixty to seventy-nine milligrams per deciliter did not differ significantly from the reference group.\n\nWhen the researchers modeled HDL cholesterol as a continuous measure, the association was U-shaped. The estimated risk was lowest near forty-eight milligrams per deciliter. On the high side, the increase became statistically significant above approximately seventy milligrams per deciliter in that model. That was a separate finding from the comparison of cholesterol groups.\n\nOnly one hundred nine participants were in the highest group, and twenty-one had a heart failure hospitalization, so the estimate was imprecise. The association held up in most sensitivity analyses, but it weakened and was no longer statistically significant when the analysis was restricted to participants with complete data on all adjustment variables.\n\nHDL cholesterol was measured only at baseline, and the researchers did not directly measure how well HDL particles functioned. Unmeasured differences could partly explain the association, and findings from patients referred for angiography may not apply to the general population. The takeaway is that very high HDL cholesterol did not signal lower heart failure hospitalization risk in this cohort. That does not mean it caused hospitalizations, or that changing HDL cholesterol would prevent them. For the full results and how the analyses were done, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The observational design cannot establish causality, and residual confounding is possible, including from broadly categorized self-reported alcohol intake and unmeasured liver disease. A referral cohort undergoing coronary angiography may not represent community-dwelling adults. The ≥80 mg/dL group included only 109 participants and 21 heart failure hospitalizations, limiting precision, especially in exploratory subgroups. The complete-case analysis excluded about 21% of the cohort and yielded a weaker estimate whose confidence interval included no association. HDL cholesterol was measured once, and HDL particle function, number, and size were not directly measured.",
+    "claims": [
+      {
+        "claim": "This prospective Emory cohort included adults undergoing coronary angiography for suspected or established coronary heart disease; the analysis followed the first heart failure hospitalization after enrollment and treated death as a competing event.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "Time to event was calculated from enrollment to the first heart failure hospitalization; participants without an event were censored at the date of last contact, and all-cause death was treated as a competing event."
+      },
+      {
+        "claim": "Over a median follow-up of 5.1 years, estimated five-year heart failure hospitalization incidence was 18.5% at HDL-C ≥80 mg/dL versus 11.9% at 40–59 mg/dL.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Over a median follow-up of 5.1 years (interquartile range 2.4–6.5), very high HDL-C (≥80 mg/dL) was associated with a higher 5-year cumulative incidence of HF hospitalizations compared with normal (40–59 mg/dL) HDL-C (18.5% vs. 11.9%)."
+      },
+      {
+        "claim": "Compared with HDL-C of 40–59 mg/dL, the adjusted subdistribution hazard was higher at ≥80 mg/dL and <40 mg/dL, with no statistically significant difference at 60–79 mg/dL.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "In adjusted analyses, both very high and low HDL-C (<40 mg/dL) were independently associated with increased HF hospitalization risk (sHR 1.77, 95% CI 1.15–2.74; and sHR 1.23, 95% CI 1.04–1.46, respectively), while HDL-C 60–79 mg/dL was not (sHR 1.07, 95% CI 0.82–1.40)."
+      },
+      {
+        "claim": "The continuous model showed a U-shaped association, with the lowest modeled hospitalization risk near 48 mg/dL.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "with the lowest risk near an HDL-C of 48 mg/dL and higher risk at both low and very high concentrations"
+      },
+      {
+        "claim": "On the high side of the continuous curve, the increase reached statistical significance above approximately 70 mg/dL; this was separate from the categorical comparisons.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "risk rose progressively above the nadir but did not reach statistical significance until HDL-C exceeded approximately 70 mg/dL"
+      },
+      {
+        "claim": "Very high HDL-C was uncommon, and only 21 of the 652 heart failure hospitalizations occurred in that group.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "Although the rate of HF hospitalization was highest at very high HDL-C, this group accounted for only 3.2% of events (21 of 652)"
+      },
+      {
+        "claim": "The very-high-HDL-C association weakened and was no longer statistically significant when the analysis used only complete cases without imputation.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "In a complete-case analysis without multiple imputation, the association was attenuated and no longer statistically significant (sHR, 1.41; 95% CI, 0.86–2.30)."
+      },
+      {
+        "claim": "The study cannot establish causality or rule out residual confounding, and the angiography referral population limits generalizability.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "The observational design precludes causal inference, and residual confounding cannot be excluded. The study population consisted of a referral population undergoing coronary angiography, which may limit generalizability to community-dwelling adults."
+      }
+    ],
+    "pmcid": "PMC13930943",
+    "doi": "10.1016/j.ajpc.2026.102089",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
