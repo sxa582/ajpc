@@ -5165,5 +5165,131 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930937": {
+    "sourceHash": "c596f0b3a9e2a4168f4e40c469f620c7e7bec77ecb6ae2ebf7bf9104f71f1b20",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:01:49.770589+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:01:49.770600+00:00",
+    "transcript": "data/transcripts/PMC13930937-c596f0b3a9e2a416-0931547a.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264653",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a prospective analysis of 2,656 older adults without heart failure in the multi-ethnic MESA cohort, researchers tested whether automated readings of existing echocardiograms improved prediction of new heart failure beyond the clinical PREVENT-HF equation. Fifty participants developed heart failure over a median of 3.6 years. The baseline C-statistic was 0.747. Adding each of 10 PanEcho measures separately improved discrimination by 1.4 to 7.9 percentage points. Left atrial dilation had the largest estimated gain, but confidence intervals overlapped across measures. No measure improved discrimination for non-cardiovascular death. No interaction between sex and any measure remained significant after correction for multiple comparisons, but few events occurred in either group. These exploratory findings were internally validated only; short follow-up limits interpretation to about four years. The AI scores are probabilities, not diagnoses. The study established no action thresholds, did not test whether AI-guided care improves outcomes, and does not support population-wide echocardiographic screening.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today we’re discussing “Artificial intelligence echocardiographic phenotyping and incident heart failure risk in a multi-ethnic community cohort,” by Maryam M. Sani and colleagues.\n\nThe researchers asked whether artificial intelligence could find signs on heart ultrasound that help predict who will develop heart failure, beyond what a standard clinical risk equation can tell us.\n\nThis was a prospective observational analysis in the Multi-Ethnic Study of Atherosclerosis. It included two thousand six hundred fifty-six adults who had an echocardiogram as part of a scheduled study visit and did not have heart failure at that visit. Their average age was about seventy-four, and just over half were women. Fifty participants developed heart failure over a median follow-up of three point six years.\n\nThe researchers used an open-source tool called PanEcho to score ten potential abnormalities. Each score was an estimated probability, not a diagnosis. They added the scores one at a time to the heart failure version of the PREVENT clinical risk equation. The main comparison was how well each addition helped rank participants by their risk of developing heart failure.\n\nThe equation alone had a C statistic of zero point seven four seven. All ten scores improved discrimination after correction for multiple comparisons. Gains ranged from one point four percentage points for aortic valve narrowing to seven point nine percentage points for enlargement of the left atrium. That was the largest estimated gain, but confidence intervals overlapped across the scores. Across the models, the observed four-year incidence of heart failure was four to four point eight percent in the highest third of predicted risk, versus zero point three to zero point five percent in the lowest third.\n\nIn secondary analyses, none of the scores improved discrimination for death from noncardiovascular causes. The researchers also tested whether the association between each score and new heart failure differed between men and women on the hazard ratio scale. No interaction remained statistically significant after correction for multiple comparisons. With twenty-three events in men and twenty-seven in women, that does not establish that the associations were the same.\n\nThe findings suggest that scans already performed may contain risk information the clinical equation misses. But the small number of events limited the analysis, and the short follow-up does not establish long-term performance. The findings need validation in another population. The study did not establish a score threshold for action or test whether using the scores improves patient outcomes. It does not support population-wide echocardiographic screening.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Only 50 heart failure events occurred, preventing a robust multivariable model and limiting power for sex interaction tests. Echocardiograms came from a single study examination, and short follow-up limited observed risk estimation to four years; it did not establish 10-year predictive performance. Validation was internal, and the exploratory results require external validation. The continuous AI outputs are not diagnoses. The study did not establish thresholds for clinical action, test whether AI-guided prevention improves outcomes, or assess the cost, workflow, equity, or feasibility of targeted echocardiography.",
+    "claims": [
+      {
+        "claim": "This was a prospective community cohort analysis of protocol echocardiograms in participants without clinical heart failure.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The present analysis included participants who underwent protocol-driven transthoracic echocardiography at the sixth examination (2016 to 2018) and who were free of clinical HF (consent group HMB)."
+      },
+      {
+        "claim": "The analysis included 2,656 participants with a mean age of 73.6 years; 50 developed heart failure over a median of 3.6 years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among 2656 participants (mean age, 73.6 ± 8.4 years; 53.4 % women; 24.7 % Black and 21.2 % Hispanic), 50 incident HF events occurred over a median follow-up of 3.6 years."
+      },
+      {
+        "claim": "PREVENT-HF alone had a C-statistic of 0.747. All ten individual additions improved discrimination after multiple-comparison correction, with gains of 1.4 to 7.9 percentage points and overlapping confidence intervals.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "PREVENT-HF alone discriminated incident HF with a C-statistic of 0.747, and the median predicted 10-year HF risk was 12.7 % (interquartile range, 6.9 % to 21.1 %). All ten analyzed PanEcho phenotypes improved discrimination beyond PREVENT-HF, with ΔC ranging from 1.4 percentage points (95 % CI, 0.2 to 2.6) for aortic stenosis to 7.9 (3.6 to 11.8) for LA dilation and overlapping confidence intervals across phenotypes ( Fig. 1 B ). Estimates were stable on internal validation, with optimism-corrected values closely approximating the apparent values, and all ten improvements remained significant after Benjamini-Hochberg correction (q < 0.05)."
+      },
+      {
+        "claim": "Observed four-year heart failure incidence was 4.0% to 4.8% in the highest predicted-risk third and 0.3% to 0.5% in the lowest third.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "observed 4-year cumulative incidence of HF ranging from 4.0 % to 4.8 % in the highest tertile of predicted risk and from 0.3 % to 0.5 % in the lowest tertile"
+      },
+      {
+        "claim": "No phenotype-by-sex interaction for incident heart failure remained significant after multiple-comparison correction; no phenotype improved discrimination for non-cardiovascular death.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Finally, in sex-stratified analyses, each phenotype was associated with incident HF in both men (n = 23 events) and women (n = 27 events), with no significant interaction terms after accounting for multiple comparisons ( Fig. 1 C ). For the negative control outcome of non-cardiovascular death (111 events), no phenotype improved discrimination."
+      },
+      {
+        "claim": "PanEcho phenotype scores are probabilities, not diagnoses, and no threshold for clinical action was established.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Of note, each phenotype is a continuous model-estimated probability rather than a binary diagnosis. How a given probability should translate into clinical action, including any threshold for intervention, has not been established and will require dedicated study."
+      },
+      {
+        "claim": "The findings concern echocardiograms already performed and do not support population-wide screening.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Our findings do not support population-wide echocardiographic screening. Rather, when an echocardiogram has already been performed, an open-source model may extract information on HF risk that current clinical equations do not capture."
+      },
+      {
+        "claim": "Few events and short follow-up limit the exploratory analysis; benefit from AI-guided prevention was not tested, and external validation is needed.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "First, the limited number of incident events prevents the fitting of a robust multivariable model. Second, imaging came from a single examination and follow-up was short, limiting risk estimation to a 4-year horizon. Third, from a practical standpoint, our study does not define fixed thresholds for the phenotype probabilities, does not test whether AI-guided prevention improves outcomes, and does not address the cost, workflow, equity, or feasibility of targeted echocardiography in preventive care. These analyses are exploratory, should be regarded as hypothesis-generating, and require external validation."
+      }
+    ],
+    "pmcid": "PMC13930937",
+    "doi": "10.1016/j.ajpc.2026.102570",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13930940": {
+    "sourceHash": "d604cecbf16798ff195b9a22445be5bc0eb22728d985fb91763d1cf6114940c2",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:03:29.391407+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:03:29.391418+00:00",
+    "transcript": "data/transcripts/PMC13930940-d604cecbf16798ff-2318d9af.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264652",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a prospective observational study of 71,968 U.S. Veterans without cardiovascular disease at baseline, researchers documented 1,161 premature major cardiovascular events over about five years. The outcome included nonfatal heart attack, nonfatal stroke, or cardiovascular death before age 55 in males or 65 in females. Veterans meeting 7–8 of eight low-risk lifestyle criteria had a 63% lower adjusted hazard than those meeting 0–2 (hazard ratio 0.37, 95% confidence interval 0.27–0.52). The hazard declined as scores rose. Each component outcome showed a similar pattern, but only five cardiovascular deaths occurred in the highest-scoring group, making that estimate uncertain. This study cannot establish that changing the score would prevent events. Some factors were self-reported, changes over time were not assessed, and findings from Veterans with complete data may not generalize to other populations.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nThe study is titled Lifestyle factors and the incidence of premature major adverse cardiovascular events in the VA Million Veteran Program, by Xuan-Mai T. Nguyen and colleagues. The researchers asked whether Veterans with more low-risk lifestyle factors were less likely to have a major cardiovascular event at a younger age.\n\nThis was a prospective observational study, not a trial. It followed seventy-one thousand nine hundred sixty-eight United States Veterans who had no cardiovascular disease at the start and had complete data on all eight factors. The researchers linked survey responses with health records. Participants received one point for each criterion they met: higher diet quality, adequate leisure-time physical activity, never smoking, no binge-level drinking, no diagnosis of opioid use disorder, seven to nine hours of sleep, low scores on anxiety and depression screens as a proxy for stress management, and positive social support.\n\nThe main outcome was a nonfatal heart attack, nonfatal stroke, or cardiovascular death before age fifty-five in males or sixty-five in females. Over about five years of follow-up on average, researchers documented one thousand one hundred sixty-one premature events. After adjustment for demographic factors, body mass index, and existing health conditions, among other variables, Veterans with seven or eight factors had a sixty-three percent lower hazard of a premature event than those with zero to two. The adjusted hazard ratio was zero point three seven, with a ninety-five percent confidence interval from zero point two seven to zero point five two. The hazard declined as the score rose.\n\nIn separate analyses, the highest-scoring group also had lower estimated hazards of heart attack, stroke, and cardiovascular death than the lowest-scoring group. Only five cardiovascular deaths occurred in the highest-scoring group, so that estimate is less precise. When all eight factors were analyzed together, higher diet quality, never smoking, no opioid use disorder diagnosis, and positive social support remained statistically associated with a lower hazard. Physical activity, sleep duration, drinking, and the stress measure did not show clear independent associations in that model.\n\nThe study cannot tell us whether changing these factors would prevent events. Some measures were self-reported, and researchers did not track changes in the factors over time or measure sleep quality. The findings may not apply beyond Veterans with complete data in this study. The clinical relevance is that the association with early cardiovascular events extended to a score that included social support and substance use measures, not just diet and exercise. The authors call for intervention studies to test whether supporting a low-risk lifestyle can reduce early events.\n\nFor details on how the score was constructed and how the results were analyzed, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The observational design cannot establish causation; residual confounding and reverse causation remain possible. Some exposures were self-reported, the score weighted all eight factors equally, and the study did not assess lifestyle changes over time or sleep quality. Anxiety and depression screening scores were proxies for stress management, not direct measures of it. The Veteran-only sample and complete-data requirement limit generalizability, and diagnoses made outside VA care may have been missed. Mean follow-up was about five years. The highest-scoring group had just 43 composite events and five cardiovascular deaths, limiting the precision of those estimates.",
+    "claims": [
+      {
+        "claim": "The prospective observational analysis included 71,968 Million Veteran Program participants free of cardiovascular disease at baseline and with data on all eight factors.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "those with CVD at baseline, missing data on any of the eight lifestyle factors, or other exclusion criteria detailed in Figure A.1 were excluded, leaving 71,968 participants."
+      },
+      {
+        "claim": "The primary composite comprised nonfatal heart attack, nonfatal stroke, or cardiovascular death before age 55 in males or 65 in females.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Premature MACE was defined as nonfatal stroke, nonfatal myocardial infarction (MI), or CVD death before age 55 in males or 65 in females."
+      },
+      {
+        "claim": "During an average of five years, 1,161 premature major cardiovascular events were recorded.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "During a mean follow-up of 5 years (358,835 person-years), we documented 1,161 incident premature MACE events"
+      },
+      {
+        "claim": "The association was graded. For 7–8 versus 0–2 factors, the adjusted hazard ratio for the composite was 0.37 (95% CI 0.27–0.52), and point estimates were also lower for each component.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "After multivariable adjustment, higher low-risk lifestyle scores were associated with lower risk of premature MACE [hazard ratio (HR) comparing 7–8 versus 0–2 factors = 0.37; 95% confidence interval (CI): 0.27–0.52; P trend <0.0001], MI [HR 0.45; 95% CI: 0.27–0.75], stroke [HR 0.54; 95% CI: 0.33–0.87], and CVD death [HR 0.18; 95% CI: 0.07–0.46]."
+      },
+      {
+        "claim": "After mutual adjustment, diet, never smoking, absence of diagnosed opioid use disorder, and social support remained statistically associated with the composite; the other four factors did not show clear independent associations.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After further adjusting for all lifestyle factors simultaneously, healthy diet [HR = 0.87 (95% CI: 0.74–0.96)], not smoking [HR = 0.80 (95% CI: 0.70–0.91)], absence of OUD [HR = 0.61 (95% CI: 0.49–0.76)], and positive social connection and support [HR = 0.88 (95% CI: 0.77-0.99)] remained significant"
+      },
+      {
+        "claim": "Few events in the highest-scoring group limited precision, particularly for cardiovascular death.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The HRs for the 7–8 group, particularly for CVD mortality, may be unstable because this category had few events (43 total MACE and 5 CVD deaths)."
+      },
+      {
+        "claim": "The Veteran population and use of self-reported measures limit interpretation.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Limitations include reliance on a Veteran population, which may differ from the general population and limit generalizability. Use of self-reported data may introduce misclassification."
+      },
+      {
+        "claim": "The study did not assess changes in lifestyle factors over time or sleep quality.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Finally, we did not assess changes in lifestyle factors over time or sleep quality."
+      }
+    ],
+    "pmcid": "PMC13930940",
+    "doi": "10.1016/j.ajpc.2026.102586",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
