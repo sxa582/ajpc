@@ -5792,5 +5792,67 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930939": {
+    "sourceHash": "8baad681ba922516a04b8901a63e81f8512a547c76f0df9f1cc28f561c9cc20d",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:19:10.915789+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:19:10.915800+00:00",
+    "transcript": "data/transcripts/PMC13930939-8baad681ba922516-9aafaa57.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264660",
+    "summary": "This systematic review included 30 studies: 20 observational studies and 10 intervention studies. In some observational studies, beta-blocker use was associated with a weaker link between fine-particle pollution and heart failure readmission, and statin use with a weaker link between fine-particle pollution and cardiovascular death. Some formal interaction tests supported these findings, but most studies did not directly test whether the pollution association differed between users and nonusers. Beta-blocker findings for heart rate variability were mixed, and evidence for ACE inhibitors and angiotensin receptor blockers was inconclusive. Fish oil showed more consistent findings for inflammatory markers than for vascular or heart rhythm measures. Vitamin C findings were mixed; one small trial found greater blood vessel narrowing with vitamin C combined with N-acetylcysteine, not vitamin C alone. Study differences prevented pooling, and the observational drug evidence cannot establish causation. The review does not support starting any of these interventions solely for air pollution protection.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday we’re discussing “Pharmacological interventions and dietary supplements to mitigate the adverse cardiovascular effects of air pollution: A systematic review,” by Adam Wondmieneh Belay and colleagues. The question was whether medicines or supplements can lessen the harmful effects of air pollution on the heart and blood vessels.\n\nThe review included thirty studies in adults, ranging from healthy volunteers to people with heart failure or other cardiovascular conditions. Twenty studies were observational and ten tested interventions. The reviewers examined clinical outcomes such as heart failure admissions, stroke, and cardiovascular death, as well as blood pressure, heart rate variability, and markers of inflammation. Studies differed too much to combine their results statistically.\n\nTwo observational studies found a weaker link between fine-particle pollution and heart failure readmission among people taking beta-blockers. One directly tested whether the association with daily readmission counts differed between users and nonusers. It did, with an interaction p value of zero point zero one one. The other study did not report a formal interaction test. Findings for heart rate variability were mixed.\n\nA large Canadian study found a weaker link between long-term fine-particle exposure and cardiovascular death among statin users than nonusers. The ratio of the pollution-associated odds ratios, comparing nonusers with users, was one point zero three three. The interaction was statistically significant on both additive and multiplicative scales. But two other studies found no statistically significant difference between statin users and nonusers in the association of fine-particle exposure with heart attack or cardiovascular events, respectively. The review did not specify the interaction scales for those null results. Evidence for angiotensin-converting enzyme inhibitors and angiotensin receptor blockers was inconsistent.\n\nFish oil was linked to smaller changes in some inflammatory markers, but effects on blood vessel function and heart rate variability were mixed. Vitamin C was linked to lower blood pressure in one study but did not blunt the blood pressure rise in another. One small diesel exhaust study found greater artery narrowing with vitamin C combined with N-acetylcysteine than with placebo. That result does not establish harm from vitamin C alone.\n\nThe prescription drug evidence was observational, so differences between users and nonusers could account for the findings. Most studies did not formally test whether the pollution association differed between groups. Many trials were small and short, and mostly enrolled healthy participants.\n\nThe review does not support starting these drugs or supplements solely for pollution protection. Statins and beta-blockers remain treatments for their established cardiovascular indications, and reducing emissions and exposure remains the main prevention strategy. For the full analysis, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Differences in pollutants, exposure measurements, interventions, study methods, and outcomes prevented meta-analysis. Most studies reported subgroup estimates without formally testing whether the pollution association differed by treatment. All studies of prescription medications were observational and vulnerable to confounding by indication, healthy-adherer bias, and misclassification when medication use was measured only at baseline. Many trials were small, short, and conducted in healthy participants, limiting their relevance to long-term exposure in high-risk groups. Most studies were conducted in high-income countries, and the review included only English-language publications.",
+    "claims": [
+      {
+        "claim": "The review included 30 studies: 10 interventional and 20 observational.",
+        "sourceSection": "section-17",
+        "evidenceQuote": "This study included 10 interventional and 20 observational studies, published from 2002 to 2025"
+      },
+      {
+        "claim": "One observational study found a statistically significant interaction between fine-particle pollution and beta-blocker use for readmission counts, with a stronger association among nonusers.",
+        "sourceSection": "section-24",
+        "evidenceQuote": "One study reported a statistically significant interaction between beta-blocker use and PM 2.5 for readmission count (p-interaction = 0.011), with a stronger PM 2.5 -readmission association among non-users [39]."
+      },
+      {
+        "claim": "In a Canadian case-control study, the association between fine-particle pollution and cardiovascular mortality was weaker among statin users, with statistically significant interaction on both scales.",
+        "sourceSection": "section-25",
+        "evidenceQuote": "with significant interaction on both multiplicative (ratio of ORs = 1.033, 95% CI: 1.019, 1.047) and additive scales (RERI = 0.039, 95% CI: 0.025, 0.050)."
+      },
+      {
+        "claim": "Two other studies found no statistically significant interaction between statin use and fine-particle exposure for myocardial infarction or cardiovascular events.",
+        "sourceSection": "section-25",
+        "evidenceQuote": "two retrospective cohort studies found no statistically significant interaction between statin use and PM 2.5 exposure for myocardial infarction or cardiovascular disease events"
+      },
+      {
+        "claim": "The limited observational evidence does not establish whether ACE inhibitors or angiotensin receptor blockers reduce pollution-related cardiovascular effects.",
+        "sourceSection": "section-32",
+        "evidenceQuote": "the available evidence is insufficient to draw firm conclusions about whether ACE inhibitors or ARBs attenuate the cardiovascular effects of air pollution."
+      },
+      {
+        "claim": "Fish oil findings were more consistent for inflammatory markers than for vascular, lipid, or autonomic outcomes.",
+        "sourceSection": "section-31",
+        "evidenceQuote": "Findings for fish-oil (omega-3 PUFA) supplementation were relatively consistent in showing smaller air pollution-related inflammatory changes, but inconsistent for vascular, lipid, and autonomic outcomes."
+      },
+      {
+        "claim": "Vitamin C findings were mixed. The increased artery narrowing reported in one small study occurred with vitamin C plus N-acetylcysteine and cannot be attributed to vitamin C alone.",
+        "sourceSection": "section-31",
+        "evidenceQuote": "This adverse-direction finding derives from a single small study ( n = 21) of a combined antioxidant regimen rather than vitamin C alone"
+      },
+      {
+        "claim": "The review does not support starting statins, beta-blockers, fish oil, or vitamin C solely to protect against air pollution.",
+        "sourceSection": "section-34",
+        "evidenceQuote": "Therefore, current evidence does not establish air pollution exposure as an indication to initiate statins, beta-blockers, fish oil supplements, or vitamin C."
+      }
+    ],
+    "pmcid": "PMC13930939",
+    "doi": "10.1016/j.ajpc.2026.101840",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
