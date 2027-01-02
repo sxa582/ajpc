@@ -4422,5 +4422,126 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13931141": {
+    "sourceHash": "791dac20c86b95d51cf04c73c7cdf25e3d1f355983f2bc2f607a96c38e3a2f72",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:41:41.308309+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:41:41.308321+00:00",
+    "transcript": "data/transcripts/PMC13931141-791dac20c86b95d5-d2a23d1a.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264781",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a randomized crossover pilot, 16 insufficiently active adults with cardiovascular risk factors but no established cardiovascular disease completed cycling tests with either an immersive virtual reality simulation or a live forward-facing video in the same headset. Both primary outcomes favored virtual reality numerically, but neither met the prespecified significance threshold in the primary analysis: peak oxygen uptake was 0.66 mL/kg/min higher and enjoyment was 0.68 points higher on a seven-point scale (both P = 0.06). A separate ordinal analysis found higher odds of a higher enjoyment rating, but the estimate was imprecise. Peak heart rate, a secondary outcome, was 4.1 beats per minute higher. An exploratory analysis suggested a larger peak oxygen uptake response in participants with lower baseline fitness (interaction P = 0.06, below the pilot’s exploratory threshold of 0.10 but not 0.05). The small sample and short-term testing make these findings preliminary; they do not establish lasting gains in exercise adherence, fitness, or clinical outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Immersive virtual reality exercise in adults at risk for cardiovascular disease: A randomized crossover pilot study,” by Vinayak Subramanian and colleagues. The researchers asked whether immersive virtual reality could make exercise more enjoyable or improve performance during a cycling test.\n\nSixteen adults completed the study. They averaged sixty three years of age, got less than one hundred fifty minutes of physical activity per week, and had at least one risk factor for heart failure but no existing cardiovascular disease. Each person cycled under both conditions, in randomized order. They wore the same headset for an immersive countryside simulation and for a live forward facing video that served as the control.\n\nThe two primary outcomes were peak oxygen uptake and enjoyment. Compared with the control, peak oxygen uptake was zero point six six milliliters per kilogram per minute higher with virtual reality. Enjoyment was zero point six eight points higher on a seven point scale. Both confidence intervals included zero, and both P values were zero point zero six, above the prespecified threshold of zero point zero five. A separate analysis that treated enjoyment ratings as ordered categories found about eleven times the odds of a higher rating with virtual reality than with the control, but the confidence interval was wide.\n\nAmong the secondary outcomes, peak heart rate was four point one beats per minute higher with virtual reality. Peak workload and the amount of blood pumped per heartbeat during exercise were numerically higher, but neither difference was statistically significant. Measures of heart contraction and relaxation did not differ significantly.\n\nIn an exploratory analysis, low fitness meant peak oxygen uptake in the control condition was at or below eighty percent of predicted. The virtual reality minus control difference in peak oxygen uptake was an increase of one point one nine milliliters per kilogram per minute in that group and a decrease of zero point two three in the normal fitness group. The interaction tested whether those absolute differences differed between groups. Its P value of zero point zero six met the pilot’s exploratory cutoff of zero point one zero, but not the usual study threshold.\n\nThe study showed that immersive cycling was feasible during testing. But the sample was small, especially for subgroup comparisons, and the researchers did not directly measure perceived effort, immersion, or distraction. The results can help guide larger trials, but they do not tell us whether virtual reality helps people stick with exercise, improves fitness over time, or leads to better clinical outcomes. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This 16-person pilot had limited power, particularly for subgroup and carryover analyses. The fitness interaction was exploratory, and the ordinal enjoyment estimate had a wide confidence interval. The study did not directly measure perceived exertion, immersion, or distraction. It evaluated short-term responses during testing, not sustained exercise adherence, cardiorespiratory fitness gains, or clinical outcomes.",
+    "claims": [
+      {
+        "claim": "Participants completed testing with both live headset video and immersive cycling in a randomized crossover design.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "using a headset with live front-facing video (control) and a fully immersive cycling simulation (VR) ( Fig. 1 ) in a randomized crossover design."
+      },
+      {
+        "claim": "Sixteen participants completed all visits, with eight assigned to each testing order.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Sixteen participants completed all visits (VR first [n=8]; Control first [n=8])."
+      },
+      {
+        "claim": "Peak oxygen uptake was 0.66 mL/kg/min higher with immersive virtual reality than with control, but the confidence interval included zero and P was 0.06.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "VO 2peak was numerically higher with VR than control (VR vs. Control: +0.66 mL/kg/min [95% CI: -0.03 to 1.35]; P =0.06)"
+      },
+      {
+        "claim": "The primary enjoyment score comparison did not reach statistical significance. A separate ordinal analysis found higher odds of a higher rating, with a wide confidence interval.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "PACES score was also numerically higher with VR (VR vs. Control: +0.68 points [95% CI: -0.03 to 1.39]; P =0.06), and in the ordinal analysis VR was associated with higher odds of a higher PACES score (OR: 11.2 [95% CI: 1.3 to 92.2]; P =0.03)."
+      },
+      {
+        "claim": "Peak heart rate was 4.1 beats per minute higher with virtual reality than with control, while peak workload was numerically higher but not statistically significant.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Peak heart rate was higher with VR (VR vs. Control: +4.1 bpm [95% CI: 1.6 to 6.6]; P =0.004), and peak workload was numerically higher (VR vs. Control: +4.4 W [95% CI: -0.70 to 9.6]; P =0.08)."
+      },
+      {
+        "claim": "Exercise stroke volume was numerically higher with virtual reality, but the difference was not statistically significant; systolic and diastolic function also did not differ significantly.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Exercise stroke volume was numerically higher with VR (VR vs. Control: +4.6 mL [95% CI: -0.44 to 9.7]; P =0.07), with no significant differences in systolic or diastolic function."
+      },
+      {
+        "claim": "The exploratory virtual reality minus control difference in peak oxygen uptake was +1.19 mL/kg/min in the low-fitness group and −0.23 mL/kg/min in the normal-fitness group, with an interaction P value of 0.06.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In exploratory analysis, the effect of VR on VO 2peak was larger among participants with low (≤80% predicted) baseline fitness (VR vs. Control: +1.19 mL/kg/min [95% CI: 0.35 to 2.03]) than among those with normal fitness (VR vs. Control: -0.23 mL/kg/min [95% CI: -1.36 to 0.89]; P interaction =0.06)."
+      },
+      {
+        "claim": "Immersive virtual reality exercise was feasible in this pilot among adults at risk for cardiovascular disease.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In this randomized crossover pilot study, immersive VR exercise was feasible in adults at risk for cardiovascular disease."
+      }
+    ],
+    "pmcid": "PMC13931141",
+    "doi": "10.1016/j.ajpc.2026.102606",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931166": {
+    "sourceHash": "e29d71bba6b09ec9c4fca4e6318a12ef65949a61d6e99119f34587213ba01acc",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:43:25.444614+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:43:25.444627+00:00",
+    "transcript": "data/transcripts/PMC13931166-e29d71bba6b09ec9-4f83cc6b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264821",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a voluntary survey of 108 attending cardiologists, half believed standard cardiovascular risk scores overestimate risk in athletes, and 19% said high fitness influenced whether they started lipid-lowering therapy at borderline risk. In a hypothetical case involving an asymptomatic competitive athlete already started on a statin, 51% recommended further evaluation for ischemia or coronary anatomy at a coronary calcium score of 310, compared with 74% when the score was 1,012. Recommendations varied by region at both scores and by subspecialty at the higher score. In a separate hypothetical case, 83% recommended revascularization for an asymptomatic marathoner with severe coronary narrowing and exercise-induced ischemia if she continued competing. The convenience sample, unknown response rate, small subgroups, and multiple comparisons limit interpretation. These findings describe clinicians’ beliefs and stated choices, not actual practice or the effects of testing or treatment.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s brief report is titled “Clinical practice variation in recommendations for cardiovascular disease prevention for athletes,” by Bradley J. Petek and colleagues.\n\nThe authors asked how cardiologists approach cardiovascular prevention in athletes and where their recommendations differ. They distributed an online survey through professional and personal networks and at meetings. One hundred eight attending cardiologists completed it, including fifty-one sports cardiologists and twenty-nine preventive cardiologists. Most respondents were from North America or Europe. The study measured beliefs and stated clinical choices, not patient outcomes.\n\nHalf believed that current cardiovascular risk scores overestimate risk in athletes. Nineteen percent said high fitness influenced whether they started cholesterol-lowering treatment in patients at borderline risk. Neither response differed significantly by region or subspecialty. Thirty-one percent believed statins increase the risk of serious muscle injury in athletes. On exercise, fifty-four percent agreed that high-volume training contributes to coronary artery disease independently of traditional risk factors, but only five percent said they would advise reducing training to slow plaque progression. These responses describe what clinicians believed or would recommend, not what the study established about statins or exercise.\n\nOne hypothetical case described an asymptomatic fifty-eight-year-old male competitive athlete with borderline cardiovascular risk who had already started a statin. At a coronary artery calcium score of three hundred ten, fifty-one percent recommended additional testing to assess blood flow or coronary anatomy. That was seventy-two percent in Europe versus forty-one percent in North America, with no significant difference by subspecialty. When the calcium score rose to one thousand twelve in the same case, seventy-four percent recommended more testing. At that score, ninety-one percent in Europe and sixty-seven percent in North America favored testing, as did eighty percent of sports cardiologists versus fifty-five percent of preventive cardiologists.\n\nIn a separate case, an asymptomatic competitive marathoner had severe narrowing of the right coronary artery and evidence of reduced blood flow at peak exercise. If she continued competing, eighty-three percent recommended a procedure to restore blood flow. Sports cardiologists were more likely than preventive cardiologists to recommend it, while the regional difference was not statistically significant.\n\nThe survey shows where these cardiologists differed, but it cannot tell us which choices improve outcomes for athletes. Participation was voluntary, and the authors could not calculate a response rate. Small subgroups and multiple comparisons limit how broadly the findings apply, and answers to hypothetical cases may not reflect actual care. The authors call for studies of patient outcomes to better inform prevention and treatment in athletes. For the full case descriptions and the authors’ discussion of the evidence, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The voluntary convenience sample was recruited through overlapping networks and meetings, so the response rate could not be calculated and selection bias limits generalizability. Small subgroups and multiple comparisons warrant caution when interpreting regional and subspecialty differences. Responses to hypothetical scenarios may not reflect actual care. The survey did not assess shared decision-making strategies or measure patient outcomes.",
+    "claims": [
+      {
+        "claim": "The survey included 108 physicians, with sports and preventive cardiologists the two largest subspecialty groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A total of 108 physicians completed the survey, including 51/108 (47%) self-identified sports cardiologists, 29/108 (27%) preventive cardiologists, 15/108 (14%) general cardiologists, and 13/108 (12%) other cardiology specialists."
+      },
+      {
+        "claim": "Half believed current cardiovascular risk scores overestimate risk in athletes, and 19% said high fitness influenced treatment initiation at borderline risk. Neither response differed significantly by geography or subspecialty.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In the current survey, 54/108 (50%) respondents believed that contemporary CV risk scores overestimate risk in athletes; this response did not differ significantly by geographical location or cardiology subspecialty. In addition, 20/108 respondents (19%) reported that high fitness levels influenced decisions to initiate lipid-lowering therapy (LLT) for patients with borderline risk, again without significant differences by geography or subspecialty."
+      },
+      {
+        "claim": "Thirty-one percent believed statins increase the risk of rhabdomyolysis or clinically significant muscle injury in athletes.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "A sizable minority (33/108, 31%) believed that statins increase the risk of rhabdomyolysis or clinically significant muscle injury in athletes."
+      },
+      {
+        "claim": "Fifty-four percent agreed or strongly agreed that high-volume exercise contributes to atherosclerotic coronary disease independently of traditional risk factors, but only 5% said they would advise reducing training to slow atherosclerosis progression.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "Respondents were asked whether they believed that high-volume exercise contributes to atherosclerotic CAD independent of traditional CV risk factors. A majority (58/108, 54%) agreed or strongly agreed, 26/108 (24%) were neutral, and 24/108 (22%) disagreed or strongly disagreed ( Fig. 1 ) without significant differences by geography or subspecialty. Five of 108 respondents (5%) reported that they would counsel an athlete to reduce exercise training to slow atherosclerosis progression."
+      },
+      {
+        "claim": "At a coronary calcium score of 310, 51% recommended further ischemic or anatomic evaluation. Recommendations differed between Europe and North America but not significantly by subspecialty.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "In a hypothetical scenario involving a 58-year-old male asymptomatic competitive athlete with borderline CV risk score and CAC score of 310 (88 th percentile) after statin therapy was initiated, 55/108 respondents (51%) reported that they would perform additional ischemic or anatomic evaluation. Recommendations differed significantly by geography (41% North America vs. 72% Europe, P < 0.01) but not by subspecialty."
+      },
+      {
+        "claim": "At a coronary calcium score of 1,012 in the same case, 74% recommended further evaluation, with significant differences between Europe and North America and between sports and preventive cardiologists.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "When the same scenario was modified to include a CAC score of 1012 (99 th percentile), a larger proportion of respondents (80/108, 74%) indicated that they would perform additional ischemic or anatomic evaluation, with significant differences by both geography (67% North America vs. 91% Europe, P = 0.02) and subspecialty (80% sports cardiology vs. 55% preventive cardiology, P = 0.03)."
+      },
+      {
+        "claim": "Eighty-three percent recommended revascularization if the asymptomatic marathoner continued competing. Sports cardiologists favored it more often than preventive cardiologists, with no significant difference by geography.",
+        "sourceSection": "source-body-8",
+        "evidenceQuote": "In this scenario, 90/108 respondents (83%) recommended revascularization if she continued competitive running. Recommendations did not differ by geography, but sports cardiologists were more likely than preventive cardiologists to recommend revascularization (90% vs. 69%, P = 0.04)."
+      }
+    ],
+    "pmcid": "PMC13931166",
+    "doi": "10.1016/j.ajpc.2026.102614",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
