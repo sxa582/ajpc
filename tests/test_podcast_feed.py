@@ -61,6 +61,45 @@ class PodcastFeedTests(unittest.TestCase):
         for pmcid,entry in frozen['published'].items():
             self.assertEqual(self.state['published'][pmcid],entry)
 
+    def test_immediate_mode_releases_entire_archive_and_same_day_additions(self):
+        self.release()
+        frozen = deepcopy(self.state)
+        self.cfg['releaseMode'] = 'immediate'
+        self.assertEqual(len(self.release()), 7)  # Same day as the prior launch
+        self.assertEqual(len(self.state['published']), 19)
+        for pmcid, entry in frozen['published'].items():
+            self.assertEqual(self.state['published'][pmcid], entry)
+        self.assertEqual(self.release(), [])
+        self.index['articles'].append(source(20))
+        self.recordings['PMC20'] = recording(20)
+        self.assertEqual(self.release(), ['PMC20'])  # No once-per-day gate
+        self.index['articles'].append(source(21))
+        self.recordings['PMC21'] = recording(21)
+        self.assertEqual(self.release(datetime(2027,1,3,18,tzinfo=timezone.utc)), ['PMC21'])  # Sunday
+        self.assertEqual(len({entry['episode'] for entry in self.state['published'].values()}), 21)
+
+    def test_immediate_mode_validates_every_candidate_and_retries_failed_streams(self):
+        self.cfg['releaseMode'] = 'immediate'
+        # Include a backlog larger than the old cap, a stale record, and a failed stream.
+        self.index['articles'].extend(source(i) for i in range(20, 61))
+        self.recordings.update({f'PMC{i}': recording(i) for i in range(20, 61)})
+        self.recordings['PMC3']['sourceHash'] = 'c'*64
+        selected = self.release(verify=lambda rec: rec['releaseAssetId'] != 4)
+        self.assertEqual(len(selected), 58)
+        self.assertNotIn('PMC3', self.state['published'])
+        self.assertNotIn('PMC4', self.state['published'])
+        self.assertEqual(self.release(), ['PMC4'])
+        root = ET.fromstring(render_feed('https://ajpcardio.com',self.cfg,self.index,self.recordings,self.state))
+        items = root.findall('./channel/item')
+        self.assertEqual(len(items), 59)
+        self.assertEqual(len({i.findtext('guid') for i in items}), 59)
+        self.assertEqual(len({i.find('enclosure').get('url') for i in items}), 59)
+
+    def test_invalid_publication_mode_is_rejected(self):
+        self.cfg['releaseMode'] = 'unknown'
+        with self.assertRaisesRegex(ValueError, 'publication mode'):
+            validate_config(self.cfg)
+
     def test_feed_has_valid_xml_episode_metadata_and_unique_enclosures(self):
         self.release()
         raw = render_feed('https://ajpcardio.com',self.cfg,self.index,self.recordings,self.state)

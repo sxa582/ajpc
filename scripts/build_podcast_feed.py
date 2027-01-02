@@ -4,6 +4,7 @@ No generation, media upload, external account, or API spending occurs here.
 import argparse
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -52,6 +53,8 @@ def eligible(article, recording):
 
 
 def validate_config(config):
+    if config.get('releaseMode', 'scheduled') not in ('scheduled', 'immediate'):
+        raise ValueError('Invalid podcast publication mode')
     if (not 1 <= config['launchCount'] <= 15 or len(config['releaseWeekdays']) != len(set(config['releaseWeekdays']))
             or not 3 <= len(config['releaseWeekdays']) <= 5 or any(day not in range(7) for day in config['releaseWeekdays'])):
         raise ValueError('Invalid launch or publication cadence')
@@ -92,16 +95,17 @@ def ranked_candidates(index, recordings):
 
 
 def select_new(index, recordings, state, config, now, verify):
-    """The first successful run launches 12 episodes, then four distinct UTC days weekly."""
+    """Release all eligible media immediately, or use the legacy scheduled mode."""
     validate_config(config)
     if now.tzinfo is None:
         raise ValueError('Use a timezone-aware release timestamp')
     today = now.astimezone(timezone.utc).date().isoformat()
     published = state['published']
-    if state.get('lastReleaseDay') == today:
+    immediate = config.get('releaseMode', 'scheduled') == 'immediate'
+    if not immediate and state.get('lastReleaseDay') == today:
         return []
     launch = not published
-    if not launch and now.astimezone(timezone.utc).weekday() not in config['releaseWeekdays']:
+    if not immediate and not launch and now.astimezone(timezone.utc).weekday() not in config['releaseWeekdays']:
         return []
     choices = ranked_candidates(index, recordings)
     by_id = {a['pmcid']: a for a in choices}
@@ -110,30 +114,53 @@ def select_new(index, recordings, state, config, now, verify):
     selected = []
     seen = set(published)
     used_audio = {recordings[i]['audio'] for i in published if i in recordings and recordings[i].get('audio')}
-    checked = 0
-    for article in preferred + choices:
-        pmcid = article['pmcid']
-        if pmcid in seen:
-            continue
-        seen.add(pmcid)
-        audio = recordings[pmcid]['audio']
-        if audio in used_audio:
-            continue
-        if checked >= expected + 8:
-            break
-        checked += 1
-        if not verify(recordings[pmcid]):
-            print(f'{pmcid}: streaming preflight failed; not released')
-            continue
-        selected.append(pmcid)
-        used_audio.add(audio)
-        if len(selected) == expected:
-            break
-    if launch and len(selected) < expected:
-        raise RuntimeError(f'Launch requires {expected} streaming-validated recordings, found {len(selected)}')
+    if immediate:
+        # Preflight every distinct, current, previously unpublished recording.
+        # Bounded concurrency keeps a large archive release efficient without
+        # changing the streaming validation or the deterministic episode order.
+        pending = []
+        for article in preferred + choices:
+            pmcid = article['pmcid']
+            if pmcid in seen:
+                continue
+            seen.add(pmcid)
+            audio = recordings[pmcid]['audio']
+            if audio in used_audio:
+                continue
+            used_audio.add(audio)
+            pending.append(pmcid)
+        if pending:
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                for pmcid, passed in zip(pending, pool.map(verify, (recordings[i] for i in pending))):
+                    if passed:
+                        selected.append(pmcid)
+                    else:
+                        print(f'{pmcid}: streaming preflight failed; not released')
+    else:
+        checked = 0
+        for article in preferred + choices:
+            pmcid = article['pmcid']
+            if pmcid in seen:
+                continue
+            seen.add(pmcid)
+            audio = recordings[pmcid]['audio']
+            if audio in used_audio:
+                continue
+            if checked >= expected + 8:
+                break
+            checked += 1
+            if not verify(recordings[pmcid]):
+                print(f'{pmcid}: streaming preflight failed; not released')
+                continue
+            selected.append(pmcid)
+            used_audio.add(audio)
+            if len(selected) == expected:
+                break
+        if launch and len(selected) < expected:
+            raise RuntimeError(f'Launch requires {expected} streaming-validated recordings, found {len(selected)}')
     if selected:
         state['lastReleaseDay'] = today
-        # The preferred first selection is the latest item at launch; dates stay stable thereafter.
+        # Keep the selection order in the feed; existing episode dates stay stable.
         next_number = max((entry['episode'] for entry in published.values()), default=0)
         for offset, pmcid in enumerate(reversed(selected)):
             next_number += 1

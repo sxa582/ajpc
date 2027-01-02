@@ -6,13 +6,15 @@ on:
     branches: [main]
     paths:
       - 'config/podcast-feed.json'
+      - 'data/podcasts.json'
+      - 'data/articles.json'
       - 'scripts/build_podcast_feed.py'
       - 'assets/podcast-cover-2027.jpg'
       - '.github/workflows/publish-podcast.yml'
   schedule:
     - cron: '41 15,21 * * *'
   workflow_run:
-    workflows: ['Generate checked AJPC briefings', 'Sync AJPC articles from PMC']
+    workflows: ['Generate checked AJPC briefings', 'Sync AJPC articles from PMC', 'Sync briefing release']
     types: [completed]
 
 permissions:
