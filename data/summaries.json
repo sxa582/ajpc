@@ -5854,5 +5854,68 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914445": {
+    "sourceHash": "91c33a31a70b5964db02b7e1ef76d6f49687614e12af0d1c739e62a1fc7c0b01",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T17:24:26.701288+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T17:24:26.701302+00:00",
+    "transcript": "data/transcripts/PMC13914445-91c33a31a70b5964-2abc5f1f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed:43248773",
+    "permissionBasis": "owner-instruction",
+    "summary": "Batinica and colleagues developed three models that combine electrocardiogram data with age and sex to predict a first atherosclerotic cardiovascular disease event. They trained the models at Yale New Haven Health System and tested them in a held-out Yale sample and cohorts in Brazil and the United Kingdom. The 12-lead model ranked risk similarly to PREVENT in Yale patients with complete data and in the UK Biobank, but less well in ELSA-Brasil. Both approaches overestimated 10-year risk in the external cohorts. The 12-lead score remained associated with events after adjustment for PREVENT, but adding it did not significantly improve discrimination. In a Yale simulation, a threshold set at 4% precision over five years flagged about 9% of eligible adults without a calculable PREVENT score, assuming single-lead recordings could be collected when no clinical electrocardiogram was available. The single-lead model was tested on clinical recordings, not wearable recordings. The study did not establish whether model-guided screening improves care or outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Development and multinational validation of artificial intelligence-enabled ASCVD risk stratification using electrocardiograms,” by Bruno Batinica and colleagues. ASCVD stands for atherosclerotic cardiovascular disease. The researchers asked whether an electrocardiogram, or ECG, could help flag people for formal risk assessment when the information needed for the PREVENT risk equations is missing.\n\nThis was a model development and validation study, not a screening trial. The team developed three models using data from three hundred sixty-three thousand seven hundred eighty-eight adults at Yale New Haven Health System. Each model combined age and sex with one of three ECG inputs: a twelve-lead recording, an ECG image, or a recording from lead one. The main outcome was time to a first fatal or nonfatal heart attack or stroke. The team tested the models in a separate Yale sample and in the Brazilian Longitudinal Study of Adult Health and the UK Biobank.\n\nAmong Yale patients with complete PREVENT data, the twelve-lead model had a concordance index of zero point seven two three, compared with zero point seven two four for PREVENT. This index measures how well a model ranks risk. The twelve-lead model also ranked risk similarly to PREVENT in the UK Biobank, but performed less well in the Brazilian cohort. The image model generally performed similarly to the twelve-lead model, while the single-lead model ranked risk slightly less well in both external cohorts. All three ECG models and PREVENT overestimated ten-year risk in both external cohorts. The twelve-lead score remained associated with events after accounting for PREVENT, but adding it did not significantly improve risk ranking.\n\nIn a separate Yale simulation, only twelve point five percent of adults eligible for PREVENT had all the required data. Among eligible adults without a calculable score, the study estimated that about fifty-three percent would be flagged at a threshold designed to capture eighty percent of events over five years. A narrower threshold, set at four percent precision over five years, would flag about nine percent. At that threshold, about four in a hundred people flagged would be expected to have an event within five years. Both estimates assumed a single-lead recording could be collected for people who lacked both a calculable score and a clinical ECG.\n\nThe single-lead model was tested on clinical recordings, not on recordings from wearables. And the simulation did not show whether flagging people would lead to more formal assessments or better health outcomes. The potential role is to prioritize people for formal risk assessment rather than replace it. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Development used clinically indicated ECGs, so performance may differ in an unselected screening population. Event ascertainment varied across cohorts, and Yale relied on diagnosis and death registry codes. Yale risk-factor measurements did not always coincide with the index ECG, and complete-case comparisons with PREVENT may be biased if missing data were not random. Both the ECG models and PREVENT overestimated 10-year absolute risk in the external cohorts. The single-lead model was evaluated on clinically acquired data, not wearable recordings. Deployment was simulated in one health system and assumed single-lead recordings could be obtained where needed; neither the effect on formal assessment rates nor the effect on clinical outcomes was established prospectively.",
+    "claims": [
+      {
+        "claim": "The three models used 12-lead ECG signals, ECG images, or lead-1 signals together with age and sex to predict time to a first ASCVD event.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We incorporated age and sex information into all models via decision fusion, where the final risk was computed as a linear combination of the ECG score and age and sex."
+      },
+      {
+        "claim": "The development cohort included 363,788 people; the held-out Yale, ELSA-Brasil, and UK Biobank test cohorts included 83,917, 10,934, and 54,166 people, respectively.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "The development cohort included 363,788 individuals (median age, 57.1 [45.5–67.2] years; 52% women). The YNHHS, ELSA, and UKB test cohorts included 83,917, 10,934, and 54,166 individuals, respectively."
+      },
+      {
+        "claim": "The 12-lead model had discrimination close to PREVENT at Yale and in the UK Biobank, but lower discrimination in ELSA-Brasil; the image model generally tracked the 12-lead model, and the single-lead model performed modestly worse externally.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In the YNHHS complete case cohort, ECG-ASCVD-12 achieved a C-index of 0.723 (0.691–0.756), closely tracking the PREVENT C-index of 0.724 (0.689–0.758). Performance was also comparable in the UKB, with C-indeces of 0.684 (0.665–0.704) and 0.696 (0.678–0.714), respectively. However, ECG-ASCVD-12 was inferior in ELSA-Brasil, reaching a C-index of 0.746 (0.706–0.786) compared with 0.782 (0.746–0.817) for PREVENT."
+      },
+      {
+        "claim": "All three ECG models and PREVENT overestimated 10-year ASCVD risk in both external cohorts.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In both external cohorts, all models systematically overestimated 10-year ASCVD risk."
+      },
+      {
+        "claim": "The 12-lead score remained associated with incident ASCVD after adjustment for PREVENT, but adding it did not significantly improve the C-index.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "ECG-ASCVD-12 remained an independent predictor of incident ASCVD after adjustment for PREVENT, with a statistically significant adjusted hazard ratio in all three validation cohorts and a modest improvement in information criteria for the nested models, although the addition of ECG-ASCVD-12 to PREVENT did not produce a statistically significant improvement in C-index."
+      },
+      {
+        "claim": "In the Yale deployment sample, only 12.5% of PREVENT-eligible adults had all the required predictors in their records.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Of this PREVENT eligible population, only 12.5% had all the necessary predictor information in their EHR to calculate a PREVENT score, while a further 16.5% had a clinical ECG but insufficient information to calculate the PREVENT score"
+      },
+      {
+        "claim": "Simulated flagging among eligible adults without a calculable PREVENT score was about 53% at 80% sensitivity and about 9% at 4% precision over five years, assuming single-lead ECGs were collected when clinical ECGs were unavailable.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In a subset of the YNHHS test set with at least 5 years of follow-up, the high-sensitivity strategy (80% sensitivity threshold) resulted in screen-positive rates of 53.3–53.5% across ECG-ASCVD-12 and ECG-ASCVD-1. Therefore, if the ECG-ASCVD-12 model were run on all clinical ECGs from individuals without a computable PREVENT score, and the ECG-ASCVD-1 model were run on all individuals without either PREVENT or a clinical ECG, we estimate that 53% of individuals who have not undergone formal risk assessment but are PREVENT-eligible would flag positive. This threshold conceptually would identify a subgroup that would account for approximately 80% of all ASCVD events over 5 years, whereas only 20% would occur among those who screen negative. The high-risk strategy (4%-precision threshold) corresponded to screen-positive proportions of 8.9–9.5% across ECG-ASCVD-12 and ECG-ASCVD-1."
+      },
+      {
+        "claim": "Single-lead validation used clinical recordings rather than recordings from wearable or portable devices.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "We note that our evaluation relied on clinically acquired lead-1 ECG data rather than tracings obtained directly from wearable or portable devices."
+      }
+    ],
+    "pmcid": "PMC13914445",
+    "doi": "10.1016/j.ajpc.2026.101794",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
