@@ -4669,5 +4669,130 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13931162": {
+    "sourceHash": "75abefc3a38f4d21a67b050164758ee40d1db4f1990ff6c15b48bf0d46a6857d",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:48:25.565223+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:48:25.565236+00:00",
+    "transcript": "data/transcripts/PMC13931162-75abefc3a38f4d21-e4de6710.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264817",
+    "summary": "This observational pilot substudy of the Enzy-MagIC trial compared cardiac magnetic resonance findings in 12 male marathon finishers with persistently elevated high-sensitivity cardiac troponin T and 10 matched male finishers without persistent elevation. Late gadolinium enhancement was seen in 5 of 12 runners (41.7%) with persistent elevation and 2 of 10 controls (20%); the difference was not statistically significant (p = 0.38). At three months, enhancement persisted in 6 of the 7 runners who initially had it, including all 5 in the persistent-elevation group. That persistence is consistent with structural changes rather than transient edema, but without pre-race imaging the study cannot establish when those changes arose. The small, selected, all-male sample limits statistical power and generalizability. Initial scans occurred earlier in the persistent-elevation group than in controls (mean 8 versus 35 days), and only runners with initial enhancement were rescanned. The troponin thresholds were used to select participants for imaging, not as clinical cutoffs.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday we’re covering “Persistent cardiac troponin elevation after marathon running and cardiac magnetic resonance findings: A pilot substudy of the Enzy-MagIC trial,” by Johannes Scherr and colleagues.\n\nCardiac troponin often rises after strenuous endurance exercise and usually falls within a day or two. But in some runners it stays elevated. The researchers asked whether those runners were more likely to show late gadolinium enhancement on cardiac magnetic resonance imaging, a finding that can reflect structural changes in the heart muscle.\n\nThis was an observational comparison within a trial. Of one hundred thirty-nine runners who finished the Munich Marathon, twelve met the study’s criteria for persistent elevation. That meant high-sensitivity cardiac troponin T above twenty-five nanograms per liter at twenty-four hours or above fourteen nanograms per liter at seventy-two hours. These were criteria for selecting runners for imaging, not clinical cutoffs. The twelve runners were scanned alongside ten matched finishers without persistent elevation. All twenty-two were men.\n\nAt the first scan, late gadolinium enhancement was present in five of twelve runners with persistent elevation, about forty-two percent, compared with two of ten controls, or twenty percent. That difference was not statistically significant. The p value was zero point three eight. The other imaging measures also showed no statistically significant group differences, including measures called extracellular volume and native T one.\n\nAt three months, enhancement was still visible in six of the seven runners who had it on the first scan. That included all five in the persistent elevation group and one of the two controls. This pattern is consistent with structural changes rather than temporary swelling, but it does not show when those changes began.\n\nThere were no scans before the race, so the researchers could not tell whether the findings were already present or developed around the time of the marathon. The first scans also took place at different times: an average of eight days after the race in the persistent elevation group and thirty-five days in controls. Later scans could have missed temporary findings. Only runners who had enhancement on the first scan were rescanned, so the study could not detect new enhancement in those who initially had none. The small sample leaves the group difference uncertain, and this selected group of men cannot tell us how common enhancement is among marathon runners overall.\n\nThe takeaway is that enhancement often persisted when it was found, but this pilot did not establish that it was more common in runners whose troponin stayed elevated, or that the marathon caused it. For the imaging methods and the full findings, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The small sample limited statistical power. No pre-race cardiac magnetic resonance scans were available, so pre-existing and newly developed enhancement could not be distinguished. Initial scans occurred at a mean of 8 days in runners with persistent troponin elevation versus 35 days in controls, so later imaging could have missed transient enhancement. Only participants with initial enhancement were rescanned, preventing assessment of new-onset enhancement in initially negative participants. Selection based on troponin status prevents estimating prevalence in an unselected marathon cohort, and the all-male sample limits generalizability to female athletes.",
+    "claims": [
+      {
+        "claim": "Of 139 marathon finishers, 12 met the study criteria for persistent elevation and underwent imaging with 10 matched controls; all 22 imaged runners were men.",
+        "sourceSection": "section-7",
+        "evidenceQuote": "Of 162 participants, 139 completed the marathon; 12 (8.6%) met pecTn criteria and underwent CMR alongside 10 matched controls (22 male runners, mean age 38.0 ± 10.5 years)."
+      },
+      {
+        "claim": "Persistent elevation was defined for imaging selection as high-sensitivity cardiac troponin T above 25 ng/L at 24 hours or above 14 ng/L at 72 hours, not as a clinical cutoff.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Participants were classified as having pecTn if high-sensitivity cTnT (hs-cTnT) > 25 ng/L at 24 h or > 14 ng/L at 72 h post-marathon. The 24-h threshold corresponds to the 97.5th percentile of hs-cTnT concentrations in marathon runners from our 2009 study (ClinicalTrials.gov ID NCT00933218) and unpublished examinations in 2008 (NCT00845286), comprising 394 runners assessed using the same assay. As the 72 h cohort-derived percentile was lower, the upper reference limit of the assay (14 ng/L) was used; pecTn served as a predefined selection criterion for CMR, not as a clinical cutoff."
+      },
+      {
+        "claim": "Initial enhancement was more frequent numerically in runners with persistent elevation, 5 of 12 versus 2 of 10 controls, but the difference was not statistically significant.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "LGE was detected in 7 of 22 runners (31.8%), including 5 of 12 runners (41.7%) in the pecTn group and 2 of 10 controls (20%) at initial CMR (p = 0.38)."
+      },
+      {
+        "claim": "At three months, enhancement persisted in all five initially positive runners with persistent troponin elevation and one of two initially positive controls, consistent with structural changes rather than transient edema.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "LGE remained detectable at three months in six of seven initially LGE-positive participants, including all five runners with pecTn, consistent with structural myocardial changes rather than transient edema."
+      },
+      {
+        "claim": "Extracellular volume and native T1 did not differ significantly between groups.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "ECV or native T1 mapping did not differ significantly between pecTn and controls"
+      },
+      {
+        "claim": "Initial scans averaged 8 days after the marathon in the persistent-elevation group and 35 days in controls, potentially missing transient enhancement in participants scanned later.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "Initial CMR occurred earlier in runners with pecTn than in controls (mean 8 vs 35 days), potentially missing transient LGE in participants scanned later."
+      },
+      {
+        "claim": "The small sample limited statistical power, and the lack of pre-race scans prevented the researchers from determining when the enhancement developed.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "The small cohort limits statistical power, and the absence of pre-race CMR precludes differentiation of pre-existing from newly developed LGE."
+      },
+      {
+        "claim": "Follow-up imaging was limited to runners with initial enhancement; the selected, all-male sample limits broader interpretation.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "Follow-up CMR was restricted to initially LGE-positive participants, precluding assessment of new-onset LGE. The preselected cohort does not permit estimation of LGE prevalence in an unselected marathon cohort, and the inclusion of only male runners limits generalizability to female athletes."
+      }
+    ],
+    "pmcid": "PMC13931162",
+    "doi": "10.1016/j.ajpc.2026.102583",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931156": {
+    "sourceHash": "7737139689d77278a68f088ebedbae037c7b9aae8e8a19267acdffb82b7237c3",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:50:01.759631+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:50:01.759643+00:00",
+    "transcript": "data/transcripts/PMC13931156-7737139689d77278-e4f0a28f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264777",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a cross-sectional analysis of 180 English-language video results from two statin-related searches on TikTok, Instagram Reels, and YouTube Shorts, 56.1% scored 1 or 2 out of 5 for alignment with the 2026 dyslipidemia guidelines. Separately, 53.9% were classified as anti-statin, and 32.8% advised avoiding or stopping statins. The study did not classify videos as misinformation. Guideline alignment varied more by creator category than by platform. Videos scoring 1 or 2 had a median of 2,205 likes, versus 372 for videos scoring 3–5. In an exploratory analysis, the difference was smaller and not statistically significant after accounting for follower count. Views were unavailable, and followers are not necessarily viewers. This two-day snapshot used minimally personalized accounts and a scoring rubric that had not been externally validated. It does not establish what patients typically see or whether videos affect treatment decisions.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Statin information on short-form video platforms: A cross-platform content analysis of guideline concordance and engagement,” by Jake Jacobs and colleagues. The authors asked what people might find when searching for statin information, how closely the advice aligns with clinical guidelines, and whether that alignment is related to engagement.\n\nThis was a cross-sectional content analysis, not a trial. On two consecutive days, the researchers searched TikTok, Instagram Reels, and YouTube Shorts for “statin” and “cholesterol medication.” Using new accounts with no viewing history, they took the first thirty eligible English-language results for each search on each platform. That gave them one hundred eighty video results, sixty from each platform. Two reviewers independently scored each video for alignment with the twenty twenty-six dyslipidemia guidelines on a scale from one to five.\n\nThe median score was two out of five, and just over fifty-six percent of results scored one or two. The reviewers separately judged whether each video favored or opposed statins. About fifty-four percent were classified as anti-statin. A negative stance was not itself evidence of poor alignment, and the study did not classify videos as misinformation. About one in three results advised viewers to avoid or stop statin treatment.\n\nWithin the sample, videos by cardiologists scored highest on average, at just over four out of five. Videos by chiropractors scored lowest, at about one point four, and all twenty-four scored one or two. Differences between platforms were smaller and weakened after accounting for creator type.\n\nVideos scoring one or two had a median of two thousand two hundred five likes, compared with three hundred seventy-two for videos scoring three through five. After accounting for platform and creator type, a tenfold increase in likes was associated with half the odds of a higher alignment score. But in an exploratory analysis, the difference in likes per thousand followers was smaller and not statistically significant. Views were unavailable, and followers are not necessarily viewers.\n\nThese results reflect two searches on two days, not what patients typically see in personalized feeds. The scoring rubric had not been externally validated, and creator credentials were not independently verified. The study cannot tell us whether low-scoring content drew more likes because of its message or whether watching these videos changed anyone’s beliefs or treatment decisions.\n\nFor clinicians, the findings offer a preview of claims patients may bring to a conversation, especially advice to stop treatment. The authors suggest asking what patients have seen online, but the study did not test that approach. For the full scoring rubric and results, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was a two-day snapshot of ranked English-language results for two search terms, not a representative sample of all platform content or personalized feeds. New accounts reduced personalization from prior activity but did not eliminate algorithmic influences. Some videos and creators appeared more than once; sensitivity analyses using unique videos or one video per creator showed similar patterns. The scoring rubric had not been externally validated, the two primary reviewers were medical students, and creator credentials were based on self-identification. View counts were unavailable for consistent comparison, and likes per follower do not measure engagement per viewer. The cross-sectional design cannot establish causality or show effects on patient beliefs, symptoms, or treatment adherence.",
+    "claims": [
+      {
+        "claim": "The cross-sectional study included 180 search results, 60 from each of three platforms and 90 per search term.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A total of 180 videos were included in the final analysis, with 60 from each platform (TikTok, Instagram Reels, YouTube Shorts) and 90 per search term (“Cholesterol Medication” or “Statin”)."
+      },
+      {
+        "claim": "Separately rated outcomes showed that 53.9% of videos were anti-statin and 56.1% scored 1 or 2 for guideline concordance; the median was 2 out of 5.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Of the 180 videos, 97 (53.9%) were classified as anti-statin, 54 (30.0%) as pro-statin and 29 (16.1%) as neutral. Median guideline concordance was 2 out of 5 (IQR 1–4, 101 videos (56.1%) scored 1 or 2)."
+      },
+      {
+        "claim": "Fifty-nine videos, or 32.8%, advised avoiding or discontinuing statins.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Fifty-nine videos (32.8%) advised avoiding or discontinuing statin therapy, and 30 (16.7%) cited supporting evidence."
+      },
+      {
+        "claim": "Within the sample, cardiologist-created videos had the highest mean concordance score at 4.03, and chiropractor-created videos had the lowest at 1.38; all 24 chiropractor-created videos scored 1 or 2.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Concordance was the highest among cardiologists (mean 4.03, 95% CI 3.58–4.48) and lowest among chiropractors (mean 1.38, 95% CI 1.17–1.58)(Table S3). Among the sampled videos, all 24 chiropractor-produced videos received a low concordance score of 1 or 2."
+      },
+      {
+        "claim": "Platform differences in concordance were modest and weakened after adjustment for creator type.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Platform differences in concordance were modest (H = 7.66, p = 0.022) and were attenuated after adjustment for creator type."
+      },
+      {
+        "claim": "Videos scoring 1 or 2 had a median of 2,205 likes, compared with 372 for scores of 3–5. In the model adjusting for creator type and platform, a tenfold increase in likes was associated with half the odds of a higher concordance score.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Videos with low concordance (scores 1 or 2) received more likes than videos with scores of 3–5 (median 2205 vs. 372; p < 0.001). The association between likes and concordance persisted after adjustment for creator type and platform in ordinal regression (Supplementary Table S7). In an ordinal regression predicting guideline concordance from creator type, platform, and log-transformed likes, each 10-fold increase in likes was associated with 50% lower odds of higher concordance scores (OR, 0.50; 95% CI, 0.35–0.71; p < 0.001)."
+      },
+      {
+        "claim": "In the exploratory analysis, the difference between concordance groups was smaller and not statistically significant when likes were expressed per 1,000 followers.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "When likes were normalized by creator follower count, the difference was attenuated: videos with low concordance had a median of 12.7 likes per 1000 followers versus 10.0 for videos scoring 3–5 (p = 0.191)."
+      },
+      {
+        "claim": "The study does not establish what patients see or whether the videos affect treatment decisions; the authors suggest asking patients what they have encountered online.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "These findings do not establish what patients may view or whether the videos affected treatment decisions. Clinicians may find it useful to ask patients about statin information encountered online."
+      }
+    ],
+    "pmcid": "PMC13931156",
+    "doi": "10.1016/j.ajpc.2026.102561",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
