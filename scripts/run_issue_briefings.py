@@ -145,6 +145,8 @@ def main():
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
             output.write(f'continue_backfill={str(continuation).lower()}\n')
     print(json.dumps(result), flush=True)
+    if remaining and reason == 'candidates-exhausted':
+        print(f'::warning::{remaining} candidate briefings remain after the pass; inspect the per-paper reservation and publication-status diagnostics.', flush=True)
     if failures:
         print(f'::warning::{failures} backfill batches had individual failures; successful episodes were published and errors recorded.', flush=True)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
