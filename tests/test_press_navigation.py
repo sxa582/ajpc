@@ -36,5 +36,18 @@ class PressNavigationTests(unittest.TestCase):
         self.assertIn('complement, not replace, the original peer-reviewed publications', source)
         self.assertIn('potential clinical implications', source)
 
+    def test_ajpc_briefing_branding_in_primary_public_pages(self):
+        pages = [page for page in ROOT.glob('*.html')
+                 if page.name != 'article.html' and not page.name.startswith('article-PMC')]
+        for page in pages:
+            with self.subTest(page=page.name):
+                source = page.read_text(encoding='utf-8')
+                self.assertRegex(source, r'href="(?:\.\./)*briefings\.html"[^>]*>AJPC Briefing</a>')
+                self.assertNotRegex(source, r'href="(?:\.\./)*briefings\.html"[^>]*>Audio [Bb]riefings</a>')
+        source = (ROOT / 'briefings.html').read_text(encoding='utf-8')
+        self.assertIn('<title>AJPC Briefing</title>', source)
+        self.assertIn('<h1>AJPC Briefing</h1>', source)
+        self.assertIn('https://ajpcardio.com/briefings.html', source)
+
 if __name__ == '__main__':
     unittest.main()
