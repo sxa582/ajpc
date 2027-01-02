@@ -116,10 +116,20 @@ def legacy_review_rejection(attempts):
     )
 
 
-def prepare(root, config, batch_path, selected=None):
+def stale_supplied_replacement(previous, source_hash, expected_old_hash):
+    """Explicit owner-approved replacement of just this outdated supplied version."""
+    return (bool(re.fullmatch(r'[a-f0-9]{64}', expected_old_hash or ''))
+            and previous.get('ownerProvided') is True and not previous.get('aiGenerated')
+            and previous.get('sourceHash') == expected_old_hash
+            and source_hash != expected_old_hash)
+
+
+def prepare(root, config, batch_path, selected=None, replace_stale_supplied_hash=None):
     selected_ids = set(selected.split(',')) if selected else set()
     if any(not re.fullmatch(r'PMC\d+', value) for value in selected_ids):
         raise ValueError('Select comma-separated PMC identifiers')
+    if replace_stale_supplied_hash and (len(selected_ids) != 1 or not re.fullmatch(r'[a-f0-9]{64}', replace_stale_supplied_hash)):
+        raise ValueError('Replacement requires exactly one selected PMCID and its prior source hash')
     state = read_json(root / STATE_PATH, {'seen': {}, 'reservations': []})
     index = read_json(root / 'data/articles.json', {'articles': []})
     podcasts = read_json(root / 'data/podcasts.json', {})
@@ -150,7 +160,11 @@ def prepare(root, config, batch_path, selected=None):
             continue
         source_hash = fingerprint(article)
         previous = podcasts.get(pmcid, {})
-        if previous and not previous.get('aiGenerated'):
+        replacing_supplied = stale_supplied_replacement(previous, source_hash, replace_stale_supplied_hash)
+        if replace_stale_supplied_hash and not replacing_supplied:
+            print(f'{pmcid}: requested owner-supplied version is no longer the stale recording; not reserved', flush=True)
+            continue
+        if previous and not previous.get('aiGenerated') and not replacing_supplied:
             if pmcid in selected_ids:
                 print(f'{pmcid}: supplied podcast retained; not reserved', flush=True)
             continue
@@ -186,6 +200,8 @@ def prepare(root, config, batch_path, selected=None):
             continue
         reservation = {'id': uuid.uuid4().hex, 'pmcid': pmcid, 'sourceHash': source_hash, 'month': month,
                        'reservedUsd': float(reserve), 'status': 'reserved'}
+        if replacing_supplied:
+            reservation['replaceStaleSuppliedHash'] = replace_stale_supplied_hash
         state['reservations'].append(reservation)
         reservations.append(reservation)
         batch['items'].append(dict(reservation))
@@ -320,7 +336,14 @@ def generate(root, config, batch):
         previous_summary = summaries.get(pmcid)
         try:
             article = read_json(root / f'data/articles/{pmcid}.json', {})
-            if previous_podcast and not previous_podcast.get('aiGenerated'):
+            replacement_hash = reservation.get('replaceStaleSuppliedHash')
+            if replacement_hash:
+                durable = next(value for value in durable_state['reservations'] if value['id'] == item['id'])
+                if (durable.get('replaceStaleSuppliedHash') != replacement_hash
+                        or durable.get('pmcid') != pmcid or durable.get('sourceHash') != fingerprint(article)
+                        or not stale_supplied_replacement(previous_podcast or {}, fingerprint(article), replacement_hash)):
+                    raise ValueError('Owner-approved stale supplied recording has changed; it will be retained')
+            elif previous_podcast and not previous_podcast.get('aiGenerated'):
                 raise ValueError('A supplied podcast is already present and will be retained')
             if item['month'] != datetime.now(timezone.utc).strftime('%Y-%m'):
                 raise ValueError('The generation reservation belongs to a previous month')
@@ -398,10 +421,11 @@ def main():
     parser.add_argument('--project-root', type=Path, default=ROOT)
     parser.add_argument('--batch', type=Path, required=True)
     parser.add_argument('--pmcid', help='Explicitly backfill one existing article within the same limits')
+    parser.add_argument('--replace-stale-supplied-hash', help='Explicitly approve replacing one owner-supplied recording with this exact outdated source hash')
     args = parser.parse_args()
     config = read_json(args.project_root / 'config/podcasts.json', {})
     if args.action == 'prepare':
-        batch = prepare(args.project_root, config, args.batch, args.pmcid)
+        batch = prepare(args.project_root, config, args.batch, args.pmcid, args.replace_stale_supplied_hash)
         print(json.dumps({'status': batch['status'], 'episodes': len(batch['items'])}))
         return 0
     return generate(args.project_root, config, read_json(args.batch, {'items': []}))

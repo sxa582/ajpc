@@ -169,6 +169,23 @@ class GenerationBudgetTests(unittest.TestCase):
         with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
             self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
 
+    def test_owner_approval_targets_exact_stale_supplied_version_only(self):
+        prior_hash = 'a' * 64
+        path = self.root / 'data/podcasts.json'
+        supplied = {'audio':'supplied.mp3','ownerProvided':True,'sourceHash':prior_hash}
+        path.write_text(json.dumps({'PMC1':supplied}))
+        with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1')['items'])
+            self.assertFalse(generation.prepare(self.root,self.config,self.batch,'PMC1','b'*64)['items'])
+            with self.assertRaises(ValueError):
+                generation.prepare(self.root,self.config,self.batch,'PMC1,PMC2',prior_hash)
+            result = generation.prepare(self.root,self.config,self.batch,'PMC1',prior_hash)
+            self.assertEqual(len(result['items']),1)
+            self.assertEqual(result['items'][0]['replaceStaleSuppliedHash'],prior_hash)
+            self.assertEqual(json.loads(path.read_text())['PMC1'],supplied)
+        self.assertFalse(generation.stale_supplied_replacement(supplied,prior_hash,prior_hash))
+        self.assertFalse(generation.stale_supplied_replacement({'sourceHash':prior_hash},'b'*64,prior_hash))
+
     def test_abstract_without_full_article_is_not_reserved(self):
         path=self.root/'data/articles/PMC1.json'
         article=json.loads(path.read_text());article['abstract']=[{'text':'An abstract.'}];article['sections']=[]
@@ -221,11 +238,17 @@ class GenerationBudgetTests(unittest.TestCase):
         with patch.dict(os.environ, {'OPENAI_API_KEY':'offline-test'}):
             self.assertEqual(len(generation.prepare(self.root,self.config,self.batch,'PMC1')['items']),1)
 
-    def run_mock_generation(self, fail_metadata=False, changed_license=False):
+    def run_mock_generation(self, fail_metadata=False, changed_license=False, replace_supplied=False, changed_supplied=False):
         self.config['maxEpisodesPerRun'] = 1
+        prior_hash = 'a' * 64
+        if replace_supplied:
+            (self.root / 'supplied.mp3').write_bytes(b'original owner recording')
+            (self.root / 'data/podcasts.json').write_text(json.dumps({'PMC1':{'audio':'supplied.mp3','ownerProvided':True,'sourceHash':prior_hash}}))
         with patch.dict(os.environ, {'OPENAI_API_KEY': 'offline-test'}):
-            batch = generation.prepare(self.root, self.config, self.batch)
+            batch = generation.prepare(self.root, self.config, self.batch, 'PMC1' if replace_supplied else None, prior_hash if replace_supplied else None)
         durable = (self.root / generation.STATE_PATH).read_bytes()
+        if changed_supplied:
+            (self.root / 'data/podcasts.json').write_text(json.dumps({'PMC1':{'audio':'new-supplied.mp3','ownerProvided':True,'sourceHash':'b'*64}}))
         if changed_license:
             path = self.root / f'data/articles/{batch["items"][0]["pmcid"]}.json'
             article = json.loads(path.read_text())
@@ -251,7 +274,7 @@ class GenerationBudgetTests(unittest.TestCase):
              patch.object(generation, 'narrate', return_value=(b'ID3' + b'\x01' * 1200, script, 200)), \
              patch.object(generation, 'write_json', side_effect=write):
             result = generation.generate(self.root, self.config, batch)
-            if changed_license:
+            if changed_license or changed_supplied:
                 writer.assert_not_called()
         return result, batch['items'][0]
 
@@ -267,6 +290,20 @@ class GenerationBudgetTests(unittest.TestCase):
         summary = json.loads((self.root / 'data/summaries.json').read_text())[item['pmcid']]
         self.assertNotIn('independent-source-check', summary['checks'])
         self.assertIn('exact-source-evidence', summary['checks'])
+
+    def test_approved_stale_supplied_replacement_publishes_new_audio_without_deleting_original(self):
+        result, item = self.run_mock_generation(replace_supplied=True)
+        self.assertEqual(result,0)
+        record = json.loads((self.root / 'data/podcasts.json').read_text())['PMC1']
+        self.assertTrue(record['aiGenerated'])
+        self.assertEqual(record['sourceHash'],item['sourceHash'])
+        self.assertEqual((self.root / 'supplied.mp3').read_bytes(),b'original owner recording')
+
+    def test_stale_supplied_replacement_aborts_if_recording_changed_after_reservation(self):
+        result, item = self.run_mock_generation(replace_supplied=True,changed_supplied=True)
+        self.assertEqual(result,1)
+        record = json.loads((self.root / 'data/podcasts.json').read_text())['PMC1']
+        self.assertEqual(record['audio'],'new-supplied.mp3')
 
     def test_failed_metadata_publication_rolls_back_episode_and_new_files(self):
         result, item = self.run_mock_generation(fail_metadata=True)

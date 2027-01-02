@@ -82,7 +82,7 @@ def flagged(value, terms=STATUS_TERMS):
     return any(word in value for word in terms)
 
 
-def check_record(xml_bytes, pmid, article=None, require_identity=False):
+def pubmed_record(xml_bytes, pmid):
     root = xml_record(xml_bytes, 'PubMed')
     if root.tag != 'PubmedArticleSet' or root.find('.//ERROR') is not None or root.find('.//Error') is not None:
         raise PublicationStatusError('PubMed returned an unexpected or error response')
@@ -93,13 +93,51 @@ def check_record(xml_bytes, pmid, article=None, require_identity=False):
         if records or root.findall('.//PubmedBookArticle'):
             raise PublicationStatusError('PubMed returned a different article identity')
         raise PublicationRecordMissing('PubMed has no record for the requested PMID')
-    types = [text_of(node).lower() for node in record.findall('.//PublicationType')]
-    if any('retract' in value or 'expression of concern' in value or 'published erratum' in value or 'withdraw' in value for value in types):
+    return record
+
+
+def publication_types(record):
+    return {text_of(node).lower() for node in record.findall('.//PublicationType')}
+
+
+def adverse_publication_type(record):
+    return any('retract' in value or 'expression of concern' in value or 'published erratum' in value or 'withdraw' in value
+               for value in publication_types(record))
+
+
+def verified_preprint(link, final_pmid, fetch_preprint):
+    """Only a PubMed-identified preprint may be the predecessor of a journal article."""
+    predecessor = text_of(link.find('./PMID'))
+    if not re.fullmatch(r'[0-9]+', predecessor) or predecessor == str(final_pmid) or fetch_preprint is None:
+        return False
+    try:
+        record = pubmed_record(fetch_preprint(predecessor), predecessor)
+    except PublicationRecordMissing:
+        # Missing linked evidence must not be mistaken for a missing final article.
+        raise PublicationStatusError('PubMed linked preprint is unavailable; editorial review required') from None
+    types = publication_types(record)
+    if 'preprint' not in types or 'journal article' in types or adverse_publication_type(record):
+        return False
+    if flagged(text_of(record.find('./MedlineCitation/Article/ArticleTitle')), TITLE_TERMS):
+        return False
+    # A reciprocal UpdateIn to this exact final article is normal. All other
+    # adverse notices (including unrelated updates) still require review.
+    return not any(node.get('RefType') in BLOCKED_LINKS and not (
+        node.get('RefType') == 'UpdateIn' and text_of(node.find('./PMID')) == str(final_pmid))
+        for node in record.findall('.//CommentsCorrections'))
+
+
+def check_record(xml_bytes, pmid, article=None, require_identity=False, fetch_preprint=None):
+    record = pubmed_record(xml_bytes, pmid)
+    types = publication_types(record)
+    if adverse_publication_type(record):
         raise PublicationStatusError('PubMed flags a retraction, concern, withdrawal, or correction')
-    if any(node.get('RefType') in BLOCKED_LINKS for node in record.findall('.//CommentsCorrections')):
+    links = [node for node in record.findall('.//CommentsCorrections') if node.get('RefType') in BLOCKED_LINKS]
+    if any(node.get('RefType') != 'UpdateOf' for node in links):
         raise PublicationStatusError('PubMed has a correction, update, concern, or retraction link requiring editorial review')
     if flagged(text_of(record.find('./MedlineCitation/Article/ArticleTitle')), TITLE_TERMS):
         raise PublicationStatusError('PubMed title requires editorial review')
+    identity_matches = False
     if article:
         doi = normalized_doi(article.get('doi'))
         pmcid = normalized_pmcid(article.get('pmcid'))
@@ -107,15 +145,25 @@ def check_record(xml_bytes, pmid, article=None, require_identity=False):
         pmcids = {normalized_pmcid(text_of(n)) for n in record.findall('.//ArticleId[@IdType="pmc"]') if text_of(n)}
         if (doi and dois and doi not in dois) or (pmcid and pmcids and pmcid not in pmcids):
             raise PublicationStatusError('PubMed DOI or PMCID conflicts with the AJPC source')
-        if require_identity and not ((doi and doi in dois) or (pmcid and pmcid in pmcids)):
+        identity_matches = bool((doi and doi in dois) or (pmcid and pmcid in pmcids))
+        if require_identity and not identity_matches:
             raise PublicationStatusError('Resolved PubMed record lacks a matching DOI or PMCID')
+    if links:
+        # The indexed final journal paper must be the exact AJPC source.
+        # Never exempt a generic UpdateOf, text label, or unverified link.
+        if (not identity_matches or 'journal article' not in types or 'preprint' in types
+                or not normalized_doi(article.get('doi')).startswith('10.1016/j.ajpc.')
+                or not all(verified_preprint(link, pmid, fetch_preprint) for link in links)):
+            raise PublicationStatusError('PubMed update link is not a verified preprint-to-journal relationship; editorial review required')
 
 
 def pubmed_check(pmid, article, email, api_key, require_identity=False):
     params = {'db':'pubmed','id':pmid,'retmode':'xml','tool':'ajpc-native-reader','email':email}
     if api_key:
         params['api_key'] = api_key
-    check_record(retrieve(EUTILS+'efetch.fcgi', 'PubMed', params, api_key), pmid, article, require_identity)
+    def fetch_preprint(predecessor):
+        return retrieve(EUTILS+'efetch.fcgi', 'PubMed linked preprint', {**params, 'id':predecessor}, api_key)
+    check_record(retrieve(EUTILS+'efetch.fcgi', 'PubMed', params, api_key), pmid, article, require_identity, fetch_preprint)
 
 
 def resolve_pmcid(article, email):

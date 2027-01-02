@@ -15,6 +15,10 @@ on:
         description: 'Optional PMCID to backfill (uses the same budget limits)'
         type: string
         required: false
+      replace_stale_supplied_hash:
+        description: 'Optional exact old source hash: approve replacement of ONE stale owner-supplied recording'
+        type: string
+        required: false
       voice_smoke_test:
         description: 'Test Kokoro only, without OpenAI calls or website publication'
         type: boolean
@@ -143,8 +147,9 @@ jobs:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           PMCID_INPUT: ${{ inputs.pmcid }}
+          REPLACE_STALE_SUPPLIED_HASH: ${{ inputs.replace_stale_supplied_hash }}
         run: |
-          python scripts/generate_briefings.py prepare --batch "$RUNNER_TEMP/ajpc-podcast-batch.json" --pmcid "$PMCID_INPUT"
+          python scripts/generate_briefings.py prepare --batch "$RUNNER_TEMP/ajpc-podcast-batch.json" --pmcid "$PMCID_INPUT" --replace-stale-supplied-hash "$REPLACE_STALE_SUPPLIED_HASH"
           python - <<'PY'
           import json, os
           from pathlib import Path
