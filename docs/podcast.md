@@ -1,4 +1,4 @@
-# AJPC Audio Briefings podcast
+# AJPC Briefing podcast
 
 The public feed is https://ajpcardio.com/podcast.xml and the 3000 × 3000 JPEG cover is hosted on the same site. The existing article audio library is unchanged. The feed is generated only from current, validated release-hosted recordings with exact source hashes and the site's recorded reuse permission; it makes no AI calls or new audio files.
 

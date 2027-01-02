@@ -86,7 +86,7 @@
     byId('briefingTotal').textContent = `${episodes.length} article briefings`;
     render();
   }).catch(() => {
-    byId('briefingTotal').textContent = 'Audio briefings';byId('briefingCount').textContent = 'Temporarily unavailable';
+    byId('briefingTotal').textContent = 'AJPC Briefing';byId('briefingCount').textContent = 'Temporarily unavailable';
     byId('briefingStatus').textContent = 'The briefing library could not be loaded. Please refresh to try again.';
     byId('briefingList').innerHTML = '<p class="empty-state">You can still <a href="index.html#library">browse the article library</a>.</p>';
     byId('moreBriefings').hidden = true;

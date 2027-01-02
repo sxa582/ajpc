@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from briefing_content import generation_source, fingerprint
-from content_policy import allows_automated_briefing
+from content_policy import allows_automated_briefing, briefing_permission
 from run_issue_briefings import active_papers, pending_papers, can_reserve
 
 
@@ -61,3 +61,25 @@ class IssueBriefingTests(unittest.TestCase):
             self.assertTrue(allows_automated_briefing(article,root))
             self.assertFalse(allows_automated_briefing({**article,'title':'Changed'},root))
             self.assertFalse(allows_automated_briefing({**article,'pmcid':'PMC2'},root))
+
+    def test_standing_authorization_applies_to_future_verified_open_access_ajpc_sources(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); (root/'config').mkdir()
+            permissions = {'standingAuthorization': {
+                'journal':'American Journal of Preventive Cardiology',
+                'basis':'owner-instruction', 'licenseFamilies':['by-nc','by-nc-nd']}}
+            (root/'config/briefing-permissions.json').write_text(json.dumps(permissions))
+            for family in ('by-nc', 'by-nc-nd'):
+                article = {'pmcid':'PMC99999999','journal':'American Journal of Preventive Cardiology',
+                           'title':'Future paper','sections':[],
+                           'licenseUrl':f'https://creativecommons.org/licenses/{family}/4.0/'}
+                self.assertTrue(allows_automated_briefing(article,root))
+                self.assertEqual(briefing_permission(article,root),
+                                 {'sourceHash':fingerprint(article),'basis':'owner-instruction'})
+                updated = {**article,'title':'Updated future paper'}
+                self.assertEqual(briefing_permission(updated,root)['sourceHash'],fingerprint(updated))
+                self.assertFalse(allows_automated_briefing({**article,'journal':'Other Journal'},root))
+                self.assertFalse(allows_automated_briefing({**article,'journal':''},root))
+                self.assertFalse(allows_automated_briefing({**article,'pmcid':'unknown'},root))
+                self.assertFalse(allows_automated_briefing({**article,'licenseUrl':''},root))
+                self.assertFalse(allows_automated_briefing({**article,'licenseUrl':'https://example.com/licenses/by-nc/4.0/'},root))

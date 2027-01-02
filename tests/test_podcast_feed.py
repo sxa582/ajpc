@@ -28,7 +28,7 @@ def recording(i, **changes):
 
 
 def config():
-    return {'title':'AJPC Audio Briefings','publisher':'American Journal of Preventive Cardiology',
+    return {'title':'AJPC Briefing','publisher':'American Journal of Preventive Cardiology',
             'description':'Science & prevention', 'language':'en-us','ownerEmail':'podcast@example.org',
             'launchCount':12,'launchEpisodeIds':['PMC2','PMC1'],'releaseWeekdays':[0,1,3,5]}
 
@@ -67,7 +67,7 @@ class PodcastFeedTests(unittest.TestCase):
         root = ET.fromstring(raw)
         items = root.findall('./channel/item')
         self.assertEqual(len(items),12)
-        self.assertEqual(root.findtext('./channel/title'),'AJPC Audio Briefings')
+        self.assertEqual(root.findtext('./channel/title'),'AJPC Briefing')
         self.assertEqual(root.findtext('./channel/{'+ITUNES+'}owner/{'+ITUNES+'}email'),'podcast@example.org')
         self.assertEqual(len({i.findtext('guid') for i in items}),12)
         self.assertEqual(len({i.find('enclosure').get('url') for i in items}),12)
