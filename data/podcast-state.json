@@ -1008,8 +1008,8 @@
     "PMC13920653": "d482e91173733642dde42e83d2f6aa4d525cfae168565c773757c04f8f48ba4b",
     "PMC13914444": "1d968f372c4e14060e94a1248f075562fed2004c2ccb178ed74abc72ccd50206",
     "PMC13931129": "f165177a4dfe2da23bca71069c4a9ae8fa1e7cb38d393fa3fee4332170d8dc38",
-    "PMC13931141": "791dac20c86b95d51cf04c73c7cdf25e3d1f355983f2bc2f607a96c38e3a2f72",
-    "PMC13931166": "e29d71bba6b09ec9c4fca4e6318a12ef65949a61d6e99119f34587213ba01acc",
+    "PMC13931141": "782a94ed79a177768d58a14a92a74eaefc02f731a97ee5d72fc2be07cba9c859",
+    "PMC13931166": "fa8a2a783c95a5a814ee095718395b30bad2225185b923c4c8be1fd954827584",
     "PMC13931159": "bc96d1783a802f9f7edb2dff3440f8b43b29d41107f51dc9fab5c560ae10f2f8",
     "PMC13931151": "45178adcd651a6e50dadf3b0def1e0551e1cf6cc80f418fe0f84b29941c3ca3a",
     "PMC13931162": "75abefc3a38f4d21a67b050164758ee40d1db4f1990ff6c15b48bf0d46a6857d",
@@ -2585,7 +2585,11 @@
       "sourceHash": "782a94ed79a177768d58a14a92a74eaefc02f731a97ee5d72fc2be07cba9c859",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.029292,
+      "inputTokens": 3791,
+      "outputTokens": 2171
     },
     {
       "id": "e31cc51f29a64337bf6a42fb2919b4bd",
@@ -2593,7 +2597,11 @@
       "sourceHash": "fa8a2a783c95a5a814ee095718395b30bad2225185b923c4c8be1fd954827584",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "published",
+      "usageSettled": true,
+      "usageUsd": 0.03094,
+      "inputTokens": 5305,
+      "outputTokens": 2033
     }
   ]
 }
