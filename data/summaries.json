@@ -3324,5 +3324,128 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13920654": {
+    "sourceHash": "9c9000a77fc6a279fb21a7299c5c220a2691ed8a4d677031f4ee0d59dab97738",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:42:09.534899+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:42:09.534917+00:00",
+    "transcript": "data/transcripts/PMC13920654-9c9000a77fc6a279-5ea6e70a.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a randomized online survey experiment, 2,382 U.S. adults aged 18–39 without self-reported cardiovascular disease read one of two messages about a hypothetical elevated LDL cholesterol result. The messages conveyed the same information but emphasized either the benefit of lowering cholesterol or the potential loss from not lowering it. Median stated willingness to pay for preventive medication was $30 per month with loss framing versus $25 with gain framing (P = 0.03). The study detected no statistically significant differences in willingness to pay for exercise or dietary changes, or in stated intentions to adopt any of the three measures. The medication comparison was prespecified, but the three payment comparisons were not adjusted for multiple testing. Participants saw one brief message in an opt-in survey, which limits generalizability. The study measured hypothetical preferences, not actual spending, medication use, or lifestyle change.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday's paper is titled “Gain versus loss framed L D L C risk messaging and willingness to pay for cardiovascular prevention among young adults,” by Alexander R Zheutlin and colleagues. The researchers asked whether emphasizing what young adults might lose by leaving their cholesterol high, rather than what they might gain by lowering it, would change what they would pay for prevention or what they intended to do.\n\nThe researchers ran a randomized online survey experiment with two thousand three hundred eighty two adults in the United States, ages eighteen to thirty nine, who reported no history of cardiovascular disease. Participants imagined that a clinician had found elevated LDL, or bad, cholesterol at a routine visit. They were randomly assigned to read one brief message. Both versions presented the same information about years of life free from heart attack or stroke. One emphasized years potentially gained, and the other emphasized years potentially lost.\n\nThe primary outcome was the maximum amount participants said they would pay each month, asked separately for medication, exercise, and dietary changes. In planning the study, the researchers estimated that a sample of about two thousand four hundred would give them more than eighty percent power to detect a difference of three dollars and fifty cents per month. They also asked how likely participants were to adopt each option.\n\nFor preventive medication, median stated willingness to pay was thirty dollars per month with loss framing, compared with twenty five dollars with gain framing. The difference was five dollars per month, with a P value of zero point zero three. For exercise, the medians were twenty six dollars with loss framing and twenty five dollars with gain framing. For diet, both medians were forty dollars. Neither lifestyle payment comparison was statistically significant.\n\nOn the secondary outcomes, the study found no statistically significant differences in stated intentions to start medication, exercise as recommended, or change diet. So the medication result was a difference in what people said they would pay, not a difference in how likely they said they were to take it.\n\nThe medication comparison was specified in advance, but the researchers did not adjust for testing three payment outcomes. Participants opted into an online panel and saw the message only once, so the findings may not carry over to clinical conversations. The amounts were hypothetical, and the study did not track actual spending, medication use, or lifestyle changes.\n\nThe takeaway for prevention is that wording may change how young adults value medication in a survey, without changing their stated plans. Whether it changes what they do in practice remains unknown. For the exact messages and full results, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "Willingness to pay was hypothetical, and intentions were self-reported. The study did not measure actual spending, medication initiation, adherence, lifestyle change, or lipid reduction. Recruitment from an opt-in online panel and a single brief message exposure limit generalizability to clinical care. Only 11.6% of participants reported hyperlipidemia, so the scenario may have been less personally relevant to some participants. The medication comparison was prespecified, but the three willingness-to-pay comparisons were not adjusted for multiple testing, increasing the possibility of a chance finding.",
+    "claims": [
+      {
+        "claim": "The researchers conducted a randomized, two-arm online survey experiment; the analysis included 2,382 U.S. adults aged 18–39 without self-reported cardiovascular disease.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Participants were eligible if they were aged 18–39 years, residing in the US, and without a self-reported history of cardiovascular disease (heart disease, stroke, or other cardiovascular condition)."
+      },
+      {
+        "claim": "The two messages conveyed the same clinical information but emphasized either the benefit of improving cholesterol or the harm of not improving it.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The gain-framed message emphasized cardiovascular benefit from improving cholesterol levels. The loss-framed message emphasized cardiovascular harm from not improving cholesterol levels. Both messages conveyed equivalent clinical information and differed only in directional framing."
+      },
+      {
+        "claim": "The study was planned with an estimated greater than 80% power to detect a $3.50-per-month willingness-to-pay difference at a sample size of approximately 2,400.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "we estimated that a sample of approximately 2400 participants (1200 per arm) would provide greater than 80% power to detect a $3.50/month difference in WTP"
+      },
+      {
+        "claim": "Median stated willingness to pay for preventive medication was $30 per month with loss framing versus $25 per month with gain framing (P = 0.03).",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Loss framing increased median WTP for medication ($30 [IQR, $13–$50] vs $25 [IQR, $11–$50]; P = 0.03)."
+      },
+      {
+        "claim": "Willingness to pay did not differ significantly by framing for exercise ($26 versus $25 per month, loss versus gain) or diet ($40 per month in both groups).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "This pattern was directionally consistent but not statistically significant for exercise (exercise: $26/month vs $25/month, P = 0.24) or diet ($40/month vs $40/month, P = 0.47; Table 2 , Fig. 1 )."
+      },
+      {
+        "claim": "The study detected no statistically significant framing differences in stated intentions to adopt medication, exercise, or dietary changes.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Likert-scale behavioral intentions did not differ between groups for any modality (all P > 0.05)."
+      },
+      {
+        "claim": "The medication comparison was prespecified, but the three willingness-to-pay comparisons were not adjusted for multiple testing.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "We tested three WTP outcomes but did not directly adjust for multiple testing, which may risk Type I error given that only one of three comparisons reached statistical significance with a modest P value; however, the medication comparison was hypothesis-driven and pre-specified, minimizing this concern."
+      },
+      {
+        "claim": "The study did not establish whether framing changes actual medication initiation or lifestyle behavior.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "we did not measure downstream behavioral outcomes such as medication initiation or lifestyle change"
+      }
+    ],
+    "pmcid": "PMC13920654",
+    "doi": "10.1016/j.ajpc.2026.102578",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13920649": {
+    "sourceHash": "2a24aff0b12b0e2ac122a48541495f4c1a500271d6eae20db22159a5cf178227",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:43:52.469937+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:43:52.469953+00:00",
+    "transcript": "data/transcripts/PMC13920649-2a24aff0b12b0e2a-a32f54db.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In a randomized online experiment, U.S. adults aged 50 or older read a hypothetical recommendation to start blood pressure medication that emphasized reducing the risk of dementia, cardiovascular disease, death, or all three. Of 1,045 randomized participants, 907 were included after quality screening. Median stated willingness to pay was $20 per month out of pocket in every group (overall interquartile range, $10–$50; p = 0.79). The study found no statistically significant differences across messages in secondary outcomes or subgroup analyses. Separately, more participants expected dementia than cardiovascular disease to severely affect their lives, but fewer reported having dementia or being at least somewhat likely to develop it. The study did not test whether perceived susceptibility influenced willingness to pay. The online sample limits generalizability, and the study measured hypothetical payments, not whether people started or continued taking medication. Smaller effects or effects within subgroups may have been missed.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nThe article is titled “Perceived value of antihypertensives for dementia, heart disease, or death: a randomized experiment,” by Alexander Chaitoff and colleagues. The researchers asked whether the benefit a clinician emphasizes changes how much people say they would pay for blood pressure medication. In particular, would emphasizing dementia prevention lead to a higher valuation than emphasizing cardiovascular disease prevention?\n\nThe researchers recruited adults aged fifty and older from a United States online survey panel, using census based recruitment quotas. Participants imagined that their primary care clinician had diagnosed them with high blood pressure and recommended starting medication. They were randomly assigned to one of four messages, emphasizing a lower risk of dementia, cardiovascular disease, death, or all three. Of the one thousand forty five people randomized, nine hundred seven were included in the analysis after quality screening.\n\nThe main outcome was how much participants said they would pay out of pocket each month. The median was twenty dollars in each of the four groups. Across the full sample, the middle half of responses ranged from ten to fifty dollars, and the comparison across messages gave a p value of zero point seven nine. The study also found no statistically significant differences across messages in secondary outcomes, including whether participants said they were very likely to discuss blood pressure with their clinician at their next visit. The subgroup analyses likewise found no statistically significant differences across messages.\n\nOn separate survey questions, about sixty three percent said dementia would severely affect their lives, compared with about forty nine percent for cardiovascular disease. Yet about twenty nine percent said they already had dementia or were at least somewhat likely to develop it, compared with about forty eight percent for cardiovascular disease. The study did not test whether those perceptions of susceptibility influenced willingness to pay.\n\nUnder the assumptions used to plan the study, the planned sample offered about eighty percent power to detect a difference of roughly five dollars per month, at a five percent significance level. Smaller effects could have been missed, and subgroup analyses may also have had limited power. The online sample did not include younger adults, and most participants reported a prior hypertension diagnosis, which may have made them familiar with these messages.\n\nFor clinical conversations, the result is narrow: changing which benefit the message highlighted did not produce a detectable difference in what people said they would pay. A hypothetical payment is not a purchase, and the experiment did not measure whether people filled a prescription, started taking it, or kept taking it. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The study used hypothetical scenarios in an online panel of U.S. adults aged 50 or older, so the results may not generalize to younger adults or to actual clinical encounters. Most respondents already reported a hypertension diagnosis and may have previously encountered information about treatment. Quality screening excluded 138 participants after randomization. Stated willingness to pay was a surrogate, not actual spending, medication initiation, or adherence. The sample-size calculation assumed about 80% power to detect a standardized effect of approximately 0.120 (roughly $5 per month) at a 0.05 significance level; smaller effects and subgroup differences could have been missed. The reported perceptions of susceptibility were not tested as an explanation for willingness to pay.",
+    "claims": [
+      {
+        "claim": "The randomized online experiment assigned U.S. adults aged 50 or older to messages emphasizing prevention of dementia, cardiovascular disease, death, or all three.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "We conducted a randomized, web-based experiment among census-matched participants from the United States ≥50 years of age via CloudResearch Prime Panels. Participants were randomized 1:1:1:1 to one of four framing vignettes describing a clinician’s recommendation to start antihypertensive therapy emphasizing prevention of (1) dementia, (2) cardiovascular disease (CVD), (3) death, or (4) all three combined."
+      },
+      {
+        "claim": "Of 1,045 randomized participants, 907 were analyzed after 138 post-randomization quality exclusions.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "Of the 1086 participants who entered the survey, 1045 were randomized. After randomization, 138 (13.2%) were excluded for quality, yielding a final sample of 907 participants (Fig.1)."
+      },
+      {
+        "claim": "The pooled median stated monthly out-of-pocket willingness to pay was $20, with an interquartile range of $10–$50 and no statistically significant difference by message.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Across arms, median monthly WTP out-of-pocket was $20 (interquartile range 10–50) with no significant differences by framing (p = 0.79) or in subgroups."
+      },
+      {
+        "claim": "The study detected no statistically significant differences across messages in secondary outcomes or subgroup analyses.",
+        "sourceSection": "section-8",
+        "evidenceQuote": "There was no difference between any secondary outcome or subgroup analysis by experimental arm (Table 2)."
+      },
+      {
+        "claim": "More participants expected dementia than cardiovascular disease to severely affect their lives (63.4% versus 49.1%).",
+        "sourceSection": "section-8",
+        "evidenceQuote": "a greater proportion of participants indicated that dementia (63.4%, n=575) would severely impact their life than would CVD (49.1%, n=445, p<0.001)."
+      },
+      {
+        "claim": "Separately from the willingness-to-pay results, fewer participants reported having or being at least somewhat likely to develop dementia than cardiovascular disease (29.1% versus 48.1%).",
+        "sourceSection": "section-8",
+        "evidenceQuote": "However, more participants reported having or being at least somewhat likely to develop CVD (48.1%, n=437) than having or being at least somewhat likely to develop dementia (29.1%, n=264, p<0.001)."
+      },
+      {
+        "claim": "Under the planning assumptions, the planned sample provided approximately 80% power to detect a standardized effect of about 0.120, or roughly $5, at a 0.05 significance level.",
+        "sourceSection": "section-7",
+        "evidenceQuote": "this sample size would yield approximately 80% statistical power to detect a small, standardized effect size (f = ∼0.120, or ∼$5) at a 0.05 significance level."
+      },
+      {
+        "claim": "Stated out-of-pocket willingness to pay was a surrogate; the study did not measure actual medication initiation or continued use.",
+        "sourceSection": "section-9",
+        "evidenceQuote": "WTP OOP is a surrogate outcome most plausibly related to the decision to start medication – future work is still warranted to assess how messaging affects antihypertensive medication use at the starting and maintenance phases."
+      }
+    ],
+    "pmcid": "PMC13920649",
+    "doi": "10.1016/j.ajpc.2026.102562",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
