@@ -3561,5 +3561,66 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13914444": {
+    "sourceHash": "1d968f372c4e14060e94a1248f075562fed2004c2ccb178ed74abc72ccd50206",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:49:11.547211+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:49:11.547227+00:00",
+    "transcript": "data/transcripts/PMC13914444-1d968f372c4e1406-61f0ef9f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "This narrative review classifies artificial intelligence tools for cardiovascular care during and after pregnancy into four tiers of evidence. The strongest pregnancy-specific evidence was for screening for reduced left ventricular pumping function. Among 1,195 participants who completed a randomized trial, an AI-enabled digital stethoscope detected dysfunction in 4.1% versus 2.0% with usual care; the separate AI-enabled electrocardiogram comparison was not statistically significant (3.4% versus 2.0%). Improved detection has not been shown to improve maternal outcomes, and a positive screen is not a diagnosis. Preeclampsia prediction models need further validation: one electronic health record model performed worse at external sites. Evidence for arrhythmia detection, coronary disease assessment, and automated echocardiography comes mainly from nonpregnant adults. Digital twins and generative AI remain research-stage applications. The authors call for pregnancy-specific validation, subgroup evaluation, clear clinical follow-up, and prospective studies of patient outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is “Artificial intelligence in cardio-obstetrics: Current evidence, implementation gaps, and a roadmap,” by Ugochukwu Ebubechukwu and colleagues. It asks which artificial intelligence tools have been tested for cardiovascular care during pregnancy and after delivery, and what evidence is still needed before routine use. This was a narrative review, not a new clinical trial or a systematic review. The authors grouped applications into four tiers based on how far the evidence had progressed.\n\nThe strongest pregnancy-specific evidence was for detecting left ventricular systolic dysfunction, or reduced pumping function of the heart’s left ventricle. In a randomized trial covered by the review, one thousand one hundred ninety-five pregnant and postpartum participants completed the study. With the artificial intelligence enabled digital stethoscope, dysfunction was detected in twenty-four of five hundred eighty-seven participants, or four point one percent, versus twelve of six hundred eight, or two percent, with usual care. That difference was statistically significant. The separate comparison for the artificial intelligence enabled electrocardiogram was not statistically significant: three point four percent versus two percent with usual care.\n\nThe trial showed that the digital stethoscope detected more cases. It did not establish that finding more cases improved maternal health. The authors describe the tool as a screen, not a stand-alone diagnosis. In the pathway they discuss, a positive result leads to a heart ultrasound and clinical evaluation. The review calls for studies that track what happens after screening, including how much additional testing it generates and whether it shortens the time to diagnosis.\n\nThe second tier covers models developed in pregnancy that still need further validation, including tools that estimate preeclampsia risk. One model used electronic health records from more than one hundred thousand patients. Its ability to distinguish between patients who did and did not develop preeclampsia declined when it was tested in external cohorts. That matters because a model that performs well where it was developed may not perform well in another health system.\n\nThe third tier includes tools for heart rhythm disorders, coronary artery disease, and automated heart ultrasound interpretation, where evidence comes mainly from nonpregnant adults. Their performance cannot be assumed to carry over to pregnancy. The fourth tier includes research ideas such as digital twins, which aim to simulate an individual patient’s course, and generative tools that could summarize records but can also produce plausible, unsupported information.\n\nThe authors call for testing across hospitals, stages of pregnancy, and patient groups, with clear plans for who follows up on results and whether patients can get confirmatory testing. The next question is whether using these tools improves care and outcomes, not just whether they detect more cases. For the full evidence and implementation roadmap, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "The authors used a narrative search and selected studies for relevance rather than conducting a systematic review. The randomized trial measured detection of left ventricular dysfunction; it did not establish downstream maternal benefit, and the electrocardiogram comparison was not statistically significant. Broader validation and evaluation of downstream testing and workflow are still needed. Preeclampsia models need prospective evaluation and calibration across settings. Results from nonpregnant adults do not establish performance during pregnancy, and access to confirmatory testing may affect whether screening benefits patients equitably.",
+    "claims": [
+      {
+        "claim": "The authors used a narrative search and grouped applications by clinical maturity.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "The evidence was subsequently categorized according to clinical maturity:"
+      },
+      {
+        "claim": "In the randomized trial, the digital-stethoscope comparison favored screening over usual care for detection of left ventricular systolic dysfunction.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "Among 1195 participants completing the trial, LVSD was identified in 24 of 587 (4.1%) women in the intervention arm versus 12 of 608 (2.0%) in the control arm using the AI-enabled digital stethoscope (P = 0.032) [16]."
+      },
+      {
+        "claim": "The separate AI-enabled electrocardiogram comparison was not statistically significant.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "The corresponding difference for AI-ECG was not statistically significant (3.4%vs 2.0%; P = 0.125) [16]."
+      },
+      {
+        "claim": "Improved detection is not established clinical benefit, and the authors describe confirmatory evaluation after a positive screen.",
+        "sourceSection": "section-5",
+        "evidenceQuote": "However, detecting more cases does not necessarily lead to better clinical outcomes. Future research is needed to see if AI-based detection actually improves maternal cardiovascular health. Currently, the best role for this technology is as a new screening method rather than an autonomous diagnostic tool. For instance, a positive AI screening result for LVSD should lead to confirmatory echocardiography and clinical evaluation, with escalation to cardio-obstetric care if necessary."
+      },
+      {
+        "claim": "An electronic health record model for preeclampsia showed lower discrimination on external validation.",
+        "sourceSection": "section-6",
+        "evidenceQuote": "The model showed a 6.1% incidence of preeclampsia and achieved AUCs of approximately 0.71–0.80 in development and internal evaluation, but performance declined to approximately 0.57–0.70 in external validation [22]."
+      },
+      {
+        "claim": "Evidence for arrhythmia, coronary disease, and automated echocardiography is largely from nonpregnant adults.",
+        "sourceSection": "section-22",
+        "evidenceQuote": "Conversely, much research on arrhythmia, coronary artery disease, and automated echocardiography is based on nonpregnant adults."
+      },
+      {
+        "claim": "The review places digital twins and generative AI among hypothesis-generating applications.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "hypothesis-generating applications (applications in congenital and valvular heart disease, digital twins, generative AI and large language models)"
+      },
+      {
+        "claim": "The roadmap emphasizes multicenter validation, subgroup performance, equity, workflow, and prospective assessment of clinical outcomes.",
+        "sourceSection": "section-22",
+        "evidenceQuote": "Key steps include developing pregnancy-specific datasets, conducting multicenter external validation, calibrating models across gestational and postpartum stages, transparently evaluating subgroup performance, ensuring maternal equity and validation in diverse populations, integrating AI into clinical workflows, prospectively assessing clinical outcomes, and maintaining ongoing monitoring after deployment."
+      }
+    ],
+    "pmcid": "PMC13914444",
+    "doi": "10.1016/j.ajpc.2026.101801",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
