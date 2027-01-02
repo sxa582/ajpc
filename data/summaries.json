@@ -3746,5 +3746,67 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13744867": {
+    "sourceHash": "a8c0d5f519be2912df301f35103ebef90603cf264fba48e986a3562a51c1cf0a",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:54:40.104168+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:54:40.104183+00:00",
+    "transcript": "data/transcripts/PMC13744867-a8c0d5f519be2912-15a88c67.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In this editorial, Eun Kyung Lee and colleagues discuss whether abdominal body shape helps explain who responds to home air filtration. In a randomized crossover trial of relatively healthy adults living near highways, 30 days of high-efficiency particulate air (HEPA) filtration did not significantly improve any of three inflammatory markers overall compared with sham filtration. In a post hoc analysis testing multiple adiposity measures, interleukin-1β was 22.8% lower with HEPA than with sham filtration among 12 participants with an A Body Shape Index z-score of at least 0.229 (95% confidence interval, 11.7% to 32.5% lower; interaction P = 0.001). No reduction was observed below that cutoff. Interleukin-6 showed a similar but nonsignificant pattern, and high-sensitivity C-reactive protein showed little evidence of effect modification. The small subgroup and sample exclusions limit confidence in the result. The index did not directly measure visceral fat, and the short-term biomarker change does not establish a reduction in cardiovascular events or justify using the index to guide treatment.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s editorial is Beyond exposure: Visceral adiposity and susceptibility to air pollution, by Eun Kyung Lee and colleagues. It asks whether abdominal body shape helps explain who responds to home air filtration. That question matters because the people most exposed to air pollution may not be the only ones most susceptible to its effects.\n\nThe editorial discusses a secondary analysis of a randomized crossover trial. Adults living within two hundred meters of major highways in Somerville, Massachusetts, had thirty days of high efficiency particulate air filtration and thirty days of sham filtration, separated by thirty days. Each participant served as their own control. In an earlier analysis, systolic blood pressure was about three millimeters of mercury lower with active filtration among participants who started the intervention period at one hundred twenty millimeters of mercury or higher. The overall systolic effect was not statistically significant.\n\nThe secondary analysis focused on three inflammatory markers: interleukin one beta, interleukin six, and high sensitivity C reactive protein. Of one hundred fifty six participants enrolled, one hundred sixteen had complete sets of blood samples, and further exclusions reduced the numbers analyzed. None of the three markers improved significantly overall with active filtration compared with sham filtration.\n\nThe main finding came from an analysis planned after the trial ended. Among twelve participants whose standardized score on A Body Shape Index was at least zero point two two nine, interleukin one beta was twenty two point eight percent lower with active filtration than with sham. The ninety five percent confidence interval ranged from eleven point seven to thirty two point five percent lower. No reduction was observed below the cutoff. The interaction for the relative difference in interleukin one beta was statistically significant, with a P value of zero point zero zero one. Interleukin six showed a similar but statistically nonsignificant pattern. For high sensitivity C reactive protein, there was little evidence that the filtration effect differed by body shape.\n\nThe index was an indirect indicator, not a direct measure of visceral fat. Obesity defined by body mass index did not identify a significant reduction in interleukin one beta. Testing several adiposity measures and finding a responsive group of just twelve people leaves room for chance and an unstable estimate. Limited air monitoring made it hard to tell whether bigger exposure reductions produced bigger biomarker changes, and the relatively healthy study population limits what we can infer about higher risk patients.\n\nThe result is a reason to test body fat distribution in future trials, not to use the index to decide who gets filtration. A short term biomarker change does not show that filtration prevents cardiovascular events. For more on the findings and their interpretation, read the original editorial and the trial analysis it discusses. Thank you for listening to AJPC Briefing.",
+    "limitations": "The editorial interprets a secondary analysis rather than reporting a new trial. The effect-modification analyses were conceived after trial completion and tested multiple adiposity measures. Only 12 participants met the ABSI cutoff, so even a statistically significant interaction does not rule out a chance finding or an unstable effect estimate. Visceral fat was not directly measured, and circulating IL-1β does not establish whether the proposed inflammatory pathway was activated or suppressed. Of 156 participants enrolled, 116 had complete blood-sample sets; further exclusions left 106 for IL-1β, 89 for IL-6, and 93 for hsCRP. These exclusions raise questions about participant selection. Limited household air monitoring constrained assessment of whether larger exposure reductions corresponded to larger biomarker changes. The trial excluded people taking antihypertensive medications or with prior major cardiovascular events, limiting extrapolation to higher-risk patients. Short-term biomarker changes do not establish cardiovascular event reduction.",
+    "claims": [
+      {
+        "claim": "Adults living within 200 meters of major highways in Somerville underwent 30 days each of in-home HEPA and sham filtration, with a 30-day washout.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Adults living within 200 m of major highways in Somerville, Massachusetts, underwent 30 days of in-home high-efficiency particulate air (HEPA) filtration and 30 days of sham filtration, separated by a 30-day washout."
+      },
+      {
+        "claim": "The earlier analysis found an approximately 3 mmHg systolic benefit among participants starting an intervention period at 120 mmHg or higher, but no statistically significant overall systolic effect.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the approximately 3 mmHg systolic benefit was observed among participants with systolic pressure ≥120 mmHg at the start of the intervention period; the overall systolic effect was not statistically significant."
+      },
+      {
+        "claim": "Of 156 enrollees, 116 had complete blood-sample sets, and fewer were included in each biomarker analysis. No inflammatory marker improved significantly overall.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Of 156 enrolled participants, 116 had complete blood-sample sets; additional laboratory and biological-variability exclusions yielded analytic samples of 106 for IL-1β, 89 for IL-6, and 93 for hsCRP. HEPA filtration did not significantly improve any of these markers overall."
+      },
+      {
+        "claim": "Among 12 participants with an ABSI z-score of at least 0.229, IL-1β was 22.8% lower during HEPA than during sham filtration, with an interaction P value of 0.001. No reduction was observed below the cutoff.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Among 12 participants with an ABSI z-score ≥0.229, IL-1β was 22.8% lower during HEPA than sham filtration (95% confidence interval for the relative difference, −32.5% to −11.7%; interaction P = 0.001). No reduction was observed below this threshold."
+      },
+      {
+        "claim": "IL-6 showed a similar but statistically nonsignificant pattern, whereas hsCRP showed little evidence of effect modification.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "IL-6 showed a directionally similar but statistically nonsignificant pattern, whereas hsCRP showed little evidence of effect modification."
+      },
+      {
+        "claim": "ABSI was an indirect indicator rather than a direct measure of visceral fat, and BMI-defined obesity did not identify a statistically significant IL-1β reduction.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "However, visceral fat was not directly measured in this study and ABSI served as an indirect indicator. The distinction matters because an association with ABSI cannot establish that visceral adipose tissue itself caused the differential response. Moreover, participants above and below the ABSI threshold had similar mean body mass index (BMI), and BMI-defined obesity did not identify a statistically significant IL-1β reduction."
+      },
+      {
+        "claim": "The effect-modification findings are exploratory: the analyses were conceived after the trial, tested multiple measures, and identified a subgroup of just 12 participants.",
+        "sourceSection": "source-body-8",
+        "evidenceQuote": "The moderation analyses were conceived after trial completion, evaluated multiple adiposity measures, and identified a responsive subgroup containing only 12 participants."
+      },
+      {
+        "claim": "A short-term reduction in an inflammatory marker does not establish a reduction in cardiovascular events.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "Nor does a short-term biomarker reduction establish a reduction in cardiovascular events."
+      }
+    ],
+    "pmcid": "PMC13744867",
+    "doi": "10.1016/j.ajpc.2026.101820",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
