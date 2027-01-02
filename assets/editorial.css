@@ -582,6 +582,8 @@ body.has-audio-dock { padding-bottom: 110px; }
 @media print { .figure-viewer, .audio-dock, .audio-speed { display: none !important; } body.has-audio-dock { padding-bottom: 0; } }
 
 /* Spotify podcast availability: the sidebar stays compact, with the full player on the briefing library. */
+.briefings-hero-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-bottom: 8px; }
+.journal-site .briefings-hero-heading .spotify-listen { min-height: 48px; padding: 12px 24px; border-radius: 999px; font-size: 1rem; font-weight: 750; white-space: nowrap; }
 .podcast-platform-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
 .briefing-spotify-action { margin-top: 14px; }
 .journal-site .spotify-listen { background: #1ed760; color: #121212; border-color: #1ed760; }
