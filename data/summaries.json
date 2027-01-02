@@ -3207,5 +3207,61 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676061": {
+    "sourceHash": "7f844ebec6d8dd493784104b8ba476ae844546c08e6f3f269c472177707a5d70",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:11:40.999003+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:11:40.999017+00:00",
+    "transcript": "data/transcripts/PMC13676061-7f844ebec6d8dd49-62b97f66.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "This observational UK Biobank study examined nearly 238,000 adults of European ancestry aged 40–69 who had no atherosclerotic cardiovascular disease at baseline. Compared with lipoprotein(a) below 105 nmol/L, levels at or above that threshold were associated with a higher adjusted hazard of atherosclerotic cardiovascular events or cardiovascular death (HR 1.21, 95% CI 1.16–1.26) and of cardiovascular death alone (HR 1.11, 95% CI 1.05–1.18), but not with all-cause mortality. Over 10 years, the elevated group averaged 0.38 fewer months free of the combined outcome. The modeled age-equivalent difference was largest at ages 40–49 (3.3 years), while the greatest absolute loss of event-free time occurred in older adults with more traditional risk factors. These are group-level associations, not individual forecasts or measures of biological aging. The European-ancestry sample limits generalizability, and the 10-year horizon may understate lifetime risk.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today's brief report is titled “Lipoprotein little a as a cardiovascular risk accelerator in primary prevention: Age-equivalent risk and event-free survival at ten years in the UK Biobank,” by Arturo Cesaro and colleagues.\n\nWhat does an elevated lipoprotein little a result mean over the next decade for someone without established atherosclerotic cardiovascular disease? The researchers looked beyond relative risk to ask how much time people lived free of cardiovascular events, on average, and how that difference compared with the effect of being older.\n\nThis was an observational study of nearly two hundred thirty-eight thousand UK Biobank participants of European ancestry, aged forty to sixty-nine, who had no atherosclerotic cardiovascular disease at baseline. The researchers compared participants with lipoprotein little a of at least one hundred five nanomoles per liter with those below that threshold. About fifteen percent met the threshold. The analysis accounted for age, sex, high blood pressure, diabetes, low-density lipoprotein cholesterol, and smoking.\n\nThe main outcome combined atherosclerotic cardiovascular events, such as heart attack and ischemic stroke, with cardiovascular death. Over a median follow-up of fourteen years, the elevated group had a twenty-one percent higher adjusted hazard for that combined outcome. For cardiovascular death alone, the adjusted hazard was eleven percent higher. The study found no association with death from any cause.\n\nOver ten years, the elevated group averaged zero point three eight fewer months free of the combined outcome. That's an average across the group, not a prediction of time lost for any one person. The absolute difference was larger in older participants with more traditional risk factors. It ranged from zero point zero eight months among people in their forties with none of the factors counted to zero point eight one months among people in their sixties with two or more.\n\nThe age comparison showed a different pattern. For adults in their forties, the modeled difference for the combined outcome was equivalent to being three point three years older in the group below the threshold. That difference narrowed to two point eight years for adults in their fifties and two point one years for those in their sixties. This is a comparison of modeled cardiovascular outcomes, not a measure of biological aging.\n\nThe study shows how a relative association can be expressed in terms that may be easier to discuss. But the estimates come from an observational cohort of European ancestry and may not apply to other populations. A ten-year window may also understate lifetime risk, especially for younger adults. For details on the outcomes and how these estimates were modeled, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This observational analysis estimates adjusted associations, not treatment effects. Participants were UK Biobank adults of European ancestry aged 40–69 and free of atherosclerotic cardiovascular disease at baseline, limiting generalizability. The 10-year modeling horizon may understate lifetime risk, especially in younger adults. The age-equivalent values are modeled point estimates for groups, not measures of biological age or individual predictions. The Results prose reports 237,729 participants, whereas the figure caption reports 237,239; the briefing therefore uses a rounded cohort size.",
+    "claims": [
+      {
+        "claim": "The study compared baseline lipoprotein(a) levels at or above 105 nmol/L with levels below that threshold. The Results prose reports that 15.2% of nearly 238,000 participants met the threshold.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "We examined 237,729 European UK Biobank participants, of whom 36,233 (15.2%) had Lp(a) ≥105 nmol/L."
+      },
+      {
+        "claim": "The elevated group had a 21% higher adjusted hazard for the combined outcome and an 11% higher adjusted hazard for cardiovascular death alone.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "In adjusted models, Lp(a) ≥105 nmol/L was independently associated with the composite of ASCVD plus cardiovascular death (HR 1.21, 95% CI 1.16–1.26, P < 0.001), and with cardiovascular death (HR 1.11, 95% CI 1.05–1.18, P < 0.001)."
+      },
+      {
+        "claim": "Elevated lipoprotein(a) was not associated with all-cause mortality.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "elevated Lp(a) was not associated with all-cause mortality (HR 1.01, 95% CI 0.98–1.06, P = 0.31)"
+      },
+      {
+        "claim": "Over 10 years, the elevated group averaged 0.38 fewer months free of atherosclerotic cardiovascular events or cardiovascular death.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Elevated Lp(a) was associated with a 10-year RMST difference of −0.38 months for ASCVD plus cardiovascular death (95% CI −0.47 to −0.30, P < 0.001)"
+      },
+      {
+        "claim": "The modeled loss of event-free time ranged from 0.08 months at ages 40–49 with none of the counted risk factors to 0.81 months at ages 60–69 with at least two.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "This absolute loss widened with age and risk-factor burden, from −0.08 months in participants aged 40 to 49 years without risk factors to −0.81 months in those aged 60 to 69 years with two or more risk factors (Figure 1B)."
+      },
+      {
+        "claim": "For the combined outcome, elevated lipoprotein(a) corresponded to a modeled age difference of 3.3 years at ages 40–49, 2.8 years at ages 50–59, and 2.1 years at ages 60–69.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Translated into age-equivalent terms, elevated Lp(a) at age 40 to 49 years carried a risk of ASCVD plus cardiovascular death equivalent to being 3.3 years older; the shift was 2.8 years at 50 to 59 years and 2.1 years at 60 to 69 years (Figure 1C)."
+      },
+      {
+        "claim": "The European-ancestry cohort limits generalizability, and the 10-year modeling horizon may understate lifetime risk.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "It was confined to European-ancestry participants, and generalizability to populations with different Lp(a) distributions requires confirmation. The 10-year horizon aligns with standard risk estimation but may understate lifetime risk, particularly in younger adults with longer cumulative exposure; longer horizons would likely reveal larger absolute differences."
+      }
+    ],
+    "pmcid": "PMC13676061",
+    "doi": "10.1016/j.ajpc.2026.101706",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
