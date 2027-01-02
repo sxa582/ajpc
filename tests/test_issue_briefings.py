@@ -3,13 +3,14 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from briefing_content import generation_source, fingerprint
 from content_policy import allows_automated_briefing, briefing_permission
-from run_issue_briefings import active_papers, pending_papers, can_reserve
+from run_issue_briefings import active_papers, pending_papers, can_reserve, reservation_slots, process_pending, should_continue
 
 
 class IssueBriefingTests(unittest.TestCase):
@@ -83,3 +84,75 @@ class IssueBriefingTests(unittest.TestCase):
                 self.assertFalse(allows_automated_briefing({**article,'pmcid':'unknown'},root))
                 self.assertFalse(allows_automated_briefing({**article,'licenseUrl':''},root))
                 self.assertFalse(allows_automated_briefing({**article,'licenseUrl':'https://example.com/licenses/by-nc/4.0/'},root))
+
+    def test_backfill_no_longer_stops_at_24_attempts_and_keeps_durable_batches(self):
+        config = {'enabled': True, 'monthlyBudgetUsd': 5, 'maxEpisodesPerMonth': 100,
+                  'reservationUsdPerEpisode': 1, 'maxEpisodesPerRun': 2}
+        pending = [f'PMC{i}' for i in range(1, 30)]
+        state = {'reservations': []}
+        order = []
+
+        def prepare(root, config, path, selected):
+            order.append(('prepare', selected))
+            return {'items': selected.split(',')}
+
+        def checkpoint(root, message):
+            order.append(('checkpoint', message))
+
+        def generate(root, config, batch):
+            order.append(('generate', batch['items']))
+            return 0
+
+        with patch('run_issue_briefings.read_json', return_value=state), \
+                patch('run_issue_briefings.prepare', side_effect=prepare), \
+                patch('run_issue_briefings.checkpoint', side_effect=checkpoint), \
+                patch('run_issue_briefings.generate', side_effect=generate), \
+                patch('run_issue_briefings.time.monotonic', return_value=0):
+            attempted, failures, reason = process_pending(pending, config, 100)
+        self.assertEqual((attempted, failures, reason), (29, 0, 'candidates-exhausted'))
+        for offset in range(0, len(order), 4):
+            self.assertEqual([item[0] for item in order[offset:offset+4]],
+                             ['prepare', 'checkpoint', 'generate', 'checkpoint'])
+            self.assertLessEqual(len(order[offset+2][1]), 2)
+
+    def test_soft_deadline_only_stops_at_a_checkpoint_and_can_resume(self):
+        config = {'enabled': True, 'monthlyBudgetUsd': 5, 'maxEpisodesPerMonth': 100,
+                  'reservationUsdPerEpisode': 1, 'maxEpisodesPerRun': 2}
+        state = {'reservations': []}
+        with patch('run_issue_briefings.read_json', return_value=state), \
+                patch('run_issue_briefings.prepare', return_value={'items': ['PMC1', 'PMC2']}) as prepare, \
+                patch('run_issue_briefings.checkpoint') as checkpoint, \
+                patch('run_issue_briefings.generate', return_value=0), \
+                patch('run_issue_briefings.time.monotonic', side_effect=[0, 11]):
+            attempted, failures, reason = process_pending(['PMC1', 'PMC2', 'PMC3'], config, 10)
+        self.assertEqual((attempted, failures, reason), (2, 0, 'time-limit'))
+        self.assertEqual(prepare.call_count, 1)
+        self.assertEqual(checkpoint.call_count, 2)
+        self.assertTrue(should_continue(reason, attempted, 1, config, state))
+        self.assertFalse(should_continue(reason, 0, 1, config, state))
+        self.assertFalse(should_continue(reason, attempted, 0, config, state))
+        self.assertFalse(should_continue('candidates-exhausted', attempted, 1, config, state))
+
+    def test_budget_and_episode_limits_still_protect_each_batch(self):
+        config = {'enabled': True, 'monthlyBudgetUsd': 5, 'maxEpisodesPerMonth': 100,
+                  'reservationUsdPerEpisode': 1, 'maxEpisodesPerRun': 2}
+        month = datetime.now(timezone.utc).strftime('%Y-%m')
+        state = {'reservations': [{'month': month, 'usageSettled': True, 'usageUsd': 3.5}]}
+        self.assertEqual(reservation_slots(config, state), 1)
+        with patch('run_issue_briefings.read_json', return_value=state), \
+                patch('run_issue_briefings.prepare', return_value={'items': ['PMC1']}) as prepare, \
+                patch('run_issue_briefings.checkpoint'), \
+                patch('run_issue_briefings.generate', return_value=0), \
+                patch('run_issue_briefings.time.monotonic', return_value=0):
+            process_pending(['PMC1'], config, 10)
+        self.assertEqual(prepare.call_args.args[-1], 'PMC1')
+        state['reservations'][0]['usageUsd'] = 4.01
+        self.assertFalse(can_reserve(config, state))
+        with patch('run_issue_briefings.read_json', return_value=state), \
+                patch('run_issue_briefings.prepare') as prepare:
+            self.assertEqual(process_pending(['PMC2'], config, 10), (0, 0, 'monthly-limit'))
+        prepare.assert_not_called()
+        self.assertFalse(should_continue('time-limit', 2, 1, config, state))
+        state['reservations'][0]['usageUsd'] = 0.03
+        self.assertEqual(reservation_slots({**config, 'maxEpisodesPerMonth': 1}, state), 0)
+        self.assertFalse(should_continue('time-limit', 2, 1, {**config, 'enabled': False}, state))
