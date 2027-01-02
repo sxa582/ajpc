@@ -2792,7 +2792,13 @@
       "sourceHash": "e08d10e5855bb5120170cef04078fa70503c53752657834cf7d36e830afb4eb7",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved"
+      "status": "failed",
+      "error": "ValueError",
+      "failureDetail": "A claim has no exact supporting quote in its cited source section. Section: source-body-4. Rejected quote: were also strongly associated with stroke (HR=1.37; 95% CI 1.13–1.66) and HF (HR=1.34; 95% CI 1.11–1.62), but not MI. Choose a short, continuous verbatim prose passage from that section; do not concatenate table cells.",
+      "usageSettled": true,
+      "usageUsd": 0.043026,
+      "inputTokens": 10368,
+      "outputTokens": 2229
     }
   ]
 }
