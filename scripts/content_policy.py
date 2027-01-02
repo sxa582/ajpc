@@ -32,7 +32,7 @@ def allows_automated_briefing(article, root=None):
 
 
 def briefing_permission(article, root=None):
-    """Owner instructions apply only to the explicitly listed source versions."""
+    """Return exact source-version or standing AJPC owner-instruction permission."""
     from briefing_content import fingerprint
     root = Path(root) if root else SITE_CONFIG.parent.parent
     path = root / 'config/briefing-permissions.json'
@@ -40,4 +40,13 @@ def briefing_permission(article, root=None):
     entry = permissions.get('articles', {}).get(article.get('pmcid'), {})
     if entry.get('sourceHash') == fingerprint(article) and entry.get('basis') == 'owner-instruction':
         return entry
+    standing = permissions.get('standingAuthorization', {})
+    parsed = license_code(article.get('licenseUrl'))
+    if (standing.get('basis') == 'owner-instruction'
+            and standing.get('journal') == 'American Journal of Preventive Cardiology'
+            and article.get('journal') == standing['journal']
+            and re.fullmatch(r'PMC\d+', str(article.get('pmcid', '')))
+            and parsed and parsed[0] in {'by-nc', 'by-nc-nd'}
+            and parsed[0] in standing.get('licenseFamilies', [])):
+        return {'sourceHash': fingerprint(article), 'basis': 'owner-instruction'}
     return None
