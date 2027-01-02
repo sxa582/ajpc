@@ -4,6 +4,12 @@
   const escape = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   const normalize = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const byId = id => document.getElementById(id);
+  const subscription = byId('podcastSubscription');
+  if (subscription) {
+    fetch('podcast.xml', {method:'HEAD',cache:'no-store'}).then(response => {
+      if (response.ok) subscription.hidden = false;
+    }).catch(() => {});
+  }
   let episodes = [];
   let visible = 18;
 
