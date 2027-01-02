@@ -24,6 +24,7 @@ on:
     paths:
       - 'config/briefing-permissions.json'
       - 'config/podcasts.json'
+      - 'scripts/publication_status.py'
   schedule:
     - cron: '15 */6 * * *'
   workflow_run:
