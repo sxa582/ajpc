@@ -5666,5 +5666,131 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930938": {
+    "sourceHash": "fbe0e4dfb43fbf90cd064f6ce19feb6f926c929a9ef0a034adcd20671f77d369",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:15:38.122180+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:15:38.122194+00:00",
+    "transcript": "data/transcripts/PMC13930938-fbe0e4dfb43fbf90-f57b0831.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264674",
+    "permissionBasis": "owner-instruction",
+    "summary": "This review by Bhavya Shah and colleagues examines how the 2026 ACC/AHA dyslipidemia guideline can be applied to cardiovascular prevention across women’s lives. A low 10-year risk estimate can miss substantial lifetime risk. The authors highlight adverse pregnancy outcomes and reproductive history as risk markers, describe changes in lipid levels during pregnancy and the menopause transition, and explain why a coronary calcium score of zero may not rule out elevated lifetime risk in younger women. Statins are not routinely used during pregnancy, although continuation may be considered for selected patients at very high cardiovascular risk; fetal safety remains uncertain. The review reports no original outcomes. It discusses a separate trial published after the guideline in which atorvastatin reduced major cardiovascular events versus placebo in adults aged 70 or older without cardiovascular disease, diabetes, or dementia, but did not significantly improve disability-free survival. That result was for the overall trial population, not women alone. Gaps in evidence and unequal access to testing and treatment limit implementation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s article is “Applying the twenty twenty-six dyslipidemia guideline to women’s cardiovascular prevention: a life-course commentary,” by Bhavya Shah and colleagues. The authors ask how clinicians can recognize and manage cholesterol-related cardiovascular risk in women at different stages of life. This is a review of the guideline and related studies, not a new trial. It has no enrolled population or primary endpoint of its own.\n\nThe central point is that a low ten-year risk estimate can miss substantial lifetime risk, especially in younger and midlife women. The authors emphasize cumulative exposure to lipoproteins that contribute to plaque buildup. They also highlight reproductive history. Preeclampsia, gestational diabetes, and preterm delivery are examples of pregnancy outcomes that can flag higher future cardiovascular risk. They help refine a risk estimate rather than determine a treatment decision on their own.\n\nLipid levels also change with life stage. During pregnancy, studies cited in the review found that total cholesterol and low-density lipoprotein cholesterol rose by thirty to fifty percent, while triglycerides rose by fifty to one hundred percent. These rises are a normal part of pregnancy, but pregnancy can also reveal underlying lipid disorders. Studies report increases in several lipid measures during the menopause transition, particularly late in that transition. Whether the increases persist after menopause varies across studies.\n\nThe review distinguishes routine care from exceptions. Statins are generally stopped during pregnancy. The guideline allows selected patients at very high cardiovascular risk to consider continuing them after an individualized discussion. The potential benefit to the mother has to be weighed against uncertain fetal risks and limited pregnancy safety data.\n\nCoronary artery calcium scoring can help when a treatment decision remains uncertain. But women tend to develop detectable coronary calcification later than men, so a score of zero in a younger woman does not necessarily rule out elevated lifetime risk.\n\nFor older adults, the review discusses a separate trial published after the guideline. It enrolled nearly ten thousand adults aged seventy or older without cardiovascular disease, diabetes, or dementia. Compared with placebo, atorvastatin lowered the relative rate of major cardiovascular events by thirty percent over a median of just under six years, but did not significantly improve disability-free survival. Just over half the participants were women, and these were overall trial results, not estimates for women alone.\n\nThe review also points to unequal access to testing and treatment. Its practical message is to look beyond a short-term score while recognizing where the evidence is incomplete and where access can shape who benefits from prevention. For the full discussion and supporting studies, read the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This life-course commentary interprets a guideline and supporting literature; it reports no original patient cohort or outcome analysis. Pregnancy safety evidence is limited, and observational associations with adverse birth outcomes may reflect maternal comorbidities or other risk factors rather than statin use. Studies differ on whether lipid changes persist after menopause. Evidence for primary prevention in women aged 75 or older remains limited; the newer trial result cited in the review is for the overall population and did not show a significant improvement in disability-free survival. The review also identifies gaps in risk prediction and unequal access to advanced testing and treatment.",
+    "claims": [
+      {
+        "claim": "A low 10-year estimate can conceal substantial lifetime cardiovascular risk when life-course risk enhancers are not captured.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "As a result, many women who are traditionally classified as “low risk” by 10-year risk calculators may still carry substantial lifetime cardiovascular risk, particularly when female-specific and life-course risk enhancers are not fully captured."
+      },
+      {
+        "claim": "Preeclampsia, gestational diabetes, and preterm delivery are among the adverse pregnancy outcomes that mark future cardiovascular risk.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "APOs are now recognized as important markers of future CVD risk and include hypertensive disorders of pregnancy (HDP) such as gestational hypertension and preeclampsia, gestational diabetes mellitus (GDM), preterm delivery, small-for-gestational-age delivery, and recurrent spontaneous pregnancy loss"
+      },
+      {
+        "claim": "The review describes physiologic rises in total cholesterol and LDL cholesterol of 30–50% and in triglycerides of 50–100% during pregnancy.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "During pregnancy, maternal lipid levels rise physiologically to support fetal growth and development. Studies have shown that throughout pregnancy, total cholesterol and low-density lipoprotein cholesterol (LDL-C) levels increase by 30–50% and triglyceride levels increase by 50–100%."
+      },
+      {
+        "claim": "Several lipid measures can rise during the menopause transition, especially in late perimenopause, but persistence after menopause varies across studies.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Studies suggest that the menopausal transition is associated with changes in lipid profiles, including increases in total cholesterol, LDL-C, ApoB, and triglycerides, particularly during late perimenopause, although their persistence after menopause varies across studies"
+      },
+      {
+        "claim": "Statins are not routinely used during pregnancy; continuation may be considered for selected patients at very high cardiovascular risk after weighing maternal benefit against uncertain fetal risks.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "This change does not support routine statin use during pregnancy and discontinuation remains appropriate for most patients. Consistent with this approach, the 2026 AHA/ACC dyslipidemia guideline allows consideration of statin continuation during pregnancy in patients with familial hypercholesterolemia or established ASCVD after an individualized risk-benefit discussion (Class IIb) [ 3 ]. This option should be reserved for selected patients at very high risk, particularly those with Homozygous Familial Hypercholesterolemia (HoFH) or established ASCVD in whom the potential maternal benefit may outweigh uncertain fetal risks."
+      },
+      {
+        "claim": "Coronary calcium scoring can help inform uncertain treatment decisions, but absent calcium in a younger woman does not rule out elevated lifetime risk.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "Women generally develop calcified plaque later than men, often demonstrating a delayed onset of detectable coronary calcification by approximately 5–10 years. As a result, the absence of CAC in younger women may not fully exclude elevated lifetime cardiovascular risk, particularly in the presence of adverse pregnancy outcomes, premature menopause, inflammatory conditions, or elevated Lp(a) levels. Importantly, CAC scoring is particularly valuable as a treatment decision aid in women with borderline or intermediate estimated risk in whom traditional calculators fail to capture cumulative lifetime exposure to cardiometabolic risk factors"
+      },
+      {
+        "claim": "In the separate trial discussed by the review, atorvastatin reduced the hazard of major cardiovascular events by 30% versus placebo in the overall population, without a significant improvement in disability-free survival.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "Among 9971 adults aged ≥70 years without established cardiovascular disease, diabetes, or dementia, atorvastatin 40 mg daily reduced major cardiovascular events by 30% compared with placebo (HR 0.70; 95% CI 0.61–0.82) over a median follow-up of 5.9 years. Importantly, 51.9% of participants were women, addressing a historically underrepresented population in cardiovascular prevention trials. Although disability-free survival was not significantly improved, these findings may inform future guideline recommendations and support individualized consideration of statin therapy for primary prevention in older women"
+      },
+      {
+        "claim": "Inequities in risk assessment, access to testing, and treatment can limit implementation.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "Women and patients from racial/ethnic minority groups face inequities throughout lipid management, including in risk assessment, access to advanced testing, treatment initiation and intensification, and management of statin intolerance."
+      }
+    ],
+    "pmcid": "PMC13930938",
+    "doi": "10.1016/j.ajpc.2026.102580",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931140": {
+    "sourceHash": "dd0d4e6f12aec9211d855de30810248c636f4f1fff7f476241c7f3053088e4c5",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:17:22.610845+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:17:22.610856+00:00",
+    "transcript": "data/transcripts/PMC13931140-dd0d4e6f12aec921-427ebba5.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264773",
+    "permissionBasis": "owner-instruction",
+    "summary": "Priyansh Shah and colleagues’ narrative review asks whether the 2025–2030 Dietary Guidelines for Americans reflect current evidence on cardiovascular and metabolic health. The authors find agreement on limiting added sugars, emphasizing fruits, vegetables, and whole grains, and keeping saturated fat below 10% of daily calories. They identify a key omission: replacing saturated fat with polyunsaturated fat lowers coronary heart disease risk, whereas replacing it with refined carbohydrates does not. The review also questions the new adult protein target of 1.2–1.6 grams per kilogram per day: 22 of 30 trials in the supporting document involved energy restriction or weight loss, limiting applicability to adults with stable weight. The authors criticize the removal of numerical alcohol limits and argue that the guidelines understate the nutritional adequacy of well-planned vegetarian and vegan diets. This review compares existing evidence and professional recommendations; it does not test the new guidelines or measure their effects on health.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Does the new dietary guideline for Americans follow the dietary evidence? A narrative review,” by Priyansh Shah and colleagues. The authors ask whether the twenty twenty-five to twenty thirty Dietary Guidelines for Americans reflect the evidence on heart and metabolic health. This is a review of national guidance, not a study that enrolled patients or measured a primary outcome. The authors searched PubMed through February of twenty twenty-six, supplemented that search by checking reference lists, and compared the federal recommendations with trials, observational research, and guidance from major professional societies.\n\nThe review finds common ground on limiting added sugars and emphasizing fruits, vegetables, and whole grains. The guidelines also keep saturated fat below ten percent of daily calories. But the authors say the cap tells only part of the story. The new edition drops the advice to replace saturated fat with polyunsaturated fat. In the evidence reviewed, that substitution lowers coronary heart disease risk. Replacing saturated fat with refined carbohydrates, by contrast, showed no such benefit.\n\nFor adults, the new protein target is one point two to one point six grams per kilogram of body weight per day, above the recommended dietary allowance of zero point eight grams per kilogram per day. Twenty-two of the thirty trials listed in the supporting scientific document took place during calorie restriction or weight loss. That makes them a limited basis for recommendations to adults whose weight is stable.\n\nOn alcohol, the guidelines replace numerical limits with a general message to drink less. The authors argue that removing those limits makes the guidance less useful, given evidence that risk rises with higher consumption. They also dispute the way the guidelines frame vegetarian and vegan diets. The review finds that well-planned vegan diets can meet adult nutrient requirements with vitamin B twelve supplementation and attention to vitamin D, iodine, and omega-three status.\n\nFor clinicians, the distinction is between broad food guidance and a practical eating plan. The authors propose bringing back named options, including Mediterranean and vegetarian patterns, and adding the Dietary Approaches to Stop Hypertension pattern. They argue that these options would help translate general recommendations into plans patients can use. The review also notes that affordability receives little practical attention and that it is too early to know how the new guidance will affect grocery purchases or costs.\n\nThe evidence is not equally strong across topics. Long-term trials directly comparing eating patterns on outcomes such as heart attacks and strokes are scarce. And this review does not show what happens when people follow the new guidelines. For the evidence behind each comparison and the authors’ proposals for the next revision, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This is a narrative review focused on cardiovascular and metabolic health, not a trial of the guidelines or a new pooled analysis. Its conclusions draw on evidence of varying strength, and direct long-term trials comparing dietary patterns on major cardiovascular outcomes are scarce. Most trials cited in support of the higher protein target involved calorie restriction or weight loss, limiting generalizability to adults with stable weight. The effects of the new guidance on purchasing behavior and costs remain unknown. The supplied text is internally inconsistent: the ethical review section states that there was no primary data collection, while a separate data-use statement refers to a primary cohort analysis. The review’s methods and findings do not describe results from that analysis.",
+    "claims": [
+      {
+        "claim": "The review finds agreement on limiting added sugars, emphasizing fruits, vegetables, and whole grains, and retaining a saturated fat cap below 10% of daily calories.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "limiting added sugars, emphasizing fruits, vegetables, and whole grains, and retaining the cap on saturated fat at less than 10% of daily energy."
+      },
+      {
+        "claim": "The review says the guidelines drop the recommendation to replace saturated fat with polyunsaturated fat, even though that substitution lowers coronary heart disease risk and replacement with refined carbohydrates does not.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Substituting saturated fat with polyunsaturated fat lowers CHD risk, whereas substituting saturated fat with refined carbohydrate confers no benefit"
+      },
+      {
+        "claim": "The new adult protein target of 1.2–1.6 grams per kilogram per day exceeds the recommended dietary allowance of 0.8 grams per kilogram per day.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The new 1.2-1.6 g/kg/day target exceeds the adult RDA of 0.8 g/kg/day"
+      },
+      {
+        "claim": "Twenty-two of the 30 trials listed in the supporting Scientific Foundation’s protein appendix involved calorie restriction or weight loss, limiting applicability to adults with stable weight.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "22 were conducted during active energy restriction or weight loss, limiting generalizability to a weight-stable general population"
+      },
+      {
+        "claim": "The guidelines replace numerical alcohol limits with a general recommendation to drink less.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "removes the quantitative thresholds in place since the 1990s (≤2 drinks/day for men, ≤1 for women), replacing them with general advice to \"consume less alcohol for better health\""
+      },
+      {
+        "claim": "Well-planned vegan diets can meet adult nutrient requirements with vitamin B12 supplementation and attention to vitamin D, iodine, and omega-3 status.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "with B12 supplementation and attention to vitamin D, iodine, and omega-3 status, well-planned vegan diets meet adult nutrient requirements"
+      },
+      {
+        "claim": "The authors propose replacing the single consolidated pattern with multiple named options, including Mediterranean, DASH, and vegetarian patterns.",
+        "sourceSection": "source-body-8",
+        "evidenceQuote": "return to multiple named patterns (Healthy U.S.-Style, Mediterranean, DASH, and vegetarian) rather than a single consolidated pattern"
+      },
+      {
+        "claim": "The effects of the new guidelines and pyramid on purchasing behavior and costs are not yet known.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "It is too early to determine how the new pyramid and DGA will affect purchasing behavior and costs to consumers."
+      }
+    ],
+    "pmcid": "PMC13931140",
+    "doi": "10.1016/j.ajpc.2026.101836",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
