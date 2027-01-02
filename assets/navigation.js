@@ -85,3 +85,15 @@
     menus.forEach(menu => menu.classList.toggle('is-active', !!menu.querySelector('a[aria-current]')));
   }
 })();
+
+ 
+// The shared navigation is also present in generated article and abstract pages.
+// Load our first-party consent/analytics module without rewriting those pages.
+(() => {
+  if (typeof window === 'undefined' || !['ajpcardio.com', 'www.ajpcardio.com'].includes(window.location.hostname)) return;
+  if (!document.currentScript?.src || document.getElementById('ajpcAnalyticsScript')) return;
+  const script = document.createElement('script');
+  script.id = 'ajpcAnalyticsScript';
+  script.src = new URL('analytics.js?v=1', document.currentScript.src).href;
+  document.head.appendChild(script);
+})();
