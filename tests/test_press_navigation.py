@@ -16,9 +16,25 @@ class PressNavigationTests(unittest.TestCase):
                 self.assertNotIn('href="articles-in-press.html" target="_blank"', source)
                 self.assertIn('assets/navigation.js?v=press-links-2', source)
 
-    def test_video_explainers_link_works_without_javascript(self):
+    def test_research_explainers_link_works_without_javascript(self):
         source = (ROOT / 'videos.html').read_text(encoding='utf-8')
         self.assertIn('href="articles-in-press.html">Articles in Press</a>', source)
+
+    def test_research_explainer_branding_in_primary_public_pages(self):
+        pages = [page for page in ROOT.glob('*.html')
+                 if page.name != 'article.html' and not page.name.startswith('article-PMC')]
+        # The generated article/abstract pages retain their exact template HTML.
+        # Shared navigation adds the branding on load; the node test covers this.
+        for page in pages:
+            with self.subTest(page=page.name):
+                source = page.read_text(encoding='utf-8')
+                self.assertRegex(source, r'href="(?:\.\./)*videos\.html"[^>]*>Research Explainers</a>')
+                self.assertNotRegex(source, r'href="(?:\.\./)*videos\.html"[^>]*>Video [Ee]xplainers</a>')
+        source = (ROOT / 'videos.html').read_text(encoding='utf-8')
+        self.assertIn('<h1>AJPC Research Explainers</h1>', source)
+        self.assertIn('engaging, AI-assisted educational videos', source)
+        self.assertIn('complement, not replace, the original peer-reviewed publications', source)
+        self.assertIn('potential clinical implications', source)
 
 if __name__ == '__main__':
     unittest.main()
