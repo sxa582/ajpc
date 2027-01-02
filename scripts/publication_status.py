@@ -116,15 +116,17 @@ def verified_preprint(link, final_pmid, fetch_preprint):
         # Missing linked evidence must not be mistaken for a missing final article.
         raise PublicationStatusError('PubMed linked preprint is unavailable; editorial review required') from None
     types = publication_types(record)
-    if 'preprint' not in types or 'journal article' in types or adverse_publication_type(record):
+    if 'preprint' not in types or adverse_publication_type(record):
         return False
     if flagged(text_of(record.find('./MedlineCitation/Article/ArticleTitle')), TITLE_TERMS):
         return False
-    # A reciprocal UpdateIn to this exact final article is normal. All other
-    # adverse notices (including unrelated updates) still require review.
-    return not any(node.get('RefType') in BLOCKED_LINKS and not (
-        node.get('RefType') == 'UpdateIn' and text_of(node.find('./PMID')) == str(final_pmid))
-        for node in record.findall('.//CommentsCorrections'))
+    # PubMed may label a preprint as both Journal Article and Preprint.
+    # Require the explicit Preprint type AND a reciprocal link to this exact
+    # published article. All other adverse notices still require review.
+    links = record.findall('./MedlineCitation/CommentsCorrectionsList/CommentsCorrections')
+    reciprocal = lambda node: node.get('RefType') == 'UpdateIn' and text_of(node.find('./PMID')) == str(final_pmid)
+    return any(reciprocal(node) for node in links) and not any(
+        node.get('RefType') in BLOCKED_LINKS and not reciprocal(node) for node in links)
 
 
 def check_record(xml_bytes, pmid, article=None, require_identity=False, fetch_preprint=None):
@@ -141,8 +143,8 @@ def check_record(xml_bytes, pmid, article=None, require_identity=False, fetch_pr
     if article:
         doi = normalized_doi(article.get('doi'))
         pmcid = normalized_pmcid(article.get('pmcid'))
-        dois = {normalized_doi(text_of(n)) for n in record.findall('.//ArticleId[@IdType="doi"]') + record.findall('.//ELocationID[@EIdType="doi"]') if text_of(n)}
-        pmcids = {normalized_pmcid(text_of(n)) for n in record.findall('.//ArticleId[@IdType="pmc"]') if text_of(n)}
+        dois = {normalized_doi(text_of(n)) for n in record.findall('./PubmedData/ArticleIdList/ArticleId[@IdType="doi"]') + record.findall('./MedlineCitation/Article/ELocationID[@EIdType="doi"]') if text_of(n)}
+        pmcids = {normalized_pmcid(text_of(n)) for n in record.findall('./PubmedData/ArticleIdList/ArticleId[@IdType="pmc"]') if text_of(n)}
         if (doi and dois and doi not in dois) or (pmcid and pmcids and pmcid not in pmcids):
             raise PublicationStatusError('PubMed DOI or PMCID conflicts with the AJPC source')
         identity_matches = bool((doi and doi in dois) or (pmcid and pmcid in pmcids))

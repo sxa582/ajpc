@@ -2,6 +2,7 @@
 """Backfill current and upcoming issues in small, durably committed generation batches."""
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -40,6 +41,40 @@ def pending_papers(index, podcasts, state):
     return pending
 
 
+def recovery_requests(index, podcasts, state, config):
+    """One explicit retry/replacement per exact approved source and attempt set."""
+    entries = {entry['pmcid']:entry for entry in index['articles']}
+    requests = config.get('recoveryRequests', {})
+    if not isinstance(requests, dict) or len(requests) > 10:
+        raise ValueError('Recovery requests must be a bounded PMCID mapping')
+    pending = []
+    for pmcid, request in requests.items():
+        if not re.fullmatch(r'PMC\d+', pmcid) or not isinstance(request, dict):
+            raise ValueError('Invalid recovery request')
+        source_hash = request.get('sourceHash', '')
+        old_hash = request.get('replaceStaleSuppliedHash', '')
+        expected = request.get('expectedFailedReservationIds', [])
+        if (not re.fullmatch(r'[a-f0-9]{64}', source_hash)
+                or (old_hash and not re.fullmatch(r'[a-f0-9]{64}', old_hash))
+                or not isinstance(expected, list) or any(not isinstance(value,str) or not re.fullmatch(r'[a-f0-9]{32}',value) for value in expected)):
+            raise ValueError('Invalid exact-version recovery data')
+        if entries.get(pmcid, {}).get('contentHash') != source_hash:
+            continue
+        existing = podcasts.get(pmcid, {})
+        if existing.get('sourceHash') == source_hash:
+            continue
+        if old_hash and (existing.get('ownerProvided') is not True or existing.get('sourceHash') != old_hash):
+            continue
+        if not old_hash and (not existing.get('aiGenerated') or not expected):
+            continue
+        attempts = [item for item in state['reservations'] if item['pmcid'] == pmcid and item['sourceHash'] == source_hash]
+        if (sorted(item['id'] for item in attempts) != sorted(expected)
+                or any(item['status'] != 'failed' or not item.get('usageSettled') for item in attempts)):
+            continue
+        pending.append((pmcid, old_hash))
+    return pending
+
+
 def reservation_slots(config, state):
     """Number of additional episodes the existing monthly safeguards permit."""
     month = datetime.now(timezone.utc).strftime('%Y-%m')
@@ -71,7 +106,7 @@ def checkpoint(root, message):
         raise RuntimeError('Unable to inspect the publication checkpoint')
 
 
-def process_pending(pending, config, deadline):
+def process_pending(pending, config, deadline, replace_stale_supplied_hash=None):
     """Complete durable batches until candidates, monthly funds, or time run out."""
     attempted = failures = offset = 0
     reason = 'candidates-exhausted'
@@ -96,7 +131,10 @@ def process_pending(pending, config, deadline):
             selected = pending[offset:offset + size]
             offset += len(selected)
             print('Issue backfill batch: ' + ', '.join(selected), flush=True)
-            batch = prepare(ROOT, config, batch_path, ','.join(selected))
+            if replace_stale_supplied_hash:
+                batch = prepare(ROOT, config, batch_path, ','.join(selected), replace_stale_supplied_hash)
+            else:
+                batch = prepare(ROOT, config, batch_path, ','.join(selected))
             if not batch['items']:
                 print('No episodes reserved; check publication status, source availability, prior attempts, and budget.', flush=True)
                 continue
@@ -132,6 +170,16 @@ def main():
     deadline = time.monotonic() + minutes * 60
     print(f'Volumes {", ".join(volumes)}: {len(papers)} papers, {len(pending)} eligible missing or updated recordings.', flush=True)
     attempted, failures, reason = process_pending(pending, config, deadline)
+    # Explicit recovery runs only after normal candidates and uses the same
+    # budget, publication checks, feedback, and durable reservation checkpoints.
+    # Reload the ledger; a request is consumed by its first new reservation.
+    recovery = recovery_requests(index, read_json(ROOT / 'data/podcasts.json', {}),
+                                 read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []}), config)
+    for pmcid, old_hash in recovery:
+        recovered, failed, recovery_reason = process_pending([pmcid], config, deadline, old_hash or None)
+        attempted += recovered
+        failures += failed
+        print(f'{pmcid}: explicit version recovery stopped: {recovery_reason}', flush=True)
     print(f'Backfill stopped: {reason}.', flush=True)
     podcasts = read_json(ROOT / 'data/podcasts.json', {})
     state = read_json(ROOT / STATE_PATH, {'seen': {}, 'reservations': []})

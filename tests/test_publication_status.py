@@ -85,7 +85,7 @@ class IdentifierFallbackTests(unittest.TestCase):
     def test_verified_preprint_update_does_not_block_final_article(self):
         self.article['pmid'] = '123'
         final = self.pubmed(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateOf"><PMID>456</PMID></CommentsCorrections></CommentsCorrectionsList>')
-        prior = self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateIn"><PMID>123</PMID></CommentsCorrections></CommentsCorrectionsList>')
+        prior = self.preprint(kind='Journal Article</PublicationType><PublicationType>Preprint',extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateIn"><PMID>123</PMID></CommentsCorrections></CommentsCorrectionsList>')
         with patch.object(status,'retrieve',side_effect=[final,prior]) as fetch:
             self.assertEqual(status.verify_publication(self.article,self.root),'pubmed:123')
             self.assertEqual(fetch.call_args_list[1].args[2]['id'],'456')
@@ -93,7 +93,7 @@ class IdentifierFallbackTests(unittest.TestCase):
     def test_preprint_exception_fails_closed_on_other_flags_ambiguous_or_unavailable_record(self):
         self.article['pmid'] = '123'
         final = self.pubmed(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateOf"><PMID>456</PMID></CommentsCorrections></CommentsCorrectionsList>')
-        for prior in (self.preprint(kind='Journal Article'), self.preprint(pmid='999'),
+        for prior in (self.preprint(kind='Journal Article'), self.preprint(), self.preprint(pmid='999'),
                       self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="RetractionIn"><PMID>888</PMID></CommentsCorrections></CommentsCorrectionsList>'),
                       self.preprint(extra='<CommentsCorrectionsList><CommentsCorrections RefType="UpdateIn"><PMID>999</PMID></CommentsCorrections></CommentsCorrectionsList>'),
                       b'<PubmedArticleSet/>', status.PublicationStatusError('PubMed linked preprint request failed')):
