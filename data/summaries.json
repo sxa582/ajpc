@@ -4919,5 +4919,130 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930941": {
+    "sourceHash": "d98ec79c1c97e5dea7a07f0e939a98343376c3c1914ca67602ac639e07a49fee",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:55:04.200291+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:55:04.200303+00:00",
+    "transcript": "data/transcripts/PMC13930941-d98ec79c1c97e5de-ddd9d82c.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264687",
+    "permissionBasis": "owner-instruction",
+    "summary": "In an observational analysis of the Multi-Ethnic Study of Atherosclerosis, 2,415 adults without clinical cardiovascular disease at enrollment had cardiac MRI scans a median of 9.4 years apart. After the second scan, 78 developed heart failure. Compared with the study-defined stable group (−1.5 to 0% per year), the adjusted heart failure hazard was higher when the left-to-right ventricular volume ratio rose (HR 4.00, 95% CI 2.09–7.65) or fell faster than 1.5% per year (HR 2.35, 95% CI 1.09–5.05). The association persisted among participants whose ventricular volumes were within the study-defined normal ranges on both scans. Once the latest ratio, clinical factors, and NT-proBNP were included, change categories added little to prediction, and continuous change added no measurable improvement. The cutoffs were derived from this cohort, not established for clinical use. Requiring two scans may have introduced selection bias; differences in imaging methods, few heart failure events, and possible residual confounding also limit interpretation. The study cannot establish causation or the clinical value of repeat imaging.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Longitudinal change in left-to-right ventricular volume ratio at cardiac MRI and incident heart failure: the multi-ethnic study of atherosclerosis,” by Elio Salameh and colleagues.\n\nCan a change in the relative size of the heart’s two ventricles help predict who will develop heart failure? And does knowing that change tell us much more than the latest scan alone?\n\nThis was an observational analysis of two thousand four hundred fifteen participants in the Multi-Ethnic Study of Atherosclerosis. They were free of clinical cardiovascular disease at enrollment and had two cardiac magnetic resonance scans a median of nine point four years apart. The researchers divided the volume of the left ventricle by that of the right when the chambers were filled, then calculated the annual percentage change in that ratio. Seventy-eight participants developed heart failure after the second scan, over a median follow-up of eight point eight years.\n\nAfter adjustment, each one percentage point per year higher rate of change was associated with a twenty-nine percent higher hazard of heart failure. But the relationship was not simply linear. Compared with the study’s stable group, which ranged from a decline of one point five percent per year to no change, the group whose ratio rose had four times the hazard. The group whose ratio fell by more than one point five percent per year had about two point four times the hazard. The association was also seen in participants whose ventricular volumes were within the study’s normal ranges on both scans.\n\nThe latest ratio improved prediction beyond clinical risk factors and the blood marker N-terminal pro B-type natriuretic peptide. Once the latest ratio was included, the change categories added only a small improvement, and modeling change as a continuous measure did not improve prediction further.\n\nAmong secondary outcomes, the continuous measure was associated with new atrial fibrillation, but the change categories were not statistically significant in the main adjusted analysis. After adjustment, there was no clear association with chronic obstructive pulmonary disease or death from any cause.\n\nRequiring two scans may have introduced survivor bias, and differences in scanning and measurement methods may have added variability despite calibration. The small number of heart failure cases limited the analysis of subtypes. This study cannot establish cause and effect. The cutoffs came from this cohort and are not clinical thresholds.\n\nThe takeaway is that changes in how the two ventricular volumes relate may carry information even when both volumes are in the normal range. But the modest gain over the latest scan leaves the value of repeat measurement for risk assessment unproven. For details, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This was an observational analysis, so residual confounding is possible and causality cannot be inferred. Among 4,204 participants with interpretable baseline ventricular volumes, 1,789 (42.6%) did not have a repeat scan; requiring paired scans may have introduced survivor bias. MRI acquisition and analysis methods differed between exams, leaving possible measurement variability despite calibration. Only 78 heart failure events occurred, limiting subgroup precision and robust analysis of heart failure subtypes. Participants were free of clinical cardiovascular disease at enrollment, limiting generalizability to higher-risk populations. The change cutoffs were derived from this cohort’s outcome patterns, not validated as diagnostic cutoffs or treatment targets. External validation is needed to establish reproducibility and clinical utility.",
+    "claims": [
+      {
+        "claim": "The analysis included 2,415 participants with paired scans a median of 9.4 years apart; 78 developed heart failure after the second scan.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The final study sample was 2415 participants ( Fig. 1 ). The median time between the two examinations was 9.4 years (IQR 9.2–9.7). During post-Exam-5 follow-up, 78 participants (3.2%) developed incident heart failure (HF)"
+      },
+      {
+        "claim": "Each percentage point per year higher rate of ratio change was associated with a 29% higher adjusted heart failure hazard.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Each 1%/year increase in ΔLRVR was associated with a 29% higher risk of HF after full adjustment (HR 1.29, 95% CI 1.15–1.45, p < 0.001)."
+      },
+      {
+        "claim": "Compared with the stable category, both increases and faster decreases in the ratio were associated with higher heart failure hazard.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Compared with the stable category, participants with an increasing ΔLRVR had a markedly elevated risk of HF (HR 4.00, 95% CI 2.09–7.65, p < 0.001), and those with a decreasing ΔLRVR also had significantly increased risk (HR 2.35, 95% CI 1.09–5.05, p = 0.029), reflecting a J-shaped relationship."
+      },
+      {
+        "claim": "The heart failure association persisted among participants with normal ventricular volumes at both scans.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "This association persisted among participants with normal LV and RV volumes at both examinations."
+      },
+      {
+        "claim": "The latest ratio improved discrimination beyond clinical factors and NT-proBNP; change categories added little beyond that, and continuous change did not improve the model further.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Exam 5 LRVR improved discrimination beyond PREVENT-HF clinical characteristics and NT-proBNP (C-statistic 0.786 to 0.841; P = 0.002), linear ΔLRVR added no further information (P = 0.58), while ΔLRVR categories added modestly (C-statistic 0.845; P = 0.034) (Table S13)."
+      },
+      {
+        "claim": "Continuous ratio change was associated with atrial fibrillation, but the categories were not significant in the main adjusted analysis.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "ΔLRVR as a continuous variable was independently associated with incident atrial fibrillation (AF) after full adjustment (HR per 1%/year 1.13, 95% CI 1.05–1.21, p < 0.001), though neither the increasing nor decreasing categories reached statistical significance compared with the stable reference"
+      },
+      {
+        "claim": "The adjusted analyses did not show significant associations with chronic obstructive pulmonary disease or all-cause mortality.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "ΔLRVR was also associated with AF (HR per 1%/year 1.13, 95% CI 1.05–1.21), but not COPD or mortality."
+      },
+      {
+        "claim": "The change categories were derived from this cohort and are not clinical thresholds.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Their thresholds are therefore data-dependent and should not be interpreted as established biological boundaries, diagnostic cutoffs, or treatment targets."
+      }
+    ],
+    "pmcid": "PMC13930941",
+    "doi": "10.1016/j.ajpc.2026.102612",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931596": {
+    "sourceHash": "028421b10e22d2aee64bdc8b34a5fd4022d6c7afa481b599b2596bfc9fc52e43",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:56:40.383735+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:56:40.383746+00:00",
+    "transcript": "data/transcripts/PMC13931596-028421b10e22d2ae-720df6dd.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43265039",
+    "summary": "In an observational UK Biobank study, higher modeled residential exposure to ammonium and sulfate, two components of fine particulate air pollution, was associated with greater arterial stiffness at baseline, faster stiffening over time, and a higher hazard of atherosclerotic cardiovascular disease (ASCVD). In models adjusted for total fine particle mass, the ASCVD hazard ratios per interquartile-range increase were 1.069 for ammonium and 1.068 for sulfate. Total fine particle mass showed no statistically significant association with any of the three outcomes in the primary regression estimates. A simultaneous increase in all five constituents was associated with baseline stiffness, but not significantly with stiffness progression or ASCVD. Exploratory analyses of blood proteins measured at baseline highlighted GDF15 and pathways involving inflammation, immune regulation, and tissue remodeling. The study cannot establish causation: correlated pollutants are difficult to disentangle, residential estimates may miss personal exposures, and a single protein measurement cannot confirm mediation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday's paper is “Associations of P M two point five and its constituents with atherosclerotic cardiovascular disease: potential mediating effect of plasma proteins,” by Dankang Li and colleagues. The researchers asked whether the makeup of fine particle pollution tells us something about cardiovascular risk beyond the total mass of particles in the air.\n\nThis was an observational study using UK Biobank data. The team linked modeled pollution concentrations to participants' home addresses and used estimates from the year of their first assessment in the main analyses. They examined arterial stiffness at that first visit in about one hundred sixty-three thousand people, changes in stiffness in about twenty-five thousand, and new cardiovascular events in nearly four hundred eighty-two thousand. Those events included coronary artery disease, ischemic stroke, and peripheral artery disease.\n\nIn the main regression estimates, total fine particle mass was not significantly associated with any of the three outcomes. But when the researchers compared people with different levels of individual constituents while adjusting for total particle mass, ammonium and sulfate stood out. Higher levels of both were linked to stiffer arteries at the first visit, faster stiffening over time, and a higher hazard of atherosclerotic cardiovascular disease. For an increase of one interquartile range in each constituent, the estimated hazard was six point nine percent higher for ammonium and six point eight percent higher for sulfate. Those are relative differences in hazard, not changes in absolute risk.\n\nThe mixture analysis asked a different question: what if all five constituents rose by one quartile together? That contrast was associated with greater stiffness at the first visit, but not significantly with faster stiffening or new cardiovascular events. The individual results therefore should not be read as shares of disease risk attributable to each constituent.\n\nIn an exploratory analysis of blood proteins, G D F fifteen ranked as the leading candidate mediator for both ammonium and sulfate. The proteins identified pointed to possible roles for inflammation, immune regulation, and remodeling of the material that supports tissues. These are leads for further study, not confirmed mechanisms.\n\nThe study cannot show that either constituent caused disease. Pollutants were correlated, modeled home concentrations could miss exposures elsewhere, and proteins were measured only once, at baseline. The practical takeaway for cardiovascular research is that looking at particle composition alongside total mass may reveal patterns that a mass measure alone misses. For the full methods and results, read the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The observational design cannot establish causation or rule out residual confounding. Individual constituent estimates were adjusted for total particle mass and may reflect broader, correlated pollution mixtures rather than the effects of isolated constituents. Primary models used baseline-year residential estimates, which may miss changes over time and exposures indoors, at work, or away from home. Plasma profiling covered only a subset of circulating proteins and was performed at baseline only. The mediation and pathway analyses were exploratory; they do not establish that the proteins lie on a causal pathway.",
+    "claims": [
+      {
+        "claim": "The UK Biobank analyses included 162,673 participants for baseline arterial stiffness, 25,274 for stiffness progression, and 481,781 for incident ASCVD.",
+        "sourceSection": "section-10",
+        "evidenceQuote": "A total of 162,673 individuals were included in the baseline study, 25,274 in the progression study, and 481,781 in the cohort study."
+      },
+      {
+        "claim": "Ammonium and sulfate were positively associated with baseline arterial stiffness, stiffness progression, and incident ASCVD.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "Overall, NH 4 + and SO 4 2- consistently showed positive associations across all three outcomes (Table 2)."
+      },
+      {
+        "claim": "Per interquartile-range increase, the adjusted ASCVD hazard ratios were 1.069 for ammonium and 1.068 for sulfate.",
+        "sourceSection": "section-15",
+        "evidenceQuote": "each IQR increase in NH 4 + and SO 4 2- was associated an increased risk of ASCVD, with HRs of 1.069 (95% CI: 1.046–1.093) and 1.068 (95% CI: 1.049–1.087) respectively."
+      },
+      {
+        "claim": "Total fine particle mass was not significantly associated with baseline stiffness or stiffness progression in the primary regression estimates.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "PM 2.5 was not significantly associated with baseline ASI (β = 0.011, 95% CI: −0.023–0.044, P = 0.538) or ASI progression (β = 0.017, 95% CI: −0.006–0.040, P = 0.144)."
+      },
+      {
+        "claim": "Total fine particle mass was not significantly associated with incident ASCVD in the primary Cox regression estimate.",
+        "sourceSection": "section-11",
+        "evidenceQuote": "PM 2.5 was not significantly associated with incident ASCVD (HR = 1.002, 95% CI: 0.990–1.014, P = 0.791)."
+      },
+      {
+        "claim": "The joint increase in the five constituents was positively associated with baseline stiffness but not significantly associated with stiffness progression or incident ASCVD.",
+        "sourceSection": "section-15",
+        "evidenceQuote": "The constituent mixture was positively associated with baseline ASI, whereas no significant overall associations were observed for ASI progression or incident ASCVD."
+      },
+      {
+        "claim": "GDF15 ranked first among exploratory candidate protein mediators for both ammonium and sulfate.",
+        "sourceSection": "section-14",
+        "evidenceQuote": "For NH 4 + and SO 4 2- , GDF15 ranked first by mediating 1.24% and 3.62% of the associations, respectively"
+      },
+      {
+        "claim": "Protein enrichment analyses suggested inflammatory, immune, and extracellular matrix pathways as possible links, not confirmed mechanisms.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Functional enrichment implicated inflammatory signaling, immune regulation, and extracellular matrix remodeling as potential pathways linking PM 2.5 constituents to ASCVD."
+      }
+    ],
+    "pmcid": "PMC13931596",
+    "doi": "10.1016/j.ajpc.2026.102604",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
