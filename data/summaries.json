@@ -4297,5 +4297,67 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13733461": {
+    "sourceHash": "6416a40f5690f7f5c9bad351e70ab7e1ae051ef56881529dcd2b5a3e65588b15",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T01:10:04.814126+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T01:10:04.814142+00:00",
+    "transcript": "data/transcripts/PMC13733461-6416a40f5690f7f5-f38a1728.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In this editorial, Tiffany L. Brazile and Layla A. Abushamat discuss an observational study of 8,700 participants in their first pregnancy that examined how first-trimester patterns of physical activity, diet, sleep duration, and nicotine exposure related to later blood pressure. At 2–7 years postpartum, less healthy behavior profiles were associated with a statistically significant but potentially clinically unimportant increase in blood pressure of less than 1 mm Hg, and only among participants without first-trimester obesity. There was no significant blood pressure association among participants with first-trimester obesity, and behavior profiles were not significantly associated with new-onset hypertension. A separate analysis did not find evidence that adverse pregnancy outcomes mediated the relationship between early behaviors and later blood pressure. These observational findings do not establish causation, and obesity measured at one visit may not reflect risk over time. The authors frame preconception and early prenatal care as opportunities for prevention, while calling for studies to test whether interventions improve long-term outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today we are discussing “Reframing prenatal care as cardiometabolic disease prevention in women,” an editorial by Tiffany L. Brazile and colleagues.\n\nThe editorial asks whether health behaviors early in pregnancy are linked to blood pressure later on, and whether pregnancy complications explain that link. The authors discuss an observational study by Kozai and colleagues, not a trial that assigned participants to change their behaviors. It included eight thousand seven hundred participants in their first pregnancy. They were assessed in the first trimester, and the average follow up after delivery was just over three years.\n\nThe researchers grouped participants into four profiles based on physical activity, diet, sleep duration, and nicotine exposure. They accounted for factors including age, social and demographic characteristics, first trimester blood pressure, and body mass index. Even so, the editorial notes that the healthiest group tended to have higher income and more education. The authors use that pattern to highlight how health behaviors and access to resources can cluster together.\n\nThe main outcomes discussed were blood pressure and new cases of hypertension after delivery. From two to seven years postpartum, less healthy behavior profiles were linked to higher blood pressure only among participants who did not have obesity in the first trimester. The difference was statistically significant, but it was less than one millimeter of mercury, so it may not be clinically meaningful. Among participants with first trimester obesity, there was no statistically significant link between the behavior profiles and later blood pressure. The profiles were also not significantly associated with new cases of hypertension over the same period.\n\nA separate analysis asked whether adverse pregnancy outcomes explained the link between early health behaviors and later blood pressure. It did not find evidence that they did. That result does not establish that pregnancy complications have no causal role. The study also assessed obesity at a single point in pregnancy, which may miss changes over time that matter for long term risk. And because the study was observational, it cannot show that changing the behaviors would change later blood pressure.\n\nThe editorial sees the time before conception and early pregnancy as opportunities to support healthier behaviors. It proposes options such as community programs, telehealth, and group prenatal care to address barriers to that support. Those are proposals, not interventions tested in the study. The authors call for research to find out whether interventions over time can reduce pregnancy complications and cardiovascular disease. For the full discussion, read the original editorial in the American Journal of Preventive Cardiology, and see the original study by Kozai and colleagues for the analysis it discusses. Thank you for listening to AJPC Briefing.",
+    "limitations": "This editorial interprets an observational cohort study, so the associations do not establish what would happen if participants changed their behaviors. The observed blood pressure difference was less than 1 mm Hg and may not be clinically meaningful. A single first-trimester obesity measurement may not capture changes over time, and the prevalence of the four behavior profiles in the broader population is unknown. The mediation analysis did not find evidence of mediation in this study; it does not rule out a causal role for pregnancy complications. The proposed prevention strategies were not tested in the study discussed.",
+    "claims": [
+      {
+        "claim": "The observational study evaluated 8,700 participants in their first pregnancy during the first trimester.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "via evaluation of 8700 nulliparas during the first trimester (6 weeks + 0 days to 13 weeks + 6 days gestation)"
+      },
+      {
+        "claim": "The researchers constructed four behavior profiles and adjusted for baseline characteristics.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Four latent health behavior models were created through a robust statistical analysis, adjusted for baseline participant characteristics, including age, sociodemographic factors, first-trimester blood pressure, and body mass index (BMI)."
+      },
+      {
+        "claim": "Participants in the healthiest behavior profile tended to have higher education and income.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "participants in the Healthiest Behaviors category tended to be older, have lower BMI, higher educational attainment and income"
+      },
+      {
+        "claim": "Less healthy behaviors were associated with a statistically significant blood pressure increase of less than 1 mm Hg at 2–7 years postpartum only among participants without first-trimester obesity.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "less healthy behaviors were associated with a statistically significant increase in blood pressure measured 2–7 years postpartum in only those without first-trimester obesity. Notably, this increase was <1 mmHg, which may not be clinically significant."
+      },
+      {
+        "claim": "Behavior profiles were not significantly associated with incident hypertension or, among participants with first-trimester obesity, with postpartum blood pressure.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "there was no significant association of behavioral profiles with incident hypertension over the same timeframe. In those with first-trimester obesity, there was no significant association between behavioral profiles and postpartum blood pressure."
+      },
+      {
+        "claim": "The study did not find evidence that adverse pregnancy outcomes mediated the relationship between health behaviors and later blood pressure.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "mediation analysis revealed that the impact of healthy behaviors on future blood pressure up to 7 years postpartum was not mediated by APOs in this study."
+      },
+      {
+        "claim": "The editorial cautions that assessing obesity at one point rather than tracking it over time may misclassify cumulative risk.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "rather than evaluating its longitudinal trajectory, may lead to misclassification of cumulative risk and skew associations with clinical outcomes."
+      },
+      {
+        "claim": "The authors call for longitudinal intervention research to determine whether pregnancy complications and cardiovascular disease can be reduced.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "Future research is needed to evaluate longitudinal interventions at the individual, community, and population level that meaningfully reduce the incidence of APOs and CVD in women."
+      }
+    ],
+    "pmcid": "PMC13733461",
+    "doi": "10.1016/j.ajpc.2026.101527",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
