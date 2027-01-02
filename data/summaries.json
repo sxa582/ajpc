@@ -2965,5 +2965,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676055": {
+    "sourceHash": "90453192c4d919a4969a0d3b21ddac47d772299d709828db4d41fdc4e3c45699",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:00:36.173114+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:00:36.173127+00:00",
+    "transcript": "data/transcripts/PMC13676055-90453192c4d919a4-ddbc56f6.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This retrospective electronic health record study examined 12,254 adults ages 40–75 across 48 US health systems who had outpatient high-sensitivity C-reactive protein (hsCRP) testing and a 10-year estimated cardiovascular risk of 5% to less than 20%. In matched comparisons of elevated hsCRP (2–10 mg/L) versus levels below 2 mg/L, 90-day statin initiation among nonusers was 12.7% versus 9.7%, a difference of 3.0 percentage points (95% CI, 1.3 to 4.7). Among low- or moderate-intensity statin users, escalation to high-intensity therapy was not detectably different: 5.4% versus 5.1% (difference, 0.3 percentage points; 95% CI, −2.1 to 2.6). The study compared results among people already tested, not testing versus no testing, and cannot show that the result changed prescribing. Testing indications were unverified, prescriptions outside participating systems may have been missed, excluding patients with unknown statin intensity may have introduced selection bias, and unmeasured patient and clinician factors and prescribing differences across systems, specialties, and years could have biased the estimates.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today's report is titled “Impact of High-sensitivity C-reactive protein testing on statin use in primary prevention: A national multicenter analysis,” by Danh Q. Nguyen and colleagues. The authors asked whether an elevated result on this blood test for inflammation was associated with a change in statin prescribing.\n\nThe researchers looked back at electronic health records from forty-eight United States health systems. They identified twelve thousand two hundred fifty-four adults ages forty to seventy-five with a first recorded outpatient test, concurrent lipid testing, and no established atherosclerotic cardiovascular disease. Participants had an estimated ten-year risk of that disease of at least five percent but less than twenty percent. The study compared people with different test results. It did not compare people who were tested with people who were not.\n\nThe researchers matched people whose levels were between two and ten milligrams per liter with people whose levels were below two, using recorded patient characteristics. They looked at two outcomes within ninety days: starting any statin among people not already taking one, and switching to a high-intensity statin among people taking a low- or moderate-intensity statin.\n\nAmong three thousand fifty-nine matched pairs of statin nonusers, twelve point seven percent of those with elevated levels started a statin, compared with nine point seven percent of those with lower levels. That's a difference of three percentage points, with a ninety-five percent confidence interval from one point three to four point seven percentage points.\n\nAmong eight hundred thirty-one matched pairs of existing statin users, five point four percent with elevated levels switched to high-intensity therapy, compared with five point one percent with lower levels. There was no statistically significant difference. The estimated difference was zero point three percentage points, with a ninety-five percent confidence interval from negative two point one to positive two point six percentage points.\n\nIn a separate adjusted analysis, the predicted chance of starting a statin rose as levels increased to about seven milligrams per liter, then declined. The pattern for switching to high-intensity therapy was not statistically significant.\n\nThe records could not confirm why the test was ordered or capture every prescription written outside participating systems. Excluding patients whose statin intensity was unknown may have introduced bias. Unmeasured patient and clinician factors, and prescribing differences across health systems, specialties, and years, could also have influenced the results.\n\nThe takeaway is that an elevated result, recognized as a factor that can inform cardiovascular risk assessment, was linked to only a modest difference in statin starts and no detectable difference in switching to high-intensity therapy. The study cannot establish that the result itself changed prescribing. For the full methods and findings, read the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a retrospective observational comparison among tested patients, not an evaluation of testing versus no testing. Matching accounted for recorded characteristics but could not rule out residual confounding from unmeasured patient or clinician factors. Concurrent lipid testing and exclusions were used to approximate a cardiovascular risk assessment setting, but the actual indication for hsCRP testing could not be verified. Prescriptions outside participating health systems may have been missed, and excluding patients with unknown statin intensity could have introduced selection bias. Prescribing practices may also have varied across systems, specialties, and calendar years, with incomplete adjustment for those differences.",
+    "claims": [
+      {
+        "claim": "Guidance recognizes hsCRP as a cardiovascular risk-enhancing factor.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "More recent guidance continues to recognize hsCRP as a risk-enhancing factor"
+      },
+      {
+        "claim": "The study drew on first-recorded outpatient hsCRP testing in adults ages 40–75 across 48 US health systems.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We identified US adults aged 40–75 years across 48 health systems who underwent first-recorded outpatient hsCRP testing"
+      },
+      {
+        "claim": "Eligibility focused on a 10-year ASCVD risk of 5% to less than 20% by the Pooled Cohort Equations.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "we restricted the analytic population to those with borderline-to-intermediate 10-year ASCVD risk (5% to <20%) by the PCE"
+      },
+      {
+        "claim": "The primary outcomes were any statin initiation among nonusers and escalation to high-intensity therapy among low- or moderate-intensity users within 90 days.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The primary outcomes were initiation of any statin among Cohort 1 and escalation to high-intensity statin therapy (atorvastatin ≥40 mg daily or rosuvastatin ≥20 mg daily) among Cohort 2 within 90 days."
+      },
+      {
+        "claim": "Among 3,059 matched pairs of statin nonusers, 90-day initiation was 12.7% with hsCRP of 2–10 mg/L versus 9.7% with hsCRP below 2 mg/L, an absolute difference of 3.0 percentage points (95% CI, 1.3 to 4.7).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among the 3059 matched pairs in Cohort 1, elevated hsCRP was associated with a small but statistically significant increase in statin initiation within 90 days compared with normal hsCRP (12.7%vs. 9.7%; RD 3.0%; 95% CI 1.3% to 4.7%; Fig. 1 B )."
+      },
+      {
+        "claim": "Among 831 matched pairs of low- or moderate-intensity statin users, 90-day escalation was not significantly different: 5.4% with elevated hsCRP versus 5.1% with normal hsCRP (difference, 0.3 percentage points; 95% CI, −2.1 to 2.6).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Among 831 matched pairs in Cohort 2, rates of escalation to high-intensity statin therapy were not different between hsCRP groups (5.4%vs. 5.1%; RD 0.3%; 95% CI −2.1% to 2.6%)."
+      },
+      {
+        "claim": "In the separate adjusted analysis, predicted statin initiation rose up to about 7 mg/L and then declined.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "with predicted probability rising with increasing hsCRP up to approximately 7 mg/L and declining thereafter"
+      },
+      {
+        "claim": "The modeled pattern for intensification was not statistically significant.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "A qualitatively similar but non-significant pattern was observed for intensification of existing statin therapy."
+      }
+    ],
+    "pmcid": "PMC13676055",
+    "doi": "10.1016/j.ajpc.2026.101745",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676041": {
+    "sourceHash": "4f68d8da7cb7982420e353952bccfe12b767353b6f16e9c9ae1edc28698b936b",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:03:15.222369+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:03:15.222383+00:00",
+    "transcript": "data/transcripts/PMC13676041-4f68d8da7cb79824-02941c6b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In an observational comparison of 1,675 older participants in the Multi-Ethnic Study of Atherosclerosis, AI-derived left atrial and left ventricular volume indices were higher on non-gated, non-contrast chest CT than on echocardiography. CT-derived left atrial volume index better distinguished participants with existing atrial fibrillation (AUC 0.77 vs 0.72, p = 0.01). For existing heart failure, the difference in discrimination using left ventricular volume index was not statistically significant. In models that included age and sex, neither modality significantly outperformed the other for new heart failure (C-index 0.82 vs 0.79, CT vs echocardiography) or new atrial fibrillation (0.73 for both). Follow-up was short, with only 16 new heart failure events and 49 new atrial fibrillation events, so these results do not establish equivalence. Non-gated CT does not identify the cardiac phase at measurement. The findings support further study of AI analysis on chest CTs already obtained for other reasons, not replacement of echocardiography.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Comparison of A I enabled cardiac chambers volumetry based on non gated chest C T scans with echocardiography: An A I C V D study within the Multi Ethnic Study of Atherosclerosis, MESA,” by Seyed Reza Mirjalili and colleagues.\n\nCan artificial intelligence use a chest scan already taken for another reason to tell us something about heart failure or atrial fibrillation risk? The researchers compared measurements of heart chamber size from routine chest computed tomography with measurements from echocardiography, or heart ultrasound.\n\nThis observational study included one thousand six hundred seventy five MESA participants who had both tests at the same study exam. Their average age was about seventy four years. The chest scans used no contrast and were not synchronized to the heartbeat. The software measured chamber volumes automatically, and the researchers adjusted volumes from both tests for body surface area.\n\nThe average volume index for the left ventricle was fifty three milliliters per square meter on computed tomography versus forty one on echocardiography. For the left atrium, it was thirty six point two versus twenty eight point two milliliters per square meter. So the two methods did not give the same average measurements.\n\nThe study asked two separate questions: how well could the measurements distinguish people who already had either condition, and how well could they predict new cases? For existing atrial fibrillation, the left atrial measure from computed tomography performed significantly better: the area under the curve was zero point seven seven versus zero point seven two. For existing heart failure, the difference between the two left ventricular measures was not statistically significant.\n\nFor new cases, the prediction models included age and sex. The heart failure model using the left ventricular measure had a C index of zero point eight two for computed tomography versus zero point seven nine for echocardiography. The atrial fibrillation models using the left atrial measure both had a C index of zero point seven three. Neither difference was statistically significant. There were only sixteen new heart failure events over a median of two point six years and forty nine new atrial fibrillation events over a median of one point six years.\n\nThose few events and short follow up limit what we can conclude about whether the tests predict risk equally well. The chest scans also could not show which phase of the heartbeat was captured. The authors see this as a potential way to flag risk on scans already being done, not as a replacement for echocardiography. For the full results and disclosures, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was an observational comparison in an older MESA sample restricted to participants with both tests who consented to commercial use of their data. The small numbers of new heart failure and atrial fibrillation events and short follow-up limit precision; nonsignificant differences do not establish equivalence. Non-gated CT does not identify the cardiac phase at which volumes were measured. The study did not establish that opportunistic screening improves outcomes or is cost-effective. HeartLung.AI supported manuscript preparation, and several authors disclosed ties to the company or inventorship of the tool.",
+    "claims": [
+      {
+        "claim": "The observational comparison included 1,675 MESA participants with both non-gated, non-contrast chest CT and echocardiography at exam 6.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We included 1675 participants from the Multi-Ethnic Study of Atherosclerosis (MESA) who underwent both non-gated, chest NCCT and echocardiography at exam 6 (2016–2018)"
+      },
+      {
+        "claim": "Mean left ventricular volume index was 53.0 mL/m² on non-contrast CT versus 41.0 mL/m² on echocardiography.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Mean LVVI was 53.0 ± 12.1 mL/m² on NCCT compared with 41.0 ± 8.8 mL/m² on echocardiography"
+      },
+      {
+        "claim": "Mean left atrial volume index was 36.2 mL/m² on non-contrast CT versus 28.2 mL/m² on echocardiography.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "mean LAVI was higher on NCCT (36.2 ± 13.3 mL/m²) than on echocardiography (28.2 ± 9.2 mL/m²)"
+      },
+      {
+        "claim": "For baseline heart failure, left ventricular volume index did not significantly differ in discrimination between CT and echocardiography (AUC 0.76 vs 0.70, p = 0.12).",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "NCCT-based LVVI demonstrated comparable discrimination for baseline HF (AUC 0.76 [0.66–0.85] vs. 0.70 [0.61–0.80], p = 0.12)"
+      },
+      {
+        "claim": "For baseline atrial fibrillation, CT-derived left atrial volume index discriminated better than the echocardiographic measure (AUC 0.77 vs 0.72, p = 0.01).",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "with NCCT-based LAVI showing significantly higher discrimination (AUC 0.77 [0.73–0.81] vs. 0.72 [0.67–0.76], p = 0.01)"
+      },
+      {
+        "claim": "The age- and sex-adjusted left ventricular volume index models had C-indices of 0.82 for CT and 0.79 for echocardiography for incident heart failure, without a statistically significant difference.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "For HF prediction, NCCT-derived LVVI (combined with age and sex in a Cox proportional hazard model) demonstrated a C-index of 0.82, compared with 0.79 for the echocardiography-based model (similarly combined with age and sex). The 95% confidence interval for the difference in C-indices (CT minus echocardiography) was −0.06 to 0.07, with a two-sided p-value of 0.36."
+      },
+      {
+        "claim": "The age- and sex-adjusted left atrial volume index models both had a C-index of 0.73 for incident atrial fibrillation, without a statistically significant difference.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "For AF, the NCCT-derived LAVI model (combined with age and sex) yielded a C-index of 0.73, compared with 0.73 (combined with age and sex) for the echocardiography-based model. The difference in C-indices was negligible (95% CI: −0.04 to 0.05; two-sided p = 0.66)"
+      },
+      {
+        "claim": "There were 16 new heart failure events over a median 2.6 years and 49 new atrial fibrillation events over a median 1.6 years.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Over a median follow-up of 2.6 years, 16 HF events occurred (3.94 incidence per 1000-person-years), while over a median of 1.6 years, 49 new AF events were observed"
+      }
+    ],
+    "pmcid": "PMC13676041",
+    "doi": "10.1016/j.ajpc.2026.101731",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
