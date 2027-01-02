@@ -4174,5 +4174,128 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13742041": {
+    "sourceHash": "18bb19eeba19dd7a2fb30dc92d601128b102cdf3c4617f03bb8c54aee806bf93",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T01:06:35.574110+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T01:06:35.574126+00:00",
+    "transcript": "data/transcripts/PMC13742041-18bb19eeba19dd7a-91334bdd.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In this editorial, Philip M. Croon and colleagues discuss Chen and colleagues’ systematic review and meta-analysis of artificial intelligence applied to electrocardiograms for detecting left ventricular dysfunction. The review included 12 studies of asymptomatic cohorts and 30 of symptomatic cohorts, with 538,735 participants overall. For asymptomatic systolic dysfunction, pooled areas under the receiver operating characteristic curve ranged from 0.87 to 0.93 across ejection fraction thresholds, numerically similar to estimates in symptomatic populations. For asymptomatic diastolic dysfunction, the pooled estimate was 0.76, and no externally validated symptomatic studies were identified for comparison. Substantial heterogeneity, small-study effects in asymptomatic cohorts, and substantial risk of bias in most studies make these estimates descriptive rather than universal. The editorial argues that retrospective discrimination does not establish clinical benefit and calls for evaluating how these tools fit into real-world care.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s editorial is “AI ECG for structural heart disease screening: from retrospective validation to clinical impact,” by Philip M. Croon and colleagues. It asks whether artificial intelligence applied to an electrocardiogram can help find left ventricular dysfunction before symptoms develop, and what evidence is still needed before screening can be shown to improve care.\n\nThe editorial discusses a systematic review and meta analysis by Chen and colleagues. The review identified twelve studies reporting on asymptomatic cohorts and thirty reporting on symptomatic cohorts, with five hundred thirty eight thousand seven hundred thirty five participants overall. The key measure was how well the models distinguished people with left ventricular dysfunction from those without it, summarized by the area under the receiver operating characteristic curve.\n\nFor people without symptoms, pooled estimates for detecting systolic dysfunction ranged from zero point eight seven to zero point nine three across ejection fraction thresholds. These estimates were numerically similar to those in symptomatic populations. The ejection fraction cutoffs used to define systolic dysfunction included less than thirty five percent, less than forty percent, and less than fifty percent. For asymptomatic diastolic dysfunction, discrimination was more modest, at zero point seven six. The review found no externally validated studies of symptomatic diastolic dysfunction for comparison.\n\nThe studies varied substantially. The review found signs of small study effects in asymptomatic cohorts, and most studies had substantial risk of bias. The editorial also notes that models can differ in what they predict, how they are built, and who was included in their training data. The pooled results describe a varied set of tools, rather than the accuracy to expect from any one model in a new setting.\n\nThe editorial also questions whether separate tools are needed for every form of structural heart disease. It cites evidence that models trained to detect different conditions can flag overlapping groups of patients. The authors suggest that a broader tool might help identify people more likely to have structural heart disease and direct them to echocardiography, without claiming to diagnose a specific condition.\n\nThe key distinction is that retrospective performance, even with external validation, does not show that screening improves care. A model can distinguish cases well overall and still produce too many false positives when the condition is uncommon. That is why the authors raise the possibility of targeting people at higher risk rather than screening everyone. The next questions are who benefits, where the tool fits in the clinical workflow, and whether using it actually improves care.\n\nFor the full discussion, read the original editorial in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This editorial interprets a published systematic review and meta-analysis; it does not report a new clinical trial or evidence that screening improves care. The underlying studies varied in model design, training cohorts, and outcome definitions, including left ventricular ejection fraction cutoffs. Between-study heterogeneity was substantial (I² > 85%), small-study effects were evident in asymptomatic cohorts, and most studies had substantial risk of bias. No externally validated studies of symptomatic diastolic dysfunction were identified for comparison. The pooled estimates describe retrospective discrimination, not the accuracy of a particular model in a new setting or its predictive values in a proposed screening population.",
+    "claims": [
+      {
+        "claim": "Chen and colleagues’ systematic review and meta-analysis identified 12 studies reporting on asymptomatic cohorts and 30 reporting on symptomatic cohorts, including 538,735 participants overall.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "From 3587 records, they identified 12 and 30 studies reporting on cohorts of asymptomatic and symptomatic participants, respectively, including 538,735 participants."
+      },
+      {
+        "claim": "For asymptomatic systolic dysfunction, pooled AUROCs ranged from 0.87 to 0.93 across ejection fraction thresholds and were numerically similar to symptomatic estimates.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "For asymptomatic left ventricular systolic dysfunction (LVSD), pooled AUROCs ranged from 0.87 to 0.93 across LVEF thresholds, numerically similar to estimates observed in symptomatic populations."
+      },
+      {
+        "claim": "The pooled AUROC for asymptomatic diastolic dysfunction was 0.76, with no externally validated symptomatic diastolic dysfunction studies identified for comparison.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "In contrast, detection of asymptomatic left ventricular diastolic dysfunction (LVDD) was modest, with a pooled AUROC of 0.76 and no externally validated symptomatic LVDD studies identified for comparison."
+      },
+      {
+        "claim": "Between-study heterogeneity exceeded 85%, small-study effects were evident in asymptomatic cohorts, and most studies had substantial risk of bias.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Between-study heterogeneity was substantial (I 2 > 85%), small-study effects were evident in asymptomatic cohorts, and most studies carried a substantial risk of bias."
+      },
+      {
+        "claim": "Models did not all predict the same target: ejection fraction thresholds included below 35%, below 40%, and below 50%.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "In the present study, one such example is that the predicted target varies across LVEF thresholds of <35%, <40%, and <50%."
+      },
+      {
+        "claim": "Models trained to detect different forms of structural heart disease may flag overlapping groups of patients.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "In practical terms, a model trained for valvular disease and one trained for LVD may largely flag overlapping groups of patients."
+      },
+      {
+        "claim": "The editorial proposes a broad structural heart disease classifier for screening and triage to echocardiography rather than as a definitive diagnosis of a specific condition.",
+        "sourceSection": "source-body-6",
+        "evidenceQuote": "For screening and triage, where echocardiography is the common downstream test, a broad and transparently labeled SHD classifier may prove more useful, and more interpretable, than a proliferation of narrow single-label tools that quietly capture the same signal. Such a model could be framed not as a definitive diagnostic test for a single phenotype, but as a scalable risk-enrichment tool that identifies individuals more likely to harbor clinically relevant SHD."
+      },
+      {
+        "claim": "External validation of retrospective discrimination does not establish clinical benefit, and a high AUROC can still yield too many false positives in a low-prevalence population.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "Finally, retrospective discrimination, even when externally validated, does not imply clinical benefit. Implementation within the clinical care pathway requires clarity about the intended use, spanning broad population screening, targeted screening of higher-risk groups, triage to echocardiography, or prioritization of patients already awaiting imaging. It also requires deployment in populations where disease prevalence yields actionable positive and negative predictive values [ 9 ]. A model with a high AUROC may still generate too many false positives in a low-prevalence population, whereas the same model may be highly useful in an enriched clinical setting."
+      }
+    ],
+    "pmcid": "PMC13742041",
+    "doi": "10.1016/j.ajpc.2026.101697",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13742048": {
+    "sourceHash": "b1157b371fe4a7c9e2af959914a6745748ea333cda4abbeeb3a32fb520ca1810",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T01:08:17.112760+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T01:08:17.112775+00:00",
+    "transcript": "data/transcripts/PMC13742048-b1157b371fe4a7c9-5b0775bf.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In this Discussion article, Rishi Rikhi and colleagues examine a cross-sectional study by Soh and colleagues that tested whether coronary artery calcium, a polygenic risk score, and a lipidomic risk score improved identification of high coronary plaque volume beyond the 10-year MESA cardiovascular risk score. In the 199-person validation cohort, the area under the curve rose from 0.498 with MESA alone to 0.552 with both molecular scores, 0.823 with calcium alone added to MESA, and 0.913 with all three measures added. All participants had a family history of coronary artery disease and had never taken statins, and plaque imaging was limited to people with calcium scores above 0 and below 400. These findings concern plaque already present, not prediction of future cardiovascular events, and do not establish whether the molecular scores add value when calcium is absent.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday we’re discussing “Improving risk prediction via predicting coronary plaque volume,” by Rishi Rikhi and colleagues. This is a Discussion article about a study by Soh and colleagues. The question was whether coronary artery calcium and two molecular risk scores could help identify people with a high volume of coronary plaque beyond what a conventional cardiovascular risk score could tell us.\n\nThe study was cross sectional. It used two hundred thirty-two participants to develop the models and a separate group of one hundred ninety-nine to validate them. All participants had a family history of coronary artery disease and had never taken statins. The researchers used coronary computed tomographic angiography to measure plaque and defined high total plaque volume as more than forty-eight cubic millimeters.\n\nThe starting point was the ten-year cardiovascular risk score from the Multi-Ethnic Study of Atherosclerosis. In the validation group, the area under the curve for identifying high total plaque volume was zero point four nine eight with that score alone. Adding both the polygenic score, which reflects inherited risk, and the lipidomic score, which reflects metabolic risk, raised it to zero point five five two. Adding coronary artery calcium alone to the conventional score raised it to zero point eight two three. Adding all three measures to the conventional score gave the highest result, zero point nine one three. Calcium made the largest improvement over the conventional score when added on its own.\n\nOne comparison illustrates why the Discussion authors think these measures could be useful. Among participants whose conventional ten-year risk estimate was below five percent, fifty-four percent had high plaque volume. Among those who also had low polygenic, lipidomic, and calcium scores, twenty-five percent had high plaque volume. Those percentages describe plaque in the groups studied, not their chances of having a future cardiovascular event.\n\nA key limitation is that the researchers measured plaque by angiography only in people with calcium scores above zero and below four hundred. The study therefore cannot tell us whether the molecular scores help identify noncalcified plaque in people with no detectable calcium. The family history shared by all participants also limits how broadly the findings apply and may have limited the predictive value of the polygenic score.\n\nThe takeaway is that combining these measures helped distinguish people with high plaque volume in this selected population. Whether the molecular scores can identify people likely to develop plaque, or help when no calcium is present, remains a question for future research with longer follow-up. For more detail, read the original Discussion article in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The article is a Discussion of a cross-sectional study, not a trial or a prospective test of cardiovascular event prediction. Participants had never taken statins and all had a family history of coronary artery disease, which limits generalizability and may have limited the predictive value of the polygenic score. Coronary computed tomographic angiography was performed only in participants with calcium scores above 0 and below 400, so the study does not establish how the models perform in people with zero calcium or outside that imaging range. Whether the molecular scores help predict new plaque or plaque progression requires longer-term study.",
+    "claims": [
+      {
+        "claim": "The cross-sectional study used 232 participants for model development and 199 for external validation; all were statin-naïve and had a family history of coronary artery disease.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "The cross-sectional study included a development cohort (mean age 58.5 years, 43.1 % female) of 232 participants from GenoCAD and an external validation cohort (mean age 61.7 years, 28.1 % female) of 199 participants from the Early Detection of CAD by Polygenic Risk Scoring (EDCAD-PMS) [8]. All participants were statin-naïve with a family history of CAD [8]."
+      },
+      {
+        "claim": "In the validation cohort, adding both the polygenic and lipidomic risk scores to the 10-year MESA score increased the area under the curve from 0.498 to 0.552 for high total plaque volume, defined as more than 48 cubic millimeters.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Compared to the 10-year MESA cardiovascular risk score, the addition of PRS and LRS to the model increased the AUC for high coronary total plaque volume, defined as >48mm[3], modestly from 0.498 to 0.552 in the validation cohort [8]."
+      },
+      {
+        "claim": "Adding coronary artery calcium to the 10-year MESA score increased the area under the curve for high total plaque volume from 0.498 to 0.823.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "In contrast, the addition of CAC to the 10-year MESA cardiovascular risk score increased the AUC substantially from 0.498 to 0.823 [8]."
+      },
+      {
+        "claim": "Adding calcium and both molecular scores to the 10-year MESA score produced the highest area under the curve for high total plaque volume, at 0.913.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Overall, the highest predictive performance for high coronary total plaque volume was seen when PRS, LRS, and CAC were all added to the 10-year MESA cardiovascular risk score (AUC=0.913) [8]."
+      },
+      {
+        "claim": "Among participants with a 10-year MESA risk estimate below 5%, 54% had high plaque volume; among those who also had low polygenic, lipidomic, and calcium scores, 25% did.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "For instance, in the current study, 54 % of individuals with a low 10-year MESA cardiovascular risk score (<5 %) had high coronary plaque volume [8]. However, the percentage of individuals with high total coronary plaque volume reduced to 25 % in participants who also had low PRS, LRS and CAC [8]."
+      },
+      {
+        "claim": "Coronary computed tomographic angiography was limited to participants with calcium scores above 0 and below 400.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Additionally, CCTA was only performed in those with a CAC>0 and <400, limiting generalizability to individuals without CAC, and generally lower-risk individuals [8]."
+      },
+      {
+        "claim": "Selecting participants with a family history of coronary artery disease may have limited the predictive value of the polygenic risk score.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Thus, the overall population had elevated genetic risk, which may have limited the predictive value of PRS [8]."
+      },
+      {
+        "claim": "Using the molecular scores to detect noncalcified plaque when calcium is absent or to predict new plaque remains a hypothesis requiring longer-term study.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "However, these concepts require testing in large cohorts of individuals with sufficiently long follow-up to observe plaque progression."
+      }
+    ],
+    "pmcid": "PMC13742048",
+    "doi": "10.1016/j.ajpc.2026.101554",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
