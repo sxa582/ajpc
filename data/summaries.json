@@ -3089,5 +3089,123 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676058": {
+    "sourceHash": "7878248ae1310865723cfa605501b92b9abfa5380470f0ca008f090699bb1d8a",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:06:14.972526+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:06:14.972539+00:00",
+    "transcript": "data/transcripts/PMC13676058-7878248ae1310865-b6b2f0fa.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "In this observational analysis of adults with mild to moderate chronic kidney disease in the Chronic Renal Insufficiency Cohort, researchers examined plasma proteins in 3,247 participants and metabolites in 1,800. After correction for multiple testing, higher income was associated with higher protein C and epidermal growth factor receptor levels and lower TCN1, CECR1, and TREM1 levels, with similar directions in Black and non-Black participants. Higher education was associated with three lipid metabolites in Black participants; two associations pointed in the same direction in non-Black participants. No protein associations with education or metabolite associations with income met the corrected thresholds. In adjusted follow-up analyses, the proteins associated with higher income tracked with lower risks of adverse kidney and cardiovascular outcomes and death, while proteins associated with lower income tracked with higher risks. Income and education capture only part of social disadvantage, and the observational findings cannot establish causation or show that the proteins mediate the relationship between social disadvantage and outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s brief report is titled “Proteomic and metabolomic correlates of sociodemographic factors and their associations with kidney and cardiovascular outcomes: findings from the Chronic Renal Insufficiency Cohort,” by Insa M. Schmidt and colleagues.\n\nThe researchers asked whether income and education were associated with proteins and metabolites in the blood of adults with chronic kidney disease, and whether the molecular markers they identified were also associated with later health outcomes. This was an observational study, not a trial. It drew on a multicenter cohort of adults aged twenty one to seventy four with mild to moderate chronic kidney disease.\n\nThe team examined four thousand ninety one plasma proteins in three thousand two hundred forty seven participants and six hundred five metabolites in one thousand eight hundred participants. They examined income and education separately, using adjusted analyses for Black and non Black participants. The comparisons between social measures and molecular levels were cross sectional. The researchers corrected for the large number of tests.\n\nHigher income was associated with higher levels of protein C and epidermal growth factor receptor, and lower levels of transcobalamin one, adenosine deaminase C E C R one, and triggering receptor expressed on myeloid cells one. The directions were similar in Black and non Black participants.\n\nHigher education was associated with higher levels of three lipid metabolites in Black participants: phosphatidylethanolamines C thirty four zero and C thirty eight two, and sphingomyelin C fourteen zero. The associations for C thirty four zero and C fourteen zero pointed in the same direction in non Black participants. No protein associations with education or metabolite associations with income met the corrected thresholds.\n\nIn separate follow up analyses, the researchers examined kidney disease progression, new cardiovascular disease, new congestive heart failure, and death from any cause. Kidney disease progression meant starting kidney replacement therapy or a fifty percent decline in estimated glomerular filtration rate. After adjustment for clinical factors, higher levels of the proteins associated with higher income tracked with lower risks of adverse outcomes. Higher levels of the proteins associated with lower income tracked with higher risks.\n\nThese findings point to possible links with inflammation, lipid metabolism, and vascular health in people with chronic kidney disease. But income and education capture only part of social disadvantage, and adjustment cannot rule out other explanations. The markers could reflect differences in disease susceptibility rather than direct effects of social conditions. The study does not show that these markers explain why outcomes differ. The authors call for validation in other groups and molecular measurements over time.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "Income and educational attainment do not fully capture social disadvantage. Their relationships with molecular markers were assessed cross-sectionally, and clinical adjustment does not rule out residual confounding or the possibility that some adjusted variables are on the pathway of interest. The markers may reflect disease susceptibility rather than direct effects of social conditions. The observational outcome associations do not establish causation or mediation. The race-stratified analyses used broad Black and non-Black groups because other racial groups had low representation. External validation and longitudinal molecular measurements are needed.",
+    "claims": [
+      {
+        "claim": "The prospective, multicenter CRIC cohort enrolled adults aged 21–74 with mild to moderate chronic kidney disease.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The CRIC study is a prospective, multicenter cohort of adults aged 21-74 years with mild to moderate CKD."
+      },
+      {
+        "claim": "The cross-sectional analyses used adjusted models stratified by Black versus non-Black participants and included 3,247 participants with proteomic data and 1,800 with metabolomic data.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Cross-sectional associations were evaluated using race-stratified (Black and non-Black due to low representation of other races) multivariable-adjusted linear regression models in 3247 participants with available proteomic (SomaScan) and 1800 with available metabolomic (Broad Institute) data."
+      },
+      {
+        "claim": "The analyses tested 4,091 plasma proteins and 605 metabolites against education and income as separate measures.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We tested associations of 4091 plasma proteins and 605 metabolites with two separate measures of SES, education and income"
+      },
+      {
+        "claim": "After correction, higher income was associated with higher PROC and EGF-R and lower TCN1, CECR1, and TREM1, with similar directions in both race strata.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After Bonferroni correction, higher income was associated with higher levels of protein C (PROC) and epidermal growth factor receptor (EGF-R), along with lower levels of transcobalamin-1 (TCN1), adenosine deaminase CECR1 (CECR1), and triggering receptor expressed on myeloid cells 1 (TREM1), with similar directionality in both Black and non-Black individuals"
+      },
+      {
+        "claim": "Higher education was associated with higher levels of three lipids in Black participants; two associations had concordant directions in non-Black participants.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Higher education was associated with higher levels of phosphatidylethanolamines (PE) C34:0 and C38:2, as well as sphingomyelin (SM) C14:0 in Black individuals, with concordant associations for C34:0 PE and C14:0 SM in non-Black individuals"
+      },
+      {
+        "claim": "No protein associations with education or metabolite associations with income met the multiple-testing thresholds.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "After multiple-testing correction, significant protein associations were observed only in income models, whereas significant metabolite associations were observed only in education models."
+      },
+      {
+        "claim": "The outcome analyses examined kidney disease progression, incident cardiovascular disease, incident congestive heart failure, and all-cause mortality.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "kidney disease progression (kidney replacement therapy or 50% eGFR decline) [ 1 ], incident cardiovascular disease (CVD), incident congestive heart failure (CHF), and all-cause death."
+      },
+      {
+        "claim": "In adjusted outcome analyses, proteins associated with higher socioeconomic status tracked with lower risks of adverse outcomes, while proteins associated with lower socioeconomic status tracked with higher risks.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In multivariable-adjusted outcome analyses, proteins associated with higher SES were linked to lower risks of adverse health outcomes (kidney disease progression, CVD, CHF, and mortality) while those associated with lower SES were linked to higher risks of adverse outcomes"
+      }
+    ],
+    "pmcid": "PMC13676058",
+    "doi": "10.1016/j.ajpc.2026.101737",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676050": {
+    "sourceHash": "c87053b11162c31ad3e42a33acebd037f311a1413b5120ec31d7b8b7112dac2c",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:08:56.987115+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:08:56.987128+00:00",
+    "transcript": "data/transcripts/PMC13676050-c87053b11162c31a-0ba0d91f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "In an observational analysis of 67,489 UK Biobank adults aged 40 or older with no known atherosclerotic cardiovascular disease or standard modifiable risk factors at baseline, 3,323 participants died over a median 15.3 years. Comparing modeled high-sensitivity C-reactive protein values typical of the above-3 mg/L and below-1 mg/L groups, the adjusted hazard ratio for all-cause death was 1.54 in women (95% CI, 1.39–1.71) and 1.61 in men (95% CI, 1.46–1.78), with no statistically significant interaction by sex on the hazard ratio scale. The secondary composite of cardiovascular death, nonfatal heart attack, and nonfatal stroke was also associated with higher levels in both sexes. For cardiovascular death alone, the confidence interval included 1 in women but not in men; neither secondary outcome showed a significant interaction by sex. The study identifies an association, not a causal effect, and did not test whether screening improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nThe paper is titled “C-reactive protein and mortality in SMuRF-less but inflamed women and men: Evidence from the United Kingdom Biobank,” by Florian Kahles and colleagues. The authors asked whether a blood marker of inflammation was linked to long-term risk in women and men who lacked standard modifiable cardiovascular risk factors.\n\nThis was an observational analysis of sixty-seven thousand four hundred eighty-nine adults, aged forty or older, with no known atherosclerotic cardiovascular disease at the start. They met the study’s criteria for blood pressure, cholesterol, and blood sugar, had no known history of hypertension, abnormal cholesterol, or diabetes, and did not currently smoke. The marker was high-sensitivity C-reactive protein. The main outcome was death from any cause. Over a median follow-up of fifteen point three years, three thousand three hundred twenty-three participants died.\n\nFor the adjusted comparison, the researchers used the median marker value within each category, separately for women and men. They compared the category above three milligrams per liter with the reference category below one milligram per liter. After accounting for age, body mass index, and estimated kidney function, the hazard ratio for death from any cause was one point five four in women and one point six one in men. For this comparison, there was no statistically significant difference between women and men on the hazard ratio scale. The results were similar when the researchers applied stricter blood pressure and cholesterol thresholds.\n\nThe secondary outcomes tell a more nuanced story. For the composite of cardiovascular death, nonfatal heart attack, and nonfatal stroke, adjusted hazard ratios for the same comparison were one point two two in women and one point one seven in men. For cardiovascular death alone, the adjusted hazard ratios were one point three three in women and one point four zero in men. The confidence interval included one in women but not in men. That distinction does not establish a difference between the sexes. For the comparison of higher with lower C-reactive protein, neither secondary outcome showed a statistically significant difference by sex on the hazard ratio scale.\n\nThe findings extend earlier observations in women to men and show that this inflammation marker can identify differences in risk even among people who meet the study’s low-risk criteria. But the analysis cannot establish that inflammation caused the excess risk, and it did not test whether screening for the marker improves outcomes. For the full methods and results, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This observational, complete-case analysis cannot establish causality or rule out residual confounding. The primary adjusted estimates accounted for age, body mass index, and estimated kidney function and apply to a selected UK Biobank population meeting the study’s baseline criteria. Cardiovascular death was a secondary endpoint with fewer events, and the estimate in women was compatible with no association. Nonsignificant interactions do not establish that the associations are identical in women and men. The analysis did not test whether screening or treatment based on high-sensitivity C-reactive protein improves outcomes.",
+    "claims": [
+      {
+        "claim": "The study included 67,489 participants without standard modifiable risk factors and recorded 3,323 deaths over a median 15.3 years.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "During a median follow-up of 15.3 years, all-cause death was recorded in 3323 of 67,489 SMuRF-less subjects"
+      },
+      {
+        "claim": "The adjusted estimates contrasted sex-specific median hsCRP values in the categories below 1 mg/L and above 3 mg/L.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Adjusted HRs were then derived from model-based contrasts using hsCRP contrast values corresponding to the median hsCRP levels within the <1 mg/L and >3 mg/L categories, stratified by sex."
+      },
+      {
+        "claim": "The adjusted all-cause mortality hazard ratios were 1.54 in women and 1.61 in men, with no statistically significant interaction by sex on the hazard ratio scale.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "These results remained significant after multivariable adjustment for age, body mass index (BMI) and eGFR (p < 0.0001) for women (HR: 1.54; 95% CI: 1.39–1.71) and men (HR: 1.61; 95% CI: 1.46–1.78; p for interaction 0.14)."
+      },
+      {
+        "claim": "The all-cause mortality association persisted with stricter blood pressure and LDL cholesterol criteria.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "Sensitivity analyses including lower blood pressure and LDL-C thresholds based on current US-American (SBP <130 mmHg, DBP <80 mmHg, LDL-C < 100 mg/dL) and European guidelines (SBP <120 mmHg, DBP <70 mmHg, LDL-C < 116 mg/dL) showed consistent results in women (US: HR: 1.61; 95% CI: 1.44–1.80; EU: HR: 1.63; 95% CI: 1.45–1.84) and men (US: HR: 1.69; 95% CI: 1.51–1.89; EU: HR: 1.70; 95% CI: 1.52–1.91) (all p < 0.0001)."
+      },
+      {
+        "claim": "The secondary composite consisted of cardiovascular death, nonfatal myocardial infarction, and nonfatal stroke.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "secondary endpoints included a composite of CV death, non-fatal myocardial infarction, non-fatal stroke (major adverse CV events, MACE)"
+      },
+      {
+        "claim": "In women, the adjusted hazard ratio was 1.22 for the cardiovascular composite and 1.33 for cardiovascular death alone, whose confidence interval included 1.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "women (MACE: 745 events; 1.9% event rate; adj. HR: 1.22; 95% CI: 1.04–1.44; CV death: 136 events; 0.3% event rate; adj. HR: 1.33; 95% CI: 0.98–1.79)"
+      },
+      {
+        "claim": "In men, the adjusted hazard ratios were 1.17 for the cardiovascular composite and 1.40 for cardiovascular death, with both confidence intervals above 1. Neither secondary outcome had a statistically significant interaction by sex on the hazard ratio scale.",
+        "sourceSection": "section-1",
+        "evidenceQuote": "men (MACE: 1255 events; 4.6% event rate; adj. HR: 1.17; 95% CI: 1.01–1.36; CV death: 275 events; 1.0% event rate; adj. HR: 1.40; 95% CI: 1.05–1.87; p for interaction: MACE: 0.47, CV death: 0.68)."
+      }
+    ],
+    "pmcid": "PMC13676050",
+    "doi": "10.1016/j.ajpc.2026.101715",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
