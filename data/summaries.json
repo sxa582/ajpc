@@ -382,64 +382,64 @@
     "narrationRevisedAt": "2026-12-08T04:08:31.201601+00:00"
   },
   "PMC13632069": {
-    "sourceHash": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f",
+    "sourceHash": "cc7481cc025ad4c7ed42b3a6f8b8cff268f3405ad2c43628bbaa1fdd74e04a67",
     "aiGenerated": true,
-    "generatedAt": "2026-12-06T20:26:25.742407+00:00",
-    "publicationStatusCheckedAt": "2026-12-06T20:26:25.742423+00:00",
-    "transcript": "data/transcripts/PMC13632069-bc9e29bcec1f6d3f-a71129e6.txt",
+    "generatedAt": "2027-01-02T17:27:22.685160+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T17:27:22.685175+00:00",
+    "transcript": "data/transcripts/PMC13632069-cc7481cc025ad4c7-a95bea25.txt",
     "scriptFormat": "ajpc-kokoro-v1",
     "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed:42828276",
     "permissionBasis": "owner-instruction",
-    "summary": "In a retrospective study of 298,276 California primary care patients aged 40–79, including 26,761 multiracial patients, researchers compared two tools for estimating 10-year atherosclerotic cardiovascular disease (ASCVD) risk: AHA PREVENT and the Pooled Cohort Equations (PCE). Over roughly eight years of follow-up, ASCVD occurred in 3.9% of multiracial patients and 4.4% of single-race patients. PREVENT’s ability to rank patients by risk was similar in the two groups overall, but varied across multiracial subgroups. PREVENT was generally well calibrated, whereas PCE generally overestimated risk. At the different cutoffs used for the two tools, PREVENT generally performed better on the three fairness measures relative to non-Hispanic White patients, but the advantage was not consistent across subgroups. Average odds differences were similar for many multiracial groups. The results show why evaluating multiracial patients as a single group can obscure differences in model performance.",
-    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s article is titled “Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations,” by Adrian Matias Bacong and colleagues.\n\nThe researchers asked how well the American Heart Association’s PREVENT equation estimates the risk of atherosclerotic cardiovascular disease, and how fairly it classifies patients compared with the older Pooled Cohort Equations. They looked at specific multiracial groups rather than treating all multiracial patients as a single population.\n\nThis was a retrospective study of electronic health records from a large California health system. It included nearly three hundred thousand primary care patients aged forty to seventy-nine who were eligible for both tools. Nine percent identified as multiracial under the study’s definition, which included people who reported Hispanic ethnicity alongside a racial identity. The main outcome was a first recorded diagnosis of atherosclerotic cardiovascular disease, identified using diagnosis codes. Over about eight years of follow-up, the disease was recorded in three point nine percent of multiracial patients and four point four percent of single-race patients.\n\nPREVENT was about as good at ranking risk among multiracial patients overall as among single-race patients. The area under the curve, a measure of how well the model separates patients who develop disease from those who do not, was about zero point seven five in both groups. But among multiracial subgroups it ranged from about zero point six nine for multiracial Black patients to zero point seven nine for multiracial Pacific Islander patients. PREVENT’s estimates generally tracked observed risk, while the older equations generally overestimated it.\n\nThe researchers also compared which patients the tools flagged, using a five percent risk cutoff for PREVENT and a seven point five percent cutoff for the older equations. They compared each group with non-Hispanic White patients. PREVENT generally came closer to parity across the three measures, but not in every subgroup. For example, when researchers considered differences in both true and false positives, the tools performed similarly for many multiracial groups.\n\nThe study reflects one health system, excluded patients missing required data, and included some small subgroups. It could not account for differences by race and ethnicity in who entered the study, what treatment they received, or how follow-up ended. And because the fairness comparisons used different cutoffs, they reflect both the equations and the thresholds chosen.\n\nThe takeaway is that similar performance overall can hide differences between subgroups. This study compared predictions, not whether using either tool improves preventive care or patient outcomes. For the full subgroup findings, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
-    "limitations": "This retrospective analysis used records from one California health system and excluded patients with missing predictors or missing race data, limiting generalizability. Some subgroups were small or combined into broader categories, limiting precision and detail. Outcomes were identified from diagnosis codes, and the study could not account for potential differences in selection, treatment, or censoring by race and ethnicity. Fairness results were relative to a non-Hispanic White reference group and used different risk thresholds for the two equations, so they do not isolate differences between the models themselves. The study did not test whether either equation improves care or patient outcomes.",
+    "summary": "This retrospective study compared two tools for predicting 10-year atherosclerotic cardiovascular disease (ASCVD) risk in 298,276 California primary care patients aged 40–79, including 26,761 who identified as multiracial. Over about eight years of follow-up, 3.9% of multiracial patients and 4.4% of single-race patients had a recorded ASCVD event. The AHA PREVENT equation had similar discrimination in the two groups overall (AUC 0.747 and 0.753, respectively), but performance varied across multiracial subgroups. PREVENT was generally well calibrated, while the Pooled Cohort Equations (PCE) generally overestimated risk. Fairness metrics generally favored PREVENT, but results varied by metric and subgroup, with similar average odds differences for many multiracial groups. The fairness comparisons used non-Hispanic White patients as the reference and different risk cutoffs for PREVENT and PCE (5% and 7.5%, respectively). Data from one health system, small subgroups, and potential differences in selection, treatment, and follow-up limit interpretation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nThe paper is titled “Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations,” by Adrian Matias Bacong and colleagues.\n\nThe researchers asked how well the American Heart Association’s PREVENT equation estimates the ten-year risk of atherosclerotic cardiovascular disease, and how its predictions compare with those of the Pooled Cohort Equations across racial and ethnic groups. Looking at multiracial groups separately let the team see differences that an overall average could hide.\n\nThis was a retrospective study of electronic health records from one integrated California health system. It included two hundred ninety-eight thousand two hundred seventy-six primary care patients ages forty to seventy-nine who were eligible for both tools. About nine percent identified as multiracial under the study’s definition, which included people reporting Hispanic ethnicity alongside a race. The main outcome was a first atherosclerotic cardiovascular disease event identified through diagnosis codes. Over roughly eight years of follow-up, three point nine percent of multiracial patients and four point four percent of single-race patients had a recorded event.\n\nPREVENT’s ability to rank patients by risk was similar in the two broad groups. The area under the curve was zero point seven four seven for multiracial patients and zero point seven five three for single-race patients. Within multiracial subgroups, it ranged from zero point six nine two in multiracial Black patients to zero point seven nine three in multiracial Pacific Islander patients. PREVENT’s risk estimates generally tracked observed rates, while the Pooled Cohort Equations generally overestimated risk.\n\nFor the fairness comparisons, the researchers used non-Hispanic White patients as the reference. They counted predicted risks at or above five percent as positive for PREVENT and at or above seven point five percent for the Pooled Cohort Equations. The share classified as positive was generally closer to parity with PREVENT. The measure that combines gaps in true and false positive rates favored PREVENT across single-race groups but showed similar results for many multiracial groups. Gaps in detecting people who went on to have an event also generally favored PREVENT in most single-race groups and some multiracial groups, but not across the board.\n\nSome subgroups were small, and the study could not account for potential differences in who was included, how patients were treated, or when follow-up ended. Results from one health system may not apply elsewhere. The practical takeaway is that overall performance can mask subgroup differences, and these fairness results describe predictions at the cutoffs tested. For the subgroup results and how each measure was calculated, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective, single-system study may not generalize nationally or to patients outside the 40–79 age range studied. Patients missing race information or required predictors were excluded. Some subgroups were small or had to be combined, and the analysis did not account for potential differences in selection, treatment, or censoring by race and ethnicity. Events were identified from diagnosis codes, and mean follow-up was about eight years despite the 10-year prediction horizon. Fairness results are specific to the non-Hispanic White reference group and to the different cutoffs used for PREVENT (5%) and PCE (7.5%); they do not establish performance at other cutoffs.",
     "claims": [
       {
-        "claim": "The cohort included 298,276 adults aged 40–79, of whom 26,761 identified as multiracial, with about eight years of follow-up.",
+        "claim": "The study included 298,276 patients aged 40–79, including 26,761 multiracial patients. Over about eight years, 3.9% of multiracial patients and 4.4% of single-race patients had ASCVD.",
         "sourceSection": "abstract",
-        "evidenceQuote": "A total of 298,276 patients aged 40-79 years were included, with an average follow-up time of 8 years (SD=3), of which 9% (N=26,761) self-identified as multiracial."
+        "evidenceQuote": "A total of 298,276 patients aged 40-79 years were included, with an average follow-up time of 8 years (SD=3), of which 9% (N=26,761) self-identified as multiracial. In aggregate, 3.9% of multiracial patients developed ASCVD, ranging from 2.9% (Multiple Asian) to 5.4% (Multiracial American Indian/Alaska Native), compared to 4.4% of all single-race patients."
       },
       {
-        "claim": "Recorded ASCVD occurred in 3.9% of multiracial patients and 4.4% of single-race patients.",
-        "sourceSection": "abstract",
-        "evidenceQuote": "In aggregate, 3.9% of multiracial patients developed ASCVD, ranging from 2.9% (Multiple Asian) to 5.4% (Multiracial American Indian/Alaska Native), compared to 4.4% of all single-race patients."
-      },
-      {
-        "claim": "PREVENT’s discrimination was similar for multiracial and single-race patients overall, but varied across multiracial subgroups.",
+        "claim": "PREVENT discrimination was similar for multiracial and single-race patients in aggregate, but AUC varied across multiracial subgroups.",
         "sourceSection": "abstract",
         "evidenceQuote": "Discriminatory performance of the AHA PREVENT ASCVD Equation was good for aggregated multiracial groups (AUC=0.747), ranging from 0.692 (Multiracial Black) to 0.793 (Multiracial Pacific Islander), and was comparable to single-race groups (AUC=0.753)."
       },
       {
-        "claim": "PREVENT was generally well calibrated across groups, while PCE generally overestimated ASCVD risk.",
+        "claim": "PREVENT was well calibrated for most groups, though it overestimated risk for some; PCE generally overestimated ASCVD risk.",
         "sourceSection": "source-body-3",
         "evidenceQuote": "However, when disaggregated by race, the AHA PREVENT ASCVD Equation notably had good calibration among most of the single-race and multiracial groups ( Table 2 and Fig. 2A ). Single-race Asian and Unspecified Single-Race individuals experienced overestimation in ASCVD using AHA PREVENT, while the PCE generally significantly overestimated the risk of ASCVD among the full sample and by disaggregated race group"
       },
       {
-        "claim": "The fairness comparisons used non-Hispanic White patients as the reference and thresholds of 7.5% for PCE and 5% for PREVENT.",
-        "sourceSection": "source-body-3",
-        "evidenceQuote": "Non-Hispanic White people were chosen as reference category in calculation of all fairness metrics. A Disparate Impact (DI) ratio close to “1” is indicative of greater fairness. For PCE, a predicted risk of ≥ 7.5% indicates predicted presence of an event. For PREVENT, a predicted risk of ≥ 5.0% indicates predicted presence of an event."
-      },
-      {
-        "claim": "Disparate impact was closer to parity with PREVENT for most single-race and multiracial groups.",
+        "claim": "Disparate impact was generally closer to parity with PREVENT than with PCE.",
         "sourceSection": "source-body-3",
         "evidenceQuote": "Overall, DI values for AHA PREVENT were slightly better than (i.e., closer to 1.0) those from PCE model for most single-race and multiracial groups."
       },
       {
-        "claim": "Average odds differences favored PREVENT among single-race groups but were similar between models for many multiracial groups.",
+        "claim": "Average odds difference favored PREVENT across single-race groups but was similar between models for many multiracial groups.",
         "sourceSection": "source-body-3",
-        "evidenceQuote": "AOD values showed significantly greater fairness for AHA PREVENT for all of the single-race groups because AOD values were closer to zero and there were no overlapping 95%CIs between AHA PREVENT and PCE. However, AODs showed similar fairness between AHA PREVENT and PCE among many multiracial groups except for multiracial American Indian/Alaska Native and Hispanic+White, where AHA PREVENT was slightly better."
+        "evidenceQuote": "AOD values showed significantly greater fairness for AHA PREVENT for all of the single-race groups because AOD values were closer to zero and there were no overlapping 95%CIs between AHA PREVENT and PCE. However, AODs showed similar fairness between AHA PREVENT and PCE among many multiracial groups"
       },
       {
-        "claim": "Equal opportunity differences generally favored PREVENT for most single-race and some multiracial groups, with exceptions.",
+        "claim": "Equal opportunity difference generally favored PREVENT for most single-race groups and some multiracial groups, but not uniformly.",
         "sourceSection": "source-body-3",
-        "evidenceQuote": "Similar results were seen for EOD, such that AHA PREVENT was generally fairer (i.e., closer to zero or no difference from zero) compared to PCE for most single-race and some multiracial groups except for multiracial American Indian/Alaska Native, Asian + White and multiracial Hispanic patients (eTable 4)."
+        "evidenceQuote": "Similar results were seen for EOD, such that AHA PREVENT was generally fairer (i.e., closer to zero or no difference from zero) compared to PCE for most single-race and some multiracial groups except for multiracial American Indian/Alaska Native, Asian + White and multiracial Hispanic patients"
+      },
+      {
+        "claim": "The fairness metrics used a positive prediction cutoff of at least 5% for PREVENT and at least 7.5% for PCE.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "a predicted ASCVD risk ≥ 5% is the suggested risk cutoff for AHA PREVENT ASCVD risk, [ 24 ] and ≥ 7.5% for PCE [ 21 ]. Those cut-offs were used for all fairness metrics."
+      },
+      {
+        "claim": "All fairness metrics used non-Hispanic White patients as the reference group.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Non-Hispanic White people were chosen as reference category in calculation of all fairness metrics."
       }
     ],
     "pmcid": "PMC13632069",
     "doi": "10.1016/j.ajpc.2026.101736",
     "checks": [
       "exact-source-evidence",
-      "independent-source-check",
       "complete-script-coverage",
       "validated-mp3"
     ]

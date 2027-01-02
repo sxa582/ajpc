@@ -267,7 +267,7 @@
     "PMC13676087": "e290e2d2621cebfde72866546b459a8f7fe287428e90502c701db9a486580700",
     "PMC13740877": "64827a5c6a20f3bdd471b997eec05d82ebb2a4d8b0bcd69af7bd2b09f89f14fe",
     "PMC13676041": "4f68d8da7cb7982420e353952bccfe12b767353b6f16e9c9ae1edc28698b936b",
-    "PMC13632069": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f",
+    "PMC13632069": "cc7481cc025ad4c7ed42b3a6f8b8cff268f3405ad2c43628bbaa1fdd74e04a67",
     "PMC13676062": "2175dc46acd9299c2bc55d7ec7fe777505057257b90804ceaecb7a020fac6706",
     "PMC13676058": "7878248ae1310865723cfa605501b92b9abfa5380470f0ca008f090699bb1d8a",
     "PMC13740857": "0a9266ee8a1778b5f8d09491ae9fe828f0825c96d7c5edd3ebef46cd8f3a0450",
@@ -2806,8 +2806,12 @@
       "sourceHash": "cc7481cc025ad4c7ed42b3a6f8b8cff268f3405ad2c43628bbaa1fdd74e04a67",
       "month": "2027-01",
       "reservedUsd": 1.0,
-      "status": "reserved",
-      "replaceStaleSuppliedHash": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f"
+      "status": "published",
+      "replaceStaleSuppliedHash": "bc9e29bcec1f6d3f98b6b7941fa1b193c48b48291f3ee8b7c1d672af0b1b898f",
+      "usageSettled": true,
+      "usageUsd": 0.048244,
+      "inputTokens": 13117,
+      "outputTokens": 2201
     }
   ]
 }
