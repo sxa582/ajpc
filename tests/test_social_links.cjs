@@ -2,36 +2,28 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
 
-test('compact social links have official logo assets and retain X fallback', () => {
+test('both official social logo links share a single compact homepage card', () => {
   const root = path.join(__dirname, '..');
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-  assert.match(html, /<details id="xRecentPosts" class="social-compact-posts">/);
-  assert.match(html, /class="twitter-timeline"[^>]+href="https:\/\/twitter\.com\/ajpcardio"/);
-  assert.ok(html.includes('href="https://x.com/ajpcardio"'));
-  assert.ok(html.includes('href="https://www.linkedin.com/showcase/american-journal-of-preventive-cardiology/posts/"'));
-  assert.ok(html.includes('src="assets/x-logo.svg"'));
-  assert.ok(html.includes('src="assets/linkedin-in-logo.png"'));
+  const card = html.match(/<div class="social-follow-card"[\s\S]*?(?=<div class="sidebar-journal-note")/)?.[0];
+  assert.ok(card);
+  assert.equal((html.match(/class="social-follow-card"/g)||[]).length, 1);
+  assert.ok(card.includes('href="https://x.com/ajpcardio"'));
+  assert.ok(card.includes('href="https://www.linkedin.com/showcase/american-journal-of-preventive-cardiology/posts/"'));
+  assert.ok(card.includes('src="assets/x-logo.svg"'));
+  assert.ok(card.includes('src="assets/linkedin-in-logo.png"'));
   assert.ok(fs.existsSync(path.join(root, 'assets/x-logo.svg')));
   assert.ok(fs.existsSync(path.join(root, 'assets/linkedin-in-logo.png')));
-  assert.ok(!html.includes('src="https://platform.twitter.com/widgets.js"'));
 });
 
-test('X timeline is loaded only after expansion, at most once', () => {
-  let toggle, added = [];
-  const posts = {open:false, addEventListener(name, fn) { if (name === 'toggle') toggle = fn; }};
-  const document = {
-    querySelector() {return null;},
-    getElementById(id) {return id === 'xRecentPosts' ? posts : added.find(x=>x.id===id);},
-    createElement() {return {addEventListener() {}};},
-    head:{appendChild(script){added.push(script);}}
-  };
-  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/sidebar.js'), 'utf8'), {document});
-  assert.equal(added.length, 0);
-  posts.open = true;
-  toggle();
-  toggle();
-  assert.equal(added.length, 1);
-  assert.equal(added[0].src, 'https://platform.twitter.com/widgets.js');
+test('no X timeline, disclosure, or third-party widget script remains', () => {
+  const root = path.join(__dirname, '..');
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sidebar = fs.readFileSync(path.join(root, 'assets/sidebar.js'), 'utf8');
+  for (const text of [html, sidebar]) {
+    assert.ok(!text.includes('platform.twitter.com/widgets.js'));
+    assert.ok(!text.includes('xRecentPosts'));
+    assert.ok(!text.includes('twitter-timeline'));
+  }
 });
