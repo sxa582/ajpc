@@ -3622,5 +3622,129 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676051": {
+    "sourceHash": "39808c383c542c410737b7550d6f530bc4aba30c39ca6c113f04a20642f59716",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:50:59.497944+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:50:59.497960+00:00",
+    "transcript": "data/transcripts/PMC13676051-39808c383c542c41-029cb775.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "Elizabeth Beveridge and colleagues reviewed literature from 2000 through 2025 on how heat, cold, and poor air quality affect people with or at risk for cardiovascular disease. The evidence links these exposures to worse outcomes, including heart failure, heart attack, and stroke, and suggests that heat and pollution together may pose greater risk than either alone. The authors propose considering precautions at yellow HeatRisk or an Air Quality Index of 50 or higher for higher-risk patients, and at orange HeatRisk or an index of 100 or higher for moderate-risk patients. These are expert-derived proposals, not prospectively validated thresholds. The abstract, recommendations section, and central illustration disagree on score cutoffs and some air-quality boundaries. Neither index captures combined exposure, and the review identifies no comparable standardized tool for cardiovascular risk from cold.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday's article is titled “HeatRisk and air quality risk recommendations: A narrative review and action algorithm for the care of people at risk for and living with cardiovascular disease,” by Elizabeth Beveridge and colleagues.\n\nThe authors ask how clinicians can use two public tools, HeatRisk and the Air Quality Index, when counseling people with or at risk for cardiovascular disease. The tools communicate risk for the general population, but the review asks whether some patients may need to act earlier.\n\nThis was a narrative review, not a trial. The authors searched PubMed for literature published from two thousand through two thousand twenty-five and followed references to identify additional studies. They prioritized systematic reviews and meta-analyses and drew on public health agency guidance. The review did not enroll patients or test whether following the proposed plan improved outcomes.\n\nThe evidence links both unusually hot and unusually cold temperatures, as well as poor air quality, to worse cardiovascular outcomes. These include illness and death related to heart failure, ischemic heart disease, heart attack, and stroke. The reviewed evidence also suggests that heat and poor air quality together may pose greater risk than either exposure alone. Vulnerability can reflect more than a diagnosis: the authors discuss older age, certain medications, outdoor work, and limited access to air conditioning.\n\nIn the recommendations section, the authors suggest that people with known cardiovascular disease or a score above three may take precautions when HeatRisk reaches level one, yellow, or the Air Quality Index reaches fifty or higher. For scores of one or two, that section suggests considering precautions at level two, orange, or an index of one hundred or higher. Either exposure can prompt consideration of precautions.\n\nThose numbers need context. The abstract places a score of exactly three in the high risk group and describes moderate risk as a score below two. The central illustration gives air quality ranges starting at fifty-one for yellow and one hundred one for orange, and its scoring language also differs from the written recommendations. The weights reflect expert judgment, and the proposed algorithm still needs prospective validation.\n\nThe clinical value of the review is as a starting point for a personalized conversation: assess vulnerability, show patients how to check both alerts, and discuss a plan that fits their circumstances. Neither tool captures the added risk when heat and poor air quality occur together, and the review identifies no comparable standardized tool for cardiovascular risk from cold. For the full discussion and the central illustration, read the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "This narrative review synthesizes prior research and agency guidance; it does not provide a new pooled effect estimate or test whether acting at the proposed thresholds improves outcomes. The score weights are based on expert consensus and lack prospective validation. The abstract defines high risk as a score of at least 3 and moderate risk as below 2; section 7 uses known cardiovascular disease or a score above 3 for earlier action and scores of 1 or 2 for the next tier. The central illustration gives different scoring language and lists AQI ranges starting at 51 and 101 rather than the prose thresholds of ≥50 and ≥100. HeatRisk and AQI are population-level tools that do not account for combined exposure, and the review identifies no comparable standardized metric for cardiovascular risk from cold.",
+    "claims": [
+      {
+        "claim": "The narrative review searched PubMed and used reference tracking to identify literature published from 2000 through 2025, prioritizing systematic reviews and meta-analyses.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "A literature review was conducted using PubMed, supplemented by snowballing to identify studies published between 2000 and 2025 related to the cardiovascular effects of temperature extremes and poor air quality. Systematic reviews and meta-analyses were prioritized"
+      },
+      {
+        "claim": "Non-optimal temperatures and poor air quality are associated with increased cardiovascular illness and death.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Non-optimal temperature and poor air quality are associated with an increased mortality and morbidity in patients with heart failure, ischemic heart disease, stroke, and myocardial infarction."
+      },
+      {
+        "claim": "Heat and poor air quality together are associated with greater cardiovascular risk than either exposure alone.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "Heat and poor air quality exposure together are associated with a greater cardiovascular risk than either factor alone"
+      },
+      {
+        "claim": "The review considers biological, medication-related, and environmental or structural vulnerability when discussing which patients may be more susceptible.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "These fall into three domains: biologic susceptibility, pharmacotherapy-associated vulnerability, and environmental/structural vulnerability"
+      },
+      {
+        "claim": "Section 7 proposes considering earlier precautions for known cardiovascular disease or scores above 3 at yellow HeatRisk or AQI ≥50, and precautions for scores of 1 or 2 at orange HeatRisk or AQI ≥100.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "individuals with a history of known CVD, or a calculated risk score greater than three may take precautions at lower exposure levels (i.e., when the HeatRisk reaches Level 1 (Yellow) and/or the AQI is ≥ 50). Individuals with a calculated risk score ( Central Illustration ) of one or two should consider precautions when HeatRisk reaches Level 2 (Orange) and/or AQI is ≥ 100."
+      },
+      {
+        "claim": "The abstract gives different score cutoffs from section 7: at least 3 for high risk and below 2 for moderate risk.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "It is recommended that high risk individuals (risk score greater than or equal to three) should take precautions at HeatRisk Level 1 (Yellow) and/or the AQI ≥ 50, while moderate risk individuals (score less than two) should consider precautions at HeatRisk Level 2 (Orange) and/or AQI ≥ 100"
+      },
+      {
+        "claim": "The central illustration gives different scoring language and lists AQI ranges starting at 51 for the yellow HeatRisk tier and 101 for the orange tier.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "Level 1 risk, which is Yellow HeatRisk and 51–100 AQI, is for those with high-risk CVD (ischemic heart disease, ACS, HF, stroke or MI) or >3 additional risk factors. Level 2 risk, which is Orange HeatRisk and AQI (101–150), are for those without high-risk disease states but have >3 risk factors."
+      },
+      {
+        "claim": "The proposed score weights are based on expert consensus, and the weights and algorithm still require prospective validation.",
+        "sourceSection": "source-body-7",
+        "evidenceQuote": "These weights are expert-consensus-derived based on the existing evidence. Certainly, future prospective studies are needed to validate the accuracy of these weights and algorithm."
+      }
+    ],
+    "pmcid": "PMC13676051",
+    "doi": "10.1016/j.ajpc.2026.101704",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13676146": {
+    "sourceHash": "9bf2f5b2b73117a262ec8adf63b1c2c36246d84233196589c11891006b8d40fa",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:52:41.861152+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:52:41.861168+00:00",
+    "transcript": "data/transcripts/PMC13676146-9bf2f5b2b73117a2-158d3216.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "permissionBasis": "owner-instruction",
+    "summary": "This systematic review and meta-analysis of five observational studies (1,183 participants) found that women with adverse pregnancy outcomes had lower coronary flow reserve than controls with uncomplicated pregnancies (standardized mean difference −0.94; 95% CI, −1.43 to −0.45). In the three studies contributing to the prevalence analysis, the odds of coronary microvascular dysfunction were higher (OR 6.74; 95% CI, 1.55–29.42), but this result was no longer statistically significant after excluding one study. Both analyses showed substantial heterogeneity across populations, testing methods, and timing, which ranged from during pregnancy to after menopause. Evidence certainty was low for flow reserve and very low for dysfunction prevalence. The apparent pattern of greater impairment with combined preeclampsia and gestational diabetes came largely from one study with shared controls. The findings cannot distinguish a causal effect from shared vascular vulnerability and do not establish a basis for targeted screening.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is titled Association of adverse pregnancy outcomes with coronary microvascular dysfunction: a systematic review and meta-analysis, by Syeda Beenish Bareeqa and colleagues. The authors asked whether pregnancy complications such as preeclampsia and gestational diabetes are associated with poorer function in the small blood vessels that supply the heart. They looked at coronary flow reserve, a measure of how much blood flow can increase under stress, and at how often women met the study criteria for coronary microvascular dysfunction.\n\nThe review pooled five observational studies with one thousand one hundred eighty three participants. Of these, five hundred eighty three had adverse pregnancy outcomes and six hundred had uncomplicated pregnancies. The studies used positron emission tomography or Doppler ultrasound. Testing ranged from during pregnancy to after menopause. The analysis accounted for the fact that three groups in one study were compared with the same control group.\n\nAcross all five studies, flow reserve was lower on average in women with pregnancy complications. The standardized mean difference was minus zero point nine four, with a ninety five percent confidence interval from minus one point four three to minus zero point four five. Three studies contributed to the dysfunction analysis, using a flow reserve threshold of two point five or less. The pooled odds of dysfunction were six point seven four times those in the comparison group, with a ninety five percent confidence interval from one point five five to twenty nine point four two. When one study was removed, the difference in odds was no longer statistically significant.\n\nAn exploratory comparison suggested greater impairment in women who had both preeclampsia and gestational diabetes than in women who had either complication alone. That pattern came largely from one study with shared controls, so it needs independent confirmation. Results also varied substantially across studies. The timing and methods of testing differed, and differences in factors such as blood pressure and diabetes may have influenced the results. The authors rated the evidence as low certainty for flow reserve and very low certainty for dysfunction prevalence.\n\nThe clinical question is whether small vessel dysfunction could help explain the link between pregnancy complications and later cardiovascular disease. The review cannot tell us whether the complications contribute to dysfunction, or whether both reflect an underlying vascular vulnerability. It does not establish a basis for targeted screening. Studies that assess vascular function before pregnancy and follow women over time could help distinguish these explanations. For the full analysis and its limitations, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "All five studies were observational and three were cross-sectional, limiting assessment of which condition came first. Residual confounding by body mass index, hypertension, diabetes, and other factors remains possible. Populations, timing of testing, and flow measurements differed substantially (I² = 88.2% for flow reserve and 92.2% for dysfunction prevalence); both 95% prediction intervals included no association. Only three studies contributed to the prevalence analysis, and omitting Caliskan 2015 made the pooled result statistically nonsignificant. One contributing study recruited symptomatic women referred for angiography, so its prevalence estimates do not represent a community population. The pregnancy-complication subgroup pattern depended largely on one study with shared controls, and there were too few studies to assess publication bias reliably.",
+    "claims": [
+      {
+        "claim": "Five observational studies included 1,183 participants: 583 in the adverse pregnancy outcome group and 600 controls.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The five included studies comprised a total of 1,183 participants (583 women with APO history and 600 controls)."
+      },
+      {
+        "claim": "Women with adverse pregnancy outcomes had lower pooled coronary flow reserve than controls, with a standardized mean difference of −0.94.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "women with APO history had significantly lower coronary flow reserve compared to controls (SMD −0.94; 95% CI, −1.43 to −0.45; p<0.0001; I²=88.2%)"
+      },
+      {
+        "claim": "The three-study prevalence analysis found higher pooled odds of coronary microvascular dysfunction in women with adverse pregnancy outcomes than in controls.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "women with APO history had significantly higher odds of CMD compared to controls (OR 6.74; 95% CI, 1.55–29.42; p0.011; I²=92.2%)"
+      },
+      {
+        "claim": "The pooled difference in dysfunction odds was no longer statistically significant when Caliskan 2015 was excluded.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "exclusion of Caliskan 2015 yielded a pooled OR of 4.23 (95% CI 0.66–27.10), with the confidence interval crossing 1.0 and the association no longer reaching statistical significance."
+      },
+      {
+        "claim": "The apparent pattern of greater impairment with combined preeclampsia and gestational diabetes was exploratory and relied primarily on one study with shared controls.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "Critically, this gradient derives primarily from a single study (Kul 2021) with shared controls and overlapping subgroups."
+      },
+      {
+        "claim": "The evidence was low certainty for flow reserve and very low certainty for dysfunction prevalence.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "For the CFR continuous outcome, the evidence was rated as LOW certainty. For the CMD prevalence outcome, the evidence was rated as VERY LOW certainty."
+      },
+      {
+        "claim": "The observational findings cannot distinguish a causal pathway from shared vascular vulnerability.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "APOs and CMD may therefore reflect shared vascular vulnerability rather than a direct causal sequence, and the observational design of all included studies precludes distinguishing between these possibilities."
+      },
+      {
+        "claim": "The review does not establish a basis for targeted screening for coronary microvascular dysfunction.",
+        "sourceSection": "source-body-5",
+        "evidenceQuote": "the low to very low certainty of evidence, observational study designs, and substantial heterogeneity preclude definitive recommendations regarding targeted CMD screening at this time."
+      }
+    ],
+    "pmcid": "PMC13676146",
+    "doi": "10.1016/j.ajpc.2026.101692",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
