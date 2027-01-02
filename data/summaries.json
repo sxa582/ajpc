@@ -4794,5 +4794,130 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930932": {
+    "sourceHash": "47178348b6fdc92876f181d03b9676a6ca5466e252a9d2644bdd89bb9bc625a0",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:51:44.402211+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:51:44.402223+00:00",
+    "transcript": "data/transcripts/PMC13930932-47178348b6fdc928-0323eda7.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264670",
+    "permissionBasis": "owner-instruction",
+    "summary": "This serial cross-sectional study used U.S. birth certificates to examine new-onset hypertensive disorders of pregnancy in 1,670,841 first live births to Hispanic women aged 15–44 from 2018 through 2023. The measure included gestational hypertension and preeclampsia but excluded chronic hypertension. Age-standardized incidence rose from 8.8% to 11.9% among U.S.-born women and from 7.2% to 9.0% among women classified as non-U.S.-born. Incidence rose in every origin group regardless of birthplace. In 2023, incidence was significantly higher among U.S.-born women in the Central or South American, Cuban, and Mexican groups, but birthplace differences were not statistically significant in the Dominican or Puerto Rican groups. For Puerto Rican women, the non-U.S.-born category denoted island birth, not citizenship. Birth certificates may underreport diagnoses, the combined Central and South American category can mask variation, and several relevant factors were unavailable. The study cannot establish why the rates differed.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is titled “New-onset hypertensive disorders of pregnancy among U.S.-born and non-U.S.-born Hispanic women: United States, twenty eighteen through twenty twenty-three,” by Salomon A. Roman Soto and colleagues.\n\nThe authors asked whether new high blood pressure disorders during pregnancy became more common over time, and whether the patterns differed by birthplace within Hispanic origin groups. Looking at Hispanic women as one group can hide differences that matter for understanding the burden of these disorders.\n\nThe researchers used national birth certificate data in a serial cross-sectional study. That means they looked at births in each year rather than following the same women over time. The study covered about one point six seven million first live births to women who identified as Hispanic and were ages fifteen through forty-four. The birth certificate measure included gestational hypertension and preeclampsia but excluded chronic hypertension that was present before pregnancy. The researchers standardized the rates for age using the birth population from twenty eighteen as the reference.\n\nAmong women born in the United States, the age-standardized rate rose from eight point eight percent in twenty eighteen to eleven point nine percent in twenty twenty-three. Among women classified as born outside the United States, it rose from seven point two percent to nine percent. Rates rose in every Hispanic origin group studied, regardless of birthplace. Overall, the rate was higher among women born in the United States in every year, but that overall pattern did not hold uniformly across origin groups.\n\nIn twenty twenty-three, rates were significantly higher among women born in the United States than among women of the same origin born outside it in the Central or South American, Cuban, and Mexican groups. The birthplace differences were not statistically significant in the Dominican or Puerto Rican groups. For women of Puerto Rican origin, the category labeled non-U.S.-born meant born on the island, not a difference in citizenship. Across the groups in twenty twenty-three, rates ranged from eight point one percent among Central or South American women born outside the United States to twelve point eight percent among Puerto Rican women classified as U.S.-born.\n\nBirth certificates may miss some diagnoses, especially when prenatal care is limited. Combining Central and South American women into one group may conceal differences, and the data did not capture lifestyle, adaptation to life in the United States, time living there, or neighborhood factors. The findings show how overall rates can hide differences in the burden of pregnancy hypertension. They do not tell us why those differences exist. For the full analysis and the origin group comparisons, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "Birth certificates may underreport hypertensive disorders of pregnancy, particularly among women with limited prenatal care. Combining Central and South American origins may obscure variation. Data on lifestyle, acculturation, time in the United States, and neighborhood factors were unavailable. The analysis was limited to first live births among women aged 15–44 with available outcome, birthplace, and origin data. The serial cross-sectional design does not establish why incidence changed or differed between groups. In the Puerto Rican group, the non-U.S.-born label denotes island birth, not citizenship.",
+    "claims": [
+      {
+        "claim": "The serial cross-sectional study used national birth certificate data and was restricted to first live births to women aged 15–44 with available outcome, birthplace, and origin information. The outcome included gestational hypertension and preeclampsia but excluded chronic hypertension.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "Analyses were restricted to first live births among women aged 15–44 years with available data on HDP, birthplace and Hispanic origin group. HDP diagnoses were coded on birth certificates as “gestational hypertension” inclusive of “pregnancy-induced hypertension or preeclampsia” recoded using standardized worksheets and excluded “pre-pregnancy (chronic) hypertension”."
+      },
+      {
+        "claim": "The analysis included 1,670,841 first live births.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Of the 1670,841 first live births to Hispanic women in the US between 2018 and 2023, 991,508 (59.3%) were to U.S.-born and 679,333 (40.7%) were to non-U.S.-born women."
+      },
+      {
+        "claim": "Age-standardized incidence rose from 8.8% to 11.9% among U.S.-born women and from 7.2% to 9.0% among non-U.S.-born women between 2018 and 2023.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Age-standardized HDP incidence among Hispanic pregnant women increased from 8.8% (95% CI: 8.6–9.0) in 2018 to 11.9% (95% CI: 11.7–12.1) in 2023 (APC: +6.0%/year; 95% CI: 4.9–7.3; p < .001) among those born in the U.S., and from 7.2% (95% CI: 7.0–7.3) to 9.0% (95% CI: 8.8–9.1; APC: +4.39%/year; 95% CI: 3.0–6.0; p < .001) among those not born in the U.S."
+      },
+      {
+        "claim": "Incidence rose in every origin group regardless of birthplace. In 2023, it ranged from 8.1% among non-U.S.-born Central or South American women to 12.8% among U.S.-born Puerto Rican women.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Within Hispanic origin groups, HDP incidence ranged from 8.1% (7.8−8.3%) among non-US-born Central or South American pregnant women, to 12.8% (12.3–13.3%) among US-born PR women in 2023. Across the study period, HDP incidence increased in each Hispanic origin group, regardless of birthplace."
+      },
+      {
+        "claim": "Overall incidence was higher among U.S.-born than non-U.S.-born Hispanic women in each study year.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Overall, HDP incidence was higher among US-born compared with non-US born Hispanic pregnant women in each year."
+      },
+      {
+        "claim": "In 2023, the authors reported significantly higher incidence among U.S.-born women than among non-U.S.-born women of the same origin in the Central or South American, Cuban, and Mexican groups. Birthplace differences were not statistically significant in the Dominican or Puerto Rican groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "In 2023, HDP incidence was significantly higher among US born compared with non-US-born pregnant women who identified as Central or South American (aRR 1.3 [1.26–1.41]), Cuban (aRR 1.2 [1.0–1.3]) or Mexican (1.31 [1.3–1.4]). Differences by birthplace were not significant among the Dominican or PR groups."
+      },
+      {
+        "claim": "For Puerto Rican women, the non-U.S.-born category denoted island birth, not citizenship.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "for PR-origin women, non-U.S.-born denotes island-born, as PR are U.S. citizens regardless of birthplace"
+      },
+      {
+        "claim": "Birth certificates may underreport diagnoses, the combined Central or South American category may obscure differences, and data on several potentially relevant factors were unavailable.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Birth certificate data may underreport HDP diagnoses, especially in women with limited prenatal care [ 6 ]. Second, women who self-identified as Central or South American were grouped into one category which may mask further heterogeneity within this group. Third, data were unavailable regarding lifestyle factors, acculturation, time in the US, and neighborhood-level factors that may influence rates of HDP in the population."
+      }
+    ],
+    "pmcid": "PMC13930932",
+    "doi": "10.1016/j.ajpc.2026.102613",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931139": {
+    "sourceHash": "dd1ee9db34e58f9dbf2b626bb550f37d3824bd238e1f3fa2521827f3db525d45",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:53:22.305290+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:53:22.305301+00:00",
+    "transcript": "data/transcripts/PMC13931139-dd1ee9db34e58f9d-dab5424b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264763",
+    "summary": "Caroline Trin and colleagues examined what makes it harder or easier for adults to take medicines prescribed to prevent a first cardiovascular event or manage established cardiovascular disease. They purposively selected 27 of 145 eligible studies for qualitative depth and diversity of settings, then analysed them using the World Health Organization’s adherence framework. Side effects and concerns about them, complex regimens, poor communication, fragmented care, and cost and access barriers often overlapped. Patients described trust, a clear understanding of why treatment mattered, simpler regimens, and social support as helpful. Feeling well often made treatment seem less necessary in primary prevention, whereas previous cardiovascular events made risk more tangible in secondary prevention. Rural, low-income, and underserved communities reported distinct barriers involving access, affordability, and culturally responsive care. The synthesis cannot estimate how common these barriers are or establish which strategies improve adherence. Some studies provided few participant quotations, and no non-English studies were retrieved.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is titled “Barriers and enablers to medication adherence to cardiovascular medicines: a qualitative evidence synthesis to guide cardiovascular prevention,” by Caroline Trin and colleagues. It asks what makes it harder or easier for adults to keep taking medicines prescribed to prevent a first cardiovascular event or to manage established cardiovascular disease and reduce the risk of another event.\n\nThe researchers searched four databases and found one hundred forty-five eligible studies. They selected twenty-seven studies published from twenty eighteen through twenty twenty-four, choosing for depth of detail and a range of settings. The team used the World Health Organization’s adherence framework to organise what patients and study authors reported. The results are themes, not adherence rates or measures of treatment effect.\n\nPatients described barriers that often overlapped. Side effects, or worries about them, could make people question whether a medicine was worth taking. Complex regimens made day-to-day use harder. Rushed conversations and fragmented care could leave concerns unresolved, while costs and limited access made it harder to obtain medicines or attend follow-up. Patients also described what helped: a healthcare professional they trusted, a clear explanation of what the medicine was for, a simpler schedule, and practical support from family or friends.\n\nThe reasons people gave differed by context. In primary prevention, feeling well often made the need for long-term treatment less obvious. In secondary prevention, having had or seen a heart attack or stroke could make the risk feel more real. Rural participants described problems such as long journeys, limited transport, and medicines being out of stock. In low-income settings, paying for treatment could compete with immediate needs such as food. In underserved communities, patients described the value of care that reflected their circumstances and culture.\n\nThese findings do not tell us how common any one barrier is or whether a proposed strategy will improve adherence. The researchers deliberately chose studies with detailed findings rather than synthesising every eligible study. Some studies included few direct patient quotations, so the reviewers relied more on study authors’ interpretations. No non-English studies were retrieved, and the use of English search terms may have limited what the review captured.\n\nThe practical value of the review is that the same difficulty taking medicine can have very different explanations. A concern about side effects calls for a different conversation than a refill a patient cannot afford. The authors propose matching support to the barriers patients describe and coordinating that support across primary care doctors, nurses, and pharmacists. That approach was proposed, not tested in this synthesis. For the full findings and methods, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The qualitative synthesis used a purposive sample of 27 of 145 eligible studies, favouring recent studies with detailed and interpretive findings. It does not estimate barrier prevalence or establish whether suggested strategies improve adherence. Several studies provided few participant quotations, increasing reliance on study authors’ interpretations. No non-English studies were retrieved despite being eligible, and English search terms may have limited retrieval.",
+    "claims": [
+      {
+        "claim": "The authors purposively selected 27 of 145 eligible studies, prioritising recent work with rich findings and detailed context.",
+        "sourceSection": "section-15",
+        "evidenceQuote": "Of the 145 studies that met the inclusion criteria, 71 were published from 2018 onwards and therefore progressed through to stage 2 of our two-stage purposive sampling framework (Fig. 2). In stage 2, those studies were assessed using a five-point richness and thickness rubric described above [21,22] resulting in 27 studies offering rich qualitative evidence"
+      },
+      {
+        "claim": "The synthesis identified interacting barriers and supports, including side-effect concerns, communication, costs, trust, understanding, regimen simplicity, and social support.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Key barriers included fear of side effects, negative medication beliefs, poor patient-provider communication, financial hardship, fragmented care, and limited healthcare access. Important enablers included trust-based healthcare relationships, understanding treatment purpose, simplified medication regimens, and strong social support."
+      },
+      {
+        "claim": "Primary prevention participants often perceived less cardiovascular risk than secondary prevention participants, for whom experience of cardiovascular events could make risk more tangible.",
+        "sourceSection": "section-47",
+        "evidenceQuote": "In contrast, patients in the secondary prevention population demonstrated greater risk awareness and understanding of the importance of medication adherence, often shaped by personal or vicarious experiences of cardiovascular events such as myocardial infarction, stroke, or transient ischaemic attack which was an enabler [44,54]."
+      },
+      {
+        "claim": "Rural participants faced transport, supply, and continuity-of-care barriers.",
+        "sourceSection": "section-49",
+        "evidenceQuote": "Long travel distances, poor transport, medication stockouts, staff shortages, and limited continuity of care reduced reliable access to treatment and follow-up services [36,37,45]."
+      },
+      {
+        "claim": "In low-income settings, treatment competed with immediate priorities such as food or work.",
+        "sourceSection": "section-50",
+        "evidenceQuote": "These pressures often forced individuals to prioritise immediate needs, such as food or work, over long-term medication adherence [30,32]."
+      },
+      {
+        "claim": "Trustworthy, culturally relevant, and individualised care mattered in underserved communities.",
+        "sourceSection": "section-48",
+        "evidenceQuote": "Across underserved communities, medication adherence was strongly influenced by whether care was perceived as culturally relevant, individualised, and trustworthy."
+      },
+      {
+        "claim": "Sparse participant quotations and the absence of retrieved non-English studies limited the evidence.",
+        "sourceSection": "section-52",
+        "evidenceQuote": "Limitations included underreporting of participant quotations in several studies, which required greater reliance on author interpretations and may have constrained engagement with lived experiences. Although non-English studies were eligible, none were retrieved; reliance on English search terms may have limited capture of relevant evidence."
+      },
+      {
+        "claim": "The authors propose coordinating adherence support across primary care professionals and tailoring it to patients’ barriers and needs.",
+        "sourceSection": "section-53",
+        "evidenceQuote": "A coordinated multidisciplinary primary care approach involving GPs, primary care nurses and pharmacists could enable patients to be directed to support according to their identified barriers and clinical needs."
+      }
+    ],
+    "pmcid": "PMC13931139",
+    "doi": "10.1016/j.ajpc.2026.101844",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
