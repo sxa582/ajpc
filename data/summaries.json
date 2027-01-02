@@ -3263,5 +3263,66 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13676059": {
+    "sourceHash": "bcfa51e6b8d51e1385093baf78d6cfa0653eb7d28398cc4e205991c300887cc0",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T00:40:23.048085+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T00:40:23.048103+00:00",
+    "transcript": "data/transcripts/PMC13676059-bcfa51e6b8d51e13-17249d9c.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "summary": "This single-center observational study followed 559 patients with angina and less than 50% narrowing of the major coronary arteries. A score awarded one point each for NT-proBNP, galectin-3, and homocysteine levels above the cohort median. At five years, major adverse cardiovascular events occurred in 20.8% of patients with a score of 3 versus 5.8% with a score of 0; cardiovascular death occurred in 13.0% versus 2.1%, respectively. Adjusted estimates were imprecise, with wide confidence intervals. Adding the three biomarkers to clinical factors increased the C-statistic from 0.594 to 0.689 for major events and from 0.686 to 0.791 for cardiovascular death. The biomarkers were measured once, and the exploratory, cohort-specific cutoffs need prospective external validation. The study does not establish causation or show that score-guided care improves outcomes.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s brief report is titled “A biomarker risk score predicts adverse cardiovascular outcomes in patients with angina and non-obstructive coronary artery disease,” by Jingwen Huang and colleagues. The question was whether three blood markers could help identify which patients with angina are more likely to have cardiovascular events, even when their major coronary arteries are not severely narrowed.\n\nThis was a single-center observational analysis of five hundred fifty-nine patients in the Emory Cardiovascular Biobank. All had angina or similar symptoms and less than fifty percent narrowing of the major coronary arteries on angiography. The researchers measured three markers in fasting blood collected at the time of angiography: N-terminal pro B-type natriuretic peptide, galectin three, and homocysteine. The two primary outcomes were cardiovascular death and a combined outcome of cardiovascular death, heart attack, stroke, hospitalization for heart failure, or a procedure to restore coronary blood flow.\n\nOver a median follow-up of five years, seventy-seven patients had a major cardiovascular event and forty-five died of cardiovascular causes. Homocysteine was not significantly correlated with either of the other two markers. To explore their combined prognostic value, the researchers gave patients one point for each marker above the median for this cohort, for a score of zero to three.\n\nAt five years, the combined event rate was twenty point eight percent for patients with a score of three, compared with five point eight percent for those with a score of zero. Cardiovascular death was thirteen percent versus two point one percent in those same groups. The associations persisted after adjustment for clinical factors, but the confidence intervals were wide, particularly for cardiovascular death.\n\nIn a separate analysis, the researchers added the three biomarkers to a model based on clinical factors. The C statistic, which measures how well the model distinguishes between people who do and do not experience an outcome, rose from zero point five nine four to zero point six eight nine for the combined outcome. For cardiovascular death, it rose from zero point six eight six to zero point seven nine one.\n\nThe findings suggest the markers may add prognostic information, but they were measured only once, and the score used cutoffs specific to this cohort. The report is also inconsistent about whether coronary function testing was performed, so it does not clarify whether the associations differ by type of coronary dysfunction. The findings need prospective validation in other populations. Better prediction in this cohort does not show that using the score to guide care improves outcomes.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "This was a single-center observational analysis of a selected angiography cohort, so the associations do not establish causation and may not generalize. Biomarkers were measured at one time point, and the exploratory score used cohort medians rather than validated thresholds. Confidence intervals for the score-three versus score-zero comparisons were wide, especially for cardiovascular death. The Discussion gives conflicting accounts of whether coronary function testing was performed, so testing status cannot be stated confidently and subgroup-specific associations by coronary dysfunction were not established. Prospective external validation is needed, and the study did not test whether score-guided management improves outcomes.",
+    "claims": [
+      {
+        "claim": "The observational analysis included 559 patients with angina or angina-equivalent symptoms and less than 50% epicardial coronary stenosis.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "For this analysis, we included 559 patients with ANOCA, defined as angina or angina-equivalent symptoms with <50 % epicardial coronary stenosis and no prior exclusionary cardiac conditions."
+      },
+      {
+        "claim": "Over a median five years of follow-up, 77 patients had a major adverse cardiovascular event and 45 died of cardiovascular causes.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "During median follow-up of 5 years, 77 patients (13.8 %) experienced MACE and 45 (8.1 %) died of cardiovascular causes (Fig. 1A)."
+      },
+      {
+        "claim": "Homocysteine was not significantly correlated with either NT-proBNP or galectin-3.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "No statistically significant correlations were found between NT-proBNP and homocysteine, and between Galectin-3 and homocysteine."
+      },
+      {
+        "claim": "The exploratory score ranged from zero to three, with one point for each biomarker above the cohort median.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "To capture cumulative biomarker burden, we created a BRS by assigning 1 point for each biomarker above the cohort median, yielding scores from 0 to 3."
+      },
+      {
+        "claim": "Five-year cumulative incidence of major adverse cardiovascular events was 20.8% at a score of 3 versus 5.8% at a score of 0; the adjusted subdistribution hazard ratio was 3.49 (95% CI, 1.15–10.54).",
+        "sourceSection": "section-4",
+        "evidenceQuote": "In multivariable Fine-Gray models the cumulative incidence of MACE progressively increased with an increase in BRS, where those with a BRS of 3 had the highest cumulative incidence at 20.8 % at 5 year follow-up, and a sHR of 3.49 (95 % CI: 1.15-10.54, p = 0.027), compared to those with a BRS 0 had a MACE cumulative incidence of 5.8 %."
+      },
+      {
+        "claim": "Five-year cumulative incidence of cardiovascular death was 13.0% at a score of 3 versus 2.1% at a score of 0; the adjusted subdistribution hazard ratio was 7.53 (95% CI, 1.45–39.12).",
+        "sourceSection": "section-4",
+        "evidenceQuote": "Similarly, for CV death, those with a BRS of 3 exhibited the highest cumulative incidence of 13.0 %, with an adjusted sHR of 7.53 (95 % CI: 1.45-39.12, p = 0.016) compared to patients with a BRS of 0 who had a CV death cumulative incidence of 2.1 % (Fig. 1D)."
+      },
+      {
+        "claim": "Adding the three biomarkers to clinical factors increased the C-statistic from 0.594 to 0.689 for major adverse cardiovascular events and from 0.686 to 0.791 for cardiovascular death.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "Adding NT-proBNP, galectin-3, and homocysteine to clinical risk factors improved prognostic discrimination. For MACE, the C-statistic increased from 59.4 % with clinical variables alone to 68.9 % with biomarkers added. This improvement was accompanied by significant gains in NRI and IDI, indicating that the biomarker-enhanced model improved classification of future risk beyond conventional factors. For cardiovascular death, the C-statistic increased from 68.6 % to 79.1 %, again with significant improvement in reclassification and discrimination."
+      },
+      {
+        "claim": "The findings are exploratory and require prospective external validation before clinical adoption.",
+        "sourceSection": "section-6",
+        "evidenceQuote": "These findings are hypothesis-generating and require prospective external validation before clinical adoption."
+      }
+    ],
+    "pmcid": "PMC13676059",
+    "doi": "10.1016/j.ajpc.2026.101701",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
