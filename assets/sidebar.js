@@ -34,21 +34,3 @@
   sidebar.addEventListener('toggle', schedule, true);
   update();
 })();
-
- 
-// Avoid loading X's third-party timeline before a visitor opens recent posts.
-(() => {
-  const posts = document.getElementById('xRecentPosts');
-  if (!posts) return;
-  function loadTimeline() {
-    if (!posts.open || document.getElementById('ajpcXWidgets')) return;
-    const script = document.createElement('script');
-    script.id = 'ajpcXWidgets';
-    script.async = true;
-    script.src = 'https://platform.twitter.com/widgets.js';
-    script.addEventListener('error', () => script.remove(), {once:true});
-    document.head.appendChild(script);
-  }
-  posts.addEventListener('toggle', loadTimeline);
-  loadTimeline();
-})();
