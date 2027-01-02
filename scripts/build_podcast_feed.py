@@ -20,7 +20,7 @@ AUDIO = re.compile(r'https://github\.com/sxa582/ajpc/releases/download/ajpc-brie
 SOURCE_HASH = re.compile(r'[0-9a-f]{64}\Z')
 STATE = 'data/podcast-feed-state.json'
 FEED = 'podcast.xml'
-ART = 'assets/podcast-cover.jpg'
+ART = 'assets/podcast-cover-2027.jpg'
 
 
 def load_json(root, path):
