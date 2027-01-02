@@ -5044,5 +5044,126 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930942": {
+    "sourceHash": "ef35f81d059e82ff5871ba51f0a9089fdc58459ec77a938d3a72fb03b0ab0f80",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T04:58:26.789028+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T04:58:26.789039+00:00",
+    "transcript": "data/transcripts/PMC13930942-ef35f81d059e82ff-8e0e136f.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264644",
+    "permissionBasis": "owner-instruction",
+    "summary": "In an observational study of 1,780,008 California singleton live births from 2018 through 2022, crude gestational diabetes prevalence was 7.7% overall and was similar by neighborhood status within racial and ethnic groups. After adjustment, residence in a low-income, low-access census tract was associated with 6% higher prevalence than residence in other tracts (prevalence ratio 1.06; 95% CI, 1.03–1.08), or 4 more cases per 1,000 births (95% CI, 3–6). The association varied by race and ethnicity on the prevalence-ratio scale and was not statistically significant among non-Hispanic Black women or women in the Other/Unknown category. The overall association weakened with alternative definitions of low access and after additional adjustment for pre-pregnancy body mass index. The census-tract measure does not capture individual food access, and birth certificates may undercount gestational diabetes. The study does not establish causation.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is “Residence in low-income, low-access neighborhoods is associated with higher prevalence of gestational diabetes mellitus: a population-based, multi-racial and ethnic study in California,” by Xuyuehe Ren and colleagues.\n\nThe researchers asked whether gestational diabetes was more common among women living in neighborhoods with both low incomes and limited supermarket access, and whether that association varied by race and ethnicity. This observational study used California birth certificates from twenty eighteen through twenty twenty-two. After exclusions, including multiple births and pregnancies with preexisting diabetes, the researchers analyzed nearly one million eight hundred thousand singleton live births. They linked the census tract of residence during pregnancy to a federal food access measure and identified gestational diabetes from the birth certificate.\n\nOverall, seven point seven percent of births had a recorded diagnosis. Before adjustment, prevalence was similar in low-income, low-access tracts and other tracts within racial and ethnic groups. After accounting for age at delivery, prior births, birth year, place of birth, education, and prenatal insurance, prevalence was six percent higher in low-income, low-access tracts than in other tracts. The ninety-five percent confidence interval ranged from three to eight percent higher. In absolute terms, that was four more cases per thousand births, with a confidence interval of three to six more.\n\nThe association varied by race and ethnicity on the prevalence ratio scale. The adjusted relative differences were largest among multiracial and non-Hispanic White women, at thirteen and eleven percent higher, respectively, for residents of low-income, low-access tracts compared with other tracts. The differences were smaller among Hispanic and non-Hispanic Asian women. The same comparison was not statistically significant among non-Hispanic Black women or women in the other or unknown category. The authors treated race and ethnicity as social constructs, not biological explanations.\n\nThe overall association was weaker when the researchers used alternative definitions of limited access or also accounted for body mass index before pregnancy. The census tract measure cannot tell us what food an individual could get or whether distance, price, or transportation was the main barrier. Birth certificates may undercount gestational diabetes, and the records did not include diet or physical activity.\n\nGestational diabetes is linked to a higher long-term risk of type two diabetes and cardiovascular disease. That makes neighborhood food access relevant to research on prevention, but this study does not show that limited access causes gestational diabetes or that changing access would reduce it. For the full results, including how the findings changed under different definitions of food access, see the original paper in the American Journal of Preventive Cardiology.\n\nThank you for listening to AJPC Briefing.",
+    "limitations": "The observational design does not establish causation. The census-tract classification does not measure individual food access or distinguish distance, affordability, and transportation barriers; a supermarket-based measure may also miss small grocers and ethnic markets. Birth certificates may undercount gestational diabetes and did not provide information on diet or physical activity. De-identified records did not allow repeated pregnancies to be linked. The overall association weakened with alternative low-access definitions and after additional adjustment for pre-pregnancy body mass index.",
+    "claims": [
+      {
+        "claim": "The study used California live-birth certificates from 2018 through 2022 and retained 1,780,008 births after exclusions.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "We conducted a population-based study using California birth certificate records for all live births from 2018 to 2022 (n = 2,173,172). After excluding non-singleton births, mothers aged <15 or >44 years, non-US residents, those with pre-pregnancy diabetes, and records that could not be linked to census tract–level food access data, 1,780,008 births remained."
+      },
+      {
+        "claim": "Crude gestational diabetes prevalence was 7.7% overall and similar by neighborhood status across racial and ethnic groups.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The crude GDM prevalence was 7.7% overall and was similar between LILA and non-LILA neighborhoods across racial and ethnic groups"
+      },
+      {
+        "claim": "Compared with other neighborhoods, low-income, low-access neighborhoods had an adjusted prevalence ratio of 1.06 (95% CI, 1.03–1.08), equivalent to 4 more cases per 1,000 births (95% CI, 3–6).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "The association was slightly attenuated but remained significant in Model 2 (1.06 [1.03–1.08], main model), and it was unchanged after additionally adjusting for race and ethnicity (1.06 [1.03–1.08]; results not shown). On the absolute scale, this corresponded to 4 more (95% CI, 3–6) GDM cases per 1,000 births in LILA neighborhoods."
+      },
+      {
+        "claim": "The association varied by race and ethnicity on the prevalence-ratio scale. Estimates were largest among multiracial and non-Hispanic White women, smaller among Hispanic and non-Hispanic Asian women, and not statistically significant among non-Hispanic Black women or women in the Other/Unknown category.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Associations differed by race and ethnicity (P-for-interaction <0.001). The strongest associations were observed among Multiracial (1.13 [1.05–1.21]) and non-Hispanic White women (1.11 [1.07–1.15]), followed by Hispanic (1.05 [1.02–1.08]) and non-Hispanic Asian women (1.04 [1.01–1.08], Fig. 1 B). The association was not statistically significant among non-Hispanic Black (1.05 [0.99–1.13]) or Other/Unknown women (0.99 [0.93–1.06])."
+      },
+      {
+        "claim": "The overall association weakened under alternative low-access definitions and after additional adjustment for pre-pregnancy body mass index.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Under LILA 1/20 and LILV, the overall association was attenuated, and a significantly positive association remained only among non-Hispanic White women, with an inverse association among Hispanic women for LILV ( Fig. 1 C). When restricted to nulliparous women, associations persisted overall and among all groups. After additional adjustment for pre-pregnancy BMI, associations were attenuated toward the null overall and across all groups, except an inverse association in Other/Unknown."
+      },
+      {
+        "claim": "The tract measure does not capture individual food access or specific barriers; birth certificates may undercount gestational diabetes, and diet and physical activity data were unavailable.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "LILA is a tract-level classification, so it does not capture individual-level food access; nor does it distinguish the specific barriers involved, such as distance, affordability, or transportation. Birth certificates may underestimate GDM, but misclassification is likely non-differential with respect to LILA status and would bias associations toward the null. As with other analyses using birth certificate data, information on diet and physical activity was unavailable"
+      },
+      {
+        "claim": "Gestational diabetes is associated with higher long-term risk of type 2 diabetes and cardiovascular disease.",
+        "sourceSection": "source-body-1",
+        "evidenceQuote": "GDM is associated with elevated long-term risk of type 2 diabetes and cardiovascular disease"
+      }
+    ],
+    "pmcid": "PMC13930942",
+    "doi": "10.1016/j.ajpc.2026.102608",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13930944": {
+    "sourceHash": "ffe5716aa68b9403ab40f0e8ce08f49f1becf7f6e75b12d17ec9329129f42d38",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:00:07.404477+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:00:07.404488+00:00",
+    "transcript": "data/transcripts/PMC13930944-ffe5716aa68b9403-4cb61055.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264678",
+    "permissionBasis": "owner-instruction",
+    "summary": "REMIND-DM tested whether an optional reminder in percutaneous coronary intervention (PCI) reports, linked to a decision aid, increased new discharge prescriptions for SGLT2 inhibitors or GLP-1 receptor agonists in eligible adults with type 2 diabetes. The cluster-randomized quality improvement study analyzed 6,965 eligible encounters across 23 Michigan hospitals. Prescribing rose in both groups, but the baseline-to-evaluation increase was not significantly greater with the reminder than with usual care (adjusted odds ratio 0.90, 95% CI 0.66–1.21; p=0.47). The primary outcome measured documented prescriptions, not medication fills or use. Fewer hospitals participated than planned, limiting power. Of nine responding intervention hospitals, only three reported using the reminder in at least half of elective encounters and two in at least half of non-elective encounters; patient-level exposure was not verified. A more favorable estimate for elective than non-elective PCI was exploratory, and the elective confidence interval included no effect.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice.\n\nToday’s paper is Reminders Embedded in PCI Reports to Optimize Discharge Diabetes Mellitus Care, REMIND DM, A Cluster Randomized Quality Improvement Implementation Study in the BMC Two PCI Collaborative, by Safia Chatur and colleagues.\n\nCould a reminder in the report for a coronary procedure help more eligible adults with type two diabetes leave the hospital with a new prescription for a sodium glucose cotransporter two inhibitor or a glucagon like peptide one receptor agonist? The authors focused on percutaneous coronary intervention, or PCI, as a chance to address gaps in prescribing these medications.\n\nThe study analyzed six thousand nine hundred sixty five eligible PCI encounters across twenty three Michigan hospitals. Eligible adults were discharged home alive and could start at least one of the two medication classes. After a six month baseline period, hospitals were assigned to usual care or to a strategy that encouraged clinicians to insert a reminder linking to a decision aid. Reminder use was not required during the six month evaluation period.\n\nNew discharge prescribing rose from fourteen point five to seventeen point one percent with usual care, and from seven point eight to eight point eight percent at intervention hospitals. Comparing changes from baseline between groups, the adjusted odds ratio was zero point nine zero, with a ninety five percent confidence interval from zero point six six to one point two one. The study did not show a significant increase attributable to the intervention. It measured documented prescriptions, not whether patients started treatment. An exploratory Medicare analysis also found no clear increase in prescription fills within ninety days compared with usual care.\n\nOnly nine of eleven intervention hospitals answered the survey. Three reported using the reminder in at least half of elective encounters, and two reported doing so for non elective encounters. Researchers could not verify exposure for individual patients. With twenty three hospitals rather than the planned thirty, simulations suggested about eighty percent power to detect a relative risk of about one point eight, versus one point six with thirty hospitals.\n\nAn exploratory analysis suggested that the intervention effect on the adjusted odds of new discharge prescribing differed between elective and non elective procedures. The interaction p value was zero point zero two three, but the confidence interval for elective procedures still included no effect. That signal is a question for future studies, not proof that the reminder worked in planned procedures.\n\nThe trial tells us what happened when hospitals were encouraged to use the reminder, not what would happen if it reliably reached the clinician responsible for prescribing. For the full results and details on how the reminder was delivered, read the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The study analyzed 23 rather than the planned 30 hospitals. Simulations suggested approximately 80% power to detect a relative risk of about 1.8 with 23 sites, compared with at least 80% power to detect 1.6 with 30. Voluntary participation in a Michigan quality improvement collaborative may limit generalizability, and differences in case mix may remain despite adjustment. Reminder use was optional and measured through site-level self-report from nine of 11 intervention hospitals, so patient-level exposure and its contribution to the outcome could not be determined. Discharge documentation did not establish dispensing or treatment initiation; the exploratory 90-day fill analysis was limited to a linked Medicare fee-for-service cohort with Part D data. The elective versus non-elective comparison was exploratory, and comparisons restricted to sites with higher uptake were post hoc and nonrandomized. The study could not account for factors such as affordability, formulary restrictions, or patient preferences.",
+    "claims": [
+      {
+        "claim": "The cluster-randomized analysis included 23 hospitals and 6,965 eligible PCI encounters.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "One site dropped out and 23 sites ultimately enrolled of which 11 sites were assigned to the intervention and 12 to usual care together caring for patients with 6,965 eligible PCI encounters"
+      },
+      {
+        "claim": "Hospitals were assigned after a six-month baseline to usual care or a report reminder linked to decision support, then evaluated for six months.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "After a 6-month baseline period, sites were randomized to usual care or an intervention consisting of a templated PCI-report reminder of SGLT2i/GLP-1RA eligibility linked to a decision-support tool, followed by a 6-month evaluation period."
+      },
+      {
+        "claim": "Documented new discharge prescribing rose in both groups, with no significant incremental increase from the intervention (adjusted odds ratio 0.90, 95% CI 0.66–1.21; p=0.47).",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "Rates of new discharge prescription increased from 14.5% to 17.1% at usual-care sites and from 7.8% to 8.8% at intervention sites ( Table 2 ).The REMIND-DM intervention was not associated with a change in new discharge prescription of SGLT2 inhibitor or GLP-1RA (aOR 0.90[0.66–1.21] p = 0.47)"
+      },
+      {
+        "claim": "The primary endpoint measured documented discharge prescriptions rather than actual dispensing or initiation.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "The primary outcome therefore reflects documented discharge prescribing rather than subsequent dispensing or treatment initiation."
+      },
+      {
+        "claim": "The exploratory Medicare analysis found no evidence of an increase in 90-day fills relative to usual care.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "no evidence of a differential increase in 90-day prescription filling associated with the intervention (aOR 0.94; 95% CI, 0.56–1.57; P = 0.80)"
+      },
+      {
+        "claim": "Among nine of 11 responding intervention sites, three reported reminder use in at least half of elective encounters and two in at least half of non-elective encounters.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Among 9 of 11 intervention sites responding to a post-implementation survey, 3 reported reminder incorporation in ≥50% of elective PCI encounters and 2 in ≥50% of non-elective PCI encounters."
+      },
+      {
+        "claim": "With 23 sites, the study had about 80% modeled power to detect a relative risk of approximately 1.8.",
+        "sourceSection": "source-body-2",
+        "evidenceQuote": "the final sample of 23 contributing sites would be expected to provide approximately 80% power to detect a relative risk of approximately 1.8."
+      },
+      {
+        "claim": "The exploratory elective-versus-non-elective interaction had a p value of 0.023, but the elective estimate itself was compatible with no effect.",
+        "sourceSection": "source-body-3",
+        "evidenceQuote": "the intervention being associated with a numerically higher likelihood of new discharge prescription (aOR 1.65, 95% CI 0.91–2.98; P Interaction =0.023)"
+      }
+    ],
+    "pmcid": "PMC13930944",
+    "doi": "10.1016/j.ajpc.2026.102585",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
