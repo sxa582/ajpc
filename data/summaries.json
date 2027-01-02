@@ -5291,5 +5291,130 @@
       "complete-script-coverage",
       "validated-mp3"
     ]
+  },
+  "PMC13930934": {
+    "sourceHash": "0a6281ae6105b5a2d70af806627b7c9a78bb29c43f5a52cf30b744a4af112522",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:05:14.126797+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:05:14.126808+00:00",
+    "transcript": "data/transcripts/PMC13930934-0a6281ae6105b5a2-c471f46b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43264642",
+    "summary": "In a prospective cross-sectional study at eight Kenyan healthcare facilities, researchers evaluated whether an artificial intelligence–enabled electrocardiogram could identify diastolic dysfunction with elevated left atrial pressure, using echocardiography as the reference. Among 1,288 routine-care adults with assessable echocardiograms, 9.3% had the condition. At the prespecified score threshold of 20.8 or higher, the model had an area under the receiver operating characteristic curve of 0.90, sensitivity of 95.8%, and specificity of 57.0%. At the study prevalence, 0.75% of those with a low-risk result and 18.6% of those with a high-risk result had the condition. Referring only high-risk participants would have reduced echocardiogram use by 52% but missed 5 of 120 cases. This was a modeled trade-off, not a tested care pathway. High-risk results required echocardiographic confirmation, and the strong rule-out performance partly reflected low prevalence. Missing measurements, routine-care recruitment, and few participants with atrial fibrillation limit interpretation. Echocardiography estimated rather than directly measured filling pressure, and the study did not assess future heart failure.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today we’re discussing “ECG-based artificial intelligence to detect diastolic dysfunction with elevated left atrial pressure in Kenya,” by Hak Seung Lee and colleagues.\n\nCould artificial intelligence applied to an electrocardiogram, or ECG, help identify adults with impaired relaxation of the heart’s left ventricle and elevated pressure in the left atrium? The researchers asked whether the tool could help prioritize echocardiograms where access to them is limited.\n\nThis was a prospective cross-sectional study at eight healthcare facilities in Kenya. Adults seeking routine care received a standard twelve lead ECG and an echocardiogram. The analysis included one thousand two hundred eighty-eight participants with the measurements needed to classify the condition on echocardiography. One hundred twenty participants, or nine point three percent, met that definition. The researchers used the original model’s threshold: a score of twenty point eight or higher counted as high risk. They did not adjust that threshold for this group.\n\nThe area under the receiver operating characteristic curve was zero point nine zero, indicating good discrimination. At the prespecified threshold, sensitivity was ninety-five point eight percent and specificity was fifty-seven percent. Among participants with a low risk result, zero point seven five percent had the condition. Among those with a high risk result, eighteen point six percent had it. So a low risk result was more useful for ruling out the condition than a high risk result was for confirming it.\n\nIf only participants with high risk results had received an echocardiogram, the study estimates that fifty-two percent fewer echocardiograms would have been used, but five of the one hundred twenty cases would have been missed. That was a calculation using the study results, not a test of what would happen in practice. A high risk result still needed confirmation by echocardiography.\n\nIn a secondary comparison, the model distinguished cases better than a standard ECG report noting left atrial enlargement. In a separate analysis, excluding participants with atrial fibrillation did not change the model’s reported discrimination for the condition.\n\nThe low rate of the condition in this group partly explains why a low risk result was so reassuring. The findings may not carry over to community screening, and few participants had atrial fibrillation. Echocardiography estimated filling pressure rather than measuring it directly. The study could not show who later developed heart failure. A prospective study would need to test whether using the model to guide referrals works before low risk results are used to defer echocardiography.\n\nFor the full methods and results, see the original paper in the American Journal of Preventive Cardiology. Thank you for listening to AJPC Briefing.",
+    "limitations": "The cross-sectional design evaluated diagnostic performance against echocardiography, not future heart failure, patient outcomes, or the safety of deferring scans. Of 1,593 participants, 1,288 had the echocardiographic measurements needed for analysis. Adults seeking routine care may not represent lower-risk community screening populations, and only 30 analyzed participants had atrial fibrillation. Echocardiographic filling-pressure measures are imperfect substitutes for invasive left atrial pressure measurements. The high negative predictive value partly reflects the 9.3% prevalence and is expected to be lower in higher-risk populations. The projected reduction in scans was calculated from study results, not observed in a prospective referral pathway.",
+    "claims": [
+      {
+        "claim": "The external evaluation was a prospective cross-sectional study at eight healthcare facilities in Kenya.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "This was a multicenter prospective cross-sectional study that enrolled participants from eight healthcare facilities in Kenya between June and December 2024."
+      },
+      {
+        "claim": "The analysis included 1,288 of 1,593 participants; 120 of those analyzed (9.3%) had echocardiography-confirmed DD-eLAP.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "Among 1593 participants, 1288 (80.9%) had available echocardiographic variables for DD-eLAP assessment and were included in the analysis cohort (mean age: 59 y, 62% female). The median interval between ECG and echocardiography was 1 day (IQR 0–7). Echo-confirmed DD-eLAP was present in 9.3% (120/1288)."
+      },
+      {
+        "claim": "The high-risk score threshold was 20.8 or higher and was not optimized in the Kenyan cohort.",
+        "sourceSection": "section-2",
+        "evidenceQuote": "The high-risk threshold (AI-ECG score ≥20.8) was prespecified from the original model and was not optimized in this cohort."
+      },
+      {
+        "claim": "Against the echocardiographic definition, the model had an AUROC of 0.90, sensitivity of 95.8%, and specificity of 57.0%.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "For the detection of DD-eLAP, the algorithm demonstrated good overall discrimination (AUROC 0.90, 95% CI: 0.88–0.93) with high sensitivity (95.8%, 95% CI: 90.6–98.2) and negative predictive value (99.3%, 95% CI:98.3–99.7). The specificity was modest (57.0% [54.2%–59.8%]) with low PPV (18.6% 95% CI: 15.8–21.9) (Fig. 1A, B)."
+      },
+      {
+        "claim": "The prespecified threshold classified 115 cases as high risk and missed 5 cases.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "The AI-ECG identified 47.9% of participants as high-risk for DD-eLAP (115 true positive, 502 false positive, 666 true negative, and 5 false negative)."
+      },
+      {
+        "claim": "At the observed prevalence, DD-eLAP probability was 0.75% after a low-risk result and 18.6% after a high-risk result. A high-risk-only echocardiography strategy was projected to reduce scans by 52% while missing about 4% of cases.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "A low-risk AI-ECG result reduced the probability of DD-eLAP from 9.3% to 0.75% (negative likelihood ratio 0.07), whereas a high-risk result increased it meaningfully to 18.6% (positive likelihood ratio 2.23). In this cohort, limiting echocardiography to participants with a high-risk AI-ECG result would have reduced echocardiogram use by 52% while missing ∼4% of cases."
+      },
+      {
+        "claim": "The model discriminated DD-eLAP better than ECG-reported left atrial enlargement, and its reported AUROC was unchanged after excluding participants with atrial fibrillation.",
+        "sourceSection": "section-3",
+        "evidenceQuote": "The performance of the AI-ECG model in predicting DD-eLAP was substantially higher than that of LA enlargement by ECG report (prevalence: 5.5%; AUROC 0.57, 95% CI: 0.54–0.61; DeLong p < 0.001). In a sensitivity analysis excluding patients with atrial fibrillation (n = 30; 2.3%) the discrimination of AI-ECG in predicting DD-eLAP was unchanged (AUROC 0.90, 95% CI: 0.88–0.93)."
+      },
+      {
+        "claim": "High-risk results require echocardiographic confirmation, and prospective evaluation is needed before low-risk results are used to defer echocardiography.",
+        "sourceSection": "section-4",
+        "evidenceQuote": "AI-ECG may therefore be better suited as a rule-out and triage tool to prioritize limited echocardiography, and high-risk results require confirmatory echocardiography. The high NPV partly reflects the low prevalence of DD-eLAP, and prospective studies should test AI-ECG-guided care pathways, including in higher-risk populations where NPV is expected to be lower, before echocardiography is deferred on the basis of a low-risk result."
+      }
+    ],
+    "pmcid": "PMC13930934",
+    "doi": "10.1016/j.ajpc.2026.102574",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
+  },
+  "PMC13931569": {
+    "sourceHash": "5041764655e362bf4016148ca4e3b10e90a5bf80480845eccd8a58f116aa5fa7",
+    "aiGenerated": true,
+    "generatedAt": "2027-01-02T05:06:51.729451+00:00",
+    "publicationStatusCheckedAt": "2027-01-02T05:06:51.729462+00:00",
+    "transcript": "data/transcripts/PMC13931569-5041764655e362bf-f8f64f1b.txt",
+    "scriptFormat": "ajpc-kokoro-v1",
+    "narrationProvider": "kokoro",
+    "publicationStatusSource": "pubmed-resolved:43265052",
+    "permissionBasis": "owner-instruction",
+    "summary": "In a retrospective study of 1,178,551 adults aged 18–49 with no known cardiovascular disease at entry, researchers used records from one California health system to identify first documented events. Over a mean follow-up of 5.65 years, 7,613 participants (0.6%) developed cardiovascular disease, an incidence of 1.14 per 1,000 person-years. Stroke had the highest incidence overall, and men had higher rates of all three outcomes than women. Heart failure incidence was 1.28 per 1,000 person-years among non-Hispanic Black adults versus 0.20 among non-Hispanic Asian adults. In a separate adjusted comparison with non-Hispanic White adults, non-Hispanic Black adults had a heart failure hazard ratio of 1.88. Hypertension and diabetes were strongly associated with all three outcomes. These observational findings do not establish causes or explain the disparities. Diagnosis coding, missed events, and unmeasured factors may affect the estimates, and the single-system cohort may not represent the wider U.S. population.",
+    "script": "Welcome to AJPC Briefing, from the American Journal of Preventive Cardiology. This briefing is for education, not personal medical advice. Today’s paper is “Cardiovascular disease incidence in young adults, insights from a large, integrated healthcare system,” by Xiaowei Yan and colleagues.\n\nHow often do adults under fifty experience a first cardiovascular event, and how do those rates differ across groups? The researchers looked back at electronic health records from Sutter Health in California, using data from twenty ten through twenty twenty-four. The study included nearly one point two million adults who were eighteen to forty-nine at entry, had at least two primary care visits, and had no known prior cardiovascular disease. The researchers focused on the first documented event and examined three outcomes: heart attack, stroke, and heart failure.\n\nOver an average follow-up of about five and a half years, just over seventy-six hundred people had a cardiovascular event. That was about six tenths of one percent of the cohort, or one point one four events per thousand person-years. Stroke had the highest rate overall, at zero point four seven per thousand person-years. Using a broader set of diagnosis codes for stroke raised the stroke rate to zero point five six per thousand person-years.\n\nMen had higher rates of all three outcomes than women. Heart attack was the most frequent outcome in men, while stroke was the most frequent in women. Non-Hispanic Black adults had the highest incidence of all three outcomes. For heart failure, the rate was one point two eight per thousand person-years in non-Hispanic Black adults, compared with zero point two zero in non-Hispanic Asian adults. In a separate comparison that accounted for measured risk factors, the heart failure hazard was still higher in non-Hispanic Black adults than in non-Hispanic White adults.\n\nHigh blood pressure and diabetes were among the factors most strongly associated with all three outcomes. Obesity was associated with all three as well, particularly heart failure and heart attack. Substance use disorders, excluding tobacco misuse, were associated with stroke and heart failure, but the study found no statistically significant association with heart attack.\n\nThese findings come from one health system, so they may not apply to the wider population. Diagnosis codes can misclassify events, and some early or silent events may have been missed. The study cannot establish what caused the differences between groups, and it did not account for factors such as treatment, social conditions, or family history. The findings highlight why prevention in young adulthood matters: even when the overall event rate is low, it can mask substantial differences between groups. For the full results and how the researchers defined each outcome, see the original paper. Thank you for listening to AJPC Briefing.",
+    "limitations": "This retrospective observational study used records from a single California health system and required patients to be engaged in care there, limiting generalizability. Diagnosis codes may misclassify risk factors or events, early or silent events may have been missed, and stroke incidence changed when the coding definition was broadened. Race and ethnicity information was incomplete, and the study combined other and missing responses. The incidence comparisons were unadjusted; the adjusted models accounted for measured covariates but did not address all potential influences, such as treatment, social or environmental factors, and family history. The study cannot establish causation or explain why rates differed across groups.",
+    "claims": [
+      {
+        "claim": "The cohort included 1,178,551 people, with a mean follow-up of 5.65 years.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "we identified 1,178,551 individuals in the study cohort ( Fig. 1 ). Fig. 1 Cohort selection flowchart. Fig 1 dummy alt text Participants had a mean follow-up of 5.65 years (SD 3.81)."
+      },
+      {
+        "claim": "The overall incidence was 1.14 per 1,000 person-years, and stroke had the highest subtype incidence at 0.47 per 1,000 person-years.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "The overall CVD incidence was 1.14/1000 person-year (PY) (95% CI: 1.12–1.16/1000 PY). Stroke was the most common subtype with the highest incidence (0.47/1000 PY)"
+      },
+      {
+        "claim": "A broader stroke coding definition raised the estimated stroke incidence to 0.56 per 1,000 person-years.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "by adding subarachnoid hemorrhage into the stroke definition (i.e., ICD-9 code 432, and ICD-10 code I60), the incidence for the overall CVD increased to 1.28/1000PY, and to 0.56/1000PY for stroke."
+      },
+      {
+        "claim": "Men had higher incidence than women for all three subtypes. Heart attack had the highest incidence in men, and stroke had the highest incidence in women.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Males had significantly higher incidence for all three subtypes, with the highest incidence observed for MI (0.66/1000-PY), followed by stroke (0.60/1000-PY) and HF (0.54/1000 PY). Among females, stroke had the highest incidence (0.40/1000-PY)"
+      },
+      {
+        "claim": "Non-Hispanic Black adults had the highest incidence of all three subtypes; their heart failure incidence was 1.28 per 1,000 person-years versus 0.20 among non-Hispanic Asian adults.",
+        "sourceSection": "abstract",
+        "evidenceQuote": "Non-Hispanic Blacks (NHB) experienced the highest incidence for overall CVD and all CVD subtypes when compared with other race/ethnic groups; HF incidence in NHB (1.28/1000 PY) was >6 times that of Asians (0.20/1000 PY)"
+      },
+      {
+        "claim": "In the adjusted model, the heart failure hazard ratio for non-Hispanic Black adults versus non-Hispanic White adults was 1.88 (95% confidence interval, 1.64–2.16).",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Compared with NHW individuals, NHB individuals had significantly elevated risk across all three CVD subtypes, particularly for HF (HR=1.88; 95% CI 1.64–2.16)."
+      },
+      {
+        "claim": "Hypertension and diabetes were strongly associated with all three outcomes, and obesity was associated with all three, particularly heart failure and heart attack.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "hypertension and diabetes were strongly associated with all three subtypes with HR ranging 2–3. Obesity was significantly associated with all subtypes, especially for HF (HR=2.28, 95%CI 2.04–2.56) and MI (HR=1.99, 95%CI 1.77–2.23)."
+      },
+      {
+        "claim": "Substance use disorders excluding tobacco misuse were associated with stroke and heart failure, but not significantly associated with heart attack.",
+        "sourceSection": "source-body-4",
+        "evidenceQuote": "Substance use disorders (not including tobacco misuse) were also strongly associated with stroke (HR=1.37; 95%CI 1.13–1.66) and HF (HR=1.34; 95% CI 1.11–1.62), but not MI"
+      }
+    ],
+    "pmcid": "PMC13931569",
+    "doi": "10.1016/j.ajpc.2026.102568",
+    "checks": [
+      "exact-source-evidence",
+      "complete-script-coverage",
+      "validated-mp3"
+    ]
   }
 }
